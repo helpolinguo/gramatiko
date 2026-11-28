@@ -119,7 +119,7 @@ Tale la tota konjugo pasiva postulas nur un sola participo (*-ata*), quo esas pl
 
 > (3) La lerno dil regulo : *amesar* = *esar amata* ne esas jenanta; tote kontree, ta formi esas vere tre komoda. (E. Ferrand, *Progreso*, IV, 210.) Til nun (aprilo 1911) nulu plendis pri reala dusenceso di *ameso* e simila vorti. (*Progreso*, IV, 90.)
 
-On darfas unionar al verbal radiko (en pasivo) mem la tempi **esabis, esabos, esabus, esabez.** Ma ta uniono o kunjunto esas deskonsilata por radiki *plursilaba*, pro ke lore la vorto divenas longa ed ofte min klara kam en analizal formo. Exemple : **interpretesabus** o mem **destruktesabus**, kelke longa, ne havas la klareso di : **esabus interpretata, esabus** **destruktata.**
+On darfas unionar al verbal radiko (en pasivo) mem la tempi **esabis, esabos, esabus, esabez.** Ma ta uniono o kun-junto esas deskonsilata por radiki *plursilaba*, pro ke lore la vorto divenas longa ed ofte min klara kam en analizal formo. Exemple : **interpretesabus** o mem **destruktesabus**, kelke longa, ne havas la klareso di : **esabus interpretata, esabus** **destruktata.**
 
 Do, praktike, uzez *esabis, esabos, esabus, esabez* nur kun monosilaba radiko.
 

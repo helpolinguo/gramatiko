@@ -29,7 +29,7 @@ Transskribita de https://ido.help/gramatiko/
 
 **m**, **n** = *m*, *n* en l'Italiana, to esas sempre artikulata, nultempe kun nazal sono. Konseque **am, an; em, en; im, in;** **om, on; um, un** klare audigas **m**, **n**, quale se li esus skribita *amm, ann; emm, enn; imm, inn; omm, onn; umm, unn.* To esas la rezulto naturala di la principo, ke nula litero esas muta en Ido. Singla sempre sonas, sive en la komenco, sive en la mezo o fino dil silabi, kun sua sono alfabetala. — **Gn**, konseque ta principo, audigas sua du literi, **g** quale indikesis supere, e **n** quale ni jus dicis. Ex. : **regno** = *reg-no*; **digna** = *dig-na* (2).
 
-> (2) Altre pronuncar **gn** esus violacar la principo generala dil Idopronunco. Pluse, kontre ke omni povas pronuncar ta grupo *g-n*, milioni de homi ne sucesus pronuncar ol unsone, quale la Franca en *agneau* o l'Italiana en *ogni*.
+> (2) Altre pronuncar **gn** esus violacar la principo generala dil Ido-pronunco. Pluse, kontre ke omni povas pronuncar ta grupo *g-n*, milioni de homi ne sucesus pronuncar ol unsone, quale la Franca en *agneau* o l'Italiana en *ogni*.
 
 **p** = *p* en l'Italiana, la Franca, la Hispana e. c. Ol devas esar tre klare dicernebla de **b**.
 

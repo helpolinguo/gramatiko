@@ -317,6 +317,30 @@ def brace_svg(kind):
             '</svg></span>' % (css_class, vb, path))
 
 
+def compound_break(h):
+    """Does the HTML so far end on a compound broken at its own hyphen?
+
+    A line that ends on a hyphen the word carries (-\\nl) is one of two
+    things. A CITED AFFIX, « per \\VUgras{des-}\\nl o \\VUgras{ne-} »: the
+    next line opens another word, and the \\nl is a space. Or A COMPOUND
+    broken at its hyphen, « dil Ido-\\nl pluralo »: the word goes on, and
+    the \\nl is nothing -- « Ido-pluralo ». The transcription tells them
+    apart without a mark of its own: a cited affix is an emphasis by itself,
+    « \\VUgras{des-} », and a compound's hyphen is plain text, or one word
+    of a longer emphasis, « \\VUgras{... München, New-} ». The book has 6
+    of the first and 12 of the second; the page read all 18 with a space,
+    « Ido- pluralo », « New- York », « dal Ido- Akademio », until the
+    commissioner ruled nine \\cc to be the words' own hyphens (see the
+    journal, « Nine hyphens that are the words' own »)."""
+    m = re.search(r'([^\W\d_])-((?:</[a-z]+>)*)$', h)
+    if not m:
+        return False
+    if not m.group(2):
+        return True                 # plain text: a compound
+    run = h[h.rfind('>', 0, m.start(1)) + 1:m.end(1) + 1]
+    return bool(re.search(r'\s', run))  # an emphasis by itself: an affix
+
+
 def inline(s):
     """Convert a run of inline TeX to HTML. Never breaks a line: that is the
     whole point of the reading page."""
@@ -365,6 +389,8 @@ def inline(s):
                 if sign is None:
                     sign = '<sup>%s</sup>√' % inline(o)
                 out.append(sign + inline(args[0]))
+            elif name == 'nl' and compound_break(''.join(out)):
+                pass
             elif name in LITERALS:
                 out.append(LITERALS[name] or '')
             elif name in ('fontsize', 'selectfont', 'normalfont', 'bfseries',

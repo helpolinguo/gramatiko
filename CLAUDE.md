@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,517 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,661 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,514 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,664 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,424 bytes
-    python3 tools/witnesses.py        # 170 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 173 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED FOURTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED FIFTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -214,6 +214,21 @@ and came out « sempreplu ». 492,483 → 492,517 bytes in `gramatiko.md`,
 paragraphs, notes and blocks unchanged. See the journal, « Page-end lines
 that end their note ».
 
+**THE FIFTEENTH TIME, twelve compounds made whole.** The commissioner
+ruled nine `\cc` to be the words' own hyphens -- « mondo-linguo »,
+« plural-marko » twice, « Ido-pluralo », « Ido-federuro », « frazo-membro »,
+« reformo-plano », « kun-junto », « Ido-pronunco » -- and they became
+`-\nl`, a misreading of the transcription corrected in it. Then the page
+read every `-\nl` as a space, « Ido- pluralo », and had read three
+compounds so from the first: « dal Ido- Akademio » (folio 7), « New- York »
+and « Che- Fu » (folio 27). `compound_break()` in `tools/html.py`: a
+hyphen that is not an emphasis by itself -- `\VUgras{des-}`, a cited
+affix, keeps its space -- joins the next line. 492,517 → 492,514 bytes in
+`gramatiko.md` (eight hyphens, one space, and « New-** **York »,
+« Che-** **Fu » one bold run each), 171,661 → 171,664 in `temi/`; anchors,
+paragraphs, notes and blocks unchanged. The PDF: not one pixel; 917 → 908
+soft hyphens. See the journal, « Nine hyphens that are the words' own ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -270,7 +285,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,431 bytes carry none (the bytes move with
+number; 723 blocks and 249,435 bytes carry none (the bytes move with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone
