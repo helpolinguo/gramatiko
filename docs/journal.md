@@ -5965,7 +5965,8 @@ are what the volume is. Three costs were not:
   for the spaces, the tags and the metadata, writes none. The 3,244 loose
   objects are 340 KB as they stand and about 38 KB deflated (measured):
   some 300 KB to win, with qpdf (pikepdf). Not done: installing pikepdf, a
-  new dependency, is the commissioner's to decide.
+  new dependency, is the commissioner's to decide. **Done since**, the
+  commissioner having said yes -- and 452 KB, not 300: see « Object streams ».
 - **the spaces' sizes to eight decimals**, which compress badly. Tried: a
   space at the text's own size and a whole-number kern in pdfTeX's own
   units, exact by construction. It saves 57 KB (2,187,124 -> 2,130,515
@@ -6069,3 +6070,44 @@ build before. The text, as above. Two builds identical but for their dates
 and /ID. 2,560,718 -> 2,617,518 bytes: the cells, the links, the spans.
 The checks: their output as before this branch, word for word. Witnesses
 157 -> 164.
+
+## Object streams
+
+**THE COMMISSIONER ALLOWED ONE DEPENDENCY, AND IT WON 452 KB: THE TAGGED
+VOLUME IS NOW SMALLER THAN THE UNTAGGED ONE.** 2,617,518 -> 2,165,584
+bytes, against `main`'s 2,188,562 without tags.
+
+`tools/compact.py`, the build's last step: pikepdf (10.18.3, that is qpdf
+12.4.2) writes the 3,857 objects pypdf leaves loose into 37 compressed
+object streams, as pdflatex had them before pypdf rewrote the file three
+times. Loose, they were 447 KB, and the cross-reference table 77 KB;
+packed, 68 KB with the cross-reference stream.
+
+**The estimate was 300 KB** (« What the 2.87 MB were »): it was measured
+on 3,244 loose objects, 340 KB, before the tables, the links and the
+Tabelo's entries added theirs, and it left the cross-reference table out.
+
+**Nothing else moves.** Every stream byte for byte -- the pages' content,
+the fonts, the plates, and the XMP, which stays uncompressed: qpdf spares
+a metadata stream of itself. All 236 pages identical at 100 dpi; pdftotext
+identical; the structure tree read back identical, and the 256 links each
+to its Link and back, after qpdf's renumbering; veraPDF 2a PASS; the
+checks' output as before. Two builds: of 3,857 objects, two differ, the
+document information and the XMP, by their dates; and the /ID, whose
+first half is pdfTeX's, kept as the file's permanent identifier, the
+second computed from the content.
+
+**Two first cuts, given up.** `compress_streams=False`, to spare the XMP:
+qpdf then left its own object streams uncompressed as well, and won 88 KB,
+the cross-reference table and some white space. And pikepdf left to
+« fix » the XMP on saving: it wrote the packet again, the same statements
+in another order and its padding gone -- `fix_metadata_version=False`.
+
+**And one check of mine that checked nothing.** Comparing the two builds
+object by object, pikepdf's `unparse()` gave each loose object's
+reference, « 101 0 R », and not its content: every one compared equal.
+`unparse(resolved=True)`; then the two objects above differed, as they
+must.
+
+Witnesses 164 -> 166.
+

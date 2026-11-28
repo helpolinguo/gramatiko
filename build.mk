@@ -19,11 +19,15 @@
 # a hyphen of division a soft hyphen -- from the transcription as
 # tools/html.py reads it: PDF/A-2a. See the journal, « PDF/A-2a » and
 # « Tables, the Tabelo's links, the hyphens of division ».
-gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py
+# tools/compact.py, last, packs the small objects pypdf leaves loose into
+# object streams, as pdflatex had them (pikepdf, qpdf): no stream is
+# touched. See the journal, « Object streams ».
+gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py
 	pdflatex -interaction=nonstopmode -jobname=gramatiko main.tex
 	python3 tools/word_spaces.py gramatiko.pdf
 	python3 tools/tags.py gramatiko.pdf
 	python3 tools/pdfa.py gramatiko.pdf
+	python3 tools/compact.py gramatiko.pdf
 
 checks: gramatiko.pdf
 	python3 tools/checks.py

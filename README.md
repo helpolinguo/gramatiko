@@ -55,13 +55,15 @@ The build file is named `build.mk` rather than `Makefile` for a reason recorded
 in the journal.
 
 The LaTeX build needs `pdflatex` with XCharter and newtx, and then Python 3
-with `pypdf`: `tools/word_spaces.py` writes a real space character between
+with `pypdf` and `pikepdf`: `tools/word_spaces.py` writes a real space character between
 the words of the finished PDF, which pdfTeX does not, so that a reader's
 search finds them on lines set tight; `tools/tags.py` tags it -- headings,
 paragraphs, notes, tables by rows and cells, the Tabelo with its links, the
 portrait, and a word broken at the end of a line read whole -- from the
-transcription; and
-`tools/pdfa.py` makes it PDF/A-2a (XMP metadata, an sRGB output intent).
+transcription;
+`tools/pdfa.py` makes it PDF/A-2a (XMP metadata, an sRGB output intent);
+and `tools/compact.py` packs its small objects into object streams, which
+pypdf does not write (pikepdf, that is qpdf: 452 KB).
 `make -f build.mk validate`
 checks that with veraPDF, which needs Java and Maven to fetch it. The tools need
 Python 3 with `numpy`, `Pillow` and `opencv-python`; the scan-facing ones also
@@ -181,7 +183,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **164** witnesses.
+It exits non-zero if any fix has gone missing. It checks **166** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

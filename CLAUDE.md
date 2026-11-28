@@ -46,7 +46,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,517 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,661 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,424 bytes
-    python3 tools/witnesses.py        # 164 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 166 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED FOURTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -225,9 +225,10 @@ between words. A change to that tool is checked by rendering every page
 against the previous build: not one pixel may move. And by a search in
 Apple Books, which no reader here stands in for: it ignored a space font
 that every other reader read. Then `tools/tags.py` tags it from the
-transcription as `html.py` reads it, `tools/pdfa.py` makes it PDF/A-2a, and
-`make -f build.mk validate` (veraPDF, Java, fetched by Maven) must say
-PASS. The validator checks that the structure exists, not that it is
+transcription as `html.py` reads it, `tools/pdfa.py` makes it PDF/A-2a,
+`tools/compact.py` packs its small objects into object streams (pikepdf)
+and touches no stream, and `make -f build.mk validate` (veraPDF, Java,
+fetched by Maven) must say PASS. The validator checks that the structure exists, not that it is
 true: `tags.py` stops the build on any line of the PDF that finds no place
 in the transcription.
 
