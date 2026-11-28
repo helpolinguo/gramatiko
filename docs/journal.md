@@ -6074,8 +6074,10 @@ The checks: their output as before this branch, word for word. Witnesses
 ## Object streams
 
 **THE COMMISSIONER ALLOWED ONE DEPENDENCY, AND IT WON 452 KB: THE TAGGED
-VOLUME IS NOW SMALLER THAN THE UNTAGGED ONE.** 2,617,518 -> 2,165,584
-bytes, against `main`'s 2,188,562 without tags.
+VOLUME IS NOW SMALLER THAN THE UNTAGGED ONE.** 2,617,518 -> 2,165,593
+bytes, against `main`'s 2,188,562 without tags. The figure moves by a few
+bytes from one build to the next (2,165,584 the build before): the dates,
+which change, are now compressed among the objects.
 
 `tools/compact.py`, the build's last step: pikepdf (10.18.3, that is qpdf
 12.4.2) writes the 3,857 objects pypdf leaves loose into 37 compressed
