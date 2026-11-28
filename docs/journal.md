@@ -5818,8 +5818,8 @@ what Books does not read.
 The file stays gramatiko.pdf on the site -- the reading page's folio
 references, 1441 of them, point at it. What changes is the name it is
 SAVED under: the reading page's download link now carries
-`download="Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido.pdf"`,
-and a reader who downloads the volume and opens it in Books finds it
-under its title. `html.py` reads the title from the preamble's \pdfinfo,
-where it is written once. A copy already in a library keeps its name;
-Books can rename it. Witnesses 150 -> 151.
+`download="Kompleta Gramatiko.pdf"`, and a reader who downloads the volume
+and opens it in Books finds it as « Kompleta Gramatiko ». The full title of
+the preamble's \pdfinfo was tried first; the commissioner chose the short
+name, which a library does not cut. A copy already in a library keeps its
+name; Books can rename it. Witnesses 150 -> 151.

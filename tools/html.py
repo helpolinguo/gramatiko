@@ -51,24 +51,16 @@ OUTPUT = os.path.join(ROOT, 'index.html')
 PDF = 'gramatiko.pdf'
 PDF_OFFSET = 2
 
-
-def pdf_title():
-    """THE NAME THE PDF IS SAVED UNDER. Apple Books titles a PDF by its FILE
-    NAME, when it imports it, and ignores the title written inside: the
-    information dictionary's /Title and XMP's dc:title were both tried on the
-    commissioner's iPad (28 November 2026), and the book came up
-    « test-E-xmp » -- while the /Author beside them was read. The file stays
-    gramatiko.pdf on the site, every folio reference points at it; the
-    download link names the saved copy after the book. The title is read
-    from the preamble's \\pdfinfo, where it is written once."""
-    with open(os.path.join(ROOT, 'preamble.tex'), encoding='utf-8') as fh:
-        m = re.search(r'^\s*/Title \((.+)\)\s*$', fh.read(), re.M)
-    if not m:
-        raise SystemExit("html.py: no /Title in the preamble's \\pdfinfo")
-    return m.group(1)
-
-
-PDF_NAME = pdf_title() + '.pdf'
+# THE NAME THE PDF IS SAVED UNDER. Apple Books titles a PDF by its FILE
+# NAME, when it imports it, and ignores the title written inside: the
+# information dictionary's /Title and XMP's dc:title were both tried on the
+# commissioner's iPad (28 November 2026), and the book came up
+# « test-E-xmp » -- while the /Author beside them was read. The file stays
+# gramatiko.pdf on the site, every folio reference points at it; the
+# download link names the saved copy after the book. Not the full title of
+# the preamble's \pdfinfo, which a library would cut short: the name the
+# commissioner chose, « Kompleta Gramatiko ».
+PDF_NAME = 'Kompleta Gramatiko.pdf'
 
 # The author's portrait, at the head of the page. The scan's PNG is a
 # halftone with an alpha channel: the ink is BLACK, the paper TRANSPARENT.
