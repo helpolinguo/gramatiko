@@ -222,6 +222,8 @@ T = [
   'return quartile(alnum)', 1),
  ("PDF: the space font is pdfTeX's own, as Apple Books reads it", 'tools/word_spaces.py',
   "endswith('PdfTeX-Space')", 1),
+ ('PDF: the book says its title and author (Apple Books lists by them)', 'preamble.tex',
+  '/Title (Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido)', 1),
  ('typo: folio 74, note (1) ends on a full stop', 'content/10-part1.tex',
   '\\textit{infanteso}\\VUcorrige{,}{.}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
