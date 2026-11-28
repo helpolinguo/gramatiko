@@ -29,7 +29,8 @@ piece of work starts again from `main`, and it is a new pull request.
 
 The volume compiles, always, and the twelve checks run against it:
 
-    make -f build.mk          # gramatiko.pdf, then its word spaces (pypdf)
+    make -f build.mk          # gramatiko.pdf, its word spaces, PDF/A-2u (pypdf)
+    make -f build.mk validate # PDF/A-2u, by veraPDF
     make -f build.mk checks   # the twelve checks
 
 Two of them are expected to speak, and a third figure that moves without
@@ -45,7 +46,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,517 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,661 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,424 bytes
-    python3 tools/witnesses.py        # 151 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 154 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED FOURTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -223,7 +224,9 @@ The PDF's text layer is written twice: by pdflatex, and then by
 between words. A change to that tool is checked by rendering every page
 against the previous build: not one pixel may move. And by a search in
 Apple Books, which no reader here stands in for: it ignored a space font
-that every other reader read.
+that every other reader read. Then `tools/pdfa.py` makes the file
+PDF/A-2u, and `make -f build.mk validate` (veraPDF, Java, fetched by
+Maven) must say PASS.
 
 Several of these want the scan, which is **not in the repository**
 (167 MB, `scan/pages/f0001.jpg` … `f0240.jpg`), and `pdflatex`,

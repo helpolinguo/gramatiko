@@ -5823,3 +5823,41 @@ and opens it in Books finds it as « Kompleta Gramatiko ». The full title of
 the preamble's \pdfinfo was tried first; the commissioner chose the short
 name, which a library does not cut. A copy already in a library keeps its
 name; Books can rename it. Witnesses 150 -> 151.
+
+## PDF/A-2u
+
+**THE VOLUME IS PDF/A-2u, AND veraPDF SAYS SO.** The commissioner asked
+whether it would be hard; it was six rules. Measured on the build before
+with veraPDF 1.28.2, the reference validator (fetched from Maven Central;
+`make -f build.mk validate` fetches and runs it), flavour 2u: 140 rules
+passed, six failed.
+
+| rule | what failed | mended |
+|---|---|---|
+| 6.2.4.3 | DeviceGray used (the text, 186,814 checks) without an output intent | `tools/pdfa.py`: an output intent, TeX Live's sRGB.icc (ICC 2.2) |
+| 6.2.4.3 | DeviceRGB used (the three plates) without an output intent | the same |
+| 6.3.2 | the Tabelo's 256 links without /F | preamble: `/F 4`, Print -- they draw nothing, nothing changes |
+| 6.2.11.7.2 | seven glyphs of CMEX10 with no Unicode | preamble, `\pdfglyphtounicode`: the braces of folio 31's table « { » « } », the four tips of folio 220's horizontal brace U+23DE |
+| 6.2.11.5 | the space glyph declared 334.2 wide, 333 in its program | `word_spaces.py` reads the width from the program and declares it |
+| 6.6.2.1 | no XMP metadata | `tools/pdfa.py`, from the document information as it finally is |
+
+`tools/pdfa.py` runs last. Its XMP packet copies the document information
+-- the values of the preamble's \pdfinfo, written once there -- with the
+dates PDF/A wants equal in both, the conformance (part 2, level U) and the
+language. One property was tried and taken out: pdf:Trapped, which PDF/A-2
+does not count among the predefined properties (rule 6.6.2.3.1, the one
+failure left after the first try).
+
+PDF/A-1 is out of reach: the three plates carry a soft mask, transparency,
+which PDF/A-1 forbids and PDF/A-2 admits. PDF/A-2a, the tagged level,
+would mean a structure tree over every paragraph, heading and note; not
+attempted.
+
+**What moved.** veraPDF, 2u and 2b: PASS. All 236 pages identical to the
+previous build at 100 dpi; the visible glyphs moved by at most 3.3e-7 pt;
+the 89,348 spaces kept their extent (their declared size changed with the
+width). The text read from the PDF changes in seven glyphs only: the
+braces read « { », « } », « ⏞ » where pdftotext gave « ( », « n »,
+« z }| { ». Two builds identical but for their dates and /ID. Checks 1 to
+7: the same 237 failures. The space font's declared width changed: Apple
+Books' search to be tried again. Witnesses 151 -> 154.
