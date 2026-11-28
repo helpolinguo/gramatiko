@@ -5933,3 +5933,37 @@ place to the last decimal; pdftotext's text identical; of 191,773 drawn
 operations, none outside a tag or an artifact. Two builds identical but
 for their dates and /ID. 2.19 MB -> 2.87 MB: the tags. Checks 1 to 7: the
 same 237 failures. Witnesses 154 -> 157.
+
+## What the 2.87 MB were
+
+**THE COMMISSIONER ASKED WHETHER THE FILE NEEDED A CLEANUP. PARTLY.**
+Measured by role, the PDF at each stage of the build:
+
+| part | pdflatex | + spaces | + tags, PDF/A |
+|---|---|---|---|
+| the three plates | 719 KB | 719 KB | 719 KB |
+| page content | 759 KB | 1,046 KB | 1,089 KB |
+| fonts | 218 KB | 257 KB | 233 KB |
+| structure tree | -- | -- | 571 KB |
+| other objects | 22 KB | 112 KB | 186 KB |
+
+The plates (the portrait's halftone mask, chiefly), the text and its fonts
+are what the volume is. Three costs were not:
+
+- **the structure tree, written long-hand**: every line a full
+  marked-content reference, `<</Type /MCR /Pg ... /MCID ...>>`, 9,500 of
+  them. An element now names its page once (/Pg) and its lines by bare
+  MCIDs, a full reference only for a line overleaf; /Type /StructElem,
+  optional, left out. 571 KB -> 272 KB; the file 2.87 -> **2.56 MB**; the
+  tree read back element by element, identical; veraPDF 2a PASS.
+- **object streams lost**: pdflatex packs its small objects into
+  compressed object streams (978 objects); pypdf, which rewrites the file
+  for the spaces, the tags and the metadata, writes none. The 3,244 loose
+  objects are 340 KB as they stand and about 38 KB deflated (measured):
+  some 300 KB to win, with qpdf (pikepdf). Not done: installing pikepdf, a
+  new dependency, is the commissioner's to decide.
+- **the spaces' sizes to eight decimals**, which compress badly. Tried: a
+  space at the text's own size and a whole-number kern in pdfTeX's own
+  units, exact by construction. It saves 57 KB (2,187,124 -> 2,130,515
+  bytes, before the tags). Given up: not worth another trial of Apple
+  Books' search, which a change to the spaces requires.

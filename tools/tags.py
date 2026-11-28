@@ -488,8 +488,13 @@ def build(path):
     doc_ref = writer._add_object(doc)
 
     def materialise(e, parent_ref):
-        d = DictionaryObject({NameObject('/Type'): NameObject('/StructElem'),
-                              NameObject('/S'): NameObject('/' + e.type),
+        # COMPACT, AS THE FORMAT ALLOWS. An element names ONE page, /Pg, and
+        # its content there by bare MCIDs; a full marked-content reference,
+        # <</Type /MCR /Pg ... /MCID ...>>, only for a line on another page
+        # (an element continued overleaf). /Type /StructElem is optional and
+        # left out. A first cut gave every line a full reference: 9,500 of
+        # them, most of the structure tree's 571 KB.
+        d = DictionaryObject({NameObject('/S'): NameObject('/' + e.type),
                               NameObject('/P'): parent_ref})
         if e.alt:
             d[NameObject('/Alt')] = TextStringObject(e.alt)
@@ -500,11 +505,18 @@ def build(path):
         for k in e.kids:
             materialise(k, e.ref)
             kids.append(k.ref)
+        home = None
+        if e.mcrs:
+            home = collections.Counter(r.idnum for r, _ in e.mcrs).most_common(1)[0][0]
+            d[NameObject('/Pg')] = next(r for r, _ in e.mcrs if r.idnum == home)
         for page_ref, mcid in e.mcrs:
-            kids.append(DictionaryObject({NameObject('/Type'): NameObject('/MCR'),
-                                          NameObject('/Pg'): page_ref,
-                                          NameObject('/MCID'): NumberObject(mcid)}))
-        d[NameObject('/K')] = kids
+            if page_ref.idnum == home:
+                kids.append(NumberObject(mcid))
+            else:
+                kids.append(DictionaryObject({NameObject('/Type'): NameObject('/MCR'),
+                                              NameObject('/Pg'): page_ref,
+                                              NameObject('/MCID'): NumberObject(mcid)}))
+        d[NameObject('/K')] = kids[0] if len(kids) == 1 else kids
 
     doc_kids = ArrayObject()
     for e in order:
