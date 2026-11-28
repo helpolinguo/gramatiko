@@ -51,7 +51,7 @@ Sro Couturat respondis : « Ca sugesto esas interesanta e meritas studio. Nu
 
 Ni dicez quik, ke la propozo di Sro de Janko rezultis de fundamental eroro pri la valoro dil dezinenco **-u**. Il ipsa agnoskis lo pose.
 
-La dezinenco **-u** selektesis da « Ido » (me) en la reformoplano, *tote ne* por homigar **un, ul, altr, nul, omn, irg**, ma unike por pronomigar li, quo esas tre diferanta. Mem me propozabis **icu, istu**, *tote ne* por homigar **ic, ist** (diveninta **it**), ma por pronomigar li, per la substituco di **-u** al dezinenco adjektivala (**a**) di **ica, ista**. La **-u** esis ed esas ankore nur pronomal dezinenco, quale **-a** esis ed esas ankore adjektival dezinenco. **-u** formacas individuala, ma ne homala *pronomi*. Kad ankore nun ni ne uzas omnainstante **l'unu,** **l'altru,** kom *pronomi, pri enti nule homa, mem nule bestia?*
+La dezinenco **-u** selektesis da « Ido » (me) en la reformo-plano, *tote ne* por homigar **un, ul, altr, nul, omn, irg**, ma unike por pronomigar li, quo esas tre diferanta. Mem me propozabis **icu, istu**, *tote ne* por homigar **ic, ist** (diveninta **it**), ma por pronomigar li, per la substituco di **-u** al dezinenco adjektivala (**a**) di **ica, ista**. La **-u** esis ed esas ankore nur pronomal dezinenco, quale **-a** esis ed esas ankore adjektival dezinenco. **-u** formacas individuala, ma ne homala *pronomi*. Kad ankore nun ni ne uzas omnainstante **l'unu,** **l'altru,** kom *pronomi, pri enti nule homa, mem nule bestia?*
 
 Cetere Sro Couturat dicis : « Ni memorigas insiste, ke la finalo- **u** nule indikas la personi, ma karakterizas la **pronomi** » (*Progreso*, II, 602).
 

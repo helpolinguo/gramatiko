@@ -6064,7 +6064,8 @@ printed so on the very next line, folio 185 --, « Ido-federuro »,
 « Ido- pronunco », has neither form elsewhere. If those hyphens are the
 words' own, the transcription reads `\cc` where `-\nl` is meant, and the
 reading page and the Markdown weld the words -- « Idopluralo » -- as the
-PDF's text now does. Recorded; nothing changed.
+PDF's text now does. Recorded; nothing changed. **Ruled since**: all nine
+the words' own. See « Nine hyphens that are the words' own ».
 
 **What moved.** veraPDF 2a: PASS. All 236 pages identical at 100 dpi to the
 build before. The text, as above. Two builds identical but for their dates
@@ -6182,4 +6183,46 @@ hyphens the page draws. The checks: 237 failures -> 6, check 4's one,
 documented as correct, and checks 8 to 12, which raise for want of the
 scan. Witnesses 151 -> 155; 170 merged with those of the entries above,
 which reached `main` first.
+
+## Nine hyphens that are the words' own
+
+**THE COMMISSIONER RULED THE NINE HYPHENS THE WORDS' OWN -- AND THE PAGE
+HAD WELDED THREE MORE COMPOUNDS WRONG FROM THE FIRST.** Put to the
+commissioner with the evidence of « Tables, the Tabelo's links, the
+hyphens of division »: eight words the book prints hyphenated elsewhere and
+never welded, and « Ido- pronunco » (folio 13), printed nowhere else, but
+one of the book's « Ido- » compounds, thirteen of them hyphenated
+(« Ido-vorti », « Ido-konjugo »...) and one welded, « Idokontoro ». Ruled:
+all nine the words' own.
+
+Not a typo of the print: the page draws the same hyphen either way. What
+was wrong is the transcription's reading of it, `\cc`, the typesetter's
+hyphen; corrected where it was made, a misreading, to `-\nl`: leaf 9
+(« mondo-linguo »), folios 13 (« Ido-pronunco »), 37 (« frazo-membro »),
+51 (« kun-junto »), 183 and 185 (« plural-marko »), 185 (« Ido-pluralo »),
+198 (« reformo-plano »), leaf 238 (« Ido-federuro »).
+
+**And then the page read « Ido- pluralo ».** `html.py` takes every `\nl`
+for a space: right after a cited affix, « per des- o ne- », wrong inside a
+compound. Three compounds already written `-\nl` had read so since the
+first build: « dal Ido- Akademio » (folio 7), « New- York » and « Che- Fu »
+(folio 27), the last two in the Markdown as « New-** **York ». The
+transcription tells the two apart without a mark of its own: a cited affix
+is an emphasis by itself, `\VUgras{des-}`, `\textit{dis-}`, and a
+compound's hyphen is plain text, or one word of a longer emphasis,
+`\VUgras{... München, New-}`. `compound_break()`: a `\nl` after such a
+hyphen adds nothing. Tried on the book's 18 line-final hyphens before it
+was written: 6 affixes keep their space, 12 compounds are one word.
+
+**What moved.** `gramatiko.md` 492,517 -> 492,514 bytes: eight hyphens
+(the ninth, « Ido-federuro », is on leaf 238, outside the reading page),
+one space (« Ido-Akademio »), and ten bytes of « ** ** » (« New-York »,
+« Che-Fu » one bold run each). `temi/` 171,661 -> 171,664; `temi/index.md`'s
+unnumbered bytes 249,431 -> 249,435; `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. The PDF: all 236 pages identical at
+100 dpi; its text changes on nine lines, each a soft hyphen become a
+hyphen -- 917 -> 908 soft hyphens; veraPDF 2a PASS. The checks: their
+output as on `main`, check 2 saying the 236 pages are the transcription.
+Witnesses 170 -> 173. README's « 249 254 bytes » -- a figure written by hand
+in a second place, and stale -- now « some 249 kB ».
 

@@ -93,7 +93,7 @@ so a reader can see what was searched for and judge it.
 
 **MEASURED, AND IT CHANGED THE DESIGN: Beaufront numbered less than half of
 his own book.** 139 paragraphs carry a number, § 1 to § 140 — but 723 blocks,
-249 254 bytes, carry none, and 27 of the 49 chapters have no number anywhere,
+some 249 kB, carry none, and 27 of the 49 chapters have no number anywhere,
 `sufixi.md` (88 kB) and `vortordino.md` among them. A first cut of `temi.py`
 keyed everything to the numbers and so dropped all of it — including the one
 passage where Beaufront argues against the accusative outright, which is the
