@@ -4630,7 +4630,7 @@ Markdown leaves out » below.
 
 **Checks.** 1 to 7 give the same output, line for line, on `main` and on
 this branch: 237 failures each, all already there — check 2 stops at line 1
-of most pages, check 4's one failure is the one documented as correct, and
+of most pages (why, found only on 28 November: see « Check 2 had checked nothing since 25 August »), check 4's one failure is the one documented as correct, and
 8 to 12 raise for want of the scan. Check 2 therefore never reached either
 line; they were compared directly, with its own `plain_text()`, `_norm()`
 and `lines_pdf()`: both read on the PDF exactly as transcribed. 8 to 12
@@ -5823,3 +5823,72 @@ and opens it in Books finds it as « Kompleta Gramatiko ». The full title of
 the preamble's \pdfinfo was tried first; the commissioner chose the short
 name, which a library does not cut. A copy already in a library keeps its
 name; Books can rename it. Witnesses 150 -> 151.
+
+## Check 2 had checked nothing since 25 August
+
+**CHECK 2 COMPARED NOTHING FOR THREE MONTHS, AND ITS FAILURES WERE TAKEN
+FOR ITS STATE.** Found while tagging the PDF's hyphens of division as soft
+hyphens (branch `claude/pdf-a`), a change to the PDF's text that check 2,
+which compares it line by line with the transcription, ought to have
+seen. When the toolchain passed into English (1bd6801, 25 August), its
+two variables -- `got`, the PDF's pages, and `obtenu`, the lines of one --
+both became `got`: page 1 was compared with its own lines, and every page
+after it with the characters of page 1's -- folio 2 with « G ». Some 230
+failures, one a page, which this journal recorded from then on as « the
+same 237 failures », and once as « check 2 stops at line 1 of most pages ».
+Nobody asked why it stopped there. A NAME TOKEN IS NOT ALWAYS A NAME, and a
+rename that makes two names one is the same fault turned round.
+
+**Repaired, it failed on 236 pages -- and on none for a fault of the
+volume.** Three months of the volume, unseen by it:
+
+- **the hidden mark** (`\VUmarque`), which pdftotext reads on every page,
+  letter-spaced or not: taken out, its text read from the preamble.
+- **nine macros its reader of the transcription did not know**, whose
+  measurements read as text -- « 23.79mm12.70mm0.668KOMPLETA GRAMATIKO
+  DETALOZA »: `\VUfiletA`, `\VUpageSerre`, `\VUimageA`, `\VUplancheA`,
+  `\renewcommand` (they set nothing); `\VUetroit`, `\VUauFer` (a
+  measurement, then the text); `\VUcentreDA` and `\VUcaseA` (lines of
+  apparatus, the second with two texts, the cover's foot). And `\&`, which
+  folio 232's catalogue lost.
+- **the KONSTATO's date**, « 15 julio 1925. », which the transcription lays
+  with `\VUsignature`, the macro of the gatherings' signatures, which check
+  2 passes over: a signature that carries a letter is a line.
+- **lines at an absolute ordinate**, written where the transcription puts
+  them and set where their ordinate does -- leaf 4's « Opinioni pri Ido. »,
+  the KONSTATO's four signatures, folio 176's « FINO. » under its note:
+  looked for where the composed page has them, if it has them once and
+  word for word; otherwise left where they are written, and reported there.
+  All taken out before any is put back: moved one by one, each shifted the
+  next (the first cut).
+- **a sign pdftotext throws off its baseline**: folio 175's superscript
+  « ro » of « S^ro », folio 230's « 122 », in a font whose box is taller,
+  four lines above « Prefixi : ». A composed line of one token of three
+  characters or fewer is put back into the next, where that gives the
+  transcribed line -- on a line compared without its spaces only.
+- **folio 232**: « Kofman. » and the leader dots after it are one run on
+  the composed page; the stop before a row's last number is no longer
+  verified, on either side. And « Th. Kaneff », whose small capitals come
+  out « K aneff »: the rule that drops a row's one-letter tokens, written
+  for the braces of the tables, dropped the « K ». The Tabelo has no
+  brace; its entries keep their one-letter tokens.
+- **folio 31, and a failure that could not be named**: a piece of a row
+  rejoined shifts the composed lines after it, and each had been stripped
+  of its spaces or not by the line that faced it before the shift. The
+  body line after the table lost its spaces against a line that has them;
+  the page failed, and the report, which compares what faces what now,
+  found no line to show. The spaces are decided again after the
+  rejoining.
+
+**And it can fail.** Three errors planted in the transcription, the PDF
+not rebuilt -- « kunvenas » for « kunvenis » (leaf 4), « -ier- 154 » for
+153 (folio 231), « Opinioni pri Ida. » -- each reported, at its line, the
+last where it is written; restored.
+
+**What it says now**: « the 236 composed pages are line for line identical
+to the transcription », on `main`'s PDF -- and on the PDF of `claude/pdf-a`,
+whose 917 soft hyphens it reads, with that branch's one line, as the
+hyphens the page draws. The checks: 237 failures -> 6, check 4's one,
+documented as correct, and checks 8 to 12, which raise for want of the
+scan. Witnesses 151 -> 155.
+
