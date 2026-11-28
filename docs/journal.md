@@ -5861,3 +5861,75 @@ braces read « { », « } », « ⏞ » where pdftotext gave « ( », « n »,
 « z }| { ». Two builds identical but for their dates and /ID. Checks 1 to
 7: the same 237 failures. The space font's declared width changed: Apple
 Books' search to be tried again. Witnesses 151 -> 154.
+
+(Level A followed, the same day, once the volume was tagged: « PDF/A-2a »,
+below. It passes 2u and 2b still.)
+
+## PDF/A-2a
+
+**THE VOLUME IS TAGGED, FROM THE TRANSCRIPTION, AND IS PDF/A-2a.** Asked
+for level A after 2u. Level A is the accessible level: a structure tree
+says what the content IS -- headings, paragraphs, notes, the portrait --
+and what is decoration, so that a reader for the blind reads the book and
+not its layout. veraPDF, run in 2a on the 2u build, failed three rules
+only: the level declared, no StructTreeRoot, no MarkInfo. **A token tree
+would have passed** -- the validator checks that a structure exists, not
+that it is true -- and would have told a screen reader nothing. Not done.
+
+**Where the structure comes from.** Not from the PDF's geometry: from the
+transcription, read by `tools/html.py` exactly as for the reading page --
+its blocks and its notes, each with its text page by page (html.py now
+records a note's text on each page it covers; the reading page reads
+nothing from that, and does not move). The rule that ties the PDF to it is
+the volume's own: one line of the facsimile is one line of the PDF.
+`tools/tags.py` groups the PDF's runs into lines (by baseline, superscripts
+with their line) and finds each line in its page's fragments by its letters
+and digits. **8,517 lines found whole; none run by run; none unfound** --
+the build stops on a line that finds no place.
+
+**Found on the way, each a first cut given up:**
+
+- the stream is not the reading order: on folio 2 pdfTeX writes the
+  signatures before the text, and a sequential matcher lost its place;
+  lines are found anywhere unused on their page, the nearest first.
+- lines merged across coordinate systems: some pages place text by Td under
+  a cm, and a baseline read from Tm alone joined lines that are not one.
+  Positions are now the text matrix times the CTM, and a line ends with its
+  text object.
+- folio 65's printer's signature mark, a lone « 3 » at the foot of the
+  sheet, took the « 3 » of the note call « (3) » from its line. A lone one-
+  or two-digit line that is the page's lowest is a signature mark: an
+  artifact, matched to nothing.
+- folio 100's cube root is drawn « 3 » « √ » under an /ActualText « ∛ »:
+  the tags read the ActualText, and keep its span whole.
+- one heading shared by the three title pages read their titles as one;
+  each page has its own.
+- a mark with no letter (« . », « » ») took the place of the next letter,
+  and folio 2's « . » » opened the paragraph it closed: closing marks go
+  back, opening marks forward.
+- an element's lines in one marked sequence read with nothing between
+  them, « rezultasde la selekto »: one sequence per line.
+
+**The tree**: 55 H1 (the chapter titles; on the title pages, the title),
+13 H2, 1,314 P, **412 Note** -- the reading page's count -- each read right
+after the block that calls it, 1 TOC of 276 TOCI (the Tabelo, which html.py
+does not read: from the PDF's lines), 1 Figure, the portrait, described by
+its caption. 150 elements run over two pages as one: a paragraph or a note
+continued overleaf. **Artifacts**: the folios, the signature marks, the
+hidden credit line, every rule and path, the cover's vignette and the final
+fleuron, the ornaments, and the lines that are only marks (the large braces
+of tables, the asterisms).
+
+**Not done, and said so**: tables are tagged as their lines in one P, not
+as rows and cells; the Tabelo's links are not in the structure (no OBJR);
+the Tabelo's column head « Pagini. » is tagged as an entry; and a word
+broken at the end of a line reads « interna- tionale » with its hyphen --
+which the untagged text layer did already: to mend it is to change the text
+layer, which search reads, and is left to the commissioner.
+
+**What moved.** veraPDF 2a, 2u and 2b: PASS. All 236 pages identical to
+main's at 100 dpi; every character -- the 89,348 spaces included -- in
+place to the last decimal; pdftotext's text identical; of 191,773 drawn
+operations, none outside a tag or an artifact. Two builds identical but
+for their dates and /ID. 2.19 MB -> 2.87 MB: the tags. Checks 1 to 7: the
+same 237 failures. Witnesses 154 -> 157.

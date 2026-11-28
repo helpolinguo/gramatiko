@@ -746,6 +746,12 @@ class Transcription(object):
         self.chapters = []       # {title, block, leaf, folio, part}
         self.notes = OrderedDict()  # (leaf, number) -> {'html','id'}
         self.page_notes = {}      # leaf -> [numbers]
+        # EACH NOTE'S TEXT PAGE BY PAGE: (leaf, key, html), in the order of
+        # the page. The notes above join a note continued overleaf to its
+        # start, as the reading page wants; tools/tags.py, which tags the
+        # PDF page by page, needs each page's part. The page reads nothing
+        # from here.
+        self.note_frags = []
         self.pages = []           # (leaf, folio)
         self.leaf = 0
         self.folio = 0
@@ -872,6 +878,7 @@ class Transcription(object):
                                    'leaf': f, 'num': num, 'block': None,
                                    'apel': m.group(0)}
                 self.page_notes[f].append(num)
+                self.note_frags.append((f, key, h.strip()))
                 current = key
             elif first and current is None and self.last_note:
                 # Head of block with no call: the note from the previous page
@@ -890,9 +897,9 @@ class Transcription(object):
                 # is removed above as layout, and what it leaves at the head is
                 # the space or the newline that followed it -- which the line
                 # below then strips. So the test saw a space and laid none:
-                # folio 73's note read \u00ab frazotradukenda \u00bb from the first build of
+                # folio 73's note read « frazotradukenda » from the first build of
                 # the page, and folio 64's, once folio 65 got its \VUcontinue,
-                # \u00ab sempreplu \u00bb again. The space is decided on the stripped text.
+                # « sempreplu » again. The space is decided on the stripped text.
                 self.n_rejoined = getattr(self, 'n_rejoined', 0)
                 _prev_para = self.notes[target]['paras'][-1]
                 _next = h.lstrip()
@@ -901,9 +908,11 @@ class Transcription(object):
                     _prev_para = _prev_para.rstrip() + ' '
                     self.n_rejoined += 1
                 self.notes[target]['paras'][-1] = _prev_para + _next
+                self.note_frags.append((f, target, _next))
                 current = target
             elif current is not None:
                 self.notes[current]['paras'].append(h.strip())
+                self.note_frags.append((f, current, h.strip()))
             first = False
         if current:
             self.last_note = current

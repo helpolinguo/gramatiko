@@ -956,7 +956,7 @@
 \pdfcatalog{/Lang (io) /ViewerPreferences << /DisplayDocTitle true >>}
 
 % -------------------------------------------------------------------
-% 17. PDF/A-2u
+% 17. PDF/A-2u -- AND 2a, ONCE TAGGED
 % -------------------------------------------------------------------
 % THE VOLUME IS PDF/A-2u, checked by veraPDF. Measured on the build
 % before (veraPDF 1.28.2, flavour 2u): six rules failed. Four are mended
@@ -974,6 +974,8 @@
 %     bracket, of which they are the pieces).
 % PDF/A-1 is out of reach: the three plates are images with a soft mask,
 % transparency, which PDF/A-1 forbids and PDF/A-2 admits.
+% Level A, the tagged level, is reached after pdflatex by tools/tags.py:
+% nothing here was needed for it.
 \pdfglyphtounicode{braceleftBigg}{007B}
 \pdfglyphtounicode{braceleftBig}{007B}
 \pdfglyphtounicode{bracerightBig}{007D}

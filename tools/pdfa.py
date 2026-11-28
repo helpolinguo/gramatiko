@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE VOLUME IS PDF/A-2u.
+"""THE VOLUME IS PDF/A-2a -- 2u if it were not tagged.
 
 Run by build.mk last, after pdflatex and tools/word_spaces.py, on the
 finished PDF. Measured on the build before (veraPDF 1.28.2, flavour 2u):
@@ -34,7 +34,7 @@ import pypdf
 from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject,
                            NameObject, NumberObject, TextStringObject)
 
-PART, CONFORMANCE = '2', 'U'
+PART = '2'
 ICC = 'sRGB.icc'
 ICC_NAME = 'sRGB IEC61966-2.1'
 
@@ -57,7 +57,7 @@ def iso(date):
     return '%s-%s-%sT%s:%s:%s%s' % (y, mo, d, h, mi, s, tz)
 
 
-def packet(info, lang):
+def packet(info, lang, conformance):
     def get(k):
         v = info.get(k)
         return str(v) if v is not None else None
@@ -74,7 +74,7 @@ def packet(info, lang):
            '    xmlns:pdf="http://ns.adobe.com/pdf/1.3/"',
            '    xmlns:xmp="http://ns.adobe.com/xap/1.0/">',
            '   <pdfaid:part>%s</pdfaid:part>' % PART,
-           '   <pdfaid:conformance>%s</pdfaid:conformance>' % CONFORMANCE,
+           '   <pdfaid:conformance>%s</pdfaid:conformance>' % conformance,
            '   <dc:format>application/pdf</dc:format>']
     if title:
         out.append('   <dc:title><rdf:Alt><rdf:li xml:lang="x-default">%s</rdf:li>'
@@ -119,7 +119,10 @@ def main(path):
     info = reader.trailer['/Info'].get_object()
     lang = str(root['/Lang']) if '/Lang' in root else None
     meta = DecodedStreamObject()
-    meta.set_data(packet(info, lang))
+    # LEVEL A when the file is tagged (tools/tags.py ran before), U if not:
+    # the level says what the file is, it is not chosen apart from it.
+    conformance = 'A' if '/StructTreeRoot' in root else 'U'
+    meta.set_data(packet(info, lang, conformance))
     meta[NameObject('/Type')] = NameObject('/Metadata')
     meta[NameObject('/Subtype')] = NameObject('/XML')
     writer._root_object[NameObject('/Metadata')] = writer._add_object(meta)
@@ -145,7 +148,7 @@ def main(path):
         writer.write(fh)
     os.replace(tmp, path)
     print('pdfa: %s, PDF/A-%s%s metadata and an %s output intent, %d bytes'
-          % (path, PART, CONFORMANCE.lower(), ICC_NAME, os.path.getsize(path)))
+          % (path, PART, conformance.lower(), ICC_NAME, os.path.getsize(path)))
 
 
 if __name__ == '__main__':

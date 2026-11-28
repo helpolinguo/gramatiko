@@ -1,8 +1,8 @@
 #!/bin/sh
-# PDF/A-2u, CHECKED BY veraPDF, the reference validator: « make -f build.mk
+# PDF/A-2a, CHECKED BY veraPDF, the reference validator: « make -f build.mk
 # validate ». veraPDF is Java; it is fetched once, with its dependencies, by
 # Maven from Maven Central into .verapdf/ (which git ignores), and run in
-# PDF/A-2u. It prints PASS or FAIL and exits non-zero on FAIL, a missing
+# PDF/A-2a. It prints PASS or FAIL and exits non-zero on FAIL, a missing
 # Java or a missing Maven -- it never reports a check it could not run.
 set -e
 VERSION=1.28.2
@@ -22,6 +22,6 @@ if [ ! -f "$DIR/lib/greenfield-apps-$VERSION.jar" ]; then
 POM
   (cd "$DIR" && mvn -q -B dependency:copy-dependencies -DoutputDirectory=lib)
 fi
-OUT=$(java -cp "$DIR/lib/*" org.verapdf.apps.GreenfieldCliWrapper --flavour 2u --format text "$PDF" 2>/dev/null)
+OUT=$(java -cp "$DIR/lib/*" org.verapdf.apps.GreenfieldCliWrapper --flavour 2a --format text "$PDF" 2>/dev/null)
 echo "$OUT"
 case "$OUT" in PASS*) exit 0 ;; *) exit 1 ;; esac
