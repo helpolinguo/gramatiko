@@ -5734,3 +5734,25 @@ Checks 1 to 7: the same 237 failures; 8 to 12 not run, for want of the
 scan. Nothing else moves — the page and the Markdown come from the
 transcription, not from the PDF. Not tested in Apple Books itself: there
 is no Apple device here. Witnesses 146 -> 148.
+
+## What the PDF says of itself
+
+**THE PDF HAD NO TITLE AND NO AUTHOR.** Apple Books lists a document by the
+Title and Author of its information dictionary, and fell back on the file
+name: « gramatiko ». The preamble now sets them, by pdfTeX's primitives
+(hyperref is not loaded; the Tabelo's links are laid the same way), in the
+book's own words as its title page sets them (folio 3) and the README
+cites them:
+
+| entry | value |
+|---|---|
+| Title | Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido |
+| Author | L. de Beaufront |
+| Subject | Editerio Meier-Heucke, Esch-Alzette (Luxemburgia), 1925 |
+| Keywords | Ido; gramatiko; linguo internaciona; Beaufront; 1925 |
+
+and in the catalog `/Lang (io)`, ISO 639-1 for Ido, and
+`/DisplayDocTitle`, so that a viewer shows the title rather than the file
+name. `tools/word_spaces.py`, which rewrites the file after pdflatex, keeps
+both. The pages do not move: all 236 identical to the previous build at
+100 dpi, the text identical. Witnesses +1.

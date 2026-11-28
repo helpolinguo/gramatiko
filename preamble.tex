@@ -931,4 +931,27 @@
       \includegraphics[width=#1]{ornaments/portrait-3}\hss}%
     \vss}%
   \nointerlineskip}
+
+% -------------------------------------------------------------------
+% 16. WHAT THE PDF SAYS OF ITSELF
+% -------------------------------------------------------------------
+% THE PDF SAID NOTHING OF ITSELF: no title, no author. A reader that lists
+% a document by its metadata -- Apple Books, by Title and Author -- fell
+% back on the file name, « gramatiko ». The words are the book's own, as
+% its title page sets them (folio 3: « KOMPLETA GRAMATIKO DETALOZA di la
+% LINGUO INTERNACIONA IDO », « L. de BEAUFRONT », « Editerio : MEIER-
+% HEUCKE », « Esch-Alzette (Luxemburgia) », « 1925 »), in the case the
+% README cites them in. The keywords are words of the book too.
+% /Lang: « io », ISO 639-1 for Ido, the language of the text.
+% /DisplayDocTitle: a viewer shows the title, not the file name.
+% Laid by pdfTeX's primitives, like the links of the Tabelo: hyperref is
+% not loaded. tools/word_spaces.py, which rewrites the file after
+% pdflatex, keeps the information dictionary and the catalog.
+\pdfinfo{
+  /Title (Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido)
+  /Author (L. de Beaufront)
+  /Subject (Editerio Meier-Heucke, Esch-Alzette (Luxemburgia), 1925)
+  /Keywords (Ido; gramatiko; linguo internaciona; Beaufront; 1925)
+}
+\pdfcatalog{/Lang (io) /ViewerPreferences << /DisplayDocTitle true >>}
 \endinput

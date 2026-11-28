@@ -220,6 +220,8 @@ T = [
   'python3 tools/word_spaces.py gramatiko.pdf', 1),
  ('PDF: the letter level is the lower quartile, run by run', 'tools/word_spaces.py',
   'return quartile(alnum)', 1),
+ ('PDF: the book says its title and author (Apple Books lists by them)', 'preamble.tex',
+  '/Title (Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido)', 1),
  ('typo: folio 74, note (1) ends on a full stop', 'content/10-part1.tex',
   '\\textit{infanteso}\\VUcorrige{,}{.}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
