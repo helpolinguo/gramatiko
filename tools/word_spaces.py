@@ -39,6 +39,7 @@ space between them written at the end of the first.
 Usage: python3 tools/word_spaces.py gramatiko.pdf     (rewrites it in place)
 """
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -149,9 +150,52 @@ def space_font(writer):
         for ref in reader.pages[0]['/Resources']['/Font'].values():
             font = ref.get_object()
             if str(font['/BaseFont']).endswith('PdfTeX-Space'):
-                width = float(font['/Widths'][0])
-                return font.clone(writer).indirect_reference, width
+                clone = font.clone(writer)
+                # THE WIDTH IS THE PROGRAM'S. pdfTeX declares 334.2, the
+                # TFM's; the glyph in the embedded program is 333 wide, and
+                # PDF/A wants the two equal (veraPDF, rule 6.2.11.5). The
+                # declared width is set to the program's, and every space is
+                # sized by it: its advance is still the gap.
+                ff = clone['/FontDescriptor'].get_object()['/FontFile'].get_object()
+                width = type1_width(ff.get_data(), int(ff['/Length1']), b'space')
+                clone[NameObject('/Widths')] = ArrayObject([NumberObject(width)])
+                return clone.indirect_reference, float(width)
     raise SystemExit('word_spaces: pdftex wrote no PdfTeX-Space font')
+
+
+def type1_width(program, length1, glyph):
+    """The advance width of `glyph` in a Type 1 font program: the eexec
+    part decrypted (r = 55665), the glyph's charstring found and decrypted
+    (r = 4330, lenIV 4), and the width read from its hsbw."""
+    def decrypt(data, r):
+        out = bytearray()
+        for c in data:
+            out.append(c ^ (r >> 8))
+            r = ((c + r) * 52845 + 22719) & 0xFFFF
+        return bytes(out)
+    private = decrypt(program[length1:], 55665)[4:]
+    m = re.search(rb'/' + glyph + rb' (\d+) (?:RD|-\|) ', private)
+    if not m:
+        raise SystemExit('word_spaces: no /%s charstring in the space font' % glyph.decode())
+    start = m.end()
+    cs = decrypt(private[start:start + int(m.group(1))], 4330)[4:]
+    nums, i = [], 0
+    while i < len(cs):
+        v = cs[i]
+        if v >= 32:
+            if v <= 246:
+                nums.append(v - 139); i += 1
+            elif v <= 250:
+                nums.append((v - 247) * 256 + cs[i + 1] + 108); i += 2
+            elif v <= 254:
+                nums.append(-(v - 251) * 256 - cs[i + 1] - 108); i += 2
+            else:
+                nums.append(int.from_bytes(cs[i + 1:i + 5], 'big', signed=True)); i += 5
+        elif v == 13:                       # hsbw: sbx wx
+            return nums[-1]
+        else:
+            raise SystemExit('word_spaces: no hsbw at the head of /%s' % glyph.decode())
+    raise SystemExit('word_spaces: no hsbw in /%s' % glyph.decode())
 
 
 def num(x):

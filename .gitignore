@@ -17,6 +17,10 @@ scan/
 # renderings. Rebuilt by `make -f build.mk controles`.
 checks/
 
+# veraPDF and its dependencies, fetched by Maven for « make -f build.mk
+# validate » (tools/verapdf.sh). Some twenty jars; nothing to version.
+.verapdf/
+
 # Editor and OS leavings.
 .DS_Store
 *.swp
