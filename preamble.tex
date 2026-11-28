@@ -825,7 +825,7 @@
 % head "Pagini."): we test before laying it.
 \newcommand{\VUlienOuvre}[1]{%
   \ifnum\pdfmatch{^[0-9]+$}{#1}=1
-    \pdfstartlink attr{/Border [0 0 0]}%
+    \pdfstartlink attr{/Border [0 0 0] /F 4}%
       goto page \the\numexpr #1+2\relax {/Fit}%
   \fi}
 \newcommand{\VUlienFerme}[1]{%
@@ -954,4 +954,33 @@
   /Keywords (Ido; gramatiko; linguo internaciona; Beaufront; 1925)
 }
 \pdfcatalog{/Lang (io) /ViewerPreferences << /DisplayDocTitle true >>}
+
+% -------------------------------------------------------------------
+% 17. PDF/A-2u -- AND 2a, ONCE TAGGED
+% -------------------------------------------------------------------
+% THE VOLUME IS PDF/A-2u, checked by veraPDF. Measured on the build
+% before (veraPDF 1.28.2, flavour 2u): six rules failed. Four are mended
+% after pdflatex, by tools/pdfa.py (the XMP metadata, and an output intent
+% for the DeviceGray of the text and the DeviceRGB of the three plates) and
+% by tools/word_spaces.py (the width of the space glyph); two here:
+%   - every annotation must carry /F: the Tabelo's 256 links had none.
+%     /F 4 is Print, which PDF/A asks of an annotation that is drawn --
+%     these draw nothing (/Border [0 0 0]), so nothing changes on the page.
+%   - every glyph must map to Unicode. Seven glyphs of CMEX10, the large
+%     delimiters, had no entry in pdfTeX's glyph list: the braces of folio
+%     31's table (braceleftBigg, braceleftBig, bracerightBig: « { »,
+%     « } »), and the four tips of folio 220's
+%     horizontal brace, \VUaccoladeH (bracehtip...: U+23DE, the top curly
+%     bracket, of which they are the pieces).
+% PDF/A-1 is out of reach: the three plates are images with a soft mask,
+% transparency, which PDF/A-1 forbids and PDF/A-2 admits.
+% Level A, the tagged level, is reached after pdflatex by tools/tags.py:
+% nothing here was needed for it.
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{bracehtipdownleft}{23DE}
+\pdfglyphtounicode{bracehtipdownright}{23DE}
+\pdfglyphtounicode{bracehtipupleft}{23DE}
+\pdfglyphtounicode{bracehtipupright}{23DE}
 \endinput

@@ -5823,3 +5823,293 @@ and opens it in Books finds it as « Kompleta Gramatiko ». The full title of
 the preamble's \pdfinfo was tried first; the commissioner chose the short
 name, which a library does not cut. A copy already in a library keeps its
 name; Books can rename it. Witnesses 150 -> 151.
+
+## PDF/A-2u
+
+**THE VOLUME IS PDF/A-2u, AND veraPDF SAYS SO.** The commissioner asked
+whether it would be hard; it was six rules. Measured on the build before
+with veraPDF 1.28.2, the reference validator (fetched from Maven Central;
+`make -f build.mk validate` fetches and runs it), flavour 2u: 140 rules
+passed, six failed.
+
+| rule | what failed | mended |
+|---|---|---|
+| 6.2.4.3 | DeviceGray used (the text, 186,814 checks) without an output intent | `tools/pdfa.py`: an output intent, TeX Live's sRGB.icc (ICC 2.2) |
+| 6.2.4.3 | DeviceRGB used (the three plates) without an output intent | the same |
+| 6.3.2 | the Tabelo's 256 links without /F | preamble: `/F 4`, Print -- they draw nothing, nothing changes |
+| 6.2.11.7.2 | seven glyphs of CMEX10 with no Unicode | preamble, `\pdfglyphtounicode`: the braces of folio 31's table « { » « } », the four tips of folio 220's horizontal brace U+23DE |
+| 6.2.11.5 | the space glyph declared 334.2 wide, 333 in its program | `word_spaces.py` reads the width from the program and declares it |
+| 6.6.2.1 | no XMP metadata | `tools/pdfa.py`, from the document information as it finally is |
+
+`tools/pdfa.py` runs last. Its XMP packet copies the document information
+-- the values of the preamble's \pdfinfo, written once there -- with the
+dates PDF/A wants equal in both, the conformance (part 2, level U) and the
+language. One property was tried and taken out: pdf:Trapped, which PDF/A-2
+does not count among the predefined properties (rule 6.6.2.3.1, the one
+failure left after the first try).
+
+PDF/A-1 is out of reach: the three plates carry a soft mask, transparency,
+which PDF/A-1 forbids and PDF/A-2 admits. PDF/A-2a, the tagged level,
+would mean a structure tree over every paragraph, heading and note; not
+attempted.
+
+**What moved.** veraPDF, 2u and 2b: PASS. All 236 pages identical to the
+previous build at 100 dpi; the visible glyphs moved by at most 3.3e-7 pt;
+the 89,348 spaces kept their extent (their declared size changed with the
+width). The text read from the PDF changes in seven glyphs only: the
+braces read « { », « } », « ⏞ » where pdftotext gave « ( », « n »,
+« z }| { ». Two builds identical but for their dates and /ID. Checks 1 to
+7: the same 237 failures. The space font's declared width changed: Apple
+Books' search to be tried again. Witnesses 151 -> 154.
+
+(Level A followed, the same day, once the volume was tagged: « PDF/A-2a »,
+below. It passes 2u and 2b still.)
+
+## PDF/A-2a
+
+**THE VOLUME IS TAGGED, FROM THE TRANSCRIPTION, AND IS PDF/A-2a.** Asked
+for level A after 2u. Level A is the accessible level: a structure tree
+says what the content IS -- headings, paragraphs, notes, the portrait --
+and what is decoration, so that a reader for the blind reads the book and
+not its layout. veraPDF, run in 2a on the 2u build, failed three rules
+only: the level declared, no StructTreeRoot, no MarkInfo. **A token tree
+would have passed** -- the validator checks that a structure exists, not
+that it is true -- and would have told a screen reader nothing. Not done.
+
+**Where the structure comes from.** Not from the PDF's geometry: from the
+transcription, read by `tools/html.py` exactly as for the reading page --
+its blocks and its notes, each with its text page by page (html.py now
+records a note's text on each page it covers; the reading page reads
+nothing from that, and does not move). The rule that ties the PDF to it is
+the volume's own: one line of the facsimile is one line of the PDF.
+`tools/tags.py` groups the PDF's runs into lines (by baseline, superscripts
+with their line) and finds each line in its page's fragments by its letters
+and digits. **8,517 lines found whole; none run by run; none unfound** --
+the build stops on a line that finds no place.
+
+**Found on the way, each a first cut given up:**
+
+- the stream is not the reading order: on folio 2 pdfTeX writes the
+  signatures before the text, and a sequential matcher lost its place;
+  lines are found anywhere unused on their page, the nearest first.
+- lines merged across coordinate systems: some pages place text by Td under
+  a cm, and a baseline read from Tm alone joined lines that are not one.
+  Positions are now the text matrix times the CTM, and a line ends with its
+  text object.
+- folio 65's printer's signature mark, a lone « 3 » at the foot of the
+  sheet, took the « 3 » of the note call « (3) » from its line. A lone one-
+  or two-digit line that is the page's lowest is a signature mark: an
+  artifact, matched to nothing.
+- folio 100's cube root is drawn « 3 » « √ » under an /ActualText « ∛ »:
+  the tags read the ActualText, and keep its span whole.
+- one heading shared by the three title pages read their titles as one;
+  each page has its own.
+- a mark with no letter (« . », « » ») took the place of the next letter,
+  and folio 2's « . » » opened the paragraph it closed: closing marks go
+  back, opening marks forward.
+- an element's lines in one marked sequence read with nothing between
+  them, « rezultasde la selekto »: one sequence per line.
+
+**The tree**: 55 H1 (the chapter titles; on the title pages, the title),
+13 H2, 1,314 P, **412 Note** -- the reading page's count -- each read right
+after the block that calls it, 1 TOC of 276 TOCI (the Tabelo, which html.py
+does not read: from the PDF's lines -- since, the Tabelo in its own shape,
+its links in it, and two lists: see « Tables, the Tabelo's links, the hyphens of division »), 1 Figure, the portrait, described by
+its caption. 150 elements run over two pages as one: a paragraph or a note
+continued overleaf. **Artifacts**: the folios, the signature marks, the
+hidden credit line, every rule and path, the cover's vignette and the final
+fleuron, the ornaments, and the lines that are only marks (the large braces
+of tables, the asterisms).
+
+**Not done, and said so**: tables are tagged as their lines in one P, not
+as rows and cells; the Tabelo's links are not in the structure (no OBJR);
+the Tabelo's column head « Pagini. » is tagged as an entry; and a word
+broken at the end of a line reads « interna- tionale » with its hyphen --
+which the untagged text layer did already: to mend it is to change the text
+layer, which search reads, and is left to the commissioner. **All four done
+since**, the commissioner having asked: see « Tables, the Tabelo's links, the hyphens of division ».
+
+**What moved.** veraPDF 2a, 2u and 2b: PASS. All 236 pages identical to
+main's at 100 dpi; every character -- the 89,348 spaces included -- in
+place to the last decimal; pdftotext's text identical; of 191,773 drawn
+operations, none outside a tag or an artifact. Two builds identical but
+for their dates and /ID. 2.19 MB -> 2.87 MB: the tags. Checks 1 to 7: the
+same 237 failures -- most of them check 2's, which, it was found afterwards,
+had checked nothing since 25 August: see « Tables, the Tabelo's links, the hyphens of division ».
+Witnesses 154 -> 157.
+
+## What the 2.87 MB were
+
+**THE COMMISSIONER ASKED WHETHER THE FILE NEEDED A CLEANUP. PARTLY.**
+Measured by role, the PDF at each stage of the build:
+
+| part | pdflatex | + spaces | + tags, PDF/A |
+|---|---|---|---|
+| the three plates | 719 KB | 719 KB | 719 KB |
+| page content | 759 KB | 1,046 KB | 1,089 KB |
+| fonts | 218 KB | 257 KB | 233 KB |
+| structure tree | -- | -- | 571 KB |
+| other objects | 22 KB | 112 KB | 186 KB |
+
+The plates (the portrait's halftone mask, chiefly), the text and its fonts
+are what the volume is. Three costs were not:
+
+- **the structure tree, written long-hand**: every line a full
+  marked-content reference, `<</Type /MCR /Pg ... /MCID ...>>`, 9,500 of
+  them. An element now names its page once (/Pg) and its lines by bare
+  MCIDs, a full reference only for a line overleaf; /Type /StructElem,
+  optional, left out. 571 KB -> 272 KB; the file 2.87 -> **2.56 MB**; the
+  tree read back element by element, identical; veraPDF 2a PASS.
+- **object streams lost**: pdflatex packs its small objects into
+  compressed object streams (978 objects); pypdf, which rewrites the file
+  for the spaces, the tags and the metadata, writes none. The 3,244 loose
+  objects are 340 KB as they stand and about 38 KB deflated (measured):
+  some 300 KB to win, with qpdf (pikepdf). Not done: installing pikepdf, a
+  new dependency, is the commissioner's to decide. **Done since**, the
+  commissioner having said yes -- and 452 KB, not 300: see « Object streams ».
+- **the spaces' sizes to eight decimals**, which compress badly. Tried: a
+  space at the text's own size and a whole-number kern in pdfTeX's own
+  units, exact by construction. It saves 57 KB (2,187,124 -> 2,130,515
+  bytes, before the tags). Given up: not worth another trial of Apple
+  Books' search, which a change to the spaces requires.
+
+## Tables, the Tabelo's links, the hyphens of division
+
+**THE THREE THINGS THE TAGS LEFT UNDONE ARE DONE, AND NOT ONE PIXEL
+MOVED.** The commissioner, of the list at the end of « PDF/A-2a »: « Fix
+all of that ». The tables read line by line, the Tabelo's links outside
+the structure, a word broken at the end of a line read with its hyphen.
+
+**The tables are rows and cells.** Four of the book's five tables -- folios
+31, 32 and 94, and folio 220's family -- are each a Table: a TR per row of
+the transcription (`\VUrang`), a TD per cell, in the columns and with the
+spans the reading page draws. `table_html()` in `tools/html.py` gave its
+grid up to a `table_grid()` that the tags call too; `index.html` is the
+same to the byte. Folio 31's « de o ek » and « Superlativo », which the book
+sets halfway between two rows, span two, as on the page. A first row whose
+first column is empty, in a table of three rows or more whose other rows
+all fill it, is a row of column heads: « Singularo / Pluralo » (folio 32),
+« En E. F. I. S. / En D. » (folio 94). 17 TR, 57 TD, 6 TH. The braces are
+artifacts; the fifth table, folio 220's diagram of dots, has no letter and
+stays one.
+
+Each glyph finds its cell by the cells' letters, in the transcription's
+order, which is the order pdfTeX set them in -- not by abscissa, which
+would have wanted the measure's left edge and every glyph's width. A mark
+with no letter goes as in a paragraph: a closing one to the cell before
+it, an opening one to the cell after. A run of glyphs crossing two cells
+is cut in two; none had to be, pdfTeX ending its run between every two
+cells.
+
+**The Tabelo is a table of contents, and its links are in it.** `html.py`
+read the Tabelo's entries and dropped them, the reading page building its
+own; it now records them (`index_entries`, 275) and still sets none. Three
+TOCs -- the two parts and the appendices -- of 260 TOCI; the entries the
+book indents (`\VUindexRenfoncement`) a TOC within the entry above them,
+« Verbo : », « Koordinala : », « Sufixi : »..., 11 in all. The nesting
+follows the indent, the page's only mark of it, and not the weight: by the
+bold, « Prefixi : » would have been the sibling of « Mediata derivado »
+rather than under « Afixi ».
+
+**All 256 link annotations are in the structure**: each a Link within its
+entry, holding the line and, by an object reference, the annotation, which
+names its Link back by a /StructParent (the parent tree's keys now run to
+491); the eight pages that carry them read their annotations in the
+structure's order (/Tabs /S). Four entries link nowhere, their number being
+two -- « 46 e 51 », « 53 e 54 », « 107 e 110 » -- or none, « Verbo : »:
+pdfTeX laid no link there, and the tags make none up. « Pagini. », the
+head of the column of numbers, is a paragraph, no longer an entry. And the
+two catalogues of the last page, MONDO-BIBLIOTEKO and RADIO-LEXIKI, whose
+numbers are prices and link nowhere, are lists (L, LI, LBody): 8 items on
+14 lines, an item set on two lines one item. A publisher's books are not
+this book's contents; the first cut had made them so.
+
+**A hyphen of division reads as a soft hyphen.** The PDF format prescribes
+it: a hyphen that only breaks a word at the end of a line is U+00AD, here
+by an /ActualText on the hyphen alone, and a reader may join « interna-
+tionale » again. Which hyphens, the transcription says -- `\cc`, the
+typesetter's hyphen, against `-\nl`, the word's own -- and `html.py`'s text
+of the line keeps the second and not the first: the tags look at what
+follows the line's last letter there. **917 soft hyphens, which is the
+number of `\cc` line ends in the transcription.** 635 runs were cut before
+their hyphen; in 282 the hyphen was already a run of its own. Ten hyphens
+end a line and stay hyphens: the affixes cited, « des- » twice, « dis- »,
+« Ne- », « mi- », « -ig- »; « New- » and « Che- » and folio 7's « Ido- »,
+which the transcription reads `-\nl`; and folio 232's « Liljes- », a
+Swedish name broken in two, which its entry writes with a plain hyphen:
+the tags follow the transcription.
+
+pdftotext: 917 lines changed, each by its last hyphen become U+00AD, and
+nothing else. Whether Apple Books' search now finds a word across its
+break is for the commissioner's device to say.
+
+**FOUND ON THE WAY: CHECK 2 HAS CHECKED NOTHING SINCE 25 AUGUST.** It
+compares the PDF with the transcription line by line, and would have been
+the check to see the soft hyphens. When the toolchain passed into English
+(1bd6801), its two variables -- the PDF's pages, and the lines of one --
+became one name, `got`: page 1 was compared with its own lines, and every
+page after it with the characters of page 1's, folio 2 with « G ». It has
+failed on every page since, and its two hundred and thirty failures were
+taken for its usual state, the « PDF/A-2a » entry above among others. Its
+repair is a subject of its own, on its own branch. Run with that repair
+and this branch together, check 2 finds nothing at any of the 917 lines:
+`lines_pdf()` reads U+00AD as the hyphen the page draws, as it must.
+
+**AND A QUESTION FOR THE COMMISSIONER.** Eight `\cc` break a word whose
+hyphenated form the book prints elsewhere and whose welded form it never
+prints: « mondo-linguo », « plural-marko » (twice), « Ido-pluralo » --
+printed so on the very next line, folio 185 --, « Ido-federuro »,
+« frazo-membro », « reformo-plano », « kun-junto »; a ninth, folio 13's
+« Ido- pronunco », has neither form elsewhere. If those hyphens are the
+words' own, the transcription reads `\cc` where `-\nl` is meant, and the
+reading page and the Markdown weld the words -- « Idopluralo » -- as the
+PDF's text now does. Recorded; nothing changed.
+
+**What moved.** veraPDF 2a: PASS. All 236 pages identical at 100 dpi to the
+build before. The text, as above. Two builds identical but for their dates
+and /ID. 2,560,718 -> 2,617,518 bytes: the cells, the links, the spans.
+The checks: their output as before this branch, word for word. Witnesses
+157 -> 164.
+
+## Object streams
+
+**THE COMMISSIONER ALLOWED ONE DEPENDENCY, AND IT WON 452 KB: THE TAGGED
+VOLUME IS NOW SMALLER THAN THE UNTAGGED ONE.** 2,617,518 -> 2,165,593
+bytes, against `main`'s 2,188,562 without tags. The figure moves by a few
+bytes from one build to the next (2,165,584 the build before): the dates,
+which change, are now compressed among the objects.
+
+`tools/compact.py`, the build's last step: pikepdf (10.18.3, that is qpdf
+12.4.2) writes the 3,857 objects pypdf leaves loose into 37 compressed
+object streams, as pdflatex had them before pypdf rewrote the file three
+times. Loose, they were 447 KB, and the cross-reference table 77 KB;
+packed, 68 KB with the cross-reference stream.
+
+**The estimate was 300 KB** (« What the 2.87 MB were »): it was measured
+on 3,244 loose objects, 340 KB, before the tables, the links and the
+Tabelo's entries added theirs, and it left the cross-reference table out.
+
+**Nothing else moves.** Every stream byte for byte -- the pages' content,
+the fonts, the plates, and the XMP, which stays uncompressed: qpdf spares
+a metadata stream of itself. All 236 pages identical at 100 dpi; pdftotext
+identical; the structure tree read back identical, and the 256 links each
+to its Link and back, after qpdf's renumbering; veraPDF 2a PASS; the
+checks' output as before. Two builds: of 3,857 objects, two differ, the
+document information and the XMP, by their dates; and the /ID, whose
+first half is pdfTeX's, kept as the file's permanent identifier, the
+second computed from the content.
+
+**Two first cuts, given up.** `compress_streams=False`, to spare the XMP:
+qpdf then left its own object streams uncompressed as well, and won 88 KB,
+the cross-reference table and some white space. And pikepdf left to
+« fix » the XMP on saving: it wrote the packet again, the same statements
+in another order and its padding gone -- `fix_metadata_version=False`.
+
+**And one check of mine that checked nothing.** Comparing the two builds
+object by object, pikepdf's `unparse()` gave each loose object's
+reference, « 101 0 R », and not its content: every one compared equal.
+`unparse(resolved=True)`; then the two objects above differed, as they
+must.
+
+Witnesses 164 -> 166.
+

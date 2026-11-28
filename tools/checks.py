@@ -496,6 +496,10 @@ def lines_pdf():
         return None
     out = subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', pdf, '-'],
                          capture_output=True, text=True).stdout
+    # THE SOFT HYPHEN. tools/tags.py gives the hyphen of division (\cc) the
+    # text U+00AD, as the PDF format prescribes, and pdftotext reads it so;
+    # the page draws a hyphen, and the transcription's line ends on one.
+    out = out.replace('\u00ad', '-')
     # The braces of the tables come from the mathematical extension font,
     # which has no Unicode counterpart; pdftotext renders them as control
     # characters (0x1A, 0x08). A line containing nothing else then appeared
