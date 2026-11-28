@@ -224,6 +224,8 @@ T = [
   "endswith('PdfTeX-Space')", 1),
  ('PDF: the book says its title and author (Apple Books lists by them)', 'preamble.tex',
   '/Title (Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido)', 1),
+ ('page: the PDF is saved under the book\'s title (Apple Books titles by file name)', 'tools/html.py',
+  'download="__PDF_NAME__"', 1),
  ('typo: folio 74, note (1) ends on a full stop', 'content/10-part1.tex',
   '\\textit{infanteso}\\VUcorrige{,}{.}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',

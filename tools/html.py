@@ -51,6 +51,17 @@ OUTPUT = os.path.join(ROOT, 'index.html')
 PDF = 'gramatiko.pdf'
 PDF_OFFSET = 2
 
+# THE NAME THE PDF IS SAVED UNDER. Apple Books titles a PDF by its FILE
+# NAME, when it imports it, and ignores the title written inside: the
+# information dictionary's /Title and XMP's dc:title were both tried on the
+# commissioner's iPad (28 November 2026), and the book came up
+# « test-E-xmp » -- while the /Author beside them was read. The file stays
+# gramatiko.pdf on the site, every folio reference points at it; the
+# download link names the saved copy after the book. Not the full title of
+# the preamble's \pdfinfo, which a library would cut short: the name the
+# commissioner chose, « Kompleta Gramatiko ».
+PDF_NAME = 'Kompleta Gramatiko.pdf'
+
 # The author's portrait, at the head of the page. The scan's PNG is a
 # halftone with an alpha channel: the ink is BLACK, the paper TRANSPARENT.
 # An <img> tag would render it black on black in dark mode; we therefore
@@ -2188,7 +2199,7 @@ mark{background:rgba(214,154,106,.34);color:inherit;border-radius:2px}
 <header>
 <div class="tito">
 <h1>Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido</h1>
-<a class="dl" href="__PDF__" download title="Deskargar la gramatiko (PDF)">
+<a class="dl" href="__PDF__" download="__PDF_NAME__" title="Deskargar la gramatiko (PDF)">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span>Deskargar</span></a>
 </div>
 <div class="sub">L. de Beaufront &middot; Esch-Alzette, Meier-Heucke, 1925 &middot; __SUB__</div>
@@ -2866,6 +2877,7 @@ def write_page(rel, parties, stats):
            .replace('__KONTO__', konto)
            .replace('__PORTRETO__', uri)
            .replace('__PORTRETO_RATIO__', '%d / %d' % (width, height))
+           .replace('__PDF_NAME__', PDF_NAME.replace('&', '&amp;').replace('"', '&quot;'))
            .replace('__PDF__', PDF))
     with open(OUTPUT, 'w', encoding='utf-8') as f:
         f.write(doc)

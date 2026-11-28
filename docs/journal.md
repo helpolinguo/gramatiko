@@ -5795,3 +5795,31 @@ and in the catalog `/Lang (io)`, ISO 639-1 for Ido, and
 name. `tools/word_spaces.py`, which rewrites the file after pdflatex, keeps
 both. The pages do not move: all 236 identical to the previous build at
 100 dpi, the text identical. Witnesses 149 -> 150.
+
+## Apple Books titles a PDF by its file name
+
+**THE TITLE IS IN THE PDF, AND APPLE BOOKS DOES NOT READ IT.** With the
+metadata in, Apple Books showed the author, « L. de Beaufront », and still
+the title « gramatiko ». Two test files, each named unlike the title, added
+to Books on the commissioner's iPad (28 November 2026):
+
+| file | metadata | title shown |
+|---|---|---|
+| test-D-info.pdf | main's PDF as it stands: /Title, /Author | « gramatiko » |
+| test-E-xmp.pdf | the same, and an XMP packet: dc:title, dc:creator, dc:language | « test-E-xmp » |
+
+E settles it: Books titles a PDF by its FILE NAME at import, ignoring the
+title in the information dictionary and in XMP alike, while it reads the
+/Author beside them. D was byte for byte the PDF already in the library,
+and came up under the name that copy had been given: Books knew it for
+the same book. The XMP packet is therefore not added: it would say again
+what Books does not read.
+
+The file stays gramatiko.pdf on the site -- the reading page's folio
+references, 1441 of them, point at it. What changes is the name it is
+SAVED under: the reading page's download link now carries
+`download="Kompleta Gramatiko.pdf"`, and a reader who downloads the volume
+and opens it in Books finds it as « Kompleta Gramatiko ». The full title of
+the preamble's \pdfinfo was tried first; the commissioner chose the short
+name, which a library does not cut. A copy already in a library keeps its
+name; Books can rename it. Witnesses 150 -> 151.
