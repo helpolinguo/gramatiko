@@ -94,6 +94,21 @@ SILENT = {
     # single argument is a width, which the transcription read as the
     # beginning of the row ("45.63mmPetrusPaulus...").
     'VUaccoladeH': 1,
+    # Two settings that came after check 2 stopped looking (see check_2):
+    # the front matter's rule, \VUfiletA[thickness]{ordinate}{width}, read
+    # « 23.79mm12.70mm » before the title of the cover; and the size and
+    # leading of a page set tight, \VUpageSerre{8.26pt}{7.95pt}, the first
+    # line of the publisher's last two pages.
+    'VUfiletA': 2, 'VUpageSerre': 2,
+    # And the plates the front matter lays at an absolute ordinate: the
+    # cover's vignette, \VUimageA{ordinate}{width}{file} -- « 104.72mm22.38mm
+    # ornaments/vignette-3 » before « Editerio » --, and the portrait,
+    # \VUplancheA[width]{ordinate}.
+    'VUimageA': 3, 'VUplancheA': 1,
+    # A local redefinition sets nothing either: the KONSTATO's signature
+    # moves its date with \renewcommand{\VUsignatureX}{6.77mm}, and
+    # « 6.77mm » read as a line of folio 4.
+    'renewcommand': 2,
 }
 # Commands whose first N arguments are thrown away, keeping the last.
 SKIP_THEN_TEXT = {'VUnotes': 1, 'VUserre': 1,
@@ -101,7 +116,13 @@ SKIP_THEN_TEXT = {'VUnotes': 1, 'VUserre': 1,
                     # the PDF sets -- « acuatico », « acuático ».
                     'VUcorrige': 1,
                     # Tables: the surveyed abscissa, then the matter.
-                    'VUcase': 1, 'VUdecale': 1}
+                    'VUcase': 1, 'VUdecale': 1,
+                    # A title narrowed to the facsimile's width, then the
+                    # title: « 0.668KOMPLETA GRAMATIKO DETALOZA ». A line
+                    # set flush right short of the margin, then the line:
+                    # « 3.47mmL. de Beaufront. » Both came after check 2
+                    # stopped looking.
+                    'VUetroit': 1, 'VUauFer': 1}
 # Commands whose argument is kept (it carries text).
 SPEAKING = {'textbf', 'textit', 'textsc', 'emph', 'textrm', 'MakeUppercase',
              'textsuperscript'}
@@ -116,7 +137,10 @@ LITERALS = {'textquotesingle': "'",
               # themselves -- "Embracili \{\}" -- and the transcription erased them
               # outright, so that check 2 opposed "Embracili uzesas" to "Embracili {}
               # uzesas" on a page that was right.
-              '{': '{', '}': '}'}
+              '{': '{', '}': '}',
+              # AND THE AMPERSAND: folio 232's catalogue, « Carmichael \&
+              # Cecil », « Feder \& J. », lost it on the transcription side.
+              '&': '&'}
 # \VUracine[index]: the sign the PDF's ActualText gives -- the same table
 # as ROOT_SIGNS in tools/html.py and the \ifcase in the preamble.
 ROOT_SIGNS = {'': '\u221a', '2': '\u221a', '3': '\u221b', '4': '\u221c'}
@@ -227,7 +251,53 @@ def plain_text(s):
     return ''.join(out)
 
 
-APPARATUS = {'VUcentreA': 4, 'VUcentre': 3, 'VUtitre': 3, 'VUsoustitre': 3}
+# \VUcentreDA{ordinate}{shift}{size}{spacing}{text}: a line of the KONSTATO's
+# signatures, at its own ordinate and off the centre -- an apparatus line,
+# which came after check 2 stopped looking.
+APPARATUS = {'VUcentreA': 4, 'VUcentre': 3, 'VUtitre': 3, 'VUsoustitre': 3,
+             'VUcentreDA': 5, 'VUcaseA': 5}
+# \VUcaseA{ordinate}{width}{size}{left}{right}: the cover's foot, two texts
+# on one line -- « Imprimita en Luxemburg. » and « Preco : 2 Suisa Franki. ».
+TEXT_ARGS = {'VUcaseA': 2}
+# A LINE LAID AT AN ABSOLUTE ORDINATE stands where its ordinate puts it, not
+# where the transcription writes it: folio 176's « FINO. » is written after
+# the text, and set under the note; the KONSTATO's signatures and « Opinioni
+# pri Ido. » are written before the text, and set inside or below it. Such a
+# line is marked (\x05); check 2 looks for it where the composed page has it.
+ABSOLUTE = {'VUcentreA', 'VUcentreDA', 'VUcaseA'}
+
+
+def _dated_signature(body):
+    """\\VUsignature{ordinate}{mark} lays a gathering's signature -- a
+    digit, which check 2 does not verify (SILENT) -- and, once, a date: the
+    KONSTATO's « 15 julio 1925. », moved by \\renewcommand{\\VUsignatureX}.
+    A signature that carries a letter is a line of its own, at its own
+    ordinate (ABSOLUTE)."""
+    out, i = [], 0
+    while True:
+        j = body.find('\\VUsignature', i)
+        if j < 0:
+            out.append(body[i:])
+            break
+        k = j + len('\\VUsignature')
+        if body[k:k + 1].isalpha():          # \VUsignatureX, the setting
+            out.append(body[i:k])
+            i = k
+            continue
+        args, m = [], k
+        for _ in range(2):
+            while m < len(body) and body[m] in ' \n\t':
+                m += 1
+            if m < len(body) and body[m] == '{':
+                a, m = _skip_group(body, m)
+                args.append(a)
+        if len(args) == 2 and re.search(r'[A-Za-z]', plain_text(args[1])):
+            out.append(body[i:j] + '\x02\x05' + args[1] + '\x02' + r'\nl')
+            i = m
+        else:
+            out.append(body[i:k])
+            i = k
+    return ''.join(out)
 
 
 def unfold_apparatus(body):
@@ -248,15 +318,16 @@ def unfold_apparatus(body):
         j, name = min(cands, key=lambda t: (t[0], -len(t[1])))
         out.append(body[i:j])
         k = j + 1 + len(name)
-        text = ''
+        texts = []
         for a in range(APPARATUS[name]):
             while k < len(body) and body[k] in ' \n\t':
                 k += 1
             if k < len(body) and body[k] == '{':
                 arg, k = _skip_group(body, k)
-                if a == APPARATUS[name] - 1:
-                    text = arg
-        out.append('\x02' + text + '\x02' + r'\nl')
+                if a >= APPARATUS[name] - TEXT_ARGS.get(name, 1):
+                    texts.append(arg)
+        mark = '\x05' if name in ABSOLUTE else ''
+        out.append('\x02' + mark + ' '.join(texts) + '\x02' + r'\nl')
         i = k
     return ''.join(out)
 
@@ -335,7 +406,8 @@ def _unfold_index(body):
         k = _skip_opt(body, k)
         entry, k = _skip_group(body, k)
         number, k = _skip_group(body, k)
-        out.append('\x04' + entry + ' ' + number + '\\nl')
+        # \x06: an entry of the Tabelo, which has no brace (check 2).
+        out.append('\x04\x06' + entry + ' ' + number + '\\nl')
         i = k
     return ''.join(out)
 
@@ -354,7 +426,7 @@ def read_transcription():
                 src, re.S):
             leaf, folio, body = (m.group(1) or '').strip(), m.group(2).strip(), m.group(3)
             body = move_notes(body)
-            body = unfold_apparatus(body)
+            body = unfold_apparatus(_dated_signature(body))
             # An end of paragraph is an end of line: the transcription must see it.
             # An end of paragraph IS an end of line, but it is not a \nl: the line
             # there is short, not justified. Confusing the two made the check on line
@@ -373,8 +445,10 @@ def read_transcription():
             for k in range(0, len(pieces)):
                 p = pieces[k]
                 if p in (r'\nl', r'\cc', r'\pf'):
-                    lines.append({'brut': current,
-                                   'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '')).strip(),
+                    lines.append({'brut': current.replace('\x05', '').replace('\x06', ''),
+                                   'absolute': '\x05' in current,
+                                   'index': '\x06' in current,
+                                   'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '')).strip(),
                                    'apparat': '\x02' in current,
                                    'rang': '\x04' in current,
                                    'note': in_note[0] or '\x03' in current,
@@ -385,8 +459,10 @@ def read_transcription():
                 else:
                     current += p
             if plain_text(current).strip():
-                lines.append({'brut': current,
-                               'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '')).strip(),
+                lines.append({'brut': current.replace('\x05', '').replace('\x06', ''),
+                               'absolute': '\x05' in current,
+                               'index': '\x06' in current,
+                               'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '')).strip(),
                                'apparat': '\x02' in current,
                                'rang': '\x04' in current,
                                'note': in_note[0] or '\x03' in current,
@@ -489,6 +565,18 @@ def _norm(s):
     return s.strip()
 
 
+def hidden_mark():
+    """The hidden mark's text, as a pattern that lets pdftotext space its
+    letters or not."""
+    t = open(os.path.join(P, 'preamble.tex'), encoding='utf-8').read()
+    m = re.search(r'\\newcommand\{\\VUmarque\}\{([^{}]*)\}', t)
+    letters = [c for c in m.group(1) if not c.isspace()]
+    return re.compile(r'\s*'.join(re.escape(c) for c in letters))
+
+
+MARK = hidden_mark()
+
+
 def lines_pdf():
     """Lines of the composed PDF, page by page, via pdftotext -layout."""
     pdf = os.path.join(P, 'gramatiko.pdf')
@@ -514,6 +602,12 @@ def lines_pdf():
     # the shortest surveyed has five ("rozi."). Those lines shifted all the
     # following ones, and check 2 declared "missing" on a page that was
     # nonetheless right.
+    # THE HIDDEN MARK (\VUmarque, the preamble's section 6) is on every
+    # page, unpainted and 0.4 pt high -- and pdftotext reads it like any
+    # text, letter-spaced or not, on a line of its own or run into one. It
+    # is not a line of the facsimile: it goes, its text read from the
+    # preamble, where it is set.
+    out = MARK.sub('', out)
     # THE ASTERISM, once laid correctly, takes a line to itself. As long as
     # its two rows fell 63 px apart -- the fault corrected in the preamble --
     # the upper row stuck to the neighbouring text and pdftotext did not
@@ -545,15 +639,20 @@ def lines_pdf():
 
 
 def check_2(pages, r):
-    got = lines_pdf()
-    if got is None:
+    # THE PAGES OF THE COMPOSED PDF ARE `composed`, AND A PAGE'S LINES `got`.
+    # When the toolchain passed into English (1bd6801, 25 August 2026) both
+    # became `got`: the first page was compared with its own lines, and every
+    # page after it with the characters of the first's -- folio 2 with « G ».
+    # Check 2 failed on every page from then on, and checked nothing.
+    composed = lines_pdf()
+    if composed is None:
         r.ko('gramatiko.pdf missing')
         return
     gaps = 0
     for i, pg in enumerate(pages):
         lg = [l for l in pg['lines'] if l['text']]
         expected = [_norm(l['text'] + ('-' if l['break'] == 'cc' else '')) for l in lg]
-        got = [_norm(x) for x in (got[i] if i < len(got) else [])]
+        got = [_norm(x) for x in (composed[i] if i < len(composed) else [])]
         # an apparatus line is letter-spaced: the white space in it is a
         # typographic effect, not content. We compare it with the spaces removed.
         # The apparatus lines AND the notes are letter-spaced: pdftotext reads
@@ -565,6 +664,27 @@ def check_2(pages, r):
         # the composed folio appears at the head: we exclude it from the comparison
         if got and re.fullmatch(r'--\s*\d*\s*--', got[0]):
             got = got[1:]
+        # A LINE AT AN ABSOLUTE ORDINATE (ABSOLUTE, above) is moved to where
+        # the composed page has it -- if it has it once, and word for word:
+        # otherwise it stays where it is written, and is reported there.
+        # All are taken out first, then put back in the order of the page:
+        # moved one by one, each shifted the next.
+        moves = []
+        for k, line in enumerate(lg):
+            if line.get('absolute'):
+                want = expected[k].replace(' ', '')
+                at = [q for q, x in enumerate(got) if x.replace(' ', '') == want]
+                if len(at) == 1:
+                    moves.append((at[0], k))
+        if moves:
+            taken = {k for _, k in moves}
+            put = sorted((q, lg[k], expected[k]) for q, k in moves)
+            expected = [e for k, e in enumerate(expected) if k not in taken]
+            lg = [l for k, l in enumerate(lg) if k not in taken]
+            for q, line, e in put:
+                lg.insert(q, line)
+                expected.insert(q, e)
+        matched_pairs = [l.get('apparat') or l.get('note') or l.get('rang') for l in lg]
         cmp_a = [x.replace(' ', '') if (k < len(matched_pairs) and matched_pairs[k]) else x
                  for k, x in enumerate(expected)]
         cmp_b = [x.replace(' ', '') if (k < len(matched_pairs) and matched_pairs[k]) else x
@@ -585,12 +705,22 @@ def check_2(pages, r):
         # sides. What that costs is real and must be said: the "o" of "de o ek"
         # is no longer verified by check 2 at folio 31. All the rest of the row
         # is.
-        def _without_short_tokens(t):
+        def _without_short_tokens(t, index=False):
             # On a row, any run of dots is a LEADER, never text: the threshold of
             # six dots in _norm, set to spare the "(...)" of folio 219, let through
             # the two or three dots that survive at the edge of a tight column. Here
             # we can be strict, because no index entry carries two dots in a row.
             t = re.sub(r'\.{2,}', ' ', t)
+            # AND THE STOP THAT ENDS AN ENTRY touches the leader dots: on the
+            # composed page « Kofman. » and the dots after it are one run, and
+            # it goes with them (folio 232). It goes on both sides: a stop
+            # just before a row's last number is not verified.
+            t = re.sub(r'\.\s+(?=\d[\d.,]*$)', ' ', t)
+            # AN ENTRY OF THE TABELO HAS NO BRACE, and keeps its one-letter
+            # tokens: folio 232's small capitals « Kaneff » come out of
+            # pdftotext as « K aneff », and the « K » went.
+            if index:
+                return ''.join(t.split())
             return ''.join(m for m in t.split() if len(m) > 1)
         # THE INDICES OF THE COMPOSED PAGE ARE NOT THOSE OF THE TRANSCRIPTION.
         # pdftotext breaks a table row into several lines; the moment it adds
@@ -603,7 +733,7 @@ def check_2(pages, r):
         # know which row it faces.
         for k, l in enumerate(lg):
             if l.get('rang') and k < len(expected):
-                expected[k] = _without_short_tokens(expected[k])
+                expected[k] = _without_short_tokens(expected[k], l.get('index'))
         weak_rows = sum(1 for l in lg if l.get('rang'))
         if weak_rows:
             r.warn('folio %s: %d table row(s) compared without their '
@@ -617,19 +747,47 @@ def check_2(pages, r):
         row = [l.get('rang') for l in lg]
         k = 0
         while k < len(cmp_b) and k < len(cmp_a):
+            # A SIGN THROWN OFF ITS BASELINE: pdftotext sets on a line of its
+            # own a superscript that opens a line -- folio 175's « S^ro » gave
+            # « ro », then « S Pivet... » -- or a number in a font whose box is
+            # taller -- folio 230's « 122 », four lines above « Prefixi : ».
+            # A composed line of one token of three characters or fewer is put
+            # back into the next one, at the place where that gives the
+            # transcribed line, and only then. Only on a line compared without
+            # its spaces (an apparatus line, a note, a row): the place of a
+            # space is not in question there.
+            if (cmp_b[k] != cmp_a[k] and k + 1 < len(cmp_b)
+                    and k < len(matched_pairs) and matched_pairs[k]
+                    and len(got[k].split()) == 1 and len(cmp_b[k]) <= 3):
+                head = cmp_b[k + 1].replace(' ', '')
+                fits = [p for p in range(len(head) + 1)
+                        if head[:p] + cmp_b[k] + head[p:] == cmp_a[k]]
+                if fits:
+                    p = fits[0]
+                    cmp_b[k] = got[k] = head[:p] + cmp_b[k] + head[p:]
+                    del cmp_b[k + 1], got[k + 1]
+                    continue
             if k < len(row) and row[k]:
                 # stripping the composed page: here, and only here, do we know
                 # that this line faces a row.
-                bare = _without_short_tokens(got[k])
+                bare = _without_short_tokens(got[k], lg[k].get('index'))
                 if bare != cmp_b[k]:
                     cmp_b[k], got[k] = bare, bare
                 if (cmp_b[k] != cmp_a[k] and cmp_a[k].startswith(cmp_b[k])
                         and k + 1 < len(cmp_b)):
-                    cmp_b[k] += _without_short_tokens(got[k + 1])
+                    cmp_b[k] += _without_short_tokens(got[k + 1], lg[k].get('index'))
                     got[k] = cmp_b[k]
                     del cmp_b[k + 1], got[k + 1]
                     continue
             k += 1
+        # A PIECE REJOINED SHIFTS THE COMPOSED LINES AFTER IT, and each was
+        # stripped of its spaces or not by the transcribed line facing it
+        # BEFORE the shift. At folio 31, the table's « de o ek », rejoined,
+        # left the body line after the table compared without its spaces
+        # against a line with them -- a failure check 2 could not name, its
+        # report comparing what faces what now. It is decided again, now.
+        cmp_b = [x.replace(' ', '') if (k < len(matched_pairs) and matched_pairs[k]) else x
+                 for k, x in enumerate(got)]
         if cmp_a != cmp_b:
             gaps += 1
             n = max(len(expected), len(got))
