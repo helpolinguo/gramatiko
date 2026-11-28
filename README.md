@@ -58,7 +58,9 @@ The LaTeX build needs `pdflatex` with XCharter and newtx, and then Python 3
 with `pypdf`: `tools/word_spaces.py` writes a real space character between
 the words of the finished PDF, which pdfTeX does not, so that a reader's
 search finds them on lines set tight; `tools/tags.py` tags it -- headings,
-paragraphs, notes, the portrait -- from the transcription; and
+paragraphs, notes, tables by rows and cells, the Tabelo with its links, the
+portrait, and a word broken at the end of a line read whole -- from the
+transcription; and
 `tools/pdfa.py` makes it PDF/A-2a (XMP metadata, an sRGB output intent).
 `make -f build.mk validate`
 checks that with veraPDF, which needs Java and Maven to fetch it. The tools need
@@ -179,7 +181,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **157** witnesses.
+It exits non-zero if any fix has gone missing. It checks **164** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

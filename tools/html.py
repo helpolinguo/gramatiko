@@ -724,7 +724,7 @@ INDEX = {'VUindex': 3, 'VUindexNu': 3, 'VUindexLarge': 3}
 
 class Block(object):
     __slots__ = ('kind', 'frags', 'chap', 'head', 'html', 'notes_here', 'x',
-                 'ident', 'kept', 'notice')
+                 'ident', 'kept', 'notice', 'rows')
 
     def __init__(self, kind, frags=None, html=None, x=0.0):
         self.kind = kind        # tit sub p cen fer rango tab
@@ -737,6 +737,7 @@ class Block(object):
         self.kept = None            # a kept address (KEPT_ADDRESSES), if any
         self.notice = None          # editor's notice laid under the block
         self.x = x
+        self.rows = None            # a table's rows, its leader dots folded
 
 
 class Transcription(object):
@@ -752,6 +753,10 @@ class Transcription(object):
         # PDF page by page, needs each page's part. The page reads nothing
         # from here.
         self.note_frags = []
+        # THE TABELO'S ENTRIES, (leaf, blocks before it, macro, indent, entry,
+        # number): the reading page builds its own table of contents and
+        # sets none of them; tools/tags.py tags them in the PDF.
+        self.index_entries = []
         self.pages = []           # (leaf, folio)
         self.leaf = 0
         self.folio = 0
@@ -999,7 +1004,9 @@ class Transcription(object):
             _, _, i = read_args(s, i, SILENT_OPT[name], opt=True)
             return True, i
         if name in INDEX:
-            _, _, i = read_args(s, i, INDEX[name], opt=True)
+            o, args, i = read_args(s, i, INDEX[name], opt=True)
+            self.index_entries.append((self.leaf, len(self.blocks), name, o,
+                                       args[0], args[1]))
             return True, i
         if name == 'VUnotes':
             flush_buffer()
@@ -1444,32 +1451,15 @@ def render_groups(rows, gs, alone_flag=False):
                                               ''.join(out))
 
 
-def table_html(rows, leaf, folio, centred=False):
-    """Render a run of \\VUrang.
+def table_grid(clean):
+    """The grid of a table: its columns, the place of each cell in them, and
+    the rows a cell spans. The reading page draws it; tools/tags.py tags
+    the PDF's table with the same rows and the same columns.
 
-    Three possible outputs, according to what the transcription holds:
-      -- a row of a single cell is not a table, it is a set-off line: it
-         keeps its measured indent;
-      -- a table with no brace comes out as a <table>, its columns
-         recovered by grouping nearby abscissas (5 mm from one to the
-         next), which is wide against the play of the measurement and
-         narrow against the spacing of the volume's columns;
-      -- a table WITH BRACES comes out TWICE: in columns for the wide
-         screen, in groups for the narrow one. The CSS shows only one at a
-         time. The horizontal brace, for its part, comes out in groups
-         only: its grid says nothing to anybody.
-    """
-    clean = merge_leaders(rows)
-
-    if all(len(r) <= 1 for r in clean):
-        h = ''.join('<div class="rango" style="padding-left:%.1f%%">%s</div>'
-                    % (min(c['x'] / 91.69 * 100, 60), c['h'])
-                    for r in clean for c in r)
-        return Block('rango', [(leaf, folio, h)])
-
-    gs = groups(clean)
-    horizontal = any(c['k'] == 'akolH' for r in clean for c in r)
-
+    Returns (cols, grid, scope, sub, mid): cols, [(abscissa, is a brace)];
+    grid[r][j], the cells (dictionaries) at row r, column j; scope, the
+    rows a cell spans, by its place; sub, the places a span covers; mid,
+    the cells the facsimile lays halfway between two rows."""
     # The columns. Nearby abscissas are grouped (5 mm from one to the next),
     # which is wide against the play of the measurement and narrow against
     # the spacing of the volume's columns.
@@ -1523,7 +1513,7 @@ def table_html(rows, leaf, folio, centred=False):
                 a, n = span(c, r, len(clean))
                 if n > 1 and all(not grid[q][j] and (q, j) not in sub
                                  for q in range(a, a + n)):
-                    grid[a][j].append(c['h'])
+                    grid[a][j].append(c)
                     scope[(a, j)] = n
                     sub.update((q, j) for q in range(a + 1, a + n))
                     continue
@@ -1539,12 +1529,42 @@ def table_html(rows, leaf, folio, centred=False):
                 if abs(pos - a - 0.5) < 0.25 and 0 <= a < len(clean) - 1 \
                         and all(not grid[q][j] and (q, j) not in sub
                                 for q in (a, a + 1)):
-                    grid[a][j].append(c['h'])
+                    grid[a][j].append(c)
                     scope[(a, j)] = 2
                     mid.add((a, j))
                     sub.add((a + 1, j))
                     continue
-            grid[r][j].append(c['h'])
+            grid[r][j].append(c)
+    return cols, grid, scope, sub, mid
+
+
+def table_html(rows, leaf, folio, centred=False):
+    """Render a run of \\VUrang.
+
+    Three possible outputs, according to what the transcription holds:
+      -- a row of a single cell is not a table, it is a set-off line: it
+         keeps its measured indent;
+      -- a table with no brace comes out as a <table>, its columns
+         recovered by grouping nearby abscissas (5 mm from one to the
+         next), which is wide against the play of the measurement and
+         narrow against the spacing of the volume's columns;
+      -- a table WITH BRACES comes out TWICE: in columns for the wide
+         screen, in groups for the narrow one. The CSS shows only one at a
+         time. The horizontal brace, for its part, comes out in groups
+         only: its grid says nothing to anybody.
+    """
+    clean = merge_leaders(rows)
+
+    if all(len(r) <= 1 for r in clean):
+        h = ''.join('<div class="rango" style="padding-left:%.1f%%">%s</div>'
+                    % (min(c['x'] / 91.69 * 100, 60), c['h'])
+                    for r in clean for c in r)
+        return Block('rango', [(leaf, folio, h)])
+
+    gs = groups(clean)
+    horizontal = any(c['k'] == 'akolH' for r in clean for c in r)
+
+    cols, grid, scope, sub, mid = table_grid(clean)
     lines = []
     for r in range(len(clean)):
         tds = []
@@ -1557,7 +1577,7 @@ def table_html(rows, leaf, folio, centred=False):
             tds.append('<td%s%s>%s</td>'
                        % (' class="%s"' % ' '.join(kl) if kl else '',
                           ' rowspan="%d"' % n if n > 1 else '',
-                          ' '.join(grid[r][j])))
+                          ' '.join(c['h'] for c in grid[r][j])))
         lines.append('<tr>' + ''.join(tds) + '</tr>')
     table = '<table class="tab">' + ''.join(lines) + '</table>'
 
@@ -1569,13 +1589,16 @@ def table_html(rows, leaf, folio, centred=False):
         return ('<div class="centrita">%s</div>' % x) if centred else x
 
     if not gs:
-        return Block('tab', [(leaf, folio, rendered(table))])
-    if horizontal:
-        return Block('tab', [(leaf, folio,
-                             rendered(render_groups(clean, gs, alone_flag=True)))])
-    return Block('tab', [(leaf, folio,
-                         rendered('<div class="larja">%s</div>%s'
-                               % (table, render_groups(clean, gs))))])
+        b = Block('tab', [(leaf, folio, rendered(table))])
+    elif horizontal:
+        b = Block('tab', [(leaf, folio,
+                          rendered(render_groups(clean, gs, alone_flag=True)))])
+    else:
+        b = Block('tab', [(leaf, folio,
+                          rendered('<div class="larja">%s</div>%s'
+                                   % (table, render_groups(clean, gs))))])
+    b.rows = clean
+    return b
 
 
 def folio_table(pages):

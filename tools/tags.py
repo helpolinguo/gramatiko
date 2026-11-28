@@ -22,12 +22,38 @@ every rule and path, the cover's vignette and the final fleuron, the
 ornaments, and the lines that are only marks (the large braces of tables,
 the asterisms). The portrait is a Figure, described by its caption.
 
-THE TABELO (leaves 229-236) is read by html.py only in part -- the reading
-page builds its own table of contents: its entries are tagged from the PDF's
-lines, one TOCI each, in one TOC.
+THE TABLES of folios 31, 32, 94 and 220 are Tables: a row of the
+transcription (\\VUrang) is a TR, and a cell (\\VUcase, its leader dots
+folded into it) a TD, in the columns and with the spans the reading page
+draws -- html.py's table_grid. A first row whose first column is empty,
+in a table of three rows or more whose other rows all fill it, is a row of
+column heads (TH): « Singularo / Pluralo », « En E. F. I. S. / En D. ».
+The braces are artifacts, and so is folio 220's diagram of dots, which
+has no letter. Each glyph goes to its cell by the letters of
+the cells in the transcription's order, which is the order pdfTeX set
+them in; a run of glyphs that crosses two cells is cut in two.
+
+THE TABELO (leaves 229-236): html.py reads its entries, and the reading
+page, which builds its own table of contents, sets none of them. Here each
+is a TOCI of a TOC; the entries the book indents under an entry, a TOC
+within it; and the line is a Link where it is one, the link annotation in
+the structure by an object reference. « Pagini. », the head of the column
+of numbers, is a paragraph. The two catalogues of the last page, whose
+numbers are prices and link nowhere, are lists (L, LI, LBody), an item set
+on two lines one item.
+
+A WORD BROKEN AT THE END OF A LINE: the hyphen the typesetter added there
+(\\cc) reads as a soft hyphen, U+00AD, by an /ActualText -- what the PDF
+format prescribes for a hyphen of division, so that a reader may join
+« interna- cionajo ». A hyphen the word itself carries (-\\nl) stays one.
+Which is which, the transcription says: html.py's text of the line keeps
+the second and not the first.
 
 Marked content never crosses q/Q or BT/ET, and keeps whole the one marked
 span already in the file, folio 100's cube root (its /ActualText, « ∛ »).
+A run of glyphs cut in two -- between two cells, before a soft hyphen --
+is two TJ, the second starting where the first leaves the pen: nothing on
+the page moves.
 
 Usage: python3 tools/tags.py gramatiko.pdf     (rewrites it in place)
 """
@@ -42,7 +68,8 @@ import pypdf
 from pypdf._cmap import get_encoding
 from pypdf.generic import (ArrayObject, BooleanObject, ByteStringObject,
                            ContentStream, DictionaryObject, FloatObject,
-                           NameObject, NumberObject, TextStringObject)
+                           NameObject, NumberObject, TextStringObject,
+                           create_string_object)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEAF0 = 3                       # page 1 of the PDF is leaf 3
@@ -50,6 +77,9 @@ FRONT = range(3, 8)             # cover, half-title, title pages
 TABELO = range(229, 237)        # the analytical index, the list of appendices
 PORTRAIT_LEAF = 7
 TITLE = 'kompletagramatikodetalozadilalinguointernacionaido'
+INDENT = r'\VUindexRenfoncement'     # a Tabelo entry indented under the one above
+SHY = '\u00ad'                        # the soft hyphen
+HYPHENS = ('-', SHY)
 
 
 def load_html():
@@ -67,6 +97,19 @@ H = load_html()
 
 def norm(t):
     return ''.join(c.lower() for c in t if c.isalnum())
+
+
+def fragment(h):
+    """A fragment's plain text, its letters and digits (as norm() gives
+    them), and the place of each of those in the plain text."""
+    plain = H.plain_text(h)
+    letters, where = [], []
+    for j, c in enumerate(plain):
+        if c.isalnum():
+            for ch in c.lower():
+                letters.append(ch)
+                where.append(j)
+    return plain, ''.join(letters), where
 
 
 # -- the transcription ----------------------------------------------------
@@ -106,7 +149,7 @@ def decode(page, ops):
     """For each text-showing op: its Unicode text (an /ActualText in force
     replaces what it covers), its size and its position on the page."""
     fonts = page['/Resources']['/Font']
-    maps = {}
+    maps, names = {}, {}
     out = {}
     font, size = None, 0.0
     ctm, stack = [1, 0, 0, 1, 0, 0], []
@@ -126,7 +169,9 @@ def decode(page, ops):
         elif op == b'Tf':
             font, size = operands[0], float(operands[1])
             if font not in maps:
-                maps[font] = get_encoding(fonts[font].get_object())
+                f = fonts[font].get_object()
+                maps[font] = get_encoding(f)
+                names[font] = str(f.get('/BaseFont', ''))
         elif op == b'Tm':
             tm = tlm = [float(x) for x in operands]
         elif op in (b'Td', b'TD'):
@@ -141,25 +186,29 @@ def decode(page, ops):
         elif op in (b'TJ', b'Tj'):
             arr = operands[0] if op == b'TJ' else [operands[0]]
             enc, cmap = maps[font]
-            t = []
+            glyphs = []                     # (byte, its text), byte by byte
             for e in arr:
                 if isinstance(e, (NumberObject, FloatObject)):
                     continue
                 for c in bytes(e.original_bytes):
                     ch = chr(c)
                     if ch in cmap:
-                        t.append(cmap[ch])
+                        t = cmap[ch]
                     elif isinstance(enc, dict) and c in enc:
-                        t.append(enc[c])
+                        t = enc[c]
                     else:
-                        t.append(ch)
-            text = ''.join(t)
-            if actual is not None:          # the span's text, given once
+                        t = ch
+                    glyphs.append((len(glyphs), t))
+            text = ''.join(t for _, t in glyphs)
+            spanned = actual is not None
+            if spanned:                     # the span's text, given once
                 text = '' if actual[1] else actual[0]
                 actual[1] = True
             m = mul(tm, ctm)
             scale = abs(m[3] / tm[3]) if tm[3] else 1.0
-            out[i] = {'text': text, 'size': size * scale, 'x': m[4], 'y': m[5], 'bt': bt}
+            out[i] = {'text': text, 'size': size * scale, 'x': m[4], 'y': m[5],
+                      'bt': bt, 'glyphs': glyphs, 'font': names[font],
+                      'spanned': spanned}
     return out
 
 
@@ -187,25 +236,90 @@ SIGNATURE = re.compile(r'^\s*\d{1,2}\s*\*?\s*$')
 
 # -- the elements ---------------------------------------------------------
 class Elem(object):
-    __slots__ = ('type', 'kids', 'mcrs', 'alt', 'ident', 'ref', 'parent')
+    __slots__ = ('type', 'kids', 'mcrs', 'alt', 'ident', 'ref', 'attrs', 'objrs')
 
-    def __init__(self, type_, alt=None, ident=None):
+    def __init__(self, type_, alt=None, ident=None, attrs=None):
         self.type, self.kids, self.mcrs = type_, [], []
-        self.alt, self.ident, self.ref, self.parent = alt, ident, None, None
+        self.alt, self.ident, self.ref = alt, ident, None
+        self.attrs = attrs          # /A: a cell's span, a head's scope
+        self.objrs = []             # a Link's annotation: (annotation, page)
 
 
 KIND = {'tit': 'H1', 'sub': 'H2', 'p': 'P', 'cen': 'P', 'fer': 'P',
-        'rango': 'P', 'tab': 'P', 'avizo': None, 'orn': None, 'fig': None}
+        'rango': 'P', 'tab': 'Table', 'avizo': None, 'orn': None, 'fig': None}
+
+
+def tabelo(rel):
+    """The Tabelo's entries as elements: ({entry: element}, {block: the
+    elements read after it}). A run of entries -- those between two
+    headings -- is a TOC if its numbers are pages, which link; a list if
+    they are prices, which do not (the catalogues of folio 232)."""
+    elem, after = {}, collections.defaultdict(list)
+    runs = []
+    for n, entry in enumerate(rel.index_entries):
+        if not runs or runs[-1][0] != entry[1]:
+            runs.append((entry[1], []))
+        runs[-1][1].append(n)
+    for nb, run in runs:
+        linked = any(re.fullmatch(r'\d+', rel.index_entries[n][5].strip()) for n in run)
+        box = Elem('TOC' if linked else 'L')
+        top = sub = None
+        for n in run:
+            leaf, _, macro, indent, entry, number = rel.index_entries[n]
+            indent = (indent or '').strip()
+            if not H.plain_text(H.inline(entry)).strip():
+                e = Elem('P')                   # « Pagini. », a column's head
+                after[nb - 1].append(e)
+            elif indent == INDENT:
+                if not linked or top is None:
+                    raise SystemExit('tags: leaf %d: an indented entry under nothing' % leaf)
+                if sub is None:
+                    sub = Elem('TOC')
+                    top.kids.append(sub)
+                e = Elem('TOCI')
+                sub.kids.append(e)
+            elif indent:
+                e = elem[n - 1]                 # the second line of an item
+            elif linked:
+                e = top = Elem('TOCI')
+                sub = None
+                box.kids.append(e)
+            else:
+                li, e = Elem('LI'), Elem('LBody')
+                li.kids.append(e)
+                box.kids.append(li)
+                top, sub = e, None
+            elem[n] = e
+        after[nb - 1].append(box)
+    return elem, after
+
+
+def trailing_hyphen(L, runs):
+    """(op, byte) of a hyphen that ends a line straight after a letter."""
+    seq = [(i, b, t) for i in L['ops'] if not runs[i]['spanned']
+           for b, t in runs[i]['glyphs'] if t.strip()]
+    if len(seq) >= 2 and seq[-1][2] in HYPHENS and seq[-2][2][-1:].isalnum():
+        return seq[-1][0], seq[-1][1]
+    return None
 
 
 def assign(rel, reader):
-    """Every text op of the PDF -> an element, or None (an artifact)."""
-    by_leaf = collections.defaultdict(list)          # body fragments of a leaf
+    """Every text op of the PDF -> an element, or None (an artifact).
+    Returns the elements and, page by page, what mark() needs."""
+    entry_elem, after = tabelo(rel)
+    # each leaf's fragments, in the transcription's order: the blocks, the
+    # Tabelo's entries after the block they follow, the notes
+    by_leaf = collections.defaultdict(list)
     for bi, b in enumerate(rel.blocks):
         for leaf, folio, h in b.frags:
-            by_leaf[leaf].append((('b', bi), norm(H.plain_text(h))))
+            by_leaf[leaf].append(((bi, 0), ('b', bi), fragment(h)))
+    for n, (leaf, nb, macro, indent, entry, number) in enumerate(rel.index_entries):
+        by_leaf[leaf].append(((nb - 1, 1), ('t', n),
+                              fragment(H.inline(entry) + ' ' + H.inline(number))))
     for leaf, key, h in rel.note_frags:
-        by_leaf[leaf].append((('n', key), norm(H.plain_text(h))))
+        by_leaf[leaf].append(((len(rel.blocks), 0), ('n', key), fragment(h)))
+    for leaf in by_leaf:
+        by_leaf[leaf].sort(key=lambda f: f[0])
 
     block_elem, note_elem = {}, {}
     for bi, b in enumerate(rel.blocks):
@@ -228,9 +342,14 @@ def assign(rel, reader):
             else:
                 block_elem[bi] = Elem('P')
 
-    toc = Elem('TOC')
-    generic = collections.defaultdict(list)          # leaf -> elements of its own
-    ops_elem = {}                                     # page index -> {op: elem|None}
+    def element(key):
+        if key[0] == 'b':
+            return block_elem.get(key[1])
+        if key[0] == 't':
+            return entry_elem[key[1]]
+        return note_elem.get(key[1])
+
+    pages = {}
     stats = collections.Counter()
     unmatched = []
     for pi, page in enumerate(reader.pages):
@@ -238,23 +357,21 @@ def assign(rel, reader):
         ops = ContentStream(page.get_contents(), reader).operations
         runs = decode(page, ops)
         lines = lines_of(runs)
-        frs = by_leaf.get(leaf, [])
-        text = ''.join(f[1] for f in frs)
-        bounds, k = [], 0
-        for key, t in frs:
-            bounds.append((k, k + len(t), key))
-            k += len(t)
+        bounds, text, k = [], [], 0
+        for _, key, (plain, letters, where) in by_leaf.get(leaf, []):
+            bounds.append((k, k + len(letters), key, plain, where))
+            text.append(letters)
+            k += len(letters)
+        text = ''.join(text)
 
-        def elem_at(pos):
-            for a, b_, key in bounds:
+        def at(pos):
+            for a, b_, key, plain, where in bounds:
                 if a <= pos < b_:
-                    if key[0] == 'b':
-                        return block_elem.get(key[1])
-                    return note_elem.get(key[1])
-            return None
+                    return key, plain, where[pos - a]
+            return None, '', 0
 
         used = [False] * len(text)
-        assigned = {}
+        assigned, hyphens, entries = {}, [], []
         line_of = {i: n for n, L in enumerate(lines) for i in L['ops']}
         lowest = min((L['y'] for L in lines if L['norm']), default=None)
         pos = 0
@@ -281,37 +398,43 @@ def assign(rel, reader):
                 # (« ( [) to what follows. A first cut gave every mark the
                 # place of the next letter, and folio 2's « . » » opened the
                 # paragraph after the one it closed.
-                at = k
+                p = k
                 for i in L['ops']:
                     m = norm(runs[i]['text'])
                     if m:
-                        assigned[i] = elem_at(at)
+                        assigned[i] = element(at(p)[0])
                     else:
                         t = runs[i]['text'].strip()
-                        forward = t[:1] in OPENING or at == k
-                        assigned[i] = elem_at(at if forward else at - 1)
-                    at += len(m)
+                        forward = t[:1] in OPENING or p == k
+                        assigned[i] = element(at(p if forward else p - 1)[0])
+                    p += len(m)
                 for j in range(k, k + len(n)):
                     used[j] = True
                 pos = k + len(n)
+                last = k + len(n) - 1
                 stats['lines'] += 1
-                continue
-            # run by run, near where the page has got to
-            ok = True
-            for i in L['ops']:
-                m = norm(runs[i]['text'])
-                if not m:
+            else:
+                # run by run, near where the page has got to
+                ok, last = True, None
+                for i in L['ops']:
+                    m = norm(runs[i]['text'])
+                    if not m:
+                        continue
+                    k = text.find(m, max(0, pos - 200))
+                    while k >= 0 and any(used[k:k + len(m)]):
+                        k = text.find(m, k + 1)
+                    if k < 0:
+                        ok = False
+                        break
+                    assigned[i] = element(at(k)[0])
+                    for j in range(k, k + len(m)):
+                        used[j] = True
+                    last = k + len(m) - 1
+                if not ok:
+                    unmatched.append((pi + 1, L['text'][:60]))
+                    for i in L['ops']:
+                        assigned[i] = None
                     continue
-                k = text.find(m, max(0, pos - 200))
-                while k >= 0 and any(used[k:k + len(m)]):
-                    k = text.find(m, k + 1)
-                if k < 0:
-                    ok = False
-                    break
-                assigned[i] = elem_at(k)
-                for j in range(k, k + len(m)):
-                    used[j] = True
-            if ok:
                 prev = None
                 for i in L['ops']:
                     if i in assigned:
@@ -319,23 +442,145 @@ def assign(rel, reader):
                     else:
                         assigned[i] = prev
                 stats['lines by run'] += 1
-                continue
-            if leaf in TABELO:
-                e = Elem('TOCI')
-                toc.kids.append(e)
-                e.parent = toc
-                for i in L['ops']:
-                    assigned[i] = e
-                stats['Tabelo entries'] += 1
-                continue
-            unmatched.append((pi + 1, L['text'][:60]))
-            for i in L['ops']:
-                assigned[i] = None
+            key, plain, j = at(last)
+            if key and key[0] == 't':
+                entries.append((L, entry_elem[key[1]]))
+            # A HYPHEN OF DIVISION, OR THE WORD'S OWN: the line's text in the
+            # transcription says. After its last letter html.py's text goes
+            # on with the word (\cc) or with a hyphen (-\nl).
+            h = trailing_hyphen(L, runs)
+            if h and key and plain[j + 1:j + 2] not in HYPHENS:
+                hyphens.append(h)
         # runs below 1 pt (the hidden credit line) and anything left: artifacts
         for i in runs:
             assigned.setdefault(i, None)
-        ops_elem[pi] = (ops, assigned, line_of)
-    return block_elem, note_elem, toc, ops_elem, stats, unmatched
+        pages[pi] = {'ops': ops, 'runs': runs, 'lines': lines, 'line_of': line_of,
+                     'assigned': assigned, 'cuts': {}, 'hyphens': hyphens,
+                     'entries': entries}
+    for bi, b in enumerate(rel.blocks):
+        if b.kind == 'tab' and b.rows:
+            if tabulate(b, block_elem[bi], pages):
+                stats['tables'] += 1
+    return block_elem, note_elem, after, pages, stats, unmatched
+
+
+def tabulate(b, table, pages):
+    """A table's rows and cells; each of its glyphs to its cell. False if
+    the table has no letter (folio 220's rows of dots: artifacts)."""
+    cols, grid, scope, sub, mid = H.table_grid(b.rows)
+    text_cols = [j for j, (x, brace) in enumerate(cols) if not brace]
+    first, nrows = text_cols[0], len(b.rows)
+    head = nrows >= 3 and not grid[0][first] and \
+        all(grid[r][first] or (r, first) in sub for r in range(1, nrows))
+    cell_of = {}
+    for r in range(nrows):
+        tr = Elem('TR')
+        table.kids.append(tr)
+        for j in text_cols:
+            if (r, j) in sub:
+                continue
+            attrs = {}
+            if scope.get((r, j), 1) > 1:
+                attrs['/RowSpan'] = scope[(r, j)]
+            if r == 0 and head:
+                attrs['/Scope'] = '/Column'
+            td = Elem('TH' if r == 0 and head else 'TD', attrs=attrs or None)
+            tr.kids.append(td)
+            for c in grid[r][j]:
+                cell_of[id(c)] = td
+    # the cells' letters in the transcription's order, which is pdfTeX's
+    seq = [cell_of[id(c)] for row in b.rows for c in row
+           for _ in norm(H.plain_text(c['h']))]
+    glyphs = []
+    for pi in sorted(pages):
+        P = pages[pi]
+        for i in sorted(P['runs']):
+            if P['assigned'].get(i) is table:
+                if P['runs'][i]['spanned']:
+                    raise SystemExit('tags: a marked span in a table, page %d' % (pi + 1))
+                brace = 'CMEX' in P['runs'][i]['font'].upper()
+                for byte, t in P['runs'][i]['glyphs']:
+                    glyphs.append([pi, i, byte, t, brace, None])
+    if not glyphs:
+        table.kids = []
+        return False
+    k = 0
+    for g in glyphs:
+        m = norm(g[3])
+        if m and not g[4]:
+            if k + len(m) > len(seq) or len(set(seq[k:k + len(m)])) != 1:
+                break
+            g[5] = seq[k]
+            k += len(m)
+    if k != len(seq):
+        raise SystemExit('tags: table of leaf %d: %d of its %d letters found'
+                         % (b.frags[0][0], k, len(seq)))
+    # a mark with no letter: closing, to the cell before it on its line;
+    # opening, or first on its line, to the cell after it. A brace: an artifact.
+    line = [(g[0], pages[g[0]]['line_of'].get(g[1])) for g in glyphs]
+    for n, g in enumerate(glyphs):
+        if g[4] or g[5] is not None:
+            continue
+        back = next((glyphs[q][5] for q in range(n - 1, -1, -1)
+                     if line[q] == line[n] and glyphs[q][5] is not None), None)
+        ahead = next((glyphs[q][5] for q in range(n + 1, len(glyphs))
+                      if line[q] == line[n] and glyphs[q][5] is not None), None)
+        g[5] = ahead if (g[3].strip()[:1] in OPENING or back is None) else back
+    for pi, i, byte, t, brace, td in glyphs:
+        cuts = pages[pi]['cuts'].setdefault(i, [None] * len(pages[pi]['runs'][i]['glyphs']))
+        cuts[byte] = td
+    return True
+
+
+def segments(P):
+    """The ops of a page cut in pieces: {op: [(first byte, element, actual
+    text)]}; an op that stays whole keeps its one element in `assigned`."""
+    segs = {}
+    shy = collections.defaultdict(set)
+    for i, byte in P['hyphens']:
+        shy[i].add(byte)
+    for i in set(P['cuts']) | set(shy):
+        n = len(P['runs'][i]['glyphs'])
+        target = P['cuts'].get(i) or [P['assigned'].get(i)] * n
+        out = []
+        for byte in range(n):
+            actual = SHY if byte in shy[i] else None
+            if out and out[-1][1] is target[byte] and out[-1][2] is None \
+                    and actual is None:
+                continue
+            out.append((byte, target[byte], actual))
+        if len(out) == 1 and out[0][2] is None:
+            P['assigned'][i] = out[0][1]
+        else:
+            segs[i] = out
+    return segs
+
+
+def pieces(operands, op, segs):
+    """Cut a TJ (or a Tj) before the first byte of each segment: [(array,
+    element, actual text)]. A kern stays with the glyphs before it, and the
+    second array starts where the first leaves the pen."""
+    arr = operands[0] if op == b'TJ' else [operands[0]]
+    cuts = [sg[0] for sg in segs[1:]]
+    out, cur, flat, c = [], ArrayObject(), 0, 0
+    for e in arr:
+        if isinstance(e, (NumberObject, FloatObject)):
+            cur.append(e)
+            continue
+        bs = bytes(e.original_bytes)
+        j = 0
+        while c < len(cuts) and cuts[c] < flat + len(bs):
+            cut = cuts[c] - flat
+            if cut > j:
+                cur.append(create_string_object(bs[j:cut]))
+            out.append(cur)
+            cur, j, c = ArrayObject(), cut, c + 1
+        if j < len(bs):
+            cur.append(create_string_object(bs[j:]))
+        flat += len(bs)
+    out.append(cur)
+    assert len(out) == len(segs)
+    return [(a, sg[1], sg[2]) for a, sg in zip(out, segs)]
 
 
 # -- the marked content ---------------------------------------------------
@@ -344,11 +589,12 @@ PATH_PAINT = {b'S', b's', b'f', b'F', b'f*', b'B', b'B*', b'b', b'b*', b'n'}
 CLOSERS = {b'q', b'Q', b'BT', b'ET'}
 
 
-def mark(writer, page_ref, ops, assigned, line_of, figure, pi):
+def mark(page_ref, P, segs, figure):
     """Wrap each element's content in /Tag <</MCID n>> BDC ... EMC and the
     rest in /Artifact BMC ... EMC. Returns the new ops and the MCID list."""
+    ops, assigned, line_of = P['ops'], P['assigned'], P['line_of']
     new, mcids = [], []
-    cur = None                  # ('e', elem) or ('a',)
+    cur = None                  # ('e', elem, line) or ('a',)
     depth = 0                   # inside a marked span already in the file
     in_path = False
 
@@ -369,6 +615,11 @@ def mark(writer, page_ref, ops, assigned, line_of, figure, pi):
         else:
             new.append(([NameObject('/Artifact')], b'BMC'))
         cur = g
+
+    def switch(g):
+        if g != cur:
+            close()
+            open_(g)
 
     def group(i, op):
         # ONE SEQUENCE PER LINE: a first cut wrapped all of an element's
@@ -392,9 +643,8 @@ def mark(writer, page_ref, ops, assigned, line_of, figure, pi):
                     g = group(j, ops[j][1])
                     if g is not None:
                         break
-                if g is not None and g != cur:
-                    close()
-                    open_(g)
+                if g is not None:
+                    switch(g)
             depth += 1
             new.append((operands, op))
             continue
@@ -409,6 +659,17 @@ def mark(writer, page_ref, ops, assigned, line_of, figure, pi):
             close()
             new.append((operands, op))
             continue
+        if i in segs:
+            for arr, e, actual in pieces(operands, op, segs[i]):
+                switch(('e', e, line_of.get(i)) if e is not None else ('a',))
+                if actual is not None:
+                    new.append(([NameObject('/Span'), DictionaryObject(
+                        {NameObject('/ActualText'): TextStringObject(actual)})], b'BDC'))
+                new.append(([arr], b'TJ'))
+                if actual is not None:
+                    new.append(([], b'EMC'))
+            in_path = False
+            continue
         g = group(i, op)
         if g is None:
             new.append((operands, op))
@@ -416,15 +677,41 @@ def mark(writer, page_ref, ops, assigned, line_of, figure, pi):
         if op in PATH_BUILD and in_path:
             new.append((operands, op))
             continue
-        if g != cur:
-            close()
-            open_(g)
+        switch(g)
         in_path = op in PATH_BUILD
         if op in PATH_PAINT:
             in_path = False
         new.append((operands, op))
     close()
     return new, mcids
+
+
+def link(writer_page, P, pi):
+    """The Tabelo's link annotations of a page: each to the one entry line
+    its rectangle holds, which becomes a Link within the entry's element.
+    Returns [(annotation, Link)]."""
+    out = []
+    for a in writer_page.get('/Annots', []):
+        annot = a.get_object()
+        if annot.get('/Subtype') != '/Link':
+            continue
+        x1, y1, x2, y2 = [float(v) for v in annot['/Rect']]
+        lo, hi = min(y1, y2), max(y1, y2)
+        hit = [(L, e) for L, e in P['entries'] if lo <= L['y'] <= hi]
+        if len(hit) != 1:
+            raise SystemExit('tags: page %d: a link over %d entries' % (pi + 1, len(hit)))
+        L, e = hit[0]
+        lk = Elem('Link')
+        lk.objrs.append((a, writer_page.indirect_reference))
+        at = next((n for n, k in enumerate(e.kids) if k.type == 'TOC'), len(e.kids))
+        e.kids.insert(at, lk)
+        for i in L['ops']:
+            if P['assigned'].get(i) is e:
+                P['assigned'][i] = lk
+            if i in P['cuts']:
+                P['cuts'][i] = [lk if t is e else t for t in P['cuts'][i]]
+        out.append((annot, lk))
+    return out
 
 
 def build(path):
@@ -434,7 +721,7 @@ def build(path):
         print('tags: %s is already tagged' % path)
         return
     rel = model()
-    block_elem, note_elem, toc, ops_elem, stats, unmatched = assign(rel, reader)
+    block_elem, note_elem, after, pages, stats, unmatched = assign(rel, reader)
     if unmatched:
         for u in unmatched[:20]:
             print('tags: no fragment for page %d: %r' % u)
@@ -443,10 +730,17 @@ def build(path):
     writer = pypdf.PdfWriter(clone_from=reader, keep_initial_header=True)
     figure = Elem('Figure', alt=H.plain_text(H.CAPTION))
     parent_tree = ArrayObject()
+    links = []
     for pi, page in enumerate(writer.pages):
-        ops, assigned, line_of = ops_elem[pi]
+        P = pages[pi]
+        here = link(page, P, pi)
+        if here:
+            page[NameObject('/Tabs')] = NameObject('/S')
+            links.extend(here)
+        segs = segments(P)
+        stats['soft hyphens'] += sum(1 for sg in segs.values() for x in sg if x[2])
         fig = figure if pi + LEAF0 == PORTRAIT_LEAF else None
-        new, mcids = mark(writer, page.indirect_reference, ops, assigned, line_of, fig, pi)
+        new, mcids = mark(page.indirect_reference, P, segs, fig)
         cs = ContentStream(None, writer)
         cs.operations = new
         page.replace_contents(cs)
@@ -456,7 +750,8 @@ def build(path):
         parent_tree.append(mcids)            # elements, resolved below
 
     # the reading order: the blocks in order, each followed by the notes it
-    # calls; the title, the portrait, the Tabelo where their pages fall
+    # calls and by what the Tabelo sets after it; the portrait where its
+    # page falls
     order, seen = [], set()
 
     def add(e):
@@ -464,17 +759,15 @@ def build(path):
             seen.add(id(e))
             order.append(e)
 
-    first_leaf = {}
+    pending = [(PORTRAIT_LEAF, figure)]
     for bi, b in enumerate(rel.blocks):
-        if b.frags:
-            first_leaf[bi] = b.frags[0][0]
-    pending = [(PORTRAIT_LEAF, figure), (min(TABELO), toc)]
-    for bi, b in enumerate(rel.blocks):
-        while pending and bi in first_leaf and first_leaf[bi] > pending[0][0]:
+        while pending and b.frags and b.frags[0][0] > pending[0][0]:
             add(pending.pop(0)[1])
         add(block_elem.get(bi))
         for key in b.notes_here:
             add(note_elem.get(key))
+        for e in after.get(bi, []):
+            add(e)
     for _, e in pending:
         add(e)
     for e in note_elem.values():             # a note no block called
@@ -486,6 +779,7 @@ def build(path):
                             NameObject('/S'): NameObject('/Document'),
                             NameObject('/P'): sr_ref})
     doc_ref = writer._add_object(doc)
+    counts = collections.Counter()
 
     def materialise(e, parent_ref):
         # COMPACT, AS THE FORMAT ALLOWS. An element names ONE page, /Pg, and
@@ -494,17 +788,24 @@ def build(path):
         # (an element continued overleaf). /Type /StructElem is optional and
         # left out. A first cut gave every line a full reference: 9,500 of
         # them, most of the structure tree's 571 KB.
+        # Its text first, then the elements within it (a TOCI's line, then
+        # the entries indented under it), then a Link's annotation.
+        if not (e.mcrs or e.kids or e.objrs or e.type in ('TD', 'TH')):
+            raise SystemExit('tags: an empty %s' % e.type)
+        counts[e.type] += 1
         d = DictionaryObject({NameObject('/S'): NameObject('/' + e.type),
                               NameObject('/P'): parent_ref})
         if e.alt:
             d[NameObject('/Alt')] = TextStringObject(e.alt)
         if e.ident:
             d[NameObject('/ID')] = ByteStringObject(e.ident.encode('ascii'))
+        if e.attrs:
+            a = DictionaryObject({NameObject('/O'): NameObject('/Table')})
+            for k, v in e.attrs.items():
+                a[NameObject(k)] = NameObject(v) if isinstance(v, str) else NumberObject(v)
+            d[NameObject('/A')] = a
         e.ref = writer._add_object(d)
         kids = ArrayObject()
-        for k in e.kids:
-            materialise(k, e.ref)
-            kids.append(k.ref)
         home = None
         if e.mcrs:
             home = collections.Counter(r.idnum for r, _ in e.mcrs).most_common(1)[0][0]
@@ -516,7 +817,15 @@ def build(path):
                 kids.append(DictionaryObject({NameObject('/Type'): NameObject('/MCR'),
                                               NameObject('/Pg'): page_ref,
                                               NameObject('/MCID'): NumberObject(mcid)}))
-        d[NameObject('/K')] = kids[0] if len(kids) == 1 else kids
+        for k in e.kids:
+            materialise(k, e.ref)
+            kids.append(k.ref)
+        for annot_ref, page_ref in e.objrs:
+            kids.append(DictionaryObject({NameObject('/Type'): NameObject('/OBJR'),
+                                          NameObject('/Obj'): annot_ref,
+                                          NameObject('/Pg'): page_ref}))
+        if kids:
+            d[NameObject('/K')] = kids[0] if len(kids) == 1 else kids
 
     doc_kids = ArrayObject()
     for e in order:
@@ -528,10 +837,19 @@ def build(path):
     for j in range(0, len(parent_tree), 2):
         nums.append(parent_tree[j])
         nums.append(writer._add_object(ArrayObject([e.ref for e in parent_tree[j + 1]])))
+    # each link annotation, by its /StructParent, to its Link
+    key = len(writer.pages)
+    for annot, lk in links:
+        if lk.ref is None:
+            raise SystemExit('tags: a Link outside the structure')
+        annot[NameObject('/StructParent')] = NumberObject(key)
+        nums.append(NumberObject(key))
+        nums.append(lk.ref)
+        key += 1
     struct_root[NameObject('/K')] = doc_ref
     struct_root[NameObject('/ParentTree')] = writer._add_object(
         DictionaryObject({NameObject('/Nums'): nums}))
-    struct_root[NameObject('/ParentTreeNextKey')] = NumberObject(len(writer.pages))
+    struct_root[NameObject('/ParentTreeNextKey')] = NumberObject(key)
     cat = writer._root_object
     cat[NameObject('/StructTreeRoot')] = sr_ref
     cat[NameObject('/MarkInfo')] = DictionaryObject(
@@ -541,12 +859,12 @@ def build(path):
     with open(tmp, 'wb') as fh:
         writer.write(fh)
     os.replace(tmp, path)
-    counts = collections.Counter(e.type for e in order)
-    print('tags: %s -- %s; %d lines matched whole, %d run by run, %d Tabelo entries, '
-          '%d artifact lines; %d bytes'
+    print('tags: %s -- %s; %d lines matched whole, %d run by run, %d artifact '
+          'lines; %d tables, %d links, %d soft hyphens; %d bytes'
           % (path, ', '.join('%d %s' % (n, t) for t, n in sorted(counts.items())),
-             stats['lines'], stats['lines by run'], stats['Tabelo entries'],
-             stats['artifact lines'], os.path.getsize(path)))
+             stats['lines'], stats['lines by run'], stats['artifact lines'],
+             stats['tables'], len(links), stats['soft hyphens'],
+             os.path.getsize(path)))
 
 
 if __name__ == '__main__':

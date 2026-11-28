@@ -15,8 +15,10 @@
 # information as it finally is, and an sRGB output intent. See the
 # journal, « PDF/A-2u » and « PDF/A-2a ».
 # tools/tags.py, before it, tags the volume -- headings, paragraphs, notes,
-# the portrait; decoration as artifacts -- from the transcription as
-# tools/html.py reads it: PDF/A-2a. See the journal, « PDF/A-2a ».
+# tables, the Tabelo and its links, the portrait; decoration as artifacts;
+# a hyphen of division a soft hyphen -- from the transcription as
+# tools/html.py reads it: PDF/A-2a. See the journal, « PDF/A-2a » and
+# « Tables, the Tabelo's links, the hyphens of division ».
 gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py
 	pdflatex -interaction=nonstopmode -jobname=gramatiko main.tex
 	python3 tools/word_spaces.py gramatiko.pdf

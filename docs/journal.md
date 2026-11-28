@@ -5913,7 +5913,8 @@ the build stops on a line that finds no place.
 **The tree**: 55 H1 (the chapter titles; on the title pages, the title),
 13 H2, 1,314 P, **412 Note** -- the reading page's count -- each read right
 after the block that calls it, 1 TOC of 276 TOCI (the Tabelo, which html.py
-does not read: from the PDF's lines), 1 Figure, the portrait, described by
+does not read: from the PDF's lines -- since, the Tabelo in its own shape,
+its links in it, and two lists: see « Tables, the Tabelo's links, the hyphens of division »), 1 Figure, the portrait, described by
 its caption. 150 elements run over two pages as one: a paragraph or a note
 continued overleaf. **Artifacts**: the folios, the signature marks, the
 hidden credit line, every rule and path, the cover's vignette and the final
@@ -5925,14 +5926,17 @@ as rows and cells; the Tabelo's links are not in the structure (no OBJR);
 the Tabelo's column head « Pagini. » is tagged as an entry; and a word
 broken at the end of a line reads « interna- tionale » with its hyphen --
 which the untagged text layer did already: to mend it is to change the text
-layer, which search reads, and is left to the commissioner.
+layer, which search reads, and is left to the commissioner. **All four done
+since**, the commissioner having asked: see « Tables, the Tabelo's links, the hyphens of division ».
 
 **What moved.** veraPDF 2a, 2u and 2b: PASS. All 236 pages identical to
 main's at 100 dpi; every character -- the 89,348 spaces included -- in
 place to the last decimal; pdftotext's text identical; of 191,773 drawn
 operations, none outside a tag or an artifact. Two builds identical but
 for their dates and /ID. 2.19 MB -> 2.87 MB: the tags. Checks 1 to 7: the
-same 237 failures. Witnesses 154 -> 157.
+same 237 failures -- most of them check 2's, which, it was found afterwards,
+had checked nothing since 25 August: see « Tables, the Tabelo's links, the hyphens of division ».
+Witnesses 154 -> 157.
 
 ## What the 2.87 MB were
 
@@ -5967,3 +5971,101 @@ are what the volume is. Three costs were not:
   units, exact by construction. It saves 57 KB (2,187,124 -> 2,130,515
   bytes, before the tags). Given up: not worth another trial of Apple
   Books' search, which a change to the spaces requires.
+
+## Tables, the Tabelo's links, the hyphens of division
+
+**THE THREE THINGS THE TAGS LEFT UNDONE ARE DONE, AND NOT ONE PIXEL
+MOVED.** The commissioner, of the list at the end of « PDF/A-2a »: « Fix
+all of that ». The tables read line by line, the Tabelo's links outside
+the structure, a word broken at the end of a line read with its hyphen.
+
+**The tables are rows and cells.** Four of the book's five tables -- folios
+31, 32 and 94, and folio 220's family -- are each a Table: a TR per row of
+the transcription (`\VUrang`), a TD per cell, in the columns and with the
+spans the reading page draws. `table_html()` in `tools/html.py` gave its
+grid up to a `table_grid()` that the tags call too; `index.html` is the
+same to the byte. Folio 31's « de o ek » and « Superlativo », which the book
+sets halfway between two rows, span two, as on the page. A first row whose
+first column is empty, in a table of three rows or more whose other rows
+all fill it, is a row of column heads: « Singularo / Pluralo » (folio 32),
+« En E. F. I. S. / En D. » (folio 94). 17 TR, 57 TD, 6 TH. The braces are
+artifacts; the fifth table, folio 220's diagram of dots, has no letter and
+stays one.
+
+Each glyph finds its cell by the cells' letters, in the transcription's
+order, which is the order pdfTeX set them in -- not by abscissa, which
+would have wanted the measure's left edge and every glyph's width. A mark
+with no letter goes as in a paragraph: a closing one to the cell before
+it, an opening one to the cell after. A run of glyphs crossing two cells
+is cut in two; none had to be, pdfTeX ending its run between every two
+cells.
+
+**The Tabelo is a table of contents, and its links are in it.** `html.py`
+read the Tabelo's entries and dropped them, the reading page building its
+own; it now records them (`index_entries`, 275) and still sets none. Three
+TOCs -- the two parts and the appendices -- of 260 TOCI; the entries the
+book indents (`\VUindexRenfoncement`) a TOC within the entry above them,
+« Verbo : », « Koordinala : », « Sufixi : »..., 11 in all. The nesting
+follows the indent, the page's only mark of it, and not the weight: by the
+bold, « Prefixi : » would have been the sibling of « Mediata derivado »
+rather than under « Afixi ».
+
+**All 256 link annotations are in the structure**: each a Link within its
+entry, holding the line and, by an object reference, the annotation, which
+names its Link back by a /StructParent (the parent tree's keys now run to
+491); the eight pages that carry them read their annotations in the
+structure's order (/Tabs /S). Four entries link nowhere, their number being
+two -- « 46 e 51 », « 53 e 54 », « 107 e 110 » -- or none, « Verbo : »:
+pdfTeX laid no link there, and the tags make none up. « Pagini. », the
+head of the column of numbers, is a paragraph, no longer an entry. And the
+two catalogues of the last page, MONDO-BIBLIOTEKO and RADIO-LEXIKI, whose
+numbers are prices and link nowhere, are lists (L, LI, LBody): 8 items on
+14 lines, an item set on two lines one item. A publisher's books are not
+this book's contents; the first cut had made them so.
+
+**A hyphen of division reads as a soft hyphen.** The PDF format prescribes
+it: a hyphen that only breaks a word at the end of a line is U+00AD, here
+by an /ActualText on the hyphen alone, and a reader may join « interna-
+tionale » again. Which hyphens, the transcription says -- `\cc`, the
+typesetter's hyphen, against `-\nl`, the word's own -- and `html.py`'s text
+of the line keeps the second and not the first: the tags look at what
+follows the line's last letter there. **917 soft hyphens, which is the
+number of `\cc` line ends in the transcription.** 635 runs were cut before
+their hyphen; in 282 the hyphen was already a run of its own. Ten hyphens
+end a line and stay hyphens: the affixes cited, « des- » twice, « dis- »,
+« Ne- », « mi- », « -ig- »; « New- » and « Che- » and folio 7's « Ido- »,
+which the transcription reads `-\nl`; and folio 232's « Liljes- », a
+Swedish name broken in two, which its entry writes with a plain hyphen:
+the tags follow the transcription.
+
+pdftotext: 917 lines changed, each by its last hyphen become U+00AD, and
+nothing else. Whether Apple Books' search now finds a word across its
+break is for the commissioner's device to say.
+
+**FOUND ON THE WAY: CHECK 2 HAS CHECKED NOTHING SINCE 25 AUGUST.** It
+compares the PDF with the transcription line by line, and would have been
+the check to see the soft hyphens. When the toolchain passed into English
+(1bd6801), its two variables -- the PDF's pages, and the lines of one --
+became one name, `got`: page 1 was compared with its own lines, and every
+page after it with the characters of page 1's, folio 2 with « G ». It has
+failed on every page since, and its two hundred and thirty failures were
+taken for its usual state, the « PDF/A-2a » entry above among others. Its
+repair is a subject of its own, on its own branch. Run with that repair
+and this branch together, check 2 finds nothing at any of the 917 lines:
+`lines_pdf()` reads U+00AD as the hyphen the page draws, as it must.
+
+**AND A QUESTION FOR THE COMMISSIONER.** Eight `\cc` break a word whose
+hyphenated form the book prints elsewhere and whose welded form it never
+prints: « mondo-linguo », « plural-marko » (twice), « Ido-pluralo » --
+printed so on the very next line, folio 185 --, « Ido-federuro »,
+« frazo-membro », « reformo-plano », « kun-junto »; a ninth, folio 13's
+« Ido- pronunco », has neither form elsewhere. If those hyphens are the
+words' own, the transcription reads `\cc` where `-\nl` is meant, and the
+reading page and the Markdown weld the words -- « Idopluralo » -- as the
+PDF's text now does. Recorded; nothing changed.
+
+**What moved.** veraPDF 2a: PASS. All 236 pages identical at 100 dpi to the
+build before. The text, as above. Two builds identical but for their dates
+and /ID. 2,560,718 -> 2,617,518 bytes: the cells, the links, the spans.
+The checks: their output as before this branch, word for word. Witnesses
+157 -> 164.
