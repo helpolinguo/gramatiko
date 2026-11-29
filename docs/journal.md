@@ -6940,9 +6940,9 @@ paragraphs, notes and blocks unchanged.
 ## A full stop for folio 16's note (4)
 
 **FOLIO 16'S LAST NOTE ENDS ON A COMMA, AND ENDS THERE.** Note (4) of
-folio 16 (leaf 20), on the call « En dio, pia, duo, gluo ed altri simila,
-i e u esas vere la prelasta silabo (4) », reads in full « Videz p. 12, ye
-la 2-ma alineo, ». The commissioner ruled (29 November 2026) that it
+folio 16 (leaf 20), on the call « Kande **au**, **eu** formacanta
+diftongo (4) renkontresas kom silabo prelasta », reads in full « Videz
+p. 12, ye la 2-ma alineo, ». The commissioner ruled (29 November 2026) that it
 reads « alineo. ».
 
 On the photographed spread (spread 11, its left page), enlarged five
