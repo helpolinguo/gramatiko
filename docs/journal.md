@@ -6936,3 +6936,26 @@ ragged, and nothing else on it moves. `gramatiko.md` 492,516 -> 492,515
 bytes (« é » is two bytes in UTF-8); `chapitri/` the one chapter;
 `temi/` and `afixi/` unchanged, neither quoting the passage; anchors,
 paragraphs, notes and blocks unchanged.
+
+## A full stop for folio 16's note (4)
+
+**FOLIO 16'S LAST NOTE ENDS ON A COMMA, AND ENDS THERE.** Note (4) of
+folio 16 (leaf 20), on the call « Kande **au**, **eu** formacanta
+diftongo (4) renkontresas kom silabo prelasta », reads in full « Videz
+p. 12, ye la 2-ma alineo, ». The commissioner ruled (29 November 2026) that it
+reads « alineo. ».
+
+On the photographed spread (spread 11, its left page), enlarged five
+times, the print has the comma; and the note does not run on: folio 17's
+notes open on a note (1) of their own. The transcription had it as
+printed, so it is a typo of the original, as folio 74's note (1) was (« Two
+full stops »): set by `\VUcorrige{,}{.}`, the ruling recorded in leaf
+20's note; one witness, 207 -> 208.
+
+**What moved.** 8 pixels of one PDF page (page 18), at 100 dpi against
+`main`'s build: the comma become a stop, at the end of a short line.
+`gramatiko.md` the same 492,515 bytes, a stop for a comma; the one chapter
+in `chapitri/` (ACENTO TONIKA); `temi/` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
+boxes, each five lines further down, after the five lines of leaf 20's
+note. veraPDF 1a PASS; the checks as on `main`.

@@ -319,6 +319,8 @@ T = [
   'BEFORE the shift. At folio 31', 1),
  ('typo: folio 74, note (1) ends on a full stop', 'content/10-part1.tex',
   '\\textit{infanteso}\\VUcorrige{,}{.}', 1),
+ ("typo: folio 16, note (4) ends on a full stop", 'content/10-part1.tex',
+  '(4) Videz p. 12, ye la 2-ma alineo\\VUcorrige{,}{.}%', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',

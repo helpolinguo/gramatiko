@@ -27,7 +27,7 @@ Ma, pro ke la nomi di la sep dii semanala ne esas kompozaji (quale *festo-dio, c
 
 Kande **au**, **eu** formacanta diftongo (4) renkontresas kom silabo prelasta, la acento restas sur ta diftongo, kun la chefa esforco dil voco sur *a*, *e*. Ex. : **lâubo, kâuzo, lâuro, nêutra,** **psêudo**. Evitez sorgoze facar ek *au*, *eu* du silabi en ta vorti ed altri simila.
 
-> (4) Videz p. 12, ye la 2-ma alineo,
+> (4) Videz p. 12, ye la 2-ma alineo.
 
 En la nombri, inter 20 e 100, la acento restas sur la radiko *du*, *tri*, *quar* e. c. Ex. : **dûa-dek** (o **dûadek**), **trîa-dek** (o **trîadek**), **quâra-dek** (o **quâradek**), e. c. — Komprenebla en **dek-e-un, dek-e-du, dek-e-tri**, e. c. ne la konjunciono *e*, ma la nombro *dek* esas acentizata.
 
