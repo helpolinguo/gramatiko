@@ -429,6 +429,12 @@ def read_transcription():
                 src, re.S):
             leaf, folio, body = (m.group(1) or '').strip(), m.group(2).strip(), m.group(3)
             body = move_notes(body)
+            # A PAGE SET TIGHT IS LETTER-SPACED FROM \VUpageSerre ON (leaves 4,
+            # 237, 238; the preamble's \VUtrackingSerre): its lines are compared
+            # without their spaces, like the notes'. pdftotext reads the
+            # tracking as a space where the font changes -- « S ro », « IX e »,
+            # « Studien . » -- where the PDF has none.
+            body = body.replace('\\VUpageSerre', '\x07\\VUpageSerre')
             body = unfold_apparatus(_dated_signature(body))
             # An end of paragraph is an end of line: the transcription must see it.
             # An end of paragraph IS an end of line, but it is not a \nl: the line
@@ -445,30 +451,35 @@ def read_transcription():
             pieces = re.split(r'(\\nl\b|\\cc\b|\\pf\b)', body)
             current = ''
             in_note = [False]
+            in_serre = [False]
             for k in range(0, len(pieces)):
                 p = pieces[k]
                 if p in (r'\nl', r'\cc', r'\pf'):
-                    lines.append({'brut': current.replace('\x05', '').replace('\x06', ''),
+                    lines.append({'brut': current.replace('\x05', '').replace('\x06', '').replace('\x07', ''),
                                    'absolute': '\x05' in current,
                                    'index': '\x06' in current,
-                                   'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '')).strip(),
+                                   'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
                                    'apparat': '\x02' in current,
                                    'rang': '\x04' in current,
                                    'note': in_note[0] or '\x03' in current,
+                                   'serre': in_serre[0] or '\x07' in current,
                                    'break': p[1:]})   # 'nl', 'cc' or 'pf'
                     if '\x03' in current:
                         in_note[0] = True
+                    if '\x07' in current:
+                        in_serre[0] = True
                     current = ''
                 else:
                     current += p
             if plain_text(current).strip():
-                lines.append({'brut': current.replace('\x05', '').replace('\x06', ''),
+                lines.append({'brut': current.replace('\x05', '').replace('\x06', '').replace('\x07', ''),
                                'absolute': '\x05' in current,
                                'index': '\x06' in current,
-                               'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '')).strip(),
+                               'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
                                'apparat': '\x02' in current,
                                'rang': '\x04' in current,
                                'note': in_note[0] or '\x03' in current,
+                               'serre': in_serre[0] or '\x07' in current,
                                'break': None})
             pages.append({'fichier': os.path.basename(fp), 'folio': folio,
                           'leaf': leaf, 'lines': lines})
@@ -663,7 +674,9 @@ def check_2(pages, r):
         # typographic effect, not content: we compare without it.
         # A table row is also compared with spaces removed: its gaps are
         # geometric (\VUcase), not word spaces.
-        matched_pairs = [l.get('apparat') or l.get('note') or l.get('rang') for l in lg]
+        # And the pages set tight, letter-spaced since 29 November 2026
+        # (read_transcription, \x07).
+        matched_pairs = [l.get('apparat') or l.get('note') or l.get('rang') or l.get('serre') for l in lg]
         # the composed folio appears at the head: we exclude it from the comparison
         if got and re.fullmatch(r'--\s*\d*\s*--', got[0]):
             got = got[1:]
@@ -687,7 +700,7 @@ def check_2(pages, r):
             for q, line, e in put:
                 lg.insert(q, line)
                 expected.insert(q, e)
-        matched_pairs = [l.get('apparat') or l.get('note') or l.get('rang') for l in lg]
+        matched_pairs = [l.get('apparat') or l.get('note') or l.get('rang') or l.get('serre') for l in lg]
         cmp_a = [x.replace(' ', '') if (k < len(matched_pairs) and matched_pairs[k]) else x
                  for k, x in enumerate(expected)]
         cmp_b = [x.replace(' ', '') if (k < len(matched_pairs) and matched_pairs[k]) else x

@@ -200,6 +200,16 @@ T = [
   '\\VUcorrige{cigari}{sigari}', 1),
  ('typo: folio 150, « amesar »', 'content/20-part2.tex',
   '\\VUcorrige{amar}{amesar}', 1),
+ # THE PAGES SET TIGHT ARE LETTER-SPACED (29 November 2026): leaves 4, 237
+ # and 238, \VUpageSerre, their words 7.5 % narrower than 1925's and their
+ # spaces gaping; +40 by a tracking context of their own, and check 2
+ # comparing them without their spaces, like the notes.
+ ('tight pages: the tracking value', 'preamble.tex',
+  '\\newcommand{\\VUtrackingSerre}{40}', 1),
+ ('tight pages: their tracking context', 'preamble.tex',
+  '\\microtypecontext{tracking=serre}\\lsstyle', 1),
+ ('tight pages: check 2 compares them without spaces', 'tools/checks.py',
+  "or l.get('serre') for l in lg]", 2),
  # LEAF 4: THE WHITE UNDER « OPINIONI PRI IDO » (29 November 2026), measured
  # on the photograph's baselines: the title 2.20 bp and the section 10.48 bp
  # too high, against an upper section true to 0.14 bp.
