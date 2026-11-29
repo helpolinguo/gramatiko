@@ -6385,8 +6385,9 @@ between letters. Our notes are letter-spaced, +78 thousandths of an em,
 0.22 mm a gap: many of our letter gaps are wider than 3 px, and went to
 the word space. The « ink extent » measured that, not the letters.
 
-Measured since, on the note lines of 19 folios (18 ... 211), and on the body
-of 13 to 14 others as the control -- the body being, by the same
+Measured since, on the note lines of 19 leaves (18 ... 211, the scan's
+numbers; « folios » when first written), and on the body of 13 to 14
+others as the control -- the body being, by the same
 instruments, where it should be:
 
 - **Word by word**, each word found on both sides (its edges by the gaps
@@ -6425,14 +6426,16 @@ difference). The scan, at 300 dpi and in grey, could.
 ## Apple Books' search does not cross a line end
 
 **THE SPACE WAS NOT MISSING: APPLE BOOKS READS A LINE END AS A LINE END,
-AND ITS SEARCH DOES NOT CROSS ONE.** The commissioner searched folio 114's
+AND ITS SEARCH DOES NOT CROSS ONE.** The commissioner searched folio 110's
 « res- / pektez ed obediez » and Apple Books gave « respektezed obediez
 sua gepatri », found only by typing « respektez »; the same at every soft
-hyphen tried: folio 25's « repre- / zentar la ideo », 39's « pro- / menas
-kun sua », 49's « ra- / diko e konstitucas ». The PDF has the space, a
-space glyph in its place: pdftotext and pdfplumber read it.
+hyphen tried: folio 21's « repre- / zentar la ideo », 35's « pro- / menas
+kun sua », 45's « ra- / diko e konstitucas ». The PDF has the space, a
+space glyph in its place: pdftotext and pdfplumber read it. (These folios
+were first written here as the scan's leaves, 114, 25, 39 and 49, four
+higher: corrected to the printed numbers.)
 
-Copied from Apple Books on the iPad, folio 25, across the soft hyphen and
+Copied from Apple Books on the iPad, folio 21, across the soft hyphen and
 an ordinary line end:
 
     ne suficus por reprezentar
@@ -6448,7 +6451,7 @@ results prints the line end as nothing, which reads as a lost space:
 « reprezentarla ideo ».
 
 **Tried before the copy settled it.** Each test was a copy of the volume
-changed on folios 25, 39, 49 and 114 only, with not one pixel moved, each
+changed on folios 21, 35, 45 and 110 only, with not one pixel moved, each
 searched on the iPad (29 November 2026):
 
 | test | the break | Apple Books |
@@ -6456,13 +6459,13 @@ searched on the iPad (29 November 2026):
 | 1 | soft hyphen, and a space glyph after it at the line's end | joined, « reprezentarla » |
 | 2 | soft hyphen, the space after the resumed fragment written as two half spaces | joined, « reprezentarla » |
 | 3 | the hyphen's ActualText the rest of the word, the fragment's empty | « reprezentar la ideo » not found |
-| 4, folio 25 | soft hyphen, the fragment and its space one ActualText, « zentar » and a space | joined, « reprezentarla » |
-| 4, folio 39 | soft hyphen, the space after the fragment read as U+00A0 | joined, « promenaskun » |
-| 4, folio 49 | a plain hyphen, no ActualText, as before the soft hyphens | not found: the word is not joined |
-| 4, folio 114 | the hyphen's ActualText empty | neither « respektez ed » nor « res pektez » |
+| 4, folio 21 | soft hyphen, the fragment and its space one ActualText, « zentar » and a space | joined, « reprezentarla » |
+| 4, folio 35 | soft hyphen, the space after the fragment read as U+00A0 | joined, « promenaskun » |
+| 4, folio 45 | a plain hyphen, no ActualText, as before the soft hyphens | not found: the word is not joined |
+| 4, folio 110 | the hyphen's ActualText empty | neither « respektez ed » nor « res pektez » |
 
 So the soft hyphen does what it was put there for: without it (test 4,
-folio 49) Apple Books does not join a word broken across two lines; with
+folio 45) Apple Books does not join a word broken across two lines; with
 it, the word is found whole. Nothing in the volume changes. A phrase that
 crosses a line end cannot be found in Apple Books, hyphen or none, and no
 form of the break tried here changes that: the line end is Apple's reading
