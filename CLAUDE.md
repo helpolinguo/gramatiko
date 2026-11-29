@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,515 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,523 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 208 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 209 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED SEVENTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED EIGHTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -248,6 +248,18 @@ being two bytes and « e » one; `temi/` and `afixi/` do not quote the passage;
 anchors, paragraphs, notes and blocks unchanged; 8 pixels of one PDF page.
 See the journal, « Be, ce, de, fe ».
 
+**THE EIGHTEENTH TIME, a group named in brackets.** Folio 188 prints « La
+genro ne existas en la grupo (Finno-ugriana), en la Turka. », confirmed
+on the spread; the commissioner ruled the name quoted, « la grupo
+« Finno-ugriana » », set by two `\VUcorrige`. 492,515 → 492,523 bytes in
+`gramatiko.md`: each guillemet is two bytes and its narrow no-break space
+three, where each bracket was one. `temi/index.md`'s unnumbered blocks go
+249,437 → 249,439, and that figure counts CHARACTERS: `temi.py` sums the
+length of the text, not of its UTF-8 -- which is why « bé » → « be »
+moved it not at all. `temi/`'s topic files and `afixi/` unchanged;
+anchors, paragraphs, notes and blocks unchanged; one line of one PDF page,
+re-spaced. See the journal, « The Finno-Ugric group in quotation marks ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -304,7 +316,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,437 bytes carry none (the bytes move with
+number; 723 blocks and 249,439 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

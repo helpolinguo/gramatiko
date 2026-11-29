@@ -6959,3 +6959,31 @@ in `chapitri/` (ACENTO TONIKA); `temi/` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
 boxes, each five lines further down, after the five lines of leaf 20's
 note. veraPDF 1a PASS; the checks as on `main`.
+
+## The Finno-Ugric group in quotation marks
+
+**FOLIO 188 NAMES A GROUP OF LANGUAGES IN BRACKETS, AS IF IT WERE A GLOSS.**
+GENRO E MASKULISMO (Apendico 3-ma, leaf 192), reporting Meillet: « La genro
+ne existas en la grupo (Finno-ugriana), en la Turka. » The bracket reads as
+an aside; what it holds is the group's name. The commissioner ruled (29
+November 2026): « la grupo « Finno-ugriana » ».
+
+On the photographed spread (spread 97, its left page), enlarged three
+times, the print has the brackets: the transcription had them as printed.
+Set by two `\VUcorrige`, `\VUcorrige{(}{« }` and `\VUcorrige{)}{ »}`, the
+spaces inside the guillemets the book's own; the ruling recorded in leaf
+192's note; one witness, 208 -> 209.
+
+**What moved.** One line of one PDF page (page 190), at 100 dpi against
+`main`'s build: 2,042 px, the line re-spaced to take the two wider marks
+-- TeX reported no box for it. `gramatiko.md` 492,515 -> 492,523 bytes,
+each guillemet two bytes and its narrow no-break space three where each
+bracket was one; `chapitri/` the one chapter. `temi/index.md`'s
+unnumbered blocks 249,437 -> 249,439: **that figure counts characters,
+not bytes**. `temi.py` sums `len()` of the blocks' text, as Python counts
+a string, and the page calls them « okteti », CLAUDE.md « bytes »; which
+is also why « bé » -> « be » moved it not at all. Recorded; the label left
+as it is until the commissioner says. `temi/`'s topic files and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same boxes after leaf 192, five lines further down.
+veraPDF 1a PASS; the checks as on `main`.
