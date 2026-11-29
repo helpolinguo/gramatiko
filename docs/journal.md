@@ -6226,3 +6226,69 @@ output as on `main`, check 2 saying the 236 pages are the transcription.
 Witnesses 170 -> 173. README's « 249 254 bytes » -- a figure written by hand
 in a second place, and stale -- now « some 249 kB ».
 
+## The title lines: a narrow face, open-spaced
+
+**THE TITLE PAGE'S « LINGUO INTERNACIONA IDO » WAS SET WIDE AND SQUEEZED;
+1925 SETS IT NARROW AND OPEN.** The commissioner, on 29 November 2026,
+from the PDF: « In the original, LINGUO INTERNACIONA IDO has much more
+space between the letters. » It was set at 24.10 pt, letter-spacing -79:
+XCharter's wide capitals brought to the measured width (1164 px) by
+squeezing them, so that the 21 letters ran together in five clusters, and
+the capitals stood 68 px high where the survey of leaf 7 had measured 77.
+
+**Measured, without the scan.** The commissioner's Drive holds the book
+photographed as spreads; « Kompleta Gramatiko-004.png » is leaves 6 and 7,
+« -003 » leaves 4 and 5. On leaf 7 its scale is 2.000 times this volume's
+at 300 dpi, on seven lines and the plate (1.997 to 2.003). Two lines broke
+the pattern: « LINGUO... », the right width but letters too short and
+touching; and « KOMPLETA GRAMATIKO DETALOZA », 1.757 -- 74.3 mm where 1925
+has 84.5, its 25 letters in 19 clusters. In 1925 every letter of both
+stands apart: 21 and 25 segments of ink.
+
+By the rule `\VUetroit` was written for (the preamble): the size from the
+capitals; the narrowing from the letters' ink width, each of XCharter's
+set alone and measured at 1200 dpi; the letter-spacing from the line's
+width -- here, from the letters' centres, by least squares, which fixes
+the pitch but not, alone, how it divides between letter and space: a
+first fit left the narrowing free and ran to the bound of its search.
+Then the residuals jumped at every word break, by 1.3 to 2.2 mm: the word
+spaces are wider in 1925, and they are a third unknown, set by a new
+macro, `\VUespaceMots{extra}{matter}`. On the four title lines:
+
+| line | size | narrowing | spacing | word space + | rms |
+|---|---|---|---|---|---|
+| leaf 7, LINGUO | 24.10 -> 27.65 pt | -> 0.70 | -79 -> 36 | 3.11 mm | 0.23 mm |
+| leaf 7, KOMPLETA | 18.68 pt | 0.702 -> 0.72 | 0 -> 46 | 2.45 mm | 0.27 mm |
+| leaf 5, LINGUO | 16.12 pt | none (1.055) | 102 -> 103 | 1.37 mm | 0.20 mm |
+| leaf 5, KOMPLETA | 10.63 pt | -> 0.84 | -5 -> 89 | 1.89 mm | 0.20 mm |
+
+27.65 pt is the 77 px capitals at XCharter's 0.671, measured on an « I »
+set at 100 pt. The half-title's LINGUO is a wide face, 1.055 of
+XCharter's ink, and keeps its size and spacing; it was 3 mm short (86.2
+mm against 89.15 surveyed and 89.5 photographed) for want of the wider
+word spaces alone -- and its letter-spacing, 102, was never the 117 the
+survey's table gives. KOMPLETA's 0.702 on leaf 7 came from nowhere the
+transcription records; a first cut kept it as « within the photograph's
+blur », and the next measured 0.72, letter by letter: a measurement is
+not kept by judgement.
+
+**What it gives.** Widths: 98.5 / 98.4 mm, 84.7 / 84.5, 88.9 / 89.5,
+60.4 / 60.2 (ours / 1925). Leaf 7's LINGUO spans exactly the rows of 1925's
+from the top of the plate, -334 to -254 px; its bottom was 10 px high.
+The LINGUO lines have all their 21 letters apart. The KOMPLETA lines show
+22 and 23 segments where 1925 has 25: XCharter's kerned « TA » and « AT »,
+the A under the T's arm -- its design, not a squeeze. The design is not
+1925's either -- a narrow, high-contrast face XCharter imitates by
+narrowing: the residual 0.2 to 0.27 mm is that difference.
+
+Nothing else moves: pages 3 and 5 alone at 100 dpi; the text the same
+words with their spaces where they were (pdftotext's layout mode now reads
+« GRAMATI KO » on the half-title from the wider gap, as it already read
+its « L I NG UO »: the space characters are not there); the reading page
+and the Markdown, which begin at leaf 8, unchanged; veraPDF 2a PASS; the
+checks as on `main`, check 2 reading `\VUespaceMots` through
+SKIP_THEN_TEXT and the page through TRANSPARENT. Witnesses 173 -> 176,
+and one repointed: « title of folio 3 compressed » named `\VUetroit{0.702}`.
+README's count had stayed at 170 through « Nine hyphens that are the words'
+own », which made it 173: corrected with the rest.
+
