@@ -6226,6 +6226,145 @@ output as on `main`, check 2 saying the 236 pages are the transcription.
 Witnesses 170 -> 173. README's « 249 254 bytes » -- a figure written by hand
 in a second place, and stale -- now « some 249 kB ».
 
+## The title lines: a narrow face, open-spaced
+
+**THE TITLE PAGE'S « LINGUO INTERNACIONA IDO » WAS SET WIDE AND SQUEEZED;
+1925 SETS IT NARROW AND OPEN.** The commissioner, on 29 November 2026,
+from the PDF: « In the original, LINGUO INTERNACIONA IDO has much more
+space between the letters. » It was set at 24.10 pt, letter-spacing -79:
+XCharter's wide capitals brought to the measured width (1164 px) by
+squeezing them, so that the 21 letters ran together in five clusters, and
+the capitals stood 68 px high where the survey of leaf 7 had measured 77.
+
+**Measured, without the scan.** The commissioner's Drive holds the book
+photographed as spreads; « Kompleta Gramatiko-004.png » is leaves 6 and 7,
+« -003 » leaves 4 and 5. On leaf 7 its scale is 2.000 times this volume's
+at 300 dpi, on seven lines and the plate (1.997 to 2.003). Two lines broke
+the pattern: « LINGUO... », the right width but letters too short and
+touching; and « KOMPLETA GRAMATIKO DETALOZA », 1.757 -- 74.3 mm where 1925
+has 84.5, its 25 letters in 19 clusters. In 1925 every letter of both
+stands apart: 21 and 25 segments of ink.
+
+By the rule `\VUetroit` was written for (the preamble): the size from the
+capitals; the narrowing from the letters' ink width, each of XCharter's
+set alone and measured at 1200 dpi; the letter-spacing from the line's
+width -- here, from the letters' centres, by least squares, which fixes
+the pitch but not, alone, how it divides between letter and space: a
+first fit left the narrowing free and ran to the bound of its search.
+Then the residuals jumped at every word break, by 1.3 to 2.2 mm: the word
+spaces are wider in 1925, and they are a third unknown, set by a new
+macro, `\VUespaceMots{extra}{matter}`. On the four title lines:
+
+| line | size | narrowing | spacing | word space + | rms |
+|---|---|---|---|---|---|
+| leaf 7, LINGUO | 24.10 -> 27.65 pt | -> 0.70 | -79 -> 36 | 3.11 mm | 0.23 mm |
+| leaf 7, KOMPLETA | 18.68 pt | 0.702 -> 0.72 | 0 -> 46 | 2.45 mm | 0.27 mm |
+| leaf 5, LINGUO | 16.12 pt | none (1.055) | 102 -> 103 | 1.37 mm | 0.20 mm |
+| leaf 5, KOMPLETA | 10.63 pt | -> 0.84 | -5 -> 89 | 1.89 mm | 0.20 mm |
+
+27.65 pt is the 77 px capitals at XCharter's 0.671, measured on an « I »
+set at 100 pt. The half-title's LINGUO is a wide face, 1.055 of
+XCharter's ink, and keeps its size and spacing; it was 3 mm short (86.2
+mm against 89.15 surveyed and 89.5 photographed) for want of the wider
+word spaces alone -- and its letter-spacing, 102, was never the 117 the
+survey's table gives. KOMPLETA's 0.702 on leaf 7 came from nowhere the
+transcription records; a first cut kept it as « within the photograph's
+blur », and the next measured 0.72, letter by letter: a measurement is
+not kept by judgement.
+
+**What it gives.** Widths: 98.5 / 98.4 mm, 84.7 / 84.5, 88.9 / 89.5,
+60.4 / 60.2 (ours / 1925). Leaf 7's LINGUO spans exactly the rows of 1925's
+from the top of the plate, -334 to -254 px; its bottom was 10 px high.
+The LINGUO lines have all their 21 letters apart. The KOMPLETA lines show
+22 and 23 segments where 1925 has 25: XCharter's kerned « TA » and « AT »,
+the A under the T's arm -- its design, not a squeeze. The design is not
+1925's either -- a narrow, high-contrast face XCharter imitates by
+narrowing: the residual 0.2 to 0.27 mm is that difference.
+
+Nothing else moves: pages 3 and 5 alone at 100 dpi; the text the same
+words with their spaces where they were (pdftotext's layout mode now reads
+« GRAMATI KO » on the half-title from the wider gap, as it already read
+its « L I NG UO »: the space characters are not there); the reading page
+and the Markdown, which begin at leaf 8, unchanged; veraPDF 2a PASS; the
+checks as on `main`, check 2 reading `\VUespaceMots` through
+SKIP_THEN_TEXT and the page through TRANSPARENT. Witnesses 173 -> 176,
+and one repointed: « title of folio 3 compressed » named `\VUetroit{0.702}`.
+README's count had stayed at 170 through « Nine hyphens that are the words'
+own », which made it 173: corrected with the rest.
+
+## The chapter titles: a slab face, narrow and open-spaced
+
+**THE CHAPTER TITLES HAD THE TITLE PAGE'S FAULT, ALL 47 OF THEM.** The
+commissioner asked whether other titles needed checking. Of the volume's 115
+display lines, 50 carried a negative letter-spacing, almost all chapter
+titles: set at their measured width in this bold's full letters, they had
+been squeezed, down to -106, and « ALFABETO. », « NOMBRI. », « KOMPOZADO. »
+were one block of ink each. On the photographed spreads (Drive, the
+commissioner's, read only) 1925's titles stand apart, in a slab-serifed bold
+that is not the narrow semi-bold of the running text `\VUfonteGras` was
+chosen for. Their capitals are ours (28-32 px against 28-30 at 300 dpi): a
+first look at the juxtapositions had seen ours taller; measured, no.
+
+**The narrowing, by the rule of `\VUetroit` -- and four measures that
+disagree.** The face is one face: one factor, `\VUtitreEtroit`.
+- the ink profile, fitted by correlation: 0.72-0.78. It matches the stems.
+- the stems themselves (the two sides of twelve « O », which blur does not
+  move): 0.80. On the title page they give 0.59 where the ink gave 0.70:
+  1925's display strokes are heavier than ours, in the same proportion, and
+  no narrowing matches both the stems and the ink.
+- the white between letters, our line synthesised as the photograph sees
+  it: given up -- this bold's hairlines fall below the threshold at the
+  photograph's resolution and leave white inside its letters; it said our
+  squeezed titles had more white than 1925's.
+- the ink's extent, letter by letter, on the 15 titles whose 155 letters
+  separate in 1925: 309.7 mm against our 340.5, 0.910 -- and less the
+  photographs' blur, 0.04 mm an edge (the title page's capitals read 78 px
+  there against the scan's 77), **0.871**. Kept: the ink's extent makes the
+  white between the letters, and it is the rule. The first cut used 0.907
+  uncorrected; at 1925's widths it left titles at -46, letters touching that
+  1925 holds apart. (The title page's 0.70 was not blur-corrected either;
+  its letters being twice as wide, it would be some 0.685: within the
+  measure, and left.)
+
+**The width is 1925's, not the survey's.** The first cut kept each title's
+surveyed width, taking the photographs for curved; the juxtaposition then
+showed « FORMULI DI POLITESO EN LETRI. » spread wide where 1925 is tight,
+under a subtitle the same width in both. Measured on the body lines of
+eight title pages, the photographs' scale is 2.00 +- 0.02; the survey's
+title widths are right on a third of the titles and up to 6.5 mm too wide on
+the rest (FORMULI -6.5, DEMONSTRATIV -4.4, KONJUGO -3.9...). Two read wider
+on the photograph than surveyed -- a speck of dirt, the page's shadow: a
+title's width is now its main run of ink, nothing beyond a 6 mm gap.
+
+**And the word space.** The volume makes its spaces active, 0.32 of the
+size (`\VUespaceMot`); the test page gave the font's own, 0.25 mm narrower:
+the first application came out short by that at every space, and the
+target is now built with the volume's. The extra word space
+(`\VUespaceMots`) is fitted to 1925's word gaps, which it meets to 0.2 mm.
+
+**What it gives.** 47 titles, each `\VUetroit{\VUtitreEtroit}{\textls[t]{...}}`
+at 1925's width: letter-spacing median +36 (quartiles +16..+48), six
+slightly negative (to -16); word spaces 0.1 to 1.9 mm wider. Glyphs
+standing apart: 610 -> 763 of 802. Widths: 1925's, median 0.00 mm,
+extremes -0.09 and +0.51. Folio 217's PUNTIZADO loses its own 0.857, whose
+origin the transcription does not record. « Averto » and the back matter's
+APENDICI, MONDO-BIBLIOTEKO, RADIO-LEXIKI are other faces, not squeezed:
+untouched.
+
+**The KONSTATO's signatures**: 1925's small capitals are 0.745 of XCharter's
+(the ten clean ones of SCHNEEBERGER, blur-corrected), spaced 108 and 92 to
+1925's 26.50 and 16.68 mm; they had been squeezed at -66 and -86. The
+italic lines matched already.
+
+**Not done**: the two long lines of leaf 238 (the publisher's page, -60 and
+-52): lower-case running text cannot be cut into letters on the
+photograph; left, and said.
+
+**What moved.** 44 pages at 100 dpi -- the 43 that carry these titles and the
+KONSTATO's -- and no other; the text the same words; the reading page and
+the Markdown unchanged (the titles' text unchanged); veraPDF 2a PASS; the
+checks as before, check 2 OK. Witnesses 176 -> 180, one repointed
+(« PUNTIZADO widened »).
 
 ## The note letters: their width is 1925's, and they were not widened
 
