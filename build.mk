@@ -22,7 +22,10 @@
 # tools/compact.py, last, packs the small objects pypdf leaves loose into
 # object streams, as pdflatex had them (pikepdf, qpdf): no stream is
 # touched. See the journal, « Object streams ».
-gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py
+# The plates and ornaments are prerequisites too: the portrait restored a
+# second time left the volume « up to date » with the first, the PDF
+# being older than no file make knew of.
+gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py $(wildcard ornaments/*.pdf ornaments/*.png)
 	pdflatex -interaction=nonstopmode -jobname=gramatiko main.tex
 	python3 tools/word_spaces.py gramatiko.pdf
 	python3 tools/tags.py gramatiko.pdf
