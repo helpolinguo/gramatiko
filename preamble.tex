@@ -685,13 +685,15 @@
 % vignette of the cover (leaf 3).
 % #1 = ordinate of the top of the plate; #2 = width; #3 = file.
 % \VUvignette: THE COVER'S EMBLEM IS A REDRAWING, and says so. The commissioner
-% asked for it cleaned and vectorized (29 November 2026):
-% ornaments/vignette-3-trace.pdf, made by tools/emblem.py from the cut-out
-% -- the ring, the disk and the star constructed on their measurements, the
-% lettering traced from 1925's own letters, the cover paper's grain gone.
-% The cut-out stays: \renewcommand{\VUvignette}{ornaments/vignette-3} lays
-% it again, as \VUcorrige giving #1 gives the 1925 print.
-\newcommand{\VUvignette}{ornaments/vignette-3-trace}
+% asked for it cleaned and vectorized, then its lettering set in a font
+% (29 November 2026): ornaments/vignette-3-roboto.pdf, made by
+% tools/emblem.py from the cut-out -- the ring, the disk and the star
+% constructed on their measurements, the lettering set in Roboto on 1925's
+% (cap heights, baselines, the arcs' extent), the cover paper's grain gone.
+% Two others stay, one \renewcommand away: ornaments/vignette-3-trace, the
+% same drawing with 1925's own letters traced; ornaments/vignette-3, the
+% cut-out from the scan -- as \VUcorrige giving #1 gives the 1925 print.
+\newcommand{\VUvignette}{ornaments/vignette-3-roboto}
 \newcommand{\VUimageA}[3]{%
   \vbox to 0pt{%
     \vskip\dimexpr #1 - \VUmargeSup\relax

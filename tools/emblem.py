@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE COVER'S EMBLEM, REDRAWN: ornaments/vignette-3-trace.pdf.
+"""THE COVER'S EMBLEM, REDRAWN: ornaments/vignette-3-roboto.pdf and -trace.pdf.
 
 The cover (leaf 3) carries the Ido emblem: a white six-pointed star on a
 black disk, « IDO » in the star, the legend « LINGUO INTERNACIONA » / « DI
@@ -9,7 +9,11 @@ spotted with the grain of the green cover paper, and its edges are the
 scan's pixels. The commissioner asked for it cleaned and vectorized
 (29 November 2026). This is a REDRAWING, and it says so: the cut-out stays
 in ornaments/, and \\VUvignette in the preamble chooses which one the
-cover lays.
+cover lays. Two redrawings, the same geometry, two letterings:
+- vignette-3-roboto.pdf, THE ONE THE COVER LAYS: the lettering SET in
+  Roboto, the commissioner's choice (29 November 2026) between the trace,
+  Helvetica (Nimbus Sans) and Roboto, each set on 1925's measurements;
+- vignette-3-trace.pdf: 1925's own letters, traced.
 
 WHAT IS CONSTRUCTED, AND WHAT IS TRACED.
 - The ring, the disk and the star are GEOMETRY, and are drawn as such,
@@ -30,6 +34,20 @@ WHAT IS CONSTRUCTED, AND WHAT IS TRACED.
   is enlarged four times (bicubic) and cut at half; specks of paper grain
   are dropped; potrace (potracer, the pure-Python port) turns the
   outlines into curves.
+- THE LETTERING SET IN ROBOTO. 1925's letters measured one by one
+  (letter_table): the legend a regular-width bold grotesque -- an N 0.85
+  of its cap height wide, stems 0.19-0.22 of it -- and « IDO » a condensed
+  one -- D 0.65, O 0.68, stem 0.18. Roboto Bold (N 0.81, stem 0.205) for
+  the legend, Roboto Condensed Bold (D 0.65, O 0.72, stem 0.20) for
+  « IDO », AT THEIR OWN WIDTHS: each arc at 1925's cap height and on its
+  baseline, letter-spaced evenly from 1925's first letter's start to its
+  last letter's end; « IDO » at 1925's cap height, centred on 1925's. The
+  face is not embedded: its letters are drawn as outlines (fontTools), and
+  the PDF carries no font. Roboto: Apache License 2.0, TeX Live's roboto.
+  Two first cuts, given up: each letter put where 1925's stands brought
+  1925's hand spacing with it (« DELE GIT ARO »); and condensed faces
+  stretched to 1925's widths, up to x1.6, came out heavy -- the legend's
+  letters are not condensed at all.
 - WHAT IS GRAIN. A first cut dropped every black component under 12 px:
   it took the middle arm of INTERNACIONA's first E, printed detached (9
   px, 3.0 px from its stem), and the top of the N after it (4 px, 3.6 px
@@ -44,9 +62,9 @@ would put its side points 2.8 degrees off 1925's -- 4.3 px at the tip,
 0.4 mm -- and its inner corners 8.6 px further out (0.577 of the radius
 against 0.48): another star.
 
-Usage: python3 tools/emblem.py          (writes ornaments/vignette-3-trace.pdf)
-Needs numpy, Pillow and potracer -- to redraw only: the volume's build
-reads the PDF it writes.
+Usage: python3 tools/emblem.py          (writes both)
+Needs numpy, Pillow, potracer, fontTools, and Roboto from TeX Live -- to
+redraw only: the volume's build reads the PDFs it writes.
 """
 import os
 import zlib
@@ -58,6 +76,8 @@ import potrace
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(R, 'ornaments', 'vignette-3.png')
 OUT = os.path.join(R, 'ornaments', 'vignette-3-trace.pdf')
+OUT_SET = os.path.join(R, 'ornaments', 'vignette-3-roboto.pdf')
+ROBOTO, ROBOTO_CONDENSED = 'Roboto-Bold.otf', 'RobotoCondensed-Bold.otf'
 UP = 4            # enlargement before tracing
 LETTER = 30       # px, at the cut-out's size: a component this large is a letter
 PART = 4          # px: a smaller one, of PART px or more, within NEAR px of a
@@ -221,9 +241,11 @@ def inside_polygon(px, py, poly):
     return inside
 
 
-def lettering(a, c, r_disk, r_ring_in, star):
+def clean_letters(a, c, r_disk, r_ring_in, star):
     """The legend (in the annulus between disk and ring) and « IDO » (inside
-    the star), cleared of grain, enlarged, ready to trace."""
+    the star), cleared of grain, at the cut-out's size. Returns the cleaned
+    mask, the mask of the star's inside, the specks dropped, the components
+    kept."""
     h, w = a.shape
     yy, xx = np.mgrid[0:h, 0:w]
     rr = np.hypot(xx - c[0], yy - c[1])
@@ -245,6 +267,13 @@ def lettering(a, c, r_disk, r_ring_in, star):
             keep[i] = True
     keep[0] = False
     clean = keep[lab] & zone
+    instar = inside_polygon(xx + 0.5, yy + 0.5, shrunk)
+    return clean, instar, int(len(sizes) - 1 - keep.sum()), int(keep.sum())
+
+
+def trace_mask(a, clean):
+    """The lettering enlarged UP times, ready to trace."""
+    h, w = a.shape
     # enlarge the ALPHA, not the cut mask, so that the curves follow the
     # 1925 edge between pixels; then keep only what the cleaned mask holds
     big = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).resize((w * UP, h * UP), Image.BICUBIC), float) / 255
@@ -255,7 +284,164 @@ def lettering(a, c, r_disk, r_ring_in, star):
     grown[:-1, :] |= keepbig[1:, :]
     grown[:, 1:] |= keepbig[:, :-1]
     grown[:, :-1] |= keepbig[:, 1:]
-    return (big >= 0.5) & grown, int(len(sizes) - 1 - keep.sum()), int(keep.sum())
+    return (big >= 0.5) & grown
+
+
+LEGEND = {'top': 'LINGUO INTERNACIONA', 'bottom': 'DI LA DELEGITARO'}
+
+
+def letter_table(a, c, clean, instar):
+    """1925's letters, one by one: for the legend, each letter's angle (its
+    ink's circular mean), the radii of its foot and its head, its width
+    along the circle; for « IDO », each letter's box. A piece of a letter
+    (under LETTER px) joins the nearest letter; a letter printed in two --
+    the G of LINGUO, its lower half apart -- is one when a part spans under
+    60 % of the letters' height."""
+    lab, sizes = label(clean)
+    big = [k for k in range(1, len(sizes)) if sizes[k] >= LETTER]
+    where = {k: np.array(np.nonzero(lab == k)).T for k in big}
+    for k in range(1, len(sizes)):
+        if sizes[k] < LETTER:
+            pts = np.array(np.nonzero(lab == k)).T
+            near = min(big, key=lambda b: np.min(np.hypot(*(where[b][:, None, :] - pts[None, :, :]).T)))
+            lab[lab == k] = near
+
+    def props(m):
+        ys, xs = np.nonzero(m)
+        wts = a[ys, xs]
+        th = np.arctan2(ys + .5 - c[1], xs + .5 - c[0])
+        r = np.hypot(xs + .5 - c[0], ys + .5 - c[1])
+        tc = np.arctan2((np.sin(th) * wts).sum(), (np.cos(th) * wts).sum())
+        dth = (th - tc + np.pi) % (2 * np.pi) - np.pi
+        return dict(theta=float(tc), rmin=float(np.percentile(r, 2)), rmax=float(np.percentile(r, 98)),
+                    width=float((dth.max() - dth.min()) * r.mean() + 1),
+                    x0=int(xs.min()), x1=int(xs.max()), y0=int(ys.min()), y1=int(ys.max()),
+                    star=bool(instar[int(ys.mean()), int(xs.mean())]))
+
+    out = {k: props(lab == k) for k in big}
+    legend = [k for k in out if not out[k]['star']]
+    height = np.median([out[k]['rmax'] - out[k]['rmin'] for k in legend])
+    for k in [k for k in legend if out[k]['rmax'] - out[k]['rmin'] < 0.6 * height]:
+        near = min((q for q in legend if q != k and q in out),
+                   key=lambda q: abs((out[q]['theta'] - out[k]['theta'] + np.pi) % (2 * np.pi) - np.pi))
+        lab[lab == k] = near
+        out[near] = props(lab == near)
+        del out[k]
+    letters = list(out.values())
+    top = sorted((o for o in letters if not o['star'] and (o['theta'] < 0 or o['theta'] > 3)), key=lambda o: o['theta'] % (2 * np.pi))
+    bottom = sorted((o for o in letters if not o['star'] and 0 <= o['theta'] <= 3), key=lambda o: -o['theta'])
+    star = sorted((o for o in letters if o['star']), key=lambda o: o['x0'])
+    for group, text in ((top, LEGEND['top']), (bottom, LEGEND['bottom']), (star, 'IDO')):
+        letters_only = text.replace(' ', '')
+        assert len(group) == len(letters_only), (text, len(group))
+        for o, ch in zip(group, letters_only):
+            o['ch'] = ch
+    return {'top': top, 'bottom': bottom, 'star': star}
+
+
+class Face:
+    """A font's outlines, through fontTools: the face is never embedded,
+    only its letters' outlines are drawn."""
+
+    def __init__(self, name):
+        import subprocess
+        from fontTools.ttLib import TTFont
+        path = subprocess.run(['kpsewhich', name], capture_output=True, text=True).stdout.strip()
+        if not path:
+            raise SystemExit('emblem: %s not found (TeX Live\'s roboto package)' % name)
+        f = TTFont(path)
+        self.gs, self.cmap = f.getGlyphSet(), f.getBestCmap()
+        self.cap = self.bounds('H')[3]
+
+    def glyph(self, ch):
+        return self.gs[self.cmap[ord(ch)]]
+
+    def bounds(self, ch):
+        from fontTools.pens.boundsPen import BoundsPen
+        p = BoundsPen(self.gs)
+        self.glyph(ch).draw(p)
+        return p.bounds
+
+    def advance(self, ch):
+        return self.glyph(ch).width
+
+    def draw(self, ch, pdf, f):
+        from fontTools.pens.basePen import BasePen
+
+        class Pen(BasePen):
+            def _moveTo(self, p): pdf.move(*f(p))
+            def _lineTo(self, p): pdf.line(*f(p))
+            def _curveToOne(self, p1, p2, p3): pdf.curve(*f(p1), *f(p2), *f(p3))
+            def _qCurveToOne(self, p1, p2):
+                p0 = self._getCurrentPoint()
+                q1 = (p0[0] + 2 / 3 * (p1[0] - p0[0]), p0[1] + 2 / 3 * (p1[1] - p0[1]))
+                q2 = (p2[0] + 2 / 3 * (p1[0] - p2[0]), p2[1] + 2 / 3 * (p1[1] - p2[1]))
+                pdf.curve(*f(q1), *f(q2), *f(p2))
+            def _closePath(self): pdf.ops.append('h')
+            def _endPath(self): pdf.ops.append('h')
+        self.glyph(ch).draw(Pen(self.gs))
+
+
+def set_legend(face, pdf, c, letters, arc):
+    """The legend on its arc: the face at 1925's cap height and at its own
+    width, letter-spaced evenly so that the line runs from 1925's first
+    letter's start to its last letter's end. On the upper arc the letters
+    stand on the inner circle, on the lower one they hang from the outer,
+    upright to the reader. Returns size, tracking, natural and 1925 lengths."""
+    text, top = LEGEND[arc], arc == 'top'
+    height = np.median([o['rmax'] - o['rmin'] for o in letters])
+    s = height / face.cap
+    rb = np.median([o['rmin'] if top else o['rmax'] for o in letters])
+    half = [o['width'] / 2 / ((o['rmin'] + o['rmax']) / 2) for o in (letters[0], letters[-1])]
+    a0 = letters[0]['theta'] - half[0] if top else letters[0]['theta'] + half[0]
+    a1 = letters[-1]['theta'] + half[1] if top else letters[-1]['theta'] - half[1]
+    span = abs(a1 - a0) * rb
+    x, glyphs = 0.0, []
+    for i, ch in enumerate(text):
+        if ch != ' ':
+            b = face.bounds(ch)
+            glyphs.append((ch, i, x + (b[0] + b[2]) / 2, (b[0] + b[2]) / 2))
+        x += face.advance(ch)
+    ink0 = face.bounds(text[0])[0]
+    ink1 = glyphs[-1][2] - glyphs[-1][3] + face.bounds(text[-1])[2]
+    natural = (ink1 - ink0) * s
+    track = (span - natural) / (len(text) - 1)
+    for ch, i, mid, own in glyphs:
+        along = (mid - ink0) * s + i * track
+        ang = a0 + along / rb * (1 if top else -1)
+        u = np.array([np.cos(ang), np.sin(ang)])
+        t = np.array([-np.sin(ang), np.cos(ang)])
+        up, right = (u, t) if top else (-u, -t)
+        f = lambda p, own=own, up=up, right=right, u=u: tuple(c + rb * u + (p[0] - own) * s * right + p[1] * s * up)
+        face.draw(ch, pdf, f)
+    return s, track, natural, span
+
+
+def set_ido(face, pdf, letters):
+    """« IDO » in the star: 1925's cap height and baseline, the word
+    centred on 1925's, at the face's own width and spacing."""
+    s = np.median([o['y1'] - o['y0'] + 1 for o in letters]) / face.cap
+    base = np.median([o['y1'] + 1 for o in letters])
+    centre = (letters[0]['x0'] + letters[-1]['x1'] + 1) / 2
+    x, at = 0.0, []
+    for ch in 'IDO':
+        at.append((ch, x))
+        x += face.advance(ch)
+    ink0, ink1 = face.bounds('I')[0], at[-1][1] + face.bounds('O')[2]
+    for ch, x0 in at:
+        f = lambda p, x0=x0: (centre + (x0 + p[0] - (ink0 + ink1) / 2) * s, base - p[1] * s)
+        face.draw(ch, pdf, f)
+    return (ink1 - ink0) * s, letters[-1]['x1'] + 1 - letters[0]['x0']
+
+
+def geometry_ops(pdf, c, r_out, r_in, r_disk, star):
+    pdf.ops.append('0 g')
+    pdf.circle(c, r_out)                     # the ring
+    pdf.circle(c, r_in)
+    pdf.fill_evenodd()
+    pdf.circle(c, r_disk)                    # the disk, the star open in it
+    pdf.polygon(star)
+    pdf.fill_evenodd()
 
 
 class Pdf:
@@ -345,19 +531,15 @@ def main():
         print('emblem: star vertices %s at (+-%.2f, +-%.2f) px, r %.2f, %.1f deg; raw spread %.2f px'
               % (k, m[0], m[1], np.hypot(*m), np.degrees(np.arctan2(m[1], m[0])),
                  max(np.hypot(*(np.abs(star_raw[i] - c) - m)) for i in k)))
-    mask, specks, kept = lettering(a, c, r_disk, r_in, star)
-    paths = potrace.Bitmap(~mask).trace(turdsize=PART * UP * UP // 2, alphamax=1.0, opticurve=True, opttolerance=0.2)
+    clean, instar, specks, kept = clean_letters(a, c, r_disk, r_in, star)
     scale = 22.38 / 25.4 * 72 / w            # pt per px of the cut-out: \VUimageA's width
+    # 1. the lettering TRACED: 1925's own letters
+    paths = potrace.Bitmap(~trace_mask(a, clean)).trace(
+        turdsize=PART * UP * UP // 2, alphamax=1.0, opticurve=True, opttolerance=0.2)
     pdf = Pdf(h, scale)
-    pdf.ops.append('0 g')
-    pdf.circle(c, r_out)                     # the ring
-    pdf.circle(c, r_in)
-    pdf.fill_evenodd()
-    pdf.circle(c, r_disk)                    # the disk, the star open in it
-    pdf.polygon(star)
-    pdf.fill_evenodd()
+    geometry_ops(pdf, c, r_out, r_in, r_disk, star)
     n = 0
-    for curve in paths:                      # the lettering, in the cut-out's px
+    for curve in paths:                      # in the cut-out's px
         sp = curve.start_point
         pdf.move(sp.x / UP, sp.y / UP)
         for seg in curve.segments:
@@ -373,7 +555,21 @@ def main():
     write_pdf(OUT, w * scale, h * scale, '\n'.join(pdf.ops) + '\n')
     print('emblem: %d specks of grain dropped, %d components of lettering, %d outlines traced; %s, %d bytes'
           % (specks, kept, n, os.path.relpath(OUT, R), os.path.getsize(OUT)))
-
+    # 2. the lettering SET in Roboto, on 1925's measurements
+    table = letter_table(a, c, clean, instar)
+    pdf = Pdf(h, scale)
+    geometry_ops(pdf, c, r_out, r_in, r_disk, star)
+    legend, ido = Face(ROBOTO), Face(ROBOTO_CONDENSED)
+    for arc in ('top', 'bottom'):
+        size, track, natural, span = set_legend(legend, pdf, c, table[arc], arc)
+        print('emblem: %-6s legend, %d letters: cap height %.2f px, %s long at its own spacing against'
+              ' 1925\'s %.1f px, %+.2f px between letters'
+              % (arc, len(table[arc]), size * legend.cap, '%.1f px' % natural, span, track))
+    wide, wide1925 = set_ido(ido, pdf, table['star'])
+    print('emblem: IDO %.1f px wide against 1925\'s %d' % (wide, wide1925))
+    pdf.fill_evenodd()
+    write_pdf(OUT_SET, w * scale, h * scale, '\n'.join(pdf.ops) + '\n')
+    print('emblem: %s, %d bytes' % (os.path.relpath(OUT_SET, R), os.path.getsize(OUT_SET)))
 
 if __name__ == '__main__':
     main()

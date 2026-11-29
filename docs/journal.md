@@ -6672,3 +6672,38 @@ transcription ... becomes a facsimile », written of the fleuron, was never
 true -- the portrait and the emblem were cut from the scan too --
 corrected where it stands. Witnesses 186 -> 189, one repointed (« vignette
 asked for », now through `\VUvignette`).
+
+**Then the lettering in a font.** The commissioner asked whether the
+lettering could be set in a font. Measured letter by letter
+(`letter_table` in `tools/emblem.py`): the legend is a REGULAR-WIDTH bold
+grotesque -- an N 0.85 of its cap height wide, stems 0.19 (upper arc) to
+0.22 (lower) of it -- on baselines at r 97.3 px (upper arc, the letters
+standing on the inner circle) and 115.0 (lower, hanging from the outer),
+cap heights 15.95 and 16.55 px; « IDO » is CONDENSED -- D 0.65, O 0.68,
+stem 0.18, cap height 37 px.
+
+| face | stem / cap | N | D | O |
+|---|---|---|---|---|
+| 1925, the legend | 0.19-0.22 | 0.85 | | |
+| 1925, « IDO » | 0.18 | | 0.65 | 0.68 |
+| Nimbus Sans Bold (Helvetica) | 0.206 | 0.81 | 0.83 | 0.96 |
+| Nimbus Sans Narrow Bold | 0.171 | 0.67 | 0.70 | 0.79 |
+| Roboto Bold | 0.205 | 0.81 | 0.77 | 0.85 |
+| Roboto Condensed Bold | 0.203 | 0.70 | 0.65 | 0.72 |
+
+Two first cuts, given up: six CONDENSED faces, each letter put where
+1925's stands and stretched to 1925's width -- 1925's hand spacing came
+with the positions (« DELE GIT ARO »), and the stretching, up to x1.6,
+made the bold heavy; it was needed only because the legend's letters are
+not condensed at all.
+
+Set properly -- each face at its own width, each arc at 1925's cap height
+and on its baseline, letter-spaced evenly from 1925's first letter's start
+to its last letter's end, « IDO » centred on 1925's -- Helvetica and Roboto
+were shown beside the cut-out and the trace. **The commissioner chose
+Roboto**: Roboto Bold for the legend (+0.92 px between letters on the
+upper arc, +3.40 on the lower, which 1925 spaces wider), Roboto Condensed
+Bold for « IDO » (69.2 px against 1925's 67). `\VUvignette` lays
+`ornaments/vignette-3-roboto.pdf`, 5,927 bytes: outlines only, no font
+embedded (`pdffonts` lists none). The trace stays, one `\renewcommand`
+away, and the cut-out with it. Roboto is under the Apache License 2.0.
