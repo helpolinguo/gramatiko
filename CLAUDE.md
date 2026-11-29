@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,523 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,522 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 209 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 210 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED EIGHTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED NINETEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -259,6 +259,16 @@ length of the text, not of its UTF-8 -- which is why « bé » → « be »
 moved it not at all. `temi/`'s topic files and `afixi/` unchanged;
 anchors, paragraphs, notes and blocks unchanged; one line of one PDF page,
 re-spaced. See the journal, « The Finno-Ugric group in quotation marks ».
+
+**THE NINETEENTH TIME, a grave accent, on its third ruling.** Folio 191
+quotes Zamenhof's Esperanto in his substitute spelling, « chi », « ghi »,
+and prints « logika sed ankaù tre oportuna ». Ruled « ankaŭ » on 27
+November, then kept as printed; now ruled « ankau », as that spelling
+writes ŭ: `\VUcorrige{ankaù}{ankau}`, confirmed on the spread.
+492,523 → 492,522 bytes in `gramatiko.md`, « ù » being two bytes and
+« u » one; `temi/index.md` does not move, counting characters;
+`temi/`'s topics and `afixi/` unchanged; anchors, paragraphs, notes and
+blocks unchanged; 6 pixels of one PDF page. See the journal, « Ankau ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
