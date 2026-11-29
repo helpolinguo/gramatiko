@@ -6226,3 +6226,57 @@ output as on `main`, check 2 saying the 236 pages are the transcription.
 Witnesses 170 -> 173. README's « 249 254 bytes » -- a figure written by hand
 in a second place, and stale -- now « some 249 kB ».
 
+
+## The note letters: their width is 1925's, and they were not widened
+
+THE NOTES' LETTERS ARE NOT TOO NARROW, AND I SAID THEY WERE. Asked whether
+the body and the notes were well calibrated, I measured both on the
+photographs and answered: the body right, the notes' letters some 14 %
+narrower than 1925's (« ink extent 0.859 », and twice 1925's white between
+the words: 23.71 mm a line against 11.01); I proposed horizontally
+extended copies of XCharter for the notes, 15 to 20 % wider, and most of
+the letter-spacing dropped. The commissioner said yes. Measured again
+before a font was built, it is false, and nothing was changed.
+
+**What was wrong.** The measure split each line's white at 3 photograph
+pixels (0.51 mm): a wider run was a word space, a narrower one a gap
+between letters. Our notes are letter-spaced, +78 thousandths of an em,
+0.22 mm a gap: many of our letter gaps are wider than 3 px, and went to
+the word space. The « ink extent » measured that, not the letters.
+
+Measured since, on the note lines of 19 folios (18 ... 211), and on the body
+of 13 to 14 others as the control -- the body being, by the same
+instruments, where it should be:
+
+- **Word by word**, each word found on both sides (its edges by the gaps
+  of its line): the span of 1453 roman words of the notes, 1925 against
+  ours as built, median **1.000** (italic 1.032, bold 1.045; the body's
+  roman 1.026). Letters and their spacing, together, are right.
+- **Ink and white inside the words**, by a threshold on the photograph:
+  the answer follows the threshold. 1925's ink per note letter is 1.186,
+  1.082, 0.932 mm at 0.3, 0.4, 0.5, against ours 1.04; the notes against
+  the body go from +9 % to -1 %. The photographs, 150 dpi, are saturated
+  -- the 99th percentile of darkness is 0.96 on body and notes alike --
+  and cannot part a 7.85 pt letter from its spacing by a threshold.
+  Abandoned.
+- **A regression** of each word's span on its letters and its gaps,
+  `span = e·A + t·(n-1) + c`: c came out +0.57 mm in the notes and +0.58 in
+  the body alike, which no change of font explains -- the model is wrong,
+  not the notes. Abandoned.
+- **Without a threshold: the two stems** of o, n and u, each located by its
+  centroid in the column profile, which blur does not move. 1925 against
+  ours: notes o 0.968, n 0.941, u 0.990 (468, 347, 218 letters); body o
+  0.893, n 0.956, u 0.926 (443, 460, 254). Two faces of different design do
+  not put their stems in the same place, so the figure that counts is the
+  notes' against the body's: o +8 %, n -2 %, u +7 %. One letter against
+  the other two, and none near 15 %.
+
+So the notes keep their tracking, +78, and no extended font was made. (It
+would have been done with copies of XCharter's metrics, every horizontal
+dimension scaled, mapped onto the same outlines with `ExtendFont`: feasible,
+and unneeded.) What the eye sees in 1925's notes -- denser, the letters
+nearly touching -- is the ink: letterpress small type spreads, and the
+photographs, saturated, cannot weigh a stroke (the darkness of a letter,
+1925's against ours, is 0.998 in the notes and 0.881 in the body, but the
+body's heavier strokes saturate more, which alone could make that
+difference). The scan, at 300 dpi and in grey, could.
