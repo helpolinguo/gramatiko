@@ -6913,3 +6913,26 @@ identical (pdftotext). Everything in the volume is now DeviceGray, the
 output intent kept: PDF/A-1 admits DeviceGray under one. The reading
 page's portrait differs in 3 px of 622,050, one step of its 32 levels.
 The checks as on `main`. Witnesses 200 -> 206.
+
+## Be, ce, de, fe
+
+**FOLIO 15 NAMES THE LETTER B « BÉ », AND NO OTHER WITH AN ACCENT.** The
+end of PRONUNCO DIL KONSONANTI E DIGRAMI (leaf 19): « La nomi di la literi
+esas, por la vokali, lia sono ipsa : **a, e, i, o, u**, e por la
+konsonanti, lia *sono* sequata da e (*é* F.) : **bé, ce, de, fe, ge, he,
+ke... que... we, xe, ye, ze.** » The bracket gives the French « é » as the
+sound of the e; the names are written with a plain e, all but the first.
+The commissioner ruled (29 November 2026): « be, ce, de, fe ».
+
+On the photographed spread (spread 10, its right page), enlarged five
+times, the print has the accent over the e of « bé », and over no other
+name: a typo of the original, not a misreading of the transcription. Set by `\VUcorrige{bé}{be}` inside the bold run,
+the 1925 reading kept as the first argument; the ruling recorded in leaf
+19's note; one witness, 206 -> 207.
+
+**What moved.** 8 pixels of one PDF page (page 17), at 100 dpi against
+`main`'s build: the accent. The line is its paragraph's last, set
+ragged, and nothing else on it moves. `gramatiko.md` 492,516 -> 492,515
+bytes (« é » is two bytes in UTF-8); `chapitri/` the one chapter;
+`temi/` and `afixi/` unchanged, neither quoting the passage; anchors,
+paragraphs, notes and blocks unchanged.

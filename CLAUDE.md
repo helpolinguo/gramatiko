@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,516 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,515 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 206 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 207 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED SIXTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED SEVENTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -237,6 +237,16 @@ print, a typo and not a misreading: `\VUcorrige{amar}{amesar}`.
 492,514 → 492,516 bytes in `gramatiko.md`, 171,664 → 171,666 in `temi/`,
 133,424 → 133,426 in `afixi/`; anchors, paragraphs, notes and blocks
 unchanged; one line of one PDF page. See the journal, « Amesar ».
+
+**THE SEVENTEENTH TIME, one accent.** Folio 15 names the letters
+« **bé, ce, de, fe, ge, he, ke…** », the first alone with an accent, in
+the sentence that gives the French « é » as the vowel's sound and writes
+every other name with a plain e. The photographed spread confirms the
+print, a typo and not a misreading; the commissioner ruled « be »:
+`\VUcorrige{bé}{be}`. 492,516 → 492,515 bytes in `gramatiko.md`, « é »
+being two bytes and « e » one; `temi/` and `afixi/` do not quote the passage;
+anchors, paragraphs, notes and blocks unchanged; 8 pixels of one PDF page.
+See the journal, « Be, ce, de, fe ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename

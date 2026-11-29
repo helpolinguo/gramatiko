@@ -200,6 +200,8 @@ T = [
   '\\VUcorrige{cigari}{sigari}', 1),
  ('typo: folio 150, « amesar »', 'content/20-part2.tex',
   '\\VUcorrige{amar}{amesar}', 1),
+ ('typo: folio 15, the letter b named « be »', 'content/10-part1.tex',
+  '\\VUgras{\\VUcorrige{bé}{be}, ce, de, fe,', 1),
  # THE PAGES SET TIGHT ARE LETTER-SPACED (29 November 2026): leaves 4, 237
  # and 238, \VUpageSerre, their words 7.5 % narrower than 1925's and their
  # spaces gaping; +40 by a tracking context of their own, and check 2
