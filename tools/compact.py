@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""THE SMALL OBJECTS PACKED INTO OBJECT STREAMS.
+"""THE SMALL OBJECTS PACKED INTO OBJECT STREAMS -- FROM PDF/A-2 ON, AND THE VOLUME IS PDF/A-1a.
+
+PDF/A-1 is PDF 1.4, which has no object streams: since 29 November 2026
+(tools/pdfa.py, PART) the objects stay loose and this is the last write,
+by qpdf, and nothing more -- 2,569,462 -> 2,566,314 bytes, where packing
+saved 452 KB. OBJECT_STREAMS follows PART: part 2 packs them again.
+What follows was written when they were packed.
 
 Run by build.mk last, after tools/pdfa.py. pdflatex packs its small objects
 -- the pages, the fonts' descriptors, the annotations, every dictionary and
@@ -33,6 +39,13 @@ import sys
 
 import pikepdf
 
+from pdfa import PART
+
+# PDF/A-1 IS PDF 1.4, WHICH HAS NO OBJECT STREAMS (veraPDF, rule 6.1.4-3: « Xref streams shall
+# not be used »): with the volume PDF/A-1a, the objects stay loose -- 452 KB heavier. Part 2
+# and later admit them.
+OBJECT_STREAMS = PART != '1'
+
 
 def compact(path):
     before = os.path.getsize(path)
@@ -40,15 +53,17 @@ def compact(path):
     with pikepdf.open(path) as pdf:
         loose = len(pdf.objects)
         pdf.save(tmp,
-                 object_stream_mode=pikepdf.ObjectStreamMode.generate,
+                 object_stream_mode=(pikepdf.ObjectStreamMode.generate if OBJECT_STREAMS
+                                     else pikepdf.ObjectStreamMode.disable),
                  compress_streams=True,
                  stream_decode_level=pikepdf.StreamDecodeLevel.none,
                  recompress_flate=False,
                  deterministic_id=True,
                  fix_metadata_version=False)
     os.replace(tmp, path)
-    print('compact: %s, %d objects into object streams, %d -> %d bytes'
-          % (path, loose, before, os.path.getsize(path)))
+    print('compact: %s, %d objects %s, %d -> %d bytes'
+          % (path, loose, 'into object streams' if OBJECT_STREAMS else 'left loose (PDF/A-%s)' % PART,
+             before, os.path.getsize(path)))
 
 
 if __name__ == '__main__':

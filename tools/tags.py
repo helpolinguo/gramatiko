@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE VOLUME IS TAGGED: PDF/A-2a.
+"""THE VOLUME IS TAGGED: PDF/A-1a (PDF/A-2a until 29 November 2026; see tools/pdfa.py).
 
 Run by build.mk after tools/word_spaces.py and before tools/pdfa.py. A
 tagged PDF says what its content IS -- headings, paragraphs, notes, the

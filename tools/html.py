@@ -1789,11 +1789,17 @@ def portrait_mask():
     """
     import base64
     import io
-    from PIL import Image
+    from PIL import Image, ImageOps
 
     im = Image.open(PORTRAIT).convert('RGBA')
     height = int(round(im.height * PORTRAIT_WIDTH / float(im.width)))
-    alpha = im.resize((PORTRAIT_WIDTH, height), Image.LANCZOS).getchannel('A')
+    # THE INK, whatever form the file gives it: laid on white paper, then inverted. The 1925
+    # cut-out is black ink on transparent paper, its ink in the alpha; the restoration is grey
+    # on white, opaque, as PDF/A-1 wants it laid (29 November 2026) -- its alpha is 255
+    # throughout, and read as before it made the portrait a black block.
+    paper = Image.new('RGBA', im.size, (255, 255, 255, 255))
+    ink = ImageOps.invert(Image.alpha_composite(paper, im).convert('L'))
+    alpha = ink.resize((PORTRAIT_WIDTH, height), Image.LANCZOS)
 
     n = PORTRAIT_LEVELS
     pas = 256.0 / n

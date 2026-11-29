@@ -61,9 +61,10 @@ search finds them on lines set tight; `tools/tags.py` tags it -- headings,
 paragraphs, notes, tables by rows and cells, the Tabelo with its links, the
 portrait, and a word broken at the end of a line read whole -- from the
 transcription;
-`tools/pdfa.py` makes it PDF/A-2a (XMP metadata, an sRGB output intent);
-and `tools/compact.py` packs its small objects into object streams, which
-pypdf does not write (pikepdf, that is qpdf: 452 KB).
+`tools/pdfa.py` makes it PDF/A-1a (XMP metadata, an sRGB output intent);
+and `tools/compact.py` writes it last, through qpdf (pikepdf). It packed
+the small objects into object streams, 452 KB lighter, until the volume
+went from PDF/A-2a to PDF/A-1a: PDF/A-1 is PDF 1.4, which has none.
 `make -f build.mk validate`
 checks that with veraPDF, which needs Java and Maven to fetch it. The tools need
 Python 3 with `numpy`, `Pillow` and `opencv-python`; the scan-facing ones also
@@ -195,7 +196,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **200** witnesses.
+It exits non-zero if any fix has gone missing. It checks **206** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

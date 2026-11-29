@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE VOLUME IS PDF/A-2a -- 2u if it were not tagged.
+"""THE VOLUME IS PDF/A-1a -- PDF/A-2a until 29 November 2026, 2u before the tags.
 
 Run by build.mk last, after pdflatex and tools/word_spaces.py, on the
 finished PDF. Measured on the build before (veraPDF 1.28.2, flavour 2u):
@@ -12,16 +12,32 @@ of the space glyph), and three here:
     title, author, subject, keywords, creator, producer and the two dates,
     which PDF/A wants equal in both -- so that the values are written once,
     in the preamble's \\pdfinfo, and copied here, never retyped. It states
-    the conformance, part 2, level U, and the language. Uncompressed, as
+    the conformance, part PART, level A when tagged, and the language. Uncompressed, as
     PDF/A wants the metadata stream.
   - THE OUTPUT INTENT (rules 6.2.4.3, DeviceGray and DeviceRGB): the text is
-    set in DeviceGray, the three plates are DeviceRGB images, and a device
-    colour space is admitted only under an output intent. The profile is
+    set in DeviceGray, the three plates were DeviceRGB images, and a device
+    colour space is admitted only under an output intent. Since the emblem
+    and the fleuron were redrawn and the portrait laid opaque, everything is
+    DeviceGray, which PDF/A-1 admits under an output intent too. The profile is
     TeX Live's sRGB.icc (colorprofiles; ICC 2.2, monitor, RGB), found by
     kpsewhich like the space font.
 
-PDF/A-1 is out of reach: the three plates carry a soft mask -- transparency,
-which PDF/A-1 forbids and PDF/A-2 admits.
+PDF/A-1A SINCE 29 NOVEMBER 2026, the commissioner: « I see no valid reason
+not to switch ». « PDF/A-1 is out of reach: the three plates carry a soft
+mask » was written here, and was true while they did. Measured against
+PDF/A-1a, veraPDF failed four rules of 135, each once: the portrait's soft
+mask (6.4-2) and its page's transparency group (6.4-3); the cross-reference
+stream (6.1.4-3), tools/compact.py's object streams being PDF 1.5; and
+pdfaid:part, 2 (6.7.11-2). The portrait is now grey on white, opaque
+(tools/portrait.py); pdfTeX writes PDF 1.4 (preamble, section 17); PART is
+1, and tools/compact.py and tools/verapdf.sh follow it. What PDF/A-2 gave
+this volume was 452 KB of object streams; the switch costs 320,948 bytes,
+the portrait's image being 127,588 lighter as one grey channel (674,795)
+than as black ink with a soft mask (802,383). Three entries newer than PDF 1.4 remain, which PDF 1.4 tells a
+reader to ignore and veraPDF accepts: /ActualText in a marked-content
+property list (PDF 1.5: the 908 soft hyphens and folio 100's « ∛2 »),
+/Tabs on the pages with links and /Scope on a table's header cells. A
+reader of PDF 1.4 alone would read a soft hyphen as the hyphen it draws.
 
 Usage: python3 tools/pdfa.py gramatiko.pdf     (rewrites it in place)
 """
@@ -34,7 +50,7 @@ import pypdf
 from pypdf.generic import (ArrayObject, DecodedStreamObject, DictionaryObject,
                            NameObject, NumberObject, TextStringObject)
 
-PART = '2'
+PART = '1'                  # PDF/A-1 (29 November 2026); tools/compact.py and verapdf.sh follow it
 ICC = 'sRGB.icc'
 ICC_NAME = 'sRGB IEC61966-2.1'
 

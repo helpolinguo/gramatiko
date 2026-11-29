@@ -29,8 +29,8 @@ piece of work starts again from `main`, and it is a new pull request.
 
 The volume compiles, always, and the twelve checks run against it:
 
-    make -f build.mk          # gramatiko.pdf, its word spaces, its tags, PDF/A-2a (pypdf)
-    make -f build.mk validate # PDF/A-2a, by veraPDF
+    make -f build.mk          # gramatiko.pdf, its word spaces, its tags, PDF/A-1a (pypdf)
+    make -f build.mk validate # PDF/A-1a, by veraPDF
     make -f build.mk checks   # the twelve checks
 
 Two of them are expected to speak, and a third figure that moves without
@@ -46,7 +46,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,516 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 200 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 206 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED SIXTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -249,9 +249,9 @@ between words. A change to that tool is checked by rendering every page
 against the previous build: not one pixel may move. And by a search in
 Apple Books, which no reader here stands in for: it ignored a space font
 that every other reader read. Then `tools/tags.py` tags it from the
-transcription as `html.py` reads it, `tools/pdfa.py` makes it PDF/A-2a,
-`tools/compact.py` packs its small objects into object streams (pikepdf)
-and touches no stream, and `make -f build.mk validate` (veraPDF, Java,
+transcription as `html.py` reads it, `tools/pdfa.py` makes it PDF/A-1a,
+`tools/compact.py` writes it last through qpdf (pikepdf) and touches no
+stream -- no object streams, which PDF/A-1 does not have, and `make -f build.mk validate` (veraPDF, Java,
 fetched by Maven) must say PASS. The validator checks that the structure exists, not that it is
 true: `tags.py` stops the build on any line of the PDF that finds no place
 in the transcription.
