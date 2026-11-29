@@ -6041,7 +6041,9 @@ the tags follow the transcription.
 
 pdftotext: 917 lines changed, each by its last hyphen become U+00AD, and
 nothing else. Whether Apple Books' search now finds a word across its
-break is for the commissioner's device to say.
+break is for the commissioner's device to say. (It does -- and no phrase
+that crosses a line end, hyphenated or not: see « Apple Books' search does
+not cross a line end », below.)
 
 **FOUND ON THE WAY: CHECK 2 HAS CHECKED NOTHING SINCE 25 AUGUST.** It
 compares the PDF with the transcription line by line, and would have been
@@ -6419,3 +6421,50 @@ photographs, saturated, cannot weigh a stroke (the darkness of a letter,
 1925's against ours, is 0.998 in the notes and 0.881 in the body, but the
 body's heavier strokes saturate more, which alone could make that
 difference). The scan, at 300 dpi and in grey, could.
+
+## Apple Books' search does not cross a line end
+
+**THE SPACE WAS NOT MISSING: APPLE BOOKS READS A LINE END AS A LINE END,
+AND ITS SEARCH DOES NOT CROSS ONE.** The commissioner searched folio 114's
+« res- / pektez ed obediez » and Apple Books gave « respektezed obediez
+sua gepatri », found only by typing « respektez »; the same at every soft
+hyphen tried: folio 25's « repre- / zentar la ideo », 39's « pro- / menas
+kun sua », 49's « ra- / diko e konstitucas ». The PDF has the space, a
+space glyph in its place: pdftotext and pdfplumber read it.
+
+Copied from Apple Books on the iPad, folio 25, across the soft hyphen and
+an ordinary line end:
+
+    ne suficus por reprezentar
+    la ideo dil substantivo e ta dil pluralo, quale omna instante
+    en l'Italiana
+
+Apple Books reads the volume right, and does more than was asked: it takes
+the soft hyphen away and carries « zentar » up to the line above, whole;
+the next line begins at « la ». What it does not do is match a typed space
+against a line end. « procedo por pluralo », across an ordinary line end of
+the same page, no hyphen anywhere, is not found either. And its list of
+results prints the line end as nothing, which reads as a lost space:
+« reprezentarla ideo ».
+
+**Tried before the copy settled it.** Each test was a copy of the volume
+changed on folios 25, 39, 49 and 114 only, with not one pixel moved, each
+searched on the iPad (29 November 2026):
+
+| test | the break | Apple Books |
+|---|---|---|
+| 1 | soft hyphen, and a space glyph after it at the line's end | joined, « reprezentarla » |
+| 2 | soft hyphen, the space after the resumed fragment written as two half spaces | joined, « reprezentarla » |
+| 3 | the hyphen's ActualText the rest of the word, the fragment's empty | « reprezentar la ideo » not found |
+| 4, folio 25 | soft hyphen, the fragment and its space one ActualText, « zentar » and a space | joined, « reprezentarla » |
+| 4, folio 39 | soft hyphen, the space after the fragment read as U+00A0 | joined, « promenaskun » |
+| 4, folio 49 | a plain hyphen, no ActualText, as before the soft hyphens | not found: the word is not joined |
+| 4, folio 114 | the hyphen's ActualText empty | neither « respektez ed » nor « res pektez » |
+
+So the soft hyphen does what it was put there for: without it (test 4,
+folio 49) Apple Books does not join a word broken across two lines; with
+it, the word is found whole. Nothing in the volume changes. A phrase that
+crosses a line end cannot be found in Apple Books, hyphen or none, and no
+form of the break tried here changes that: the line end is Apple's reading
+of the page's geometry, and one line of the facsimile is one line of the
+PDF.
