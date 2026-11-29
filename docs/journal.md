@@ -6736,3 +6736,120 @@ commissioner; they are the stem, and are kept.
 **What moved.** One PDF page (234, folio 232) at 100 dpi, inside the
 fleuron's box; its text the same; 4,790 bytes of outlines. veraPDF 2a
 PASS; the checks as on `main`. Witnesses 191 -> 194.
+## The portrait, descreened and restored
+
+**THE PLATE'S SCREEN WAS AS FINE AS THE SCAN, AND THE FACE CAME OUT AS A
+CHEQUER.** The portrait of leaf 7 was the cut-out
+`ornaments/portrait-3.png`, 724 x 1066 px at 300 dpi. Its halftone screen,
+measured by FFT, is a 45-degree screen of 2.94 px -- some 100 lines to the
+inch -- and the scan resolved it dot by dot. Tracing it would have turned
+it to blots; the commissioner asked for it descreened, and supplied
+another print of the same photograph: an « In Memoriam Louis de Beaufront
+» page, photographed (`ornaments/portrait-memoriam.jpg`, 1632 x 2532 px).
+There the photograph is reproduced larger and cropped closer, the face
+about twice the size under a screen of 3.58 px of that photograph -- 1.77
+px of the plate's.
+
+**The memorial cannot replace the plate: it lacks the plate's
+background, shoulders and frame. It is used where it is better.**
+`tools/portrait.py` writes `ornaments/portrait-3-restored.png`:
+
+| | |
+|---|---|
+| registration | scale 0.495, no rotation (correlation 0.950 of both prints smoothed at 3 px), then a homography by ECC (0.944) |
+| the memorial covers | 44 % of the plate: the head and chest |
+| tones | 1925's: its local mean (8 px) wherever the memorial is used |
+| detail | the memorial's, scaled by 1.003, the ratio of the two prints' contrast in the band 3-12 px, against the plate descreened only |
+| agreement with 1925, smoothed at 3 px | mean -0.04, rms 3.3 grey levels |
+| outside the memorial | the plate descreened (sigma 1.42), its moire notched, its dust taken out, smoothed but for its edges, its frame's edge cleaned, its grain matched to the memorial's |
+| output | 1086 x 1599 px, 1.5 times the plate, the cut-out's box |
+
+(The table as it stands after the seam below; first written, it gave 48 %,
+1.007, a correlation of 0.948 and 0.941, and the plate outside the
+memorial descreened at sigma 2.0.)
+
+Given up on the way: SIFT feature matching between the two screens (28
+inliers of 56, the memorial's whole page laid inside the plate); a crop
+of the memorial with its white margin, which the local means took in and
+drew as a pale frame; a 10 px seam, where the change of grain showed at
+the memorial's corners -- now 40 px, all of it in background and jacket.
+The plate outside the memorial was first descreened at sigma 1.42, the
+screen's own cut, and kept a mottle of 4.7 grey levels where the composite
+carries 1.3-2.3; 2.0 brought it to 2.2 -- and that was not enough: see
+the seam, below.
+
+`\VUportraitImage` lays the restoration, the cut-out one `\renewcommand`
+away. The reading page lays it too: 32 levels of alpha there, not 8 -- the
+halftone's grain bore eight, a continuous tone would come out in steps of
+36 grey levels -- and its PNG is 106 kB against the halftone's 192
+(116 kB as first restored).
+
+**What moved.** One PDF page (5, leaf 7) at 100 dpi, inside the plate's
+box; its text the same; the PDF 100,759 bytes heavier than `main`'s,
+`index.html` 116,332 bytes lighter. veraPDF 2a PASS; the checks as on
+`main`. Witnesses 191 -> 197 (194 -> 200 once merged after the fleuron).
+
+**The seam, seen by the commissioner.** « On the bottom (particularly
+the bottom left) of the more detailed image, the transition makes it
+quite obvious it is a composite. » It did, and by five things at once,
+four of them measured on the plate:
+
+| | the plate, as first restored | the memorial | the plate now |
+|---|---|---|---|
+| mottle, 2-12 px (std), jacket / background | 4.9 / 5.1 | 1.4-2.5 / 3.75 | 2.10 / 2.10 |
+| fine grain, under 2 px of the output, jacket / background | 0.38 / 0.46 | 1.17 / 1.74 | matched, tone by tone |
+| moire's grid, 33-48 px, strongest peak in the background | 35,504 | | 13,744 |
+| light specks of dust, 14 grey levels off the 5 px median | 1,333 (and 201 dark) | | 0 |
+
+And a fifth, the memorial's own: a light vertical scratch down
+its photograph, 79 px from its left edge, +3.3 grey levels, +5 at the
+bottom, which the fade laid straight into the bottom left. The plate's
+mottle -- its screen beating against the scan's grid -- is taken out by a
+bilateral filter (colour 9, space 5 px, three passes), which keeps the
+shoulders and the frame line (104 % of their gradient) and the tones
+(-0.27 grey level on average); the grid by three notches in the
+spectrum; the dust by a median; the scratch by trimming the memorial 114
+px on the left rather than 14, background and shoulder the plate has
+anyway. Then the plate, smoother than the memorial, is given the
+memorial's fine grain where it shows: noise of the memorial's spectrum,
+its amplitude measured tone by tone on flat ground, no content drawn, the
+seed fixed so the output is the same at every run.
+
+Given up: the notch over the whole plate, which rang where the
+photograph meets the white margin and drew a band along all four sides
+(it is now faded in from 50 px inside the edge, full from 100); the
+detail gain measured against the plate once smoothed, which turned the
+memorial's detail down to 0.877 -- it is measured against the plate
+descreened only, 1.003. The `make` rule now names the ornaments, which it
+did not: the volume called itself up to date with the first restoration
+laid in it.
+
+**The frame's edge, seen once the seam was gone.** At the bottom left,
+enlarged, white bites stood along the frame where the first restoration
+had blurred them: the halftone reached the plate's edge unevenly, and
+paper shows inside the white gap -- 14 to 48 % of the rows lighter by 8
+grey levels at 4 to 10 px in, none from 12 -- and the rule has breaks,
+one just above the bottom left corner. The bilateral filter keeps them as
+edges, crisp. The dust filter never saw them: they join the gap, they are
+not specks. A bite is short along the edge, where the gap and the tones
+beside it are long: a grey opening 61 px along each side keeps the long,
+and nothing within 11 px of the gap (faded out at 16) may stand lighter
+than it by more than 4 grey levels; the rule and the gap are their own
+median along the side. The band changes by more than 4 on 10.1, 5.6, 2.1
+and 8.5 % of its pixels (left, right, top, bottom). The corners, where two
+sides cross, are built from the two sides' profiles: the frame is nested
+rectangles -- margin, rule, gap, photograph -- and a pixel's layer is the
+outermost either side gives it.
+
+Given up on the way: the median along the side as the reference (it takes
+in the bites where they run on, along the bottom); a 25 px opening (the
+bottom's fringe survived it); the corners left alone (1925's bite and
+broken rule at the bottom left became a square knot where both sides
+stopped), then mitred (diagonal joins: the two sides' profiles differ by a
+pixel). And the gap first taken as the lightest column from 5 px in: the
+frame is not square in the cut-out's box -- its gap lies 11 to 7 px from
+the left edge, 8 to 13 from the right, top to bottom -- and at the bottom
+right the margin, 6 px deep, was taken for it. The gap is now the light
+line after the rule, fitted straight.
+
+The PNG goes 1,345,387 -> 1,306,439 bytes.
