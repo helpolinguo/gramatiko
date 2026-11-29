@@ -122,7 +122,10 @@ SKIP_THEN_TEXT = {'VUnotes': 1, 'VUserre': 1,
                     # set flush right short of the margin, then the line:
                     # « 3.47mmL. de Beaufront. » Both came after check 2
                     # stopped looking.
-                    'VUetroit': 1, 'VUauFer': 1}
+                    'VUetroit': 1, 'VUauFer': 1,
+                    # The word space of a title line, widened by a measured
+                    # length, then the line (leaf 7).
+                    'VUespaceMots': 1}
 # Commands whose argument is kept (it carries text).
 SPEAKING = {'textbf', 'textit', 'textsc', 'emph', 'textrm', 'MakeUppercase',
              'textsuperscript'}

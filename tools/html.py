@@ -201,7 +201,7 @@ def mm(x):
 # wrapping disappears.
 # \VUcorrige{as printed}{as set}: the page reads what the PDF sets.
 TRANSPARENT = {'VUcorrige': (2, 1),
-                 'VUetroit': (2, 1), 'VUserre': (2, 1), 'VUdecale': (2, 1),
+                 'VUetroit': (2, 1), 'VUespaceMots': (2, 1), 'VUserre': (2, 1), 'VUdecale': (2, 1),
                  'VUcentreDA': (5, 4), 'textnormal': (1, 0), 'mbox': (1, 0)}
 TAGS = {'VUgras': ('<b>', '</b>'), 'textbf': ('<b>', '</b>'),
            'textit': ('<i>', '</i>'), 'emph': ('<i>', '</i>'),

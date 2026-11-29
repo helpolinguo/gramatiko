@@ -170,13 +170,21 @@ principi kam Esperanto, ma ube ta principi aplikesis kun rigoro\nl
 %    KOMPLETA...    754   63,84    2,540      60,20      10,63pt      2
 %    DI LA          919   77,79    1,439       7,03       6,02pt    224
 %    LINGUO...     1063   89,98    3,852      89,15      16,12pt    117
+%  (The letter-spacing set was 102, not the 117 found; the line came out
+%  86.2 mm, 3 mm short. And KOMPLETA's 25 letters ran into 16 clusters.
+%  Both measured again on 29 November 2026, as leaf 7's title lines below
+%  -- the same photographed spread, « Kompleta Gramatiko-003.png », its
+%  scale from KOMPLETA's 60.20 mm: LINGUO is a wide face (ink 1.055 of
+%  XCharter's, no narrowing), letter-spacing 103 and word spaces 1.37 mm
+%  wider; KOMPLETA a narrow one, 0.84, letter-spacing 89, word spaces
+%  1.89 mm wider. Residuals 0.20 mm rms on 21 and 25 letters' centres.)
 % ===================================================================
 
 % --- Leaf 5 (folio 1): half title ----------------------------------
 \begin{VUpage}[5]{}
-\VUcentreA{63.84mm}{10.63pt}{-5}{KOMPLETA GRAMATIKO DETALOZA}
+\VUcentreA{63.84mm}{10.63pt}{0}{\VUetroit{0.84}{\textls[89]{\VUespaceMots{1.89mm}{KOMPLETA GRAMATIKO DETALOZA}}}}
 \VUcentreA{77.79mm}{6.02pt}{264}{DI LA}
-\VUcentreA{89.98mm}{16.12pt}{102}{LINGUO INTERNACIONA IDO}
+\VUcentreA{89.98mm}{16.12pt}{103}{\VUespaceMots{1.37mm}{LINGUO INTERNACIONA IDO}}
 \end{VUpage}
 
 % --- Leaf 6 (folio 2): blank ----------------------------------------
@@ -219,11 +227,35 @@ principi kam Esperanto, ma ube ta principi aplikesis kun rigoro\nl
 %  the fore-edge of the neighbouring leaf. \VUcentreA lays it in an
 %  \hbox and not in a paragraph: it overruns as in the facsimile
 %  instead of folding.
+%
+%  THE TWO TITLE LINES ARE A NARROW FACE, OPEN-SPACED; THEY WERE SET
+%  WIDE AND SQUEEZED. The commissioner, on 29 November 2026: « In the
+%  original, LINGUO INTERNACIONA IDO has much more space between the
+%  letters. » It was set at 24.10 pt, tracking -79: XCharter's wide
+%  capitals brought to the measured width by squeezing them, so that its
+%  21 letters ran together in five clusters, and its capitals stood 68 px
+%  high against the 77 px measured above. « KOMPLETA GRAMATIKO DETALOZA »,
+%  narrowed to 0.702 but not spaced, ran its 25 letters into 19 clusters
+%  and fell 10 mm short: 74.3 mm against 84.5 -- its narrowing, 0.702,
+%  came from nowhere the transcription records.
+%  MEASURED on the commissioner's photographed spread (Drive, « Kompleta
+%  Gramatiko-004.png »), whose scale is 2.000 times this volume's at 300
+%  dpi on seven other lines of the page and on the plate (1.997 to 2.003):
+%  every letter of both lines stands apart in 1925. By the rule of
+%  \VUetroit (the preamble): the size from the capitals, 77 px, that is
+%  27.65 pt at XCharter's 0.671; the narrowing from the letters' ink
+%  width, each letter of XCharter set alone: 78.9 mm in 1925 against
+%  112.0 mm, 0.70, and for KOMPLETA 70.3 against 97.4, 0.72; then the
+%  letter-spacing and the word space from the 21 and 25 letters' centres,
+%  by least squares: 36 and 3.11 mm, 46 and 2.45 mm. Residuals 0.23 and
+%  0.27 mm rms, the difference of two designs. A first cut kept KOMPLETA's
+%  0.702 as « within the photograph's blur »: a measurement is not kept
+%  by judgement.
 % -------------------------------------------------------------------
 \begin{VUpage}[7]{}
-\VUcentreA{10.71mm}{18.68pt}{0}{\VUetroit{0.702}{KOMPLETA GRAMATIKO DETALOZA}}
+\VUcentreA{10.71mm}{18.68pt}{0}{\VUetroit{0.72}{\textls[46]{\VUespaceMots{2.45mm}{KOMPLETA GRAMATIKO DETALOZA}}}}
 \VUcentreA{20.36mm}{6.30pt}{362}{DI LA}
-\VUcentreA{27.94mm}{24.10pt}{-79}{LINGUO INTERNACIONA IDO}
+\VUcentreA{27.94mm}{27.65pt}{0}{\VUetroit{0.70}{\textls[36]{\VUespaceMots{3.11mm}{LINGUO INTERNACIONA IDO}}}}
 \VUcentreA{40.00mm}{5.90pt}{242}{DA}
 \VUcentreA{45.17mm}{8.80pt}{282}{\VUgras{L. de BEAUFRONT}}
 \VUcentreA{49.06mm}{5.90pt}{222}{PREZIDERO DI LA FRANC-IDISTA SOCIETO}
