@@ -200,6 +200,13 @@ T = [
   '\\VUcorrige{cigari}{sigari}', 1),
  ('typo: folio 150, « amesar »', 'content/20-part2.tex',
   '\\VUcorrige{amar}{amesar}', 1),
+ # LEAF 4: THE WHITE UNDER « OPINIONI PRI IDO » (29 November 2026), measured
+ # on the photograph's baselines: the title 2.20 bp and the section 10.48 bp
+ # too high, against an upper section true to 0.14 bp.
+ ('leaf 4: the title of « Opinioni » on its baseline', 'content/00-front-matter.tex',
+  '\\VUcentreA{119.35mm}{9.92pt}{73}{\\VUgras{Opinioni pri Ido.}}', 1),
+ ('leaf 4: the white under the title', 'content/00-front-matter.tex',
+  '\\VUblanc{28.84pt}« \\textit{La gramatiko', 1),
  # PAGE-END LINES RUN TO THE MARGIN (28 November 2026): a note or a
  # paragraph continued on the next page ends its page on a FULL line in the
  # facsimile; 33 of them were set ragged, missing \parplein -- 17 notes, 16
