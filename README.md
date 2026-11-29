@@ -68,7 +68,12 @@ pypdf does not write (pikepdf, that is qpdf: 452 KB).
 checks that with veraPDF, which needs Java and Maven to fetch it. The tools need
 Python 3 with `numpy`, `Pillow` and `opencv-python`; the scan-facing ones also
 want `pdftotext`, `pdfinfo` and `pdftoppm` (poppler). The 167 MB scan is not in the
-repository — the transcription and the composed volume are.
+repository — the transcription and the composed volume are. The cover's
+emblem is a redrawing, `ornaments/vignette-3-roboto.pdf`, its lettering set
+in Roboto (`vignette-3-trace.pdf` keeps 1925's letters, traced);
+`tools/emblem.py` makes both again from the cut-out
+`ornaments/vignette-3.png`, with `potracer`, `fontTools` and TeX Live's
+Roboto -- the build itself only reads the PDF.
 
 ## One file per topic
 
@@ -183,7 +188,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **186** witnesses.
+It exits non-zero if any fix has gone missing. It checks **191** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

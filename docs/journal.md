@@ -6611,3 +6611,99 @@ pages set tight are letter-spaced » came in).
 **Not touched**: the title's face. 1925 sets « Opinioni pri Ido. » in a
 smaller, letter-spaced grotesque; ours is the bold serif. Its baseline
 is now 1925's.
+
+## The cover's emblem, redrawn
+
+**THE COMMISSIONER ASKED FOR THE COVER'S EMBLEM CLEANED AND VECTORIZED.**
+The emblem -- a white six-pointed star on a black disk, « IDO » in the
+star, « LINGUO INTERNACIONA » / « DI LA DELEGITARO » round it, a ring
+outside -- was the cut-out `ornaments/vignette-3.png`, 256 x 251 px for
+22.38 mm, its black disk spotted with the grain of the green cover paper.
+It is now `ornaments/vignette-3-trace.pdf`, drawn by `tools/emblem.py` from
+that cut-out, and it is a REDRAWING: the preamble says so at
+`\VUvignette`, and one `\renewcommand` lays the cut-out again.
+
+**What is constructed.** The ring, the disk and the star are geometry,
+measured on the cut-out, sub-pixel (the alpha's 0.5 crossing along each
+ray):
+
+| | |
+|---|---|
+| black disk | r 92.34 px, circle rms 0.33 px |
+| ring | r 117.92-121.36 px, rms 0.60 and 0.52 |
+| centres (disk, ring's two edges, star) | within 0.72 px of one another: one centre |
+| star's twelve edges | straight lines, rms 0.12-0.31 px |
+
+**The star is not a regular hexagram, and is not drawn as one.** Its
+vertices, each the intersection of two fitted edges: the four side points
+at +-27.2 degrees from the horizontal (not 30), r 88.64 px; the top and
+bottom points at r 86.88; the inner corners at r 43.47 (horizontal) and
+41.72 (diagonal) -- 0.48 of the points' radius, where two triangles would
+give 0.577. The circles fit to 0.3-0.6 px, so the scan is not distorted:
+this is the block. `tools/star.py` had found the same, « engraved by hand,
+its points depart from their place by 1.1 to 2.9 degrees », and read it as
+error around a regular star; measured edge by edge, the four side points
+all lean the same way, by 2.2 to 3.9 degrees, and the star is symmetric
+about its two axes to 1.4-2.4 px. It is drawn with that symmetry, each
+vertex the mean of its mirror images. A regular hexagram on the same
+centre and points would move the side points 4.3 px (0.4 mm) and the inner
+corners 8.6 px.
+
+**What is traced.** The lettering -- 1925's condensed grotesque, cut for
+this block -- is not set in a font: the alpha enlarged four times
+(bicubic), cut at half, traced by potrace (`potracer`). Its weight is
+1925's: 2,880 px at half ink in the vector against 2,908 in the cut-out
+(99 %); the cut-out's total alpha is 5 % more, its grey fringe and grain.
+
+**What is grain.** A first cut dropped every black component under 12 px
+and took two pieces of letters with the grain: the middle arm of
+INTERNACIONA's first E, printed detached (9 px, 3.0 px from its stem) --
+the E read as a C -- and the top of the N after it (4 px, 3.6 px away).
+Now a component of 30 px is a letter, a smaller one of 4 px or more within
+4 px of a letter a piece of it, and the rest grain: 34 specks of 1 to 6 px,
+in the star's points and along the ring. The disk's own grain, and the
+star's, go with the geometry.
+
+**What moved.** The cover alone (PDF page 1, at 100 dpi), inside the
+emblem's box; its centre within 0.06 mm of the cut-out's; the cover's text
+the same. 2,157,787 bytes, 11 KB less. veraPDF 2a PASS; the checks as on
+`main`. The preamble's « the only place in the volume where the
+transcription ... becomes a facsimile », written of the fleuron, was never
+true -- the portrait and the emblem were cut from the scan too --
+corrected where it stands. Witnesses 186 -> 189, one repointed (« vignette
+asked for », now through `\VUvignette`).
+
+**Then the lettering in a font.** The commissioner asked whether the
+lettering could be set in a font. Measured letter by letter
+(`letter_table` in `tools/emblem.py`): the legend is a REGULAR-WIDTH bold
+grotesque -- an N 0.85 of its cap height wide, stems 0.19 (upper arc) to
+0.22 (lower) of it -- on baselines at r 97.3 px (upper arc, the letters
+standing on the inner circle) and 115.0 (lower, hanging from the outer),
+cap heights 15.95 and 16.55 px; « IDO » is CONDENSED -- D 0.65, O 0.68,
+stem 0.18, cap height 37 px.
+
+| face | stem / cap | N | D | O |
+|---|---|---|---|---|
+| 1925, the legend | 0.19-0.22 | 0.85 | | |
+| 1925, « IDO » | 0.18 | | 0.65 | 0.68 |
+| Nimbus Sans Bold (Helvetica) | 0.206 | 0.81 | 0.83 | 0.96 |
+| Nimbus Sans Narrow Bold | 0.171 | 0.67 | 0.70 | 0.79 |
+| Roboto Bold | 0.205 | 0.81 | 0.77 | 0.85 |
+| Roboto Condensed Bold | 0.203 | 0.70 | 0.65 | 0.72 |
+
+Two first cuts, given up: six CONDENSED faces, each letter put where
+1925's stands and stretched to 1925's width -- 1925's hand spacing came
+with the positions (« DELE GIT ARO »), and the stretching, up to x1.6,
+made the bold heavy; it was needed only because the legend's letters are
+not condensed at all.
+
+Set properly -- each face at its own width, each arc at 1925's cap height
+and on its baseline, letter-spaced evenly from 1925's first letter's start
+to its last letter's end, « IDO » centred on 1925's -- Helvetica and Roboto
+were shown beside the cut-out and the trace. **The commissioner chose
+Roboto**: Roboto Bold for the legend (+0.92 px between letters on the
+upper arc, +3.40 on the lower, which 1925 spaces wider), Roboto Condensed
+Bold for « IDO » (69.2 px against 1925's 67). `\VUvignette` lays
+`ornaments/vignette-3-roboto.pdf`, 5,927 bytes: outlines only, no font
+embedded (`pdffonts` lists none). The trace stays, one `\renewcommand`
+away, and the cut-out with it. Roboto is under the Apache License 2.0.

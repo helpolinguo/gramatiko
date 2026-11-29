@@ -364,8 +364,18 @@ T = [
  # still asks for them where they are.
  ('plates asked for in ornaments/', 'preamble.tex',
   '{ornaments/', 3),
- ('vignette asked for in ornaments/', 'content/00-front-matter.tex',
-  '{ornaments/vignette-3}', 1),
+ # Repointed 29 November 2026: the cover asks for \VUvignette, the preamble
+ # names the plate -- the redrawing, the cut-out one \renewcommand away.
+ ('vignette asked for through \\VUvignette', 'content/00-front-matter.tex',
+  '{22.38mm}{\\VUvignette}', 1),
+ ('vignette: the redrawing named in the preamble', 'preamble.tex',
+  '\\newcommand{\\VUvignette}{ornaments/vignette-3-roboto}', 1),
+ ('vignette: the redrawing, lettering in Roboto', 'ornaments/vignette-3-roboto.pdf', None, 0),
+ ('vignette: the redrawing, lettering traced', 'ornaments/vignette-3-trace.pdf', None, 0),
+ ('vignette: the lettering set on 1925\'s measurements', 'tools/emblem.py',
+  'def set_legend', 1),
+ ('vignette: the tool that redraws it', 'tools/emblem.py',
+  'def symmetric_star', 1),
  ('bookmarks: APENDICI group', 'content/90-marks.tex',
   'count -10 {APENDICI}', 1),
  ('bookmarks: Tabelo page 227', 'content/90-marks.tex',
