@@ -80,7 +80,7 @@ Konseque ol uzesas por formacar substantivi qui expresas *pasiva stando*, sen ir
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 115 (sen numero en la libro)
 
-> (1) Nula konfundo esas posibla inter ica lasta uzo di la radiko **es** ed olua uzo en la verbi pasiva, pro la dicerno inter la radiki verbala e la radiki neverbala (o nomala) quan omnu facas instinte. Nulu inklinesas komprenar : **amar** = *esar amo*, ma komprenas lu kom *abreviuro* di **am(at)esar.**La Komitato dil Delegitaro quik adoptis la propozita radiko **es** por **esar** e la uzo supere expozita. On lektas lo yena, pag. 24 di *Compte Rendu des Travaux du Comité* : « On varme aprobis la identigo dil sufixo **ec** al radiko dil verbo *esti* (*esar*), e la logikal klareso qua rezultas de olu por la verbi dil tipo **utilesar** e la korespondanta substantivo (**utileso**). »
+> (1) Nula konfundo esas posibla inter ica lasta uzo di la radiko **es** ed olua uzo en la verbi pasiva, pro la dicerno inter la radiki verbala e la radiki neverbala (o nomala) quan omnu facas instinte. Nulu inklinesas komprenar : **amesar** = *esar amo*, ma komprenas lu kom *abreviuro* di **am(at)esar.**La Komitato dil Delegitaro quik adoptis la propozita radiko **es** por **esar** e la uzo supere expozita. On lektas lo yena, pag. 24 di *Compte Rendu des Travaux du Comité* : « On varme aprobis la identigo dil sufixo **ec** al radiko dil verbo *esti* (*esar*), e la logikal klareso qua rezultas de olu por la verbi dil tipo **utilesar** e la korespondanta substantivo (**utileso**). »
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 186 (sen numero en la libro)
 
