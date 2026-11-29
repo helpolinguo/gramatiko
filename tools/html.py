@@ -77,8 +77,8 @@ PDF_NAME = 'Kompleta Gramatiko.pdf'
 # (\VUportraitImage): ornaments/portrait-3-restored.png, descreened and
 # restored by tools/portrait.py. A continuous tone is not a grain: eight
 # levels would cut its gradients in steps of 36 grey levels. 32 levels (steps
-# of 8), and the PNG is LIGHTER than the halftone's at 8 -- 109 kB against
-# 192 (16 levels: 64 kB; 64: 174 kB). The width stays 650.
+# of 8), and the PNG is LIGHTER than the halftone's at 8 -- 106 kB against
+# 192 (16 levels: 61 kB; 64: 169 kB). The width stays 650.
 PORTRAIT = os.path.join(ROOT, 'ornaments', 'portrait-3-restored.png')
 PORTRAIT_LEAF = 7     # the title page, where the plate is laid
 PORTRAIT_WIDTH = 650

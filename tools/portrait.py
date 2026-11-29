@@ -57,6 +57,19 @@ HOW.
   grey levels off its 5 px median, under 15 px, is given the median --
   1,333 bright specks and 201 dark at that threshold (at 10, 4,495: the
   halftone's own residue, left alone).
+- THE PLATE'S EDGE. The halftone reached the plate's edge unevenly: paper
+  shows in light bites up to 11 px inside the white gap (14 to 48 % of the
+  rows lighter by 8 grey levels at 4 to 10 px in, none from 12), and the
+  rule has breaks. Kept crisp by the bilateral filter, they stood along the
+  frame as white bites -- seen at the bottom left once the seam was gone. A
+  bite is short along the edge, the gap and the tones beside it long: a grey
+  opening 61 px along each side keeps the long, and nothing within 11 px of
+  the gap (faded out at 16) may stand lighter than it by more than 4; the
+  rule and the gap are their own median along the side; the corners are
+  built from the two sides' profiles (see edges()). The band changes by more
+  than 4 on 10.1, 5.6, 2.1 and 8.5 % of its pixels (left, right, top,
+  bottom). The frame is not square in the cut-out's box: its gap lies 11 to
+  7 px from the left edge, 8 to 13 from the right, top to bottom.
 - THE GRAIN. Smoothed of its moire, the plate's area was smoother than
   the memorial's, and the seam showed by that alone: fine grain (the band
   under 2 px of the output) 0.38 in its jacket against the memorial's 1.17,
@@ -80,7 +93,7 @@ HOW.
 - Output at 1.5 TIMES the plate's resolution (1086 x 1599, 450 dpi at
   61.30 mm): the memorial's detail, 1.77 px of the plate, is finer than
   the plate's grid, and 1.5 holds it (Nyquist at 1.33 px of the plate);
-  twice (1448 x 2132) makes the PNG 2.01 MB against 1.31.
+  twice (1448 x 2132) makes the PNG 2.00 MB against 1.31.
 - Agreement with 1925, smoothed at 3 px, inside the memorial: mean -0.04,
   rms 3.3 grey levels of 255.
 
@@ -89,7 +102,11 @@ of 2.0 (its frame line kept at 1.42), matched on fine texture only (3 px):
 it left the moire's mottle, which is coarser, and the commissioner saw the
 seam at the bottom left; the detail gain measured against the plate once
 smoothed (0.877: the memorial's detail turned down with the moire); the
-notch over the whole plate (the band at the edges); SIFT feature
+notch over the whole plate (the band at the edges); the edge's bites given
+the median along the side (it took in the bites where they run on, at the
+bottom); its corners left (a square knot of 1925's bite and broken rule at
+the bottom left), then mitred (diagonal joins); the gap taken as the
+lightest column from 5 px in (the margin, at the bottom right); SIFT feature
 matching, which, between two different screens, found 28 inliers of 56
 and laid the memorial's whole page, title and frame, inside the plate; a first crop of the memorial with its
 white margin, which the local means took in and drew as a pale frame.
@@ -114,6 +131,7 @@ CROP = (190, 470, 1300, 1950)           # the memorial's photograph on its page,
 TRIM = (30, 114, 22, 22)                # top, left, bottom, right: margin, frame -- and the scratch -- off
 BILATERAL = (9, 5, 3)                   # the moire's mottle out of the plate: colour, space, passes
 SPECK = (14, 15)                        # dust: grey levels off the 5 px median, under this many px
+EDGE = (61, 4.0, 11, 16)                # the plate's edge: opening along it (px), lift, full to, faded out at
 
 
 def plate():
@@ -181,6 +199,99 @@ def despeckle(a):
     return out, int(small.sum())
 
 
+def along(strip, n=41):
+    """The median of each column of `strip` over n rows: along an edge laid on axis 0."""
+    k = n // 2
+    pad = np.pad(strip, ((k, k), (0, 0)), mode='edge')
+    return np.median(np.lib.stride_tricks.sliding_window_view(pad, n, axis=0), axis=-1).astype(np.float32)
+
+
+def edges(a, depth=30, corner=14):
+    """The plate's edge. The rule and the white gap that frame the photograph are, side by side,
+    their own median along the side (41 px): straight as printed, without their dust and breaks.
+    Inside the gap the halftone reached the plate's edge unevenly, and paper shows in light
+    bites up to 11 px deep -- crisp, once the bilateral filter has kept them as edges. A bite is
+    SHORT along the edge, where the gap, the step down from it and the tones of background and
+    jacket are long: a grey opening along the side, EDGE[0] px, keeps the long and drops the
+    short, and nothing there may stand lighter than it by more than EDGE[1] -- full to EDGE[2] px
+    inside the gap, faded out at EDGE[3].
+    THE CORNERS, `corner` px square, where two sides cross, are built from the two sides'
+    profiles (their medians 40 px from the corner). The frame is nested rectangles -- margin,
+    rule, gap, photograph: a pixel's layer is the outermost either side gives it, and its
+    value that side's profile there; and a pixel of the photograph may stand no lighter than
+    the lighter of the two sides' steps down from the gap, plus the same lift. Left to
+    themselves, the corners kept the bottom left's break in the rule and bite in the
+    photograph as a square knot, where both sides stopped; a mitre -- the side whose gap the
+    pixel lies further outside of -- drew diagonal joins, the two sides' profiles differing
+    by a pixel."""
+    L, lift, full, fade = EDGE
+    out = a.copy()
+    changed, sides, fits = [], [], []
+    for view in (lambda x: x[:, :depth], lambda x: x[:, ::-1][:, :depth],
+                 lambda x: x.T[:, :depth], lambda x: x[::-1].T[:, :depth]):
+        strip = view(out)                       # a view: what is written lands in `out`
+        s = np.ascontiguousarray(strip)
+        # THE GAP is the light line inside the rule: from the margin inward, the first fall of 40
+        # grey levels is the rule, its darkest point within 6 px, the gap the lightest within 8
+        # after it. Not « the lightest from 5 px in »: the frame is not square in the cut-out's
+        # box -- the gaps drift 4 to 5 px over the plate's height, the bottom one wider -- and at
+        # the bottom right the margin, 6 px deep, was taken for the gap. Row by row the gap is
+        # thrown by the bites and, near a corner, by the other side's frame: the sides are
+        # straight, the gap a line fitted to its middle rows.
+        sm = cv2.blur(s, (1, 41))
+        peak = np.zeros(s.shape[0], int)
+        for i, row in enumerate(sm):
+            enter = int(np.argmax(row < row[0] - 40))
+            rule = enter + int(np.argmin(row[enter:enter + 6]))
+            peak[i] = rule + int(np.argmax(row[rule:rule + 8]))
+        mid = np.arange(60, s.shape[0] - 60)
+        gap = np.round(np.polyval(np.polyfit(mid, peak[mid], 1), np.arange(s.shape[0]))).astype(int)
+        fits.append((int(gap[0]), int(gap[-1])))
+        d = np.arange(s.shape[1])[None, :] - gap[:, None]
+        med = along(s)
+        opened = cv2.morphologyEx(s, cv2.MORPH_OPEN, np.ones((L, 1), np.uint8), borderType=cv2.BORDER_REPLICATE)
+        w = np.clip((fade - d) / float(fade - full), 0, 1) * (d >= 1)
+        new = np.where(d <= 0, med, s - w * np.maximum(s - (opened + lift), 0))
+        rows = slice(corner, s.shape[0] - corner)
+        changed.append(float(((s - new)[rows][d[rows] >= 1] > lift).mean()))
+        strip[rows] = new[rows]
+        sides.append((med, gap))
+
+    def profile(i, end, k=40):
+        """a side's median profile 40 px from the corner, and the depth at which each of its
+        layers -- margin, rule, gap, photograph -- begins, at half-way between their levels"""
+        med, gap = sides[i]
+        r = med.shape[0] - 1 - k if end else k
+        pr, g = med[r], int(gap[r])
+        rule = int(np.argmin(pr[1:g])) + 1
+        photo = pr[g + 8]
+        t = np.arange(pr.size)
+        b1 = t[(t <= rule) & (pr < (pr[0] + pr[rule]) / 2)][0]
+        b2 = t[(t >= rule) & (t <= g) & (pr > (pr[rule] + pr[g]) / 2)][0]
+        b3 = t[(t >= g) & (pr < (pr[g] + photo) / 2)][0]
+        return pr, np.searchsorted([b1, b2, b3], t, side='right')
+    h, w = a.shape
+    c = corner
+    # (top row, left column) of the square; its two sides (left 0, right 1, top 2, bottom 3; at
+    # that side's end?) and the depth from each side's outer edge
+    for y0, x0, A, depth_a, B, depth_b in (
+            (0, 0, (0, False), lambda y, x: x, (2, False), lambda y, x: y),
+            (0, w - c, (1, False), lambda y, x: w - 1 - x, (2, True), lambda y, x: y),
+            (h - c, 0, (0, True), lambda y, x: x, (3, False), lambda y, x: h - 1 - y),
+            (h - c, w - c, (1, True), lambda y, x: w - 1 - x, (3, True), lambda y, x: h - 1 - y)):
+        Y, X = np.mgrid[y0:y0 + c, x0:x0 + c]
+        (pa, la), (pb, lb) = profile(*A), profile(*B)
+        ta, tb = depth_a(Y, X), depth_b(Y, X)
+        va, vb, ka, kb = pa[ta], pb[tb], la[ta], lb[tb]
+        # the outermost layer either side gives the pixel is its layer; in a tie the rule is the
+        # darker of the two, margin and gap the lighter
+        tie = np.where(ka == 1, np.minimum(va, vb), np.maximum(va, vb))
+        frame = np.where(ka < kb, va, np.where(kb < ka, vb, tie))
+        photo = np.minimum(out[y0:y0 + c, x0:x0 + c], np.maximum(va, vb) + lift)
+        out[y0:y0 + c, x0:x0 + c] = np.where(np.minimum(ka, kb) < 3, frame, photo)
+    return out, changed, fits
+
+
 def register(p, mp):
     """Homography from the memorial's photograph to the plate."""
     h, w = p.shape
@@ -224,6 +335,7 @@ def main():
     B, specks = despeckle(B)
     for _ in range(BILATERAL[2]):
         B = cv2.bilateralFilter(B, -1, BILATERAL[0], BILATERAL[1])
+    B, bitten, fits = edges(B)
     D = cv2.resize(B, (W2, H2), interpolation=cv2.INTER_CUBIC)
     Wm = cv2.warpPerspective(cv2.GaussianBlur(mp, (0, 0), SIGMA * SCREEN_MEM / SCREEN_PLATE), S @ H,
                              (W2, H2), flags=cv2.INTER_CUBIC)
@@ -273,6 +385,9 @@ def main():
     rgba[:, :, 3] = np.round(255 - out).astype(np.uint8)
     cv2.imwrite(OUT, rgba)
     print('portrait: moire notched at %d peaks (period px, angle deg): %s' % (len(cut), cut))
+    print('portrait: edge bites taken down, %% of the band inside the gap (left, right, top, bottom): %s'
+          % ', '.join('%.1f' % (100 * c) for c in bitten))
+    print('portrait: the gap, px from the cut-out\'s edge at either end of each side: %s' % fits)
     for t0, i, o, n in added:
         print('portrait: grain at tones %d-%d: memorial %.2f, plate %.2f, %.2f added' % (t0, t0 + 20, i, o, n))
     print('portrait: %d specks of dust off the plate; memorial covers %.1f %% of the plate; detail gain %.3f; '

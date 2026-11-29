@@ -6733,7 +6733,7 @@ background, shoulders and frame. It is used where it is better.**
 | tones | 1925's: its local mean (8 px) wherever the memorial is used |
 | detail | the memorial's, scaled by 1.003, the ratio of the two prints' contrast in the band 3-12 px, against the plate descreened only |
 | agreement with 1925, smoothed at 3 px | mean -0.04, rms 3.3 grey levels |
-| outside the memorial | the plate descreened (sigma 1.42), its moire notched, its dust taken out, smoothed but for its edges, its grain matched to the memorial's |
+| outside the memorial | the plate descreened (sigma 1.42), its moire notched, its dust taken out, smoothed but for its edges, its frame's edge cleaned, its grain matched to the memorial's |
 | output | 1086 x 1599 px, 1.5 times the plate, the cut-out's box |
 
 (The table as it stands after the seam below; first written, it gave 48 %,
@@ -6753,12 +6753,12 @@ the seam, below.
 `\VUportraitImage` lays the restoration, the cut-out one `\renewcommand`
 away. The reading page lays it too: 32 levels of alpha there, not 8 -- the
 halftone's grain bore eight, a continuous tone would come out in steps of
-36 grey levels -- and its PNG is 109 kB against the halftone's 192
+36 grey levels -- and its PNG is 106 kB against the halftone's 192
 (116 kB as first restored).
 
 **What moved.** One PDF page (5, leaf 7) at 100 dpi, inside the plate's
-box; its text the same; the PDF 114,559 bytes heavier than `main`'s,
-`index.html` 112,116 bytes lighter. veraPDF 2a PASS; the checks as on
+box; its text the same; the PDF 100,759 bytes heavier than `main`'s,
+`index.html` 116,332 bytes lighter. veraPDF 2a PASS; the checks as on
 `main`. Witnesses 191 -> 197.
 
 **The seam, seen by the commissioner.** « On the bottom (particularly
@@ -6792,6 +6792,36 @@ photograph meets the white margin and drew a band along all four sides
 (it is now faded in from 50 px inside the edge, full from 100); the
 detail gain measured against the plate once smoothed, which turned the
 memorial's detail down to 0.877 -- it is measured against the plate
-descreened only, 1.003. The PNG goes 1,345,387 -> 1,313,995 bytes; the
-`make` rule now names the ornaments, which it did not: the volume called
-itself up to date with the first restoration laid in it.
+descreened only, 1.003. The `make` rule now names the ornaments, which it
+did not: the volume called itself up to date with the first restoration
+laid in it.
+
+**The frame's edge, seen once the seam was gone.** At the bottom left,
+enlarged, white bites stood along the frame where the first restoration
+had blurred them: the halftone reached the plate's edge unevenly, and
+paper shows inside the white gap -- 14 to 48 % of the rows lighter by 8
+grey levels at 4 to 10 px in, none from 12 -- and the rule has breaks,
+one just above the bottom left corner. The bilateral filter keeps them as
+edges, crisp. The dust filter never saw them: they join the gap, they are
+not specks. A bite is short along the edge, where the gap and the tones
+beside it are long: a grey opening 61 px along each side keeps the long,
+and nothing within 11 px of the gap (faded out at 16) may stand lighter
+than it by more than 4 grey levels; the rule and the gap are their own
+median along the side. The band changes by more than 4 on 10.1, 5.6, 2.1
+and 8.5 % of its pixels (left, right, top, bottom). The corners, where two
+sides cross, are built from the two sides' profiles: the frame is nested
+rectangles -- margin, rule, gap, photograph -- and a pixel's layer is the
+outermost either side gives it.
+
+Given up on the way: the median along the side as the reference (it takes
+in the bites where they run on, along the bottom); a 25 px opening (the
+bottom's fringe survived it); the corners left alone (1925's bite and
+broken rule at the bottom left became a square knot where both sides
+stopped), then mitred (diagonal joins: the two sides' profiles differ by a
+pixel). And the gap first taken as the lightest column from 5 px in: the
+frame is not square in the cut-out's box -- its gap lies 11 to 7 px from
+the left edge, 8 to 13 from the right, top to bottom -- and at the bottom
+right the margin, 6 px deep, was taken for it. The gap is now the light
+line after the rule, fitted straight.
+
+The PNG goes 1,345,387 -> 1,306,439 bytes.
