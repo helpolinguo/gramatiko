@@ -6573,4 +6573,41 @@ between « Opinioni pri Ido. » and the first quotation than this volume
 does -- some 6 mm against 3.4 between the title and the first line, read
 on a crop, not measured on baselines; and 1925's title is a smaller,
 letter-spaced grotesque, where ours is the bold serif. Neither is
-touched here.
+touched here. (The white measured on the baselines and set
+since: « The white under Opinioni pri Ido », below. The title's face
+stays.)
+
+## The white under Opinioni pri Ido
+
+**THE « OPINIONI PRI IDO » SECTION SAT 3.7 mm TOO HIGH, AND ITS TITLE
+0.8 mm.** The commissioner saw that the title of leaf 4's second section
+lacked space underneath. Measured on the commissioner's photograph
+(« Kompleta Gramatiko-003.png », its left page) on the BASELINES -- every
+line the page shows, 42, each the row where its x-height band falls to
+half, its scale the page's own line pitch, 16.396 px for 7.95 pt -- and
+against the PDF's baselines:
+
+| | ours - 1925 |
+|---|---|
+| the upper section, 29 lines | +0.14 bp (sd 0.27): right |
+| « Opinioni pri Ido. » | -2.20 bp |
+| the eleven lines below it | -10.48 bp (sd 0.09), every one |
+
+The section's own pitch and paragraph whites were right: only the white
+under the title was short, 8.57 bp from the title's baseline to the first
+quotation's where 1925 has 16.85, and the title itself 2.20 bp high. The
+title's ordinate goes 118.57 -> 119.35 mm, the white before the first
+quotation (`\VUblanc`) 18.32 -> 28.84 pt. Neither value had a measurement
+behind it: both came with the first upload. Measured again after: the
+title +0.01 bp, the eleven lines within 0.16 bp.
+
+**What moved.** One PDF page at 100 dpi (page 2, leaf 4), no other;
+pdftotext's text the same lines (one blank line fewer between the title
+and the first quotation); no box more or less; veraPDF 2a PASS; the checks
+as on `main`. The reading page and the Markdown start at leaf 8:
+unchanged. Witnesses 184 -> 186 (181 -> 183 when written, before « The
+pages set tight are letter-spaced » came in).
+
+**Not touched**: the title's face. 1925 sets « Opinioni pri Ido. » in a
+smaller, letter-spaced grotesque; ours is the bold serif. Its baseline
+is now 1925's.

@@ -46,7 +46,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,516 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 184 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 186 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED SIXTEEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
