@@ -198,6 +198,8 @@ T = [
   '\\VUcorrige{Cigari}{Sigari}', 1),
  ('typo: folio 167, « sigari »', 'content/20-part2.tex',
   '\\VUcorrige{cigari}{sigari}', 1),
+ ('typo: folio 150, « amesar »', 'content/20-part2.tex',
+  '\\VUcorrige{amar}{amesar}', 1),
  # PAGE-END LINES RUN TO THE MARGIN (28 November 2026): a note or a
  # paragraph continued on the next page ends its page on a FULL line in the
  # facsimile; 33 of them were set ragged, missing \parplein -- 17 notes, 16

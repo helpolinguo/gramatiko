@@ -6468,3 +6468,28 @@ crosses a line end cannot be found in Apple Books, hyphen or none, and no
 form of the break tried here changes that: the line end is Apple's reading
 of the page's geometry, and one line of the facsimile is one line of the
 PDF.
+
+## Amesar
+
+**FOLIO 150'S NOTE ARGUES FOR « AMESAR » AND PRINTS « AMAR ».** Note (1)
+of folio 150 (leaf 154) reads: « Nulu inklinesas komprenar : **amar** =
+*esar amo*, ma komprenas lu kom *abreviuro* di **am(at)esar.** » The note
+argues that the suffix -es- after a verbal root cannot mislead: nobody
+takes **amesar** for « esar amo », everybody for « am(at)esar ». « amar »,
+the plain infinitive, could be taken for neither. The commissioner ruled
+(29 November 2026) that it reads « amesar ».
+
+On the photographed spread (spread 78, its left page), the print has
+« amar », bold, plainly: a typo of the original, not a misreading of the
+transcription. Set by `\VUcorrige{amar}{amesar}` inside the bold run, the
+1925 reading kept as the first argument; the ruling recorded in leaf 154's
+note; one witness, 180 -> 181.
+
+**What moved.** One line of one PDF page (page 152), at 100 dpi against
+main's build, and no other; the line still within its measure, the same 62
+boxes, `tools/hbox.txt` moving only in line numbers. `gramatiko.md`
+492,514 -> 492,516 bytes, `temi/` 171,664 -> 171,666 (the note is quoted
+under « pasivo »), `afixi/` 133,424 -> 133,426 (under -es-);
+`temi/index.md`'s unnumbered bytes 249,435 -> 249,437; anchors, paragraphs,
+notes and blocks unchanged. veraPDF 2a PASS; the checks as on `main`,
+check 2 OK.
