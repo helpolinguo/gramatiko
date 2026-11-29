@@ -6987,3 +6987,28 @@ as it is until the commissioner says. `temi/`'s topic files and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes after leaf 192, five lines further down.
 veraPDF 1a PASS; the checks as on `main`.
+
+## Vira, virina
+
+**FOLIO 191'S NOTE (3) SETS ONE PAIR AGAINST ANOTHER, AND PRINTS ONLY THE
+SECOND WITH ITS COMMA.** Couturat, quoted in note (3) of folio 191 (leaf
+195), mocks Zamenhof's « speciale viraj »: « (Remarkez la ridinda uzo di
+*vira* / *virina* vice *maskula, femina* : ica uzo duras ankore nun :
+*bovo-viro!*) ». « maskula, femina » has its comma; « vira virina », across
+the line end, has none. The commissioner ruled (29 November 2026):
+« vira, virina ».
+
+On the photographed spread (spread 98, its right page), enlarged five
+times, the line ends at the margin on « vira », no comma after it: the
+transcription had it as printed, so it is a typo of the original. Set by
+`\VUcorrige{}{,}` inside the italic, as « maskula, » has its comma; the
+ruling recorded in leaf 195's note; one witness, 209 -> 210.
+
+**What moved.** One line of one PDF page (page 193), at 100 dpi against
+`main`'s build, 1,855 px: the line, full to the margin, re-spaced to take
+the comma -- TeX reported no box for it. `gramatiko.md` 492,523 -> 492,524
+bytes (« *vira,* *virina* »); `chapitri/` the one chapter;
+`temi/index.md`'s unnumbered blocks 249,439 -> 249,440 characters;
+`temi/`'s topic files and `afixi/` unchanged; anchors, paragraphs, notes
+and blocks unchanged. `tools/hbox.txt`: the same boxes after leaf 195, six
+lines further down. veraPDF 1a PASS; the checks as on `main`.
