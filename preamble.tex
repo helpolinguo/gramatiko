@@ -927,9 +927,17 @@
 % (Not the only place, as written: the portrait of leaf 7 is cut from the
 % scan too, and so was the cover's emblem until it was redrawn -- see
 % \VUvignette, and the journal, « The cover's emblem, redrawn ».)
+% AND THE FLEURON IS NOW A TRACING, and says so (29 November 2026, the
+% commissioner's request): ornaments/fleuron-232-trace.pdf, made by
+% tools/fleuron.py from the cut-out -- 1925's flower, its outline traced
+% where the ink is half laid, the paper's grain gone, the stem's breaks
+% kept where the print has them. The cut-out stays:
+% \renewcommand{\VUfleuronImage}{ornaments/fleuron-232} lays it again.
+% The drawing keeps the cut-out's box: the same width lays it the same.
+\newcommand{\VUfleuronImage}{ornaments/fleuron-232-trace}
 \newcommand{\VUfleuronLargeur}{17.70mm}
 \newcommand{\VUfleuron}[1][\VUfleuronLargeur]{%
-  {\centering\includegraphics[width=#1]{ornaments/fleuron-232}\par}}
+  {\centering\includegraphics[width=#1]{\VUfleuronImage}\par}}
 
 % PITCH OF THE LEADER DOTS, as an optional argument. The list of
 % appendices of folio 232 uses the tight pitch of the TABELO (17.0 px),

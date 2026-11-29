@@ -374,6 +374,13 @@ T = [
  ('vignette: the redrawing, lettering traced', 'ornaments/vignette-3-trace.pdf', None, 0),
  ('vignette: the lettering set on 1925\'s measurements', 'tools/emblem.py',
   'def set_legend', 1),
+ # THE FLEURON OF FOLIO 232, TRACED (29 November 2026): the cut-out one
+ # \renewcommand away.
+ ('fleuron: the tracing named in the preamble', 'preamble.tex',
+  '\\newcommand{\\VUfleuronImage}{ornaments/fleuron-232-trace}', 1),
+ ('fleuron: laid through \\VUfleuronImage', 'preamble.tex',
+  'includegraphics[width=#1]{\\VUfleuronImage}', 1),
+ ('fleuron: the tracing itself', 'ornaments/fleuron-232-trace.pdf', None, 0),
  # THE PORTRAIT, DESCREENED AND RESTORED (29 November 2026), with the detail of
  # another print the commissioner supplied; the cut-out one \renewcommand away.
  ('portrait: the restoration named in the preamble', 'preamble.tex',

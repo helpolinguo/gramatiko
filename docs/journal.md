@@ -6708,6 +6708,34 @@ Bold for « IDO » (69.2 px against 1925's 67). `\VUvignette` lays
 embedded (`pdffonts` lists none). The trace stays, one `\renewcommand`
 away, and the cut-out with it. Roboto is under the Apache License 2.0.
 
+## The fleuron, traced
+
+**THE FLEURON THAT CLOSES THE TEXT CARRIED MORE GRAIN THAN INK.** Folio
+232's printer's flower -- a waving stem, leaves, berries, a trefoil -- was
+the cut-out `ornaments/fleuron-232.png`, 209 x 25 px for 17.70 mm: 956 px
+of ink at half or more, 1,074 px of alpha under half, the paper's grey fog
+round it. Asked which other images would gain by the emblem's treatment,
+I answered the fleuron and not the portrait, which is a halftone that a
+tracing would turn to blots; the commissioner asked for the fleuron
+traced. It is now `ornaments/fleuron-232-trace.pdf`, by `tools/fleuron.py`,
+laid through `\VUfleuronImage` -- the cut-out one `\renewcommand` away.
+
+**Traced at half, as the emblem's lettering.** The alpha enlarged four
+times (bicubic), cut at 0.5, traced by potrace. The cut keeps 1925's ink:
+958.5 px of area against the cut-out's 972.5 px of alpha summed, grain
+excluded (0.986); a cut at 0.35 would make it 1.129, at 0.25 1.239 -- the
+whole flower thickened to join a stem. The grain goes by the cut alone:
+nowhere more than 3 px from the ink does its alpha pass 0.13.
+
+**The stem keeps its breaks.** At the left the 1925 stem thins under half
+at x = 19, 22 and 30-31 (0.35-0.49) and fades at x = 23-25 (0.11-0.27):
+worn type. Cut at half it comes back in the print's pieces. I first
+called two of them -- 4 and 8 px -- stray specks of grain, to the
+commissioner; they are the stem, and are kept.
+
+**What moved.** One PDF page (234, folio 232) at 100 dpi, inside the
+fleuron's box; its text the same; 4,790 bytes of outlines. veraPDF 2a
+PASS; the checks as on `main`. Witnesses 191 -> 194.
 ## The portrait, descreened and restored
 
 **THE PLATE'S SCREEN WAS AS FINE AS THE SCAN, AND THE FACE CAME OUT AS A
@@ -6759,7 +6787,7 @@ halftone's grain bore eight, a continuous tone would come out in steps of
 **What moved.** One PDF page (5, leaf 7) at 100 dpi, inside the plate's
 box; its text the same; the PDF 100,759 bytes heavier than `main`'s,
 `index.html` 116,332 bytes lighter. veraPDF 2a PASS; the checks as on
-`main`. Witnesses 191 -> 197.
+`main`. Witnesses 191 -> 197 (194 -> 200 once merged after the fleuron).
 
 **The seam, seen by the commissioner.** « On the bottom (particularly
 the bottom left) of the more detailed image, the transition makes it
