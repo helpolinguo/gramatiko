@@ -73,6 +73,23 @@
 % thousandths of an em. Median kept: +78.
 \newcommand{\VUtrackingNote}{78}
 
+% THE PAGES SET TIGHT ARE LETTER-SPACED TOO -- leaves 4, 237 and 238, the
+% publisher's pages (\VUpageSerre, 8.26 pt on 7.90-7.95 pt). Set without
+% tracking, their words came out 7.5 % narrower than 1925's and the lines
+% filled by gaping: the word spaces, 0.32 em at rest, stretched to a median
+% of 0.53-0.56 em on all three pages (the body's: 0.32; the notes': 0.40).
+% Measured on the commissioner's photographs, word by word, at the
+% photograph's resolution and by the method that gives the notes' +78 a
+% ratio of 1.000 (docs/journal.md, « The pages set tight are letter-spaced
+% »): leaf 4, 301 roman words, span 1925/ours 1.074 (the « Opinioni pri
+% Ido » section alone 1.075); leaf 237, 141 words, 1.070. At +40: 1.000
+% median, 1.000 summed, over the 453 words of both; the word spaces 0.36-0.39
+% em. Leaf 238, the cover, could not be measured on its photograph (green
+% paper, taken at an angle: its scales across and down disagree by 1.5 %);
+% its lines need the same stretch as the other two at 0 (0.53 em) and come
+% back with them at 40 (0.38 em). The same type, set the same way.
+\newcommand{\VUtrackingSerre}{40}
+
 % THE WORD SPACE, measured and not inherited from the font.
 % Word spaces of the facsimile, over 2011 samples taken from the full
 % lines of six pages: median 19.0 px = 4.58 pt, that is 0.449 of the size.
@@ -140,6 +157,9 @@
 \usepackage{accsupp}
 % Tracking applied by \lsstyle to sizes below 9 pt: the notes.
 \SetTracking[no ligatures={f}]{encoding=*, size=-9}{78}
+% The pages set tight (\VUpageSerre): their own tracking, in a context of
+% their own. See \VUtrackingSerre.
+\SetTracking[context=serre, no ligatures={f}]{encoding=*, size=-9}{\VUtrackingSerre}
 
 \geometry{
   paperwidth=\VUpapierLargeur, paperheight=\VUpapierHauteur,
@@ -932,7 +952,8 @@
 % #1 = size; #2 = leading.
 \newcommand{\VUpageSerre}[2]{%
   \lineskiplimit=-\maxdimen
-  \fontsize{#1}{#2}\selectfont}
+  \fontsize{#1}{#2}\selectfont
+  \microtypecontext{tracking=serre}\lsstyle}
 
 % -------------------------------------------------------------------
 % 726 x 1071 px = 61.47 x 90.68 mm, cut from the RAW scan deskewed by

@@ -6496,3 +6496,81 @@ under « pasivo »), `afixi/` 133,424 -> 133,426 (under -es-);
 `temi/index.md`'s unnumbered bytes 249,435 -> 249,437; anchors, paragraphs,
 notes and blocks unchanged. veraPDF 2a PASS; the checks as on `main`,
 check 2 OK.
+
+## The pages set tight are letter-spaced
+
+**THE TEXT UNDER « OPINIONI PRI IDO » GAPED, AND SO DID EVERY RUNNING LINE
+OF THE PUBLISHER'S THREE PAGES.** The commissioner asked why leaf 4's
+« Opinioni pri Ido » was so wide spaced. Leaves 4, 237 and 238 -- the
+inside front cover, the end of the « Opinioni », the back cover -- are set
+by `\VUpageSerre`, 8.26 pt on 7.90-7.95 pt, the notes' leading; their lines
+are 1925's, one for one, on the volume's measure. Set without tracking,
+their words came out narrower than 1925's, and TeX filled each line by
+stretching its spaces: a median of 0.561, 0.533 and 0.531 em on the three
+pages' justified lines, where the space at rest is 0.32 em (the body's
+median: 0.319; the notes', letter-spaced at +78: 0.397). TeX said so itself
+once: « Underfull \hbox (badness 1009) » on leaf 4's « Esas eroro
+nepardonebla institucar, quale agis Esperanto, », the second quotation
+under the title.
+
+**Measured on the photographs**, word by word, each word's ink span at the
+photograph's resolution, ours blurred and thresholded alike -- the method
+that gives the notes, at +78, a ratio of 1.000 (median and summed, 1453
+roman words): span 1925 / ours, roman words, at no tracking:
+
+| | words | median | summed |
+|---|---|---|---|
+| leaf 4, the upper section | 216 | 1.074 | 1.061 |
+| leaf 4, « Opinioni pri Ido » | 85 | 1.075 | 1.062 |
+| leaf 237 | 141 | 1.070 | 1.038 |
+
+At **+40** (`\VUtrackingSerre`): 1.000 median and 1.000 summed over the 453
+words of both leaves; the word spaces 0.394, 0.363 and 0.377 em, between
+the body's and the notes'. The « Opinioni » section was aligned on its own:
+aligned with the whole page, its lines fell beyond the +-5 px the matching
+of each line searches.
+
+**Leaf 238 could not be measured on its photograph.** The back cover is
+green paper, taken at an angle: its line pitch reads 18.72 px against the
+volume's 16.40 (a scale of 1.142, where the book's pages give 2.00 +- 0.02
+on their body lines and leaf 237 16.41 against 16.50), its width a scale of
+some 1.125, and at either scale the paper's grain cut its words wrongly (50
+words matched, ratios that move the wrong way when the tracking changes).
+What the PDF itself measures: one line of the facsimile is one line of the
+PDF, and its justified lines stretched their spaces like the other two at
+no tracking (0.531 em) and come back with them at 40 (0.377). The same type,
+set the same way; it takes the same value.
+
+**How.** A microtype tracking context of its own, `serre`, at 40, opened
+with `\lsstyle` by `\VUpageSerre`: the notes keep their 78. The lines that
+set their own letter-spacing (`\VUcentre`, `\textls`) keep it; the titles
+of leaf 4 come before the macro.
+
+**Check 2 had to learn it.** pdftotext reads letter-spacing as a space
+where the font changes: « S ro », « IX e », « Studien . », « Ido , »,
+« tot ­ » -- nine on the three pages. The PDF has no space character at
+any of them: pdfplumber reads « Sro », « (IXe) », « Studien. ». It is the
+guess pdftotext already makes in the notes (« S ro Couturat », seventeen
+times on `main`), and the notes are compared without their spaces for that
+reason: the lines of a page set tight are now compared the same way, from
+`\VUpageSerre` on.
+
+**And leaf 237's note said the page was set at the running text's size.**
+« The SIZE itself does not change: an x-height of 16-17 px, that of the
+running text. The page is set tight, not in a smaller face. » 16-17 px is
+the notes' x-height (1.329 mm, 15.7 px), not the body's (1.729 mm, 20.4
+px), and `\VUpageSerre` sets 8.26 pt, not 10.2: corrected where it stands.
+
+**What moved.** Three PDF pages at 100 dpi -- 2, 235, 236, the three leaves
+-- and no other; the overfull boxes the same 21, the underfull one fewer;
+`tools/hbox.txt` unchanged; pdfplumber's text of the three pages the same
+characters (pdftotext: the nine guesses above). veraPDF 2a PASS; the
+checks as on `main`, check 2 OK. The reading page and the Markdown
+unchanged: they come from the transcription. Witnesses 181 -> 184.
+
+**Not done, and seen on the way**: on leaf 4, 1925 leaves more white
+between « Opinioni pri Ido. » and the first quotation than this volume
+does -- some 6 mm against 3.4 between the title and the first line, read
+on a crop, not measured on baselines; and 1925's title is a smaller,
+letter-spaced grotesque, where ours is the bold serif. Neither is
+touched here.
