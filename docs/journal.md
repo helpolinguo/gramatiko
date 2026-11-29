@@ -4995,7 +4995,8 @@ offset as centring here (0.2103 pt); laying the breve by it changed
 nothing, and the residual — probably pdfTeX drawing an accent in a
 letterspaced font — was not pursued below what the eye or the scan
 resolves. **Then the commissioner reversed the ruling: « ankaù » stays as
-printed, grave accent and all.** The construction went with it — nothing
+printed, grave accent and all.** [Ruled a third time on 29 November 2026:
+« ankau », the u plain. See « Ankau ».] The construction went with it — nothing
 left in the volume needs a ŭ — and so did its two witnesses; it is recorded
 here for whoever meets the same trap.
 
@@ -7012,3 +7013,31 @@ bytes (« *vira,* *virina* »); `chapitri/` the one chapter;
 `temi/`'s topic files and `afixi/` unchanged; anchors, paragraphs, notes
 and blocks unchanged. `tools/hbox.txt`: the same boxes after leaf 195, six
 lines further down. veraPDF 1a PASS; the checks as on `main`.
+## Ankau
+
+**ZAMENHOF'S « ANKAÙ » ON FOLIO 191, RULED A THIRD TIME: « ANKAU ».** Note
+(3) of folio 191 (leaf 195) quotes Zamenhof's *Pri reformoj en Esperanto*:
+« Pripensinte tiun chi proponon, mi trovis ke *ghi estas ne sole tre
+logika sed ankaù tre oportuna.* » The quotation is in Zamenhof's
+substitute spelling for presses without his accented letters -- « ch »,
+« gh » for ĉ, ĝ -- which writes ŭ as a plain u; the printer of 1925 set
+« ankaù », a grave accent that belongs to neither spelling. Ruled
+« ankaŭ » on 27 November, then kept as printed (« « ŭ », built and then
+withdrawn »); the commissioner ruled (29 November 2026): « ankau ».
+
+On the photographed spread (spread 98, its right page), enlarged three
+times, the print has the grave accent. Set by `\VUcorrige{ankaù}{ankau}`
+inside the italic run; the h-digraphs stay as printed, the ruling of 27
+November on them unchanged. Leaf 195's note gains the third ruling, its
+first two kept as written; one witness, 209 -> 210 (210 -> 211 once merged
+after « Vira, virina »).
+
+**What moved.** 6 pixels of one PDF page (page 193), at 100 dpi against
+`main`'s build: the accent, on a line that does not re-space. `gramatiko.md`
+492,523 -> 492,522 bytes (492,524 -> 492,523 once merged after « Vira,
+virina »), « ù » two bytes and « u » one; `chapitri/` the
+one chapter; `temi/index.md` unchanged, its unnumbered blocks counted in
+characters; `temi/`'s topic files and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes
+after leaf 195, five lines further down. veraPDF 1a PASS; the checks as on
+`main`.
