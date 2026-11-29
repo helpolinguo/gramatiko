@@ -323,6 +323,8 @@ T = [
   '(4) Videz p. 12, ye la 2-ma alineo\\VUcorrige{,}{.}%', 1),
  ('ruling: folio 188, the Finno-Ugric group in quotation marks', 'content/20-part2.tex',
   'grupo \\VUcorrige{(}{« }Finno-ugriana\\VUcorrige{)}{ »}', 1),
+ ('typo: folio 191, « vira, virina »', 'content/20-part2.tex',
+  'la ridinda uzo di \\textit{vira\\VUcorrige{}{,}}\\nl', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
