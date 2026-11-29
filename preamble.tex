@@ -978,10 +978,20 @@
 % in 00-front-matter.tex, and including it here would double it.
 % Like the fleuron of folio 232, it is CUT FROM THE SCAN: it is the second
 % and last place where the transcription becomes a facsimile.
+% AND IT IS NOW RESTORED, and says so (29 November 2026, the commissioner's
+% request): ornaments/portrait-3-restored.png, made by tools/portrait.py
+% -- the 1925 plate descreened (its 2.94 px screen had made the face a
+% chequer), and, over the head and chest, the detail of another print of
+% the same photograph that the commissioner supplied (an « In Memoriam »
+% page, ornaments/portrait-memoriam.jpg), registered on the plate and
+% held to its tones. The frame, the crop and the tones are 1925's; the
+% box is the cut-out's, 1.5 times its resolution. The cut-out stays:
+% \renewcommand{\VUportraitImage}{ornaments/portrait-3} lays it again.
 % #1 = width.
+\newcommand{\VUportraitImage}{ornaments/portrait-3-restored}
 \newcommand{\VUplancheLargeur}{61.30mm}
 \newcommand{\VUplanche}[1][\VUplancheLargeur]{%
-  {\centering\includegraphics[width=#1]{ornaments/portrait-3}\par}}
+  {\centering\includegraphics[width=#1]{\VUportraitImage}\par}}
 
 % The same plate laid at an ABSOLUTE ordinate and of null height, like
 % \VUcentreA: on an apparatus page no element must be able to push
@@ -992,7 +1002,7 @@
   \vbox to 0pt{%
     \vskip\dimexpr #2 - \VUmargeSup\relax
     \hbox to \textwidth{\hss
-      \includegraphics[width=#1]{ornaments/portrait-3}\hss}%
+      \includegraphics[width=#1]{\VUportraitImage}\hss}%
     \vss}%
   \nointerlineskip}
 

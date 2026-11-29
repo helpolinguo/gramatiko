@@ -374,6 +374,16 @@ T = [
  ('vignette: the redrawing, lettering traced', 'ornaments/vignette-3-trace.pdf', None, 0),
  ('vignette: the lettering set on 1925\'s measurements', 'tools/emblem.py',
   'def set_legend', 1),
+ # THE PORTRAIT, DESCREENED AND RESTORED (29 November 2026), with the detail of
+ # another print the commissioner supplied; the cut-out one \renewcommand away.
+ ('portrait: the restoration named in the preamble', 'preamble.tex',
+  '\\newcommand{\\VUportraitImage}{ornaments/portrait-3-restored}', 1),
+ ('portrait: both plate macros lay it', 'preamble.tex',
+  'includegraphics[width=#1]{\\VUportraitImage}', 2),
+ ('portrait: the reading page lays it too, at 32 levels', 'tools/html.py',
+  "PORTRAIT = os.path.join(ROOT, 'ornaments', 'portrait-3-restored.png')", 1),
+ ('portrait: the other print, the source of the detail', 'ornaments/portrait-memoriam.jpg', None, 0),
+ ('portrait: the tool that restores it', 'tools/portrait.py', 'def register', 1),
  ('vignette: the tool that redraws it', 'tools/emblem.py',
   'def symmetric_star', 1),
  ('bookmarks: APENDICI group', 'content/90-marks.tex',
@@ -467,6 +477,7 @@ T = [
  ('publication: .nojekyll', '.nojekyll', None, 0),
 ]
 SIZES = [('ornaments/portrait-3.png', 724, 1066),
+           ('ornaments/portrait-3-restored.png', 1086, 1599),
            ('ornaments/vignette-3.png', 256, 251),
            ('ornaments/fleuron-232.png', 209, 25)]
 

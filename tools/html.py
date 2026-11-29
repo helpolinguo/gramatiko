@@ -73,10 +73,16 @@ PDF_NAME = 'Kompleta Gramatiko.pdf'
 #   -- 8 levels of alpha: the screen is a GRAIN, not a gradient; eight
 #      levels are indistinguishable to the eye and divide the PNG's weight
 #      by four (194 kB against 730).
-PORTRAIT = os.path.join(ROOT, 'ornaments', 'portrait-3.png')
+# THE PORTRAIT IS NOW THE RESTORED ONE (29 November 2026), as in the PDF
+# (\VUportraitImage): ornaments/portrait-3-restored.png, descreened and
+# restored by tools/portrait.py. A continuous tone is not a grain: eight
+# levels would cut its gradients in steps of 36 grey levels. 32 levels (steps
+# of 8), and the PNG is LIGHTER than the halftone's at 8 -- 116 kB against
+# 192 (16 levels: 69 kB; 64: 180 kB). The width stays 650.
+PORTRAIT = os.path.join(ROOT, 'ornaments', 'portrait-3-restored.png')
 PORTRAIT_LEAF = 7     # the title page, where the plate is laid
 PORTRAIT_WIDTH = 650
-PORTRAIT_LEVELS = 8
+PORTRAIT_LEVELS = 32
 PORTRAIT_TITLE = 'Portreto dil autoro'
 
 # Folio 224 (leaf 228) is an ADDENDUM: it carries one sentence and two
@@ -1776,8 +1782,8 @@ def portrait_mask():
     lays it as a mask over a block whose ground is `var(--enk)`. The
     portrait is then ink, like the rest of the page, and follows the theme.
 
-    The PNG comes out as a palette image: the eight levels of alpha fit in
-    an eight-byte tRNS, and the palette itself is all black and serves no
+    The PNG comes out as a palette image: the levels of alpha (PORTRAIT_LEVELS)
+    fit in a tRNS of as many bytes, and the palette itself is all black and serves no
     purpose -- only the alpha is read. It is the lightest form that remains
     an ordinary PNG.
     """

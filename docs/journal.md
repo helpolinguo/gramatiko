@@ -6707,3 +6707,49 @@ Bold for « IDO » (69.2 px against 1925's 67). `\VUvignette` lays
 `ornaments/vignette-3-roboto.pdf`, 5,927 bytes: outlines only, no font
 embedded (`pdffonts` lists none). The trace stays, one `\renewcommand`
 away, and the cut-out with it. Roboto is under the Apache License 2.0.
+
+## The portrait, descreened and restored
+
+**THE PLATE'S SCREEN WAS AS FINE AS THE SCAN, AND THE FACE CAME OUT AS A
+CHEQUER.** The portrait of leaf 7 was the cut-out
+`ornaments/portrait-3.png`, 724 x 1066 px at 300 dpi. Its halftone screen,
+measured by FFT, is a 45-degree screen of 2.94 px -- some 100 lines to the
+inch -- and the scan resolved it dot by dot. Tracing it would have turned
+it to blots; the commissioner asked for it descreened, and supplied
+another print of the same photograph: an « In Memoriam Louis de Beaufront
+» page, photographed (`ornaments/portrait-memoriam.jpg`, 1632 x 2532 px).
+There the photograph is reproduced larger and cropped closer, the face
+about twice the size under a screen of 3.58 px of that photograph -- 1.77
+px of the plate's.
+
+**The memorial cannot replace the plate: it lacks the plate's
+background, shoulders and frame. It is used where it is better.**
+`tools/portrait.py` writes `ornaments/portrait-3-restored.png`:
+
+| | |
+|---|---|
+| registration | scale 0.495, no rotation (correlation 0.948 of both prints smoothed at 3 px), then a homography by ECC (0.941) |
+| the memorial covers | 48 % of the plate: the head and chest |
+| tones | 1925's: its local mean (8 px) wherever the memorial is used |
+| detail | the memorial's, scaled by 1.007, the ratio of the two prints' contrast in the band 3-12 px |
+| agreement with 1925, smoothed at 3 px | mean -0.03, rms 3.3 grey levels |
+| outside the memorial | the plate descreened (sigma 2.0; its frame line 1.42) |
+| output | 1086 x 1599 px, 1.5 times the plate, the cut-out's box |
+
+Given up on the way: SIFT feature matching between the two screens (28
+inliers of 56, the memorial's whole page laid inside the plate); a crop
+of the memorial with its white margin, which the local means took in and
+drew as a pale frame; a 10 px seam, where the change of grain showed at
+the memorial's corners -- now 40 px, all of it in background and jacket.
+The plate outside the memorial was first descreened at sigma 1.42, the
+screen's own cut, and kept a mottle of 4.7 grey levels where the composite
+carries 1.3-2.3; 2.0 brings it to 2.2.
+
+`\VUportraitImage` lays the restoration, the cut-out one `\renewcommand`
+away. The reading page lays it too: 32 levels of alpha there, not 8 -- the
+halftone's grain bore eight, a continuous tone would come out in steps of
+36 grey levels -- and its PNG is 116 kB against the halftone's 192.
+
+**What moved.** One PDF page (5, leaf 7) at 100 dpi, inside the plate's
+box; its text the same; the PDF 110 KB heavier, `index.html` 103 KB
+lighter. veraPDF 2a PASS; the checks as on `main`. Witnesses 191 -> 197.
