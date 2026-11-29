@@ -73,7 +73,9 @@ emblem is a redrawing, `ornaments/vignette-3-roboto.pdf`, its lettering set
 in Roboto (`vignette-3-trace.pdf` keeps 1925's letters, traced);
 `tools/emblem.py` makes both again from the cut-out
 `ornaments/vignette-3.png`, with `potracer`, `fontTools` and TeX Live's
-Roboto -- the build itself only reads the PDF.
+Roboto -- the build itself only reads the PDF. The fleuron that closes
+the text is a tracing too, `ornaments/fleuron-232-trace.pdf`, made by
+`tools/fleuron.py` from `ornaments/fleuron-232.png`.
 
 ## One file per topic
 
@@ -188,7 +190,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **191** witnesses.
+It exits non-zero if any fix has gone missing. It checks **194** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**
