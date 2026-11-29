@@ -6611,3 +6611,64 @@ pages set tight are letter-spaced » came in).
 **Not touched**: the title's face. 1925 sets « Opinioni pri Ido. » in a
 smaller, letter-spaced grotesque; ours is the bold serif. Its baseline
 is now 1925's.
+
+## The cover's emblem, redrawn
+
+**THE COMMISSIONER ASKED FOR THE COVER'S EMBLEM CLEANED AND VECTORIZED.**
+The emblem -- a white six-pointed star on a black disk, « IDO » in the
+star, « LINGUO INTERNACIONA » / « DI LA DELEGITARO » round it, a ring
+outside -- was the cut-out `ornaments/vignette-3.png`, 256 x 251 px for
+22.38 mm, its black disk spotted with the grain of the green cover paper.
+It is now `ornaments/vignette-3-trace.pdf`, drawn by `tools/emblem.py` from
+that cut-out, and it is a REDRAWING: the preamble says so at
+`\VUvignette`, and one `\renewcommand` lays the cut-out again.
+
+**What is constructed.** The ring, the disk and the star are geometry,
+measured on the cut-out, sub-pixel (the alpha's 0.5 crossing along each
+ray):
+
+| | |
+|---|---|
+| black disk | r 92.34 px, circle rms 0.33 px |
+| ring | r 117.92-121.36 px, rms 0.60 and 0.52 |
+| centres (disk, ring's two edges, star) | within 0.72 px of one another: one centre |
+| star's twelve edges | straight lines, rms 0.12-0.31 px |
+
+**The star is not a regular hexagram, and is not drawn as one.** Its
+vertices, each the intersection of two fitted edges: the four side points
+at +-27.2 degrees from the horizontal (not 30), r 88.64 px; the top and
+bottom points at r 86.88; the inner corners at r 43.47 (horizontal) and
+41.72 (diagonal) -- 0.48 of the points' radius, where two triangles would
+give 0.577. The circles fit to 0.3-0.6 px, so the scan is not distorted:
+this is the block. `tools/star.py` had found the same, « engraved by hand,
+its points depart from their place by 1.1 to 2.9 degrees », and read it as
+error around a regular star; measured edge by edge, the four side points
+all lean the same way, by 2.2 to 3.9 degrees, and the star is symmetric
+about its two axes to 1.4-2.4 px. It is drawn with that symmetry, each
+vertex the mean of its mirror images. A regular hexagram on the same
+centre and points would move the side points 4.3 px (0.4 mm) and the inner
+corners 8.6 px.
+
+**What is traced.** The lettering -- 1925's condensed grotesque, cut for
+this block -- is not set in a font: the alpha enlarged four times
+(bicubic), cut at half, traced by potrace (`potracer`). Its weight is
+1925's: 2,880 px at half ink in the vector against 2,908 in the cut-out
+(99 %); the cut-out's total alpha is 5 % more, its grey fringe and grain.
+
+**What is grain.** A first cut dropped every black component under 12 px
+and took two pieces of letters with the grain: the middle arm of
+INTERNACIONA's first E, printed detached (9 px, 3.0 px from its stem) --
+the E read as a C -- and the top of the N after it (4 px, 3.6 px away).
+Now a component of 30 px is a letter, a smaller one of 4 px or more within
+4 px of a letter a piece of it, and the rest grain: 34 specks of 1 to 6 px,
+in the star's points and along the ring. The disk's own grain, and the
+star's, go with the geometry.
+
+**What moved.** The cover alone (PDF page 1, at 100 dpi), inside the
+emblem's box; its centre within 0.06 mm of the cut-out's; the cover's text
+the same. 2,157,787 bytes, 11 KB less. veraPDF 2a PASS; the checks as on
+`main`. The preamble's « the only place in the volume where the
+transcription ... becomes a facsimile », written of the fleuron, was never
+true -- the portrait and the emblem were cut from the scan too --
+corrected where it stands. Witnesses 186 -> 189, one repointed (« vignette
+asked for », now through `\VUvignette`).
