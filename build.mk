@@ -10,18 +10,20 @@
 # 16's « Ma, pro ke la nomi... »). tools/word_spaces.py writes a real,
 # invisible space into every gap of the finished PDF: nothing on the page
 # moves. See the journal, « A real space between words ».
-# tools/pdfa.py, last, makes the volume PDF/A-2a (2u when it was first
-# written, before the tags): the XMP metadata, written from the document
-# information as it finally is, and an sRGB output intent. See the
-# journal, « PDF/A-2u » and « PDF/A-2a ».
+# tools/pdfa.py, last, makes the volume PDF/A-1a (2u when it was first
+# written, before the tags; 2a until 29 November 2026): the XMP metadata,
+# written from the document information as it finally is, and an sRGB
+# output intent. See the journal, « PDF/A-2u », « PDF/A-2a » and
+# « PDF/A-1a ».
 # tools/tags.py, before it, tags the volume -- headings, paragraphs, notes,
 # tables, the Tabelo and its links, the portrait; decoration as artifacts;
 # a hyphen of division a soft hyphen -- from the transcription as
-# tools/html.py reads it: PDF/A-2a. See the journal, « PDF/A-2a » and
+# tools/html.py reads it: level A. See the journal, « PDF/A-2a » and
 # « Tables, the Tabelo's links, the hyphens of division ».
-# tools/compact.py, last, packs the small objects pypdf leaves loose into
-# object streams, as pdflatex had them (pikepdf, qpdf): no stream is
-# touched. See the journal, « Object streams ».
+# tools/compact.py, last, writes the file through qpdf and touches no
+# stream. It packed the small objects into object streams; PDF/A-1, which
+# is PDF 1.4, has none, and with the volume PDF/A-1a it leaves them loose.
+# See the journal, « Object streams » and « PDF/A-1a ».
 # The plates and ornaments are prerequisites too: the portrait restored a
 # second time left the volume « up to date » with the first, the PDF
 # being older than no file make knew of.
@@ -35,7 +37,7 @@ gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/ta
 checks: gramatiko.pdf
 	python3 tools/checks.py
 
-# PDF/A-2a, checked by veraPDF (Java, fetched by Maven into .verapdf/).
+# PDF/A-1a, checked by veraPDF (Java, fetched by Maven into .verapdf/).
 validate: gramatiko.pdf
 	sh tools/verapdf.sh gramatiko.pdf
 

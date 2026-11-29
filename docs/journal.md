@@ -5849,7 +5849,9 @@ does not count among the predefined properties (rule 6.6.2.3.1, the one
 failure left after the first try).
 
 PDF/A-1 is out of reach: the three plates carry a soft mask, transparency,
-which PDF/A-1 forbids and PDF/A-2 admits. PDF/A-2a, the tagged level,
+which PDF/A-1 forbids and PDF/A-2 admits. [True while they did. The emblem
+and the fleuron were redrawn as vectors, the portrait laid opaque, and the
+volume is PDF/A-1a since 29 November 2026: see « PDF/A-1a ».] PDF/A-2a, the tagged level,
 would mean a structure tree over every paragraph, heading and note; not
 attempted.
 
@@ -6853,3 +6855,61 @@ right the margin, 6 px deep, was taken for it. The gap is now the light
 line after the rule, fitted straight.
 
 The PNG goes 1,345,387 -> 1,306,439 bytes.
+
+## PDF/A-1a
+
+29 November 2026. The commissioner: « What makes it impossible for this PDF
+to be PDF/A 1-a instead of PDF/A 2-u? », then « Do we really gain from
+PDF/A-2u? I see no valid reason not to switch to PDF/A-1a ». The volume was
+PDF/A-2a by then, not 2u.
+
+**Nothing made it impossible any more.** veraPDF 1.28.2, flavour 1a, on the
+volume as it was: 131 rules of 135 passed, four failed, each once.
+
+| rule | what | why |
+|---|---|---|
+| 6.4-2 | an image with a soft mask | the restored portrait, black ink with its coverage in the alpha |
+| 6.4-3 | a transparency group on page 5 | pdfTeX's, for that soft mask |
+| 6.1.4-3 | a cross-reference stream | `tools/compact.py`'s object streams, a PDF 1.5 feature |
+| 6.7.11-2 | `pdfaid:part` 2 | the label |
+
+« PDF/A-1 is out of reach: the three plates carry a soft mask » stood in
+`tools/pdfa.py`, the preamble and this journal; it was true until the
+emblem and the fleuron were redrawn as vectors that afternoon. The
+tagging passed as it is.
+
+**What PDF/A-2 gave this volume was its object streams**, 452 KB: what PDF
+1.4 cannot compress is the structure tree, the annotations and the page
+dictionaries, 375 KB of objects already written tersely, and their
+cross-reference table. And three entries newer than PDF 1.4 are in the
+file, which PDF 1.4 tells a reader to ignore and veraPDF accepts:
+/ActualText in a marked-content property list (PDF 1.5) -- the 908 soft
+hyphens and folio 100's « ∛2 » --, /Tabs on the pages with links, /Scope
+on a table's header cells. A reader of PDF 1.4 alone would read a soft
+hyphen as the hyphen it draws, as every reader did before the tags.
+
+**Done.**
+- the portrait grey on white, opaque (`tools/portrait.py`): the PNG
+  1,306,439 -> 675,836 bytes, the image in the PDF 802,383 -> 674,795;
+- `tools/html.py` takes the portrait's ink from the image laid on white
+  and inverted, the alpha of a cut-out and the grey of the restoration
+  alike -- read as before, an alpha of 255 throughout, the restoration
+  would have been a block of ink;
+- `\pdfminorversion=4`, `\pdfobjcompresslevel=0` in the preamble: pdfTeX
+  writes PDF 1.4, and packs nothing;
+- `PART = '1'` in `tools/pdfa.py`, which `tools/compact.py` follows (object
+  streams only from part 2 on) and `tools/verapdf.sh` too (it validates
+  the flavour declared, level A);
+- the three cut-outs a `\renewcommand` away, the emblem's, the fleuron's,
+  the portrait's, are PNGs with an alpha: laid again, they would take the
+  volume out of PDF/A-1. Said in the preamble.
+
+**What moved.** veraPDF 1a: PASS. The header `%PDF-1.4`. The volume
+2,245,366 -> 2,566,314 bytes, 320,948 heavier: the loose objects, less
+the portrait's 127,588. At 100 dpi 235 pages identical to `main`'s; page
+5, the portrait, differs on 84,895 px by 1 or 2 grey levels of 255 --
+opaque grey drawn where ink and its mask were. The text of all 236 pages
+identical (pdftotext). Everything in the volume is now DeviceGray, the
+output intent kept: PDF/A-1 admits DeviceGray under one. The reading
+page's portrait differs in 3 px of 622,050, one step of its 32 levels.
+The checks as on `main`. Witnesses 200 -> 206.

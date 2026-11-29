@@ -93,7 +93,8 @@ HOW.
 - Output at 1.5 TIMES the plate's resolution (1086 x 1599, 450 dpi at
   61.30 mm): the memorial's detail, 1.77 px of the plate, is finer than
   the plate's grid, and 1.5 holds it (Nyquist at 1.33 px of the plate);
-  twice (1448 x 2132) makes the PNG 2.00 MB against 1.31.
+  twice (1448 x 2132) makes the PNG 1.04 MB against 0.68 (grey; as black ink
+  with an alpha, 2.00 against 1.31).
 - Agreement with 1925, smoothed at 3 px, inside the memorial: mean -0.04,
   rms 3.3 grey levels of 255.
 
@@ -380,10 +381,11 @@ def main():
     out = np.clip(out + (1 - m) * amp * noise, 0, 255)
     lo = lambda a: cv2.GaussianBlur(a, (0, 0), 3.0 * K)
     d = (lo(out) - lo(D))[inner]
-    # as the cut-out: black ink, its coverage in the alpha -- the paper transparent
-    rgba = np.zeros((H2, W2, 4), np.uint8)
-    rgba[:, :, 3] = np.round(255 - out).astype(np.uint8)
-    cv2.imwrite(OUT, rgba)
+    # GREY ON WHITE, OPAQUE: PDF/A-1 forbids transparency, and the volume is PDF/A-1a. It was
+    # written as the cut-out is, black ink with its coverage in the alpha, the paper transparent:
+    # an image with a soft mask, and a transparency group on its page. On white paper the two
+    # draw the same; tools/html.py takes the ink from either.
+    cv2.imwrite(OUT, np.round(out).astype(np.uint8))
     print('portrait: moire notched at %d peaks (period px, angle deg): %s' % (len(cut), cut))
     print('portrait: edge bites taken down, %% of the band inside the gap (left, right, top, bottom): %s'
           % ', '.join('%.1f' % (100 * c) for c in bitten))
