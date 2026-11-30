@@ -140,7 +140,7 @@ La nomi di la literi esas, por la vokali, lia sono ipsa : **a, e, i, o, u**, e
 
 ## ACENTO TONIKA
 
-4. — En Ido, la *acento tonika* ne esas plualtigo o plulongigo dil sono, ma plufortigo di la voco sur un silabo dil vorti. On pozas lu « sur la lasta silabo dil infinitivi e sur la prelasta silabo di la cetera vorti » : **amâr, venîr,** **skribôr; fenêstro, bovîno, malâda, trôno, mêa, puêri opiniôno**, e. c.
+4. — En Ido, la *acento tonika* ne esas plualtigo o plulongigo dil sono, ma plufortigo di la voco sur un silabo dil vorti. On pozas lu « sur la lasta silabo dil infinitivi e sur la prelasta silabo di la cetera vorti » : **amâr, venîr,** **skribôr; fenêstro, bovîno, malâda, trôno, mêa, puêri, opiniôno**, e. c.
 
 « Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne darfas recevar l'acento » : **Kâspia, râdie, fîlii, mistêrio;** **tênua; îlua, êlua, sêxuo, stâtui, lînguo** (1).
 
