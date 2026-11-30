@@ -7041,3 +7041,32 @@ characters; `temi/`'s topic files and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes
 after leaf 195, five lines further down. veraPDF 1a PASS; the checks as on
 `main`.
+
+## Puêri, opiniôno
+
+**FOLIO 16 OPENS ON A LIST OF ACCENTED WORDS, EVERY ONE WITH ITS COMMA BUT
+ONE.** The examples of the tonic accent, continued from folio 15 (leaf
+20): « **skribôr; fenêstro, bovîno, malâda, trôno, mêa, puêri opi-** /
+**niôno**, e. c. » The commissioner ruled (29 November 2026): « puêri,
+opiniôno ».
+
+On the photographed spread (spread 11, its left page), enlarged eight
+times, a crease of the photographed page runs from above the line down
+through the place, right after the « i » of « puêri ». Under it the line
+is thin, and there is no comma's head -- after « mêa, », a few millimetres
+before, the comma's head is as large as the dot of an i, and plain. So
+read: no comma in the print, a typo of the original, not a misreading of
+the transcription. The crease makes it a reading, not a certainty: to be
+confirmed on the 300 dpi scan when it is at hand, which would make it a
+misreading if a comma shows. Set by `\VUcorrige{}{,}` inside the bold
+run; the ruling, and the crease, recorded in leaf 20's note; one witness,
+211 -> 212.
+
+**What moved.** One line of one PDF page (page 18), at 100 dpi against
+`main`'s build, 1,921 px: the line, full to the margin and broken on
+« opi- », re-spaced to take the comma -- TeX reported no box for it.
+`gramatiko.md` 492,523 -> 492,524 bytes; `chapitri/` the one chapter
+(ACENTO TONIKA); `temi/` 171,666 -> 171,667 bytes, the list being quoted
+under « infinitivo »; `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
+boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.

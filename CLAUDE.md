@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,523 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,666 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,524 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,667 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 211 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 212 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-ONE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -279,6 +279,17 @@ writes ŭ: `\VUcorrige{ankaù}{ankau}`, confirmed on the spread.
 « u » one; `temi/index.md` does not move, counting characters;
 `temi/`'s topics and `afixi/` unchanged; anchors, paragraphs, notes and
 blocks unchanged; 6 pixels of one PDF page. See the journal, « Ankau ».
+
+**THE TWENTY-FIRST TIME, one comma in a list.** Folio 16 opens on a list
+of accented words, « **skribôr; fenêstro, bovîno, malâda, trôno, mêa,
+puêri opiniôno** », every word followed by its comma but « puêri ».
+Ruled « puêri, opiniôno »: `\VUcorrige{}{,}` in the bold run. A crease of
+the photographed page crosses the very place; enlarged eight times, no
+comma's head shows under it -- to be confirmed on the scan. 492,523 →
+492,524 bytes in `gramatiko.md`, 171,666 → 171,667 in `temi/` (the list
+is quoted under « infinitivo »); `temi/index.md` and `afixi/` unchanged;
+anchors, paragraphs, notes and blocks unchanged; one line of one PDF
+page, re-spaced. See the journal, « Puêri, opiniôno ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename

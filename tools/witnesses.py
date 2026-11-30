@@ -327,6 +327,8 @@ T = [
   'la ridinda uzo di \\textit{vira\\VUcorrige{}{,}}\\nl', 1),
  ("ruling: folio 191, Zamenhof's « ankau », the third ruling", 'content/20-part2.tex',
   'sed \\VUcorrige{ankaù}{ankau} tre', 1),
+ ('typo: folio 16, « puêri, opiniôno »', 'content/10-part1.tex',
+  'mêa, puêri\\VUcorrige{}{,} opi}\\cc', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
