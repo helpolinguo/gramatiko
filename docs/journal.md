@@ -7093,3 +7093,31 @@ re-spaced to its shorter word -- TeX reported no box for either. Leaf 238
 is outside the reading page and the Markdown: `index.html`, `gramatiko.md`,
 `chapitri/`, `temi/` and `afixi/` do not move, nor does `tools/hbox.txt`.
 veraPDF 1a PASS; the checks as on `main`.
+
+## Sro Camille
+
+**FOLIO 8 PRINTS « SRO » IN LOWERCASE, AND THE TRANSCRIPTION SET IT IN
+SMALL CAPITALS.** The end of the AVERTO (leaf 12) thanks « Sro Camille
+Chandelliez ». The transcription had `\textsc{Sro Camille Chandelliez}`,
+which sets « SRO » in small capitals with the name; leaf 12's note said
+why: « « Sro » is in SMALL CAPITALS on this page, not superior as
+everywhere else in the volume ». The commissioner (1 December 2026): « Sro
+CAMILLE instead of SRO CAMILLE ».
+
+On the commissioner's photographed spread (Drive, « Kompleta
+Gramatiko-007.png », the left page), enlarged ten times: a capital S,
+then a lowercase r with its ear and an o of the x-height of « hike »'s e,
+on the baseline -- neither superior, as the book sets « S^ro » 48 times
+elsewhere, nor small capitals; only « Camille Chandelliez » is. The note
+was wrong, and the transcription with it: a MISREADING, corrected in the
+transcription, `hike Sro \textsc{Camille Chandelliez}`, and the note
+corrected where it is written. One witness, 214 -> 215.
+
+**What moved.** One line of one PDF page (page 10), at 100 dpi against
+`main`'s build, 2,131 px: « Sro » in lowercase, the line re-spaced; its
+text unchanged, the small capitals having read « Sro » already. TeX
+reported no box. `index.html`: the small-capital span starts at
+« Camille »; `gramatiko.md`, which carries no small capitals, and
+`chapitri/`, `temi/`, `afixi/`, `tools/hbox.txt` unchanged; anchors,
+paragraphs, notes and blocks unchanged. veraPDF 1a PASS; the checks as on
+`main`.

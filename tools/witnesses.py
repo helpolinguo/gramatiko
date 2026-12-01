@@ -333,6 +333,8 @@ T = [
   'Ido-Français}, \\VUcorrige{par}{da} J. \\textsc{Guignon}', 1),
  ('ruling: back cover, « da L. de Beaufront e L. Couturat »', 'content/20-part2.tex',
   '\\textsc{de Beaufront} \\VUcorrige{et}{e}\\nl', 1),
+ ('misreading: folio 8, « Sro » in lowercase, outside the small capitals', 'content/00-front-matter.tex',
+  'hike Sro \\textsc{Camille Chandelliez}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
