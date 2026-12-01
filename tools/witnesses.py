@@ -337,6 +337,8 @@ T = [
   'hike Sro \\textsc{Camille Chandelliez}', 1),
  ('typo: folio 12, « ligesar kunfuze », as the source reads', 'content/10-part1.tex',
   '\\VUcorrige{konfuze}{kunfuze}, ma pronuncesar separite', 1),
+ ('misreading: folio 15, the e after « sequata da » is bold', 'content/10-part1.tex',
+  'sequata da \\VUgras{e} (\\textit{é} F.)', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',

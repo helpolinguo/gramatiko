@@ -7145,3 +7145,38 @@ reported no box. `gramatiko.md` the same 492,524 bytes, a u for an o;
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same nine boxes, six lines further down. veraPDF 1a
 PASS; the checks as on `main`.
+
+## The e after "sequata da" is bold
+
+**FOLIO 15 NAMES THE CONSONANTS BY THEIR SOUND FOLLOWED BY E, AND THE E IS
+BOLD.** The end of PRONUNCO DIL KONSONANTI E DIGRAMI (leaf 19): « La nomi
+di la literi esas, por la vokali, lia sono ipsa : **a, e, i, o, u**, e por
+la konsonanti, lia *sono* sequata da e (*é* F.) : **be, ce, de, fe...** »
+The transcription read the e after « da » roman; the commissioner (1
+December 2026): it should be bold.
+
+Not decided on the strip. On the photographed spread (spread 10, its
+right page), every glyph of the line cut out and its ink measured within
+the line:
+
+| e | ink, px | ink sum |
+|---|---:|---:|
+| bold, « **a, e,** » | 39 | 27.6 |
+| after « da » | 40 | 28.1 |
+| roman, « e por » | 35 | 23.9 |
+| roman, « sequata » | 30 | 20.0 |
+
+and enlarged twelve times, side by side, it has the bold e's stroke. The
+print has it bold, the letter the sentence names, as the vowels are bold
+on the same line: a MISREADING of weight, corrected in the transcription,
+`sequata da \VUgras{e}`; recorded in leaf 19's note; one witness, 216 ->
+217. The « F. » in the same bracket looks heavy too on the photograph;
+not measured -- no other capital F of the page could be singled out to
+measure it against -- and not changed.
+
+**What moved.** One line of one PDF page (page 17), at 100 dpi against
+`main`'s build, 1,411 px: the bold e, the line re-spaced -- TeX reported no
+box. `gramatiko.md` 492,524 -> 492,528 bytes, « **e** »; `chapitri/` the
+one chapter; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
+boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.

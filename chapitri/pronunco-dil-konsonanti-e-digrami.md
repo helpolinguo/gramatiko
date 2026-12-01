@@ -65,4 +65,4 @@ Transskribita de https://ido.help/gramatiko/
 
 Ma, se la du literi **s-h** apartenas a du radiki diversa, en kompozita vorto, on separas li per streketo en la skribo ed on pronuncas konseque : **chas-hundo**, ne *cha-shundo*. On darfus anke uzar la formo : *chaso-hundo*.
 
-La nomi di la literi esas, por la vokali, lia sono ipsa : **a, e, i, o, u**, e por la konsonanti, lia *sono* sequata da e (*é* F.) : **be, ce, de, fe, ge, he, ke... que... we, xe, ye, ze.**
+La nomi di la literi esas, por la vokali, lia sono ipsa : **a, e, i, o, u**, e por la konsonanti, lia *sono* sequata da **e** (*é* F.) : **be, ce, de, fe, ge, he, ke... que... we, xe, ye, ze.**
