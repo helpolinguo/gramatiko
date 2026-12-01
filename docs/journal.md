@@ -7121,3 +7121,27 @@ reported no box. `index.html`: the small-capital span starts at
 `chapitri/`, `temi/`, `afixi/`, `tools/hbox.txt` unchanged; anchors,
 paragraphs, notes and blocks unchanged. veraPDF 1a PASS; the checks as on
 `main`.
+
+## Kunfuze
+
+**FOLIO 12 SAYS « KONFUZE » WHERE ITS SOURCE SAYS « KUNFUZE ».** The end of
+PRONUNCO DIL VOKALI (leaf 16): « Du sama vokali sucedanta (*ii, ee, oo*)
+devas ne ligesar konfuze, ma pronuncesar separite : **alopatiisto, antee,
+heroo.** To esas explicite fixigita dal decidi akademiala 815 e 816
+(*Progreso*, V, 723). » Two like vowels are not to be run together
+(« kunfuze », fused) but pronounced apart; « konfuze », confusedly, is
+another word. The commissioner checked the source the paragraph cites and
+ruled (1 December 2026): « ligesar kunfuze ».
+
+On the photographed spread (spread 9, its left page), enlarged five
+times, the print has « konfuze »: the transcription had it as printed, a
+typo of the original. Set by `\VUcorrige{konfuze}{kunfuze}`; the ruling
+recorded in leaf 16's note; one witness, 215 -> 216.
+
+**What moved.** One line of one PDF page (page 14), at 100 dpi against
+`main`'s build, 1,422 px: the line re-spaced to its new letter -- TeX
+reported no box. `gramatiko.md` the same 492,524 bytes, a u for an o;
+`chapitri/` the one chapter (PRONUNCO DIL VOKALI); `temi/` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same nine boxes, six lines further down. veraPDF 1a
+PASS; the checks as on `main`.

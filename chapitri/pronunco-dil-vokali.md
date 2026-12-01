@@ -25,4 +25,4 @@ Sequanta **q** o **g**, la litero **u** = **w** (1) avan vokalo. Ol do sonas qua
 
 > (1) Videz plu fore, ye w, « Pronunco dil konsonanti e digrami ».
 
-Du sama vokali sucedanta (*ii, ee, oo*) devas ne ligesar konfuze, ma pronuncesar separite : **alopatiisto, antee, heroo.** To esas explicite fixigita dal decidi akademiala 815 e 816 (*Progreso*, V, 723).
+Du sama vokali sucedanta (*ii, ee, oo*) devas ne ligesar kunfuze, ma pronuncesar separite : **alopatiisto, antee, heroo.** To esas explicite fixigita dal decidi akademiala 815 e 816 (*Progreso*, V, 723).

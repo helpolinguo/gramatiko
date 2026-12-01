@@ -335,6 +335,8 @@ T = [
   '\\textsc{de Beaufront} \\VUcorrige{et}{e}\\nl', 1),
  ('misreading: folio 8, « Sro » in lowercase, outside the small capitals', 'content/00-front-matter.tex',
   'hike Sro \\textsc{Camille Chandelliez}', 1),
+ ('typo: folio 12, « ligesar kunfuze », as the source reads', 'content/10-part1.tex',
+  '\\VUcorrige{konfuze}{kunfuze}, ma pronuncesar separite', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
