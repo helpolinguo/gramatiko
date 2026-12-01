@@ -7070,3 +7070,26 @@ run; the ruling, and the crease, recorded in leaf 20's note; one witness,
 under « infinitivo »; `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
 boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.
+
+## Da J. Guignon, da L. de Beaufront e L. Couturat
+
+**TWO FRENCH WORDS IN THE IDO LIST OF THE BACK COVER.** The publisher's
+list on leaf 238 names every author with « da » and joins two with « e »
+-- « da L. H. Dyer », « da prof. Paolo Lusana », « da K. Feder e Fr.
+Schneeberger » -- but for two notices: « *Lexique-Manuel Ido-Français*, par
+J. Guignon » and « *Dictionnaire Français-Ido*, 600 pag., da L. de
+Beaufront et / L. Couturat ». The commissioner ruled (1 December 2026):
+« da J. Guignon », « da L. de Beaufront e L. Couturat ».
+
+On the photographed back cover, enlarged three times, the print has
+« par » and « et »: the transcription had them as printed. Set by
+`\VUcorrige{par}{da}` and `\VUcorrige{et}{e}`, as « et » was set « e » at
+folio 129 (« *Decidi*, 647 e 648 »); the ruling recorded in leaf 238's note;
+two witnesses, 212 -> 214.
+
+**What moved.** Two lines of one PDF page (page 236), at 100 dpi against
+`main`'s build, 3,352 px: each line, justified on the letter-spaced page,
+re-spaced to its shorter word -- TeX reported no box for either. Leaf 238
+is outside the reading page and the Markdown: `index.html`, `gramatiko.md`,
+`chapitri/`, `temi/` and `afixi/` do not move, nor does `tools/hbox.txt`.
+veraPDF 1a PASS; the checks as on `main`.
