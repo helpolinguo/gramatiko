@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,524 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,528 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,667 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 216 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 217 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-ONE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-TWO TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -290,6 +290,16 @@ comma's head shows under it -- to be confirmed on the scan. 492,523 →
 is quoted under « infinitivo »); `temi/index.md` and `afixi/` unchanged;
 anchors, paragraphs, notes and blocks unchanged; one line of one PDF
 page, re-spaced. See the journal, « Puêri, opiniôno ».
+
+**THE TWENTY-SECOND TIME, one weight.** Folio 15 names the consonants
+« lia *sono* sequata da e (*é* F.) », the e read roman; the commissioner
+saw it bold. Measured within the line on the spread, its ink is the bold
+e's of « **a, e, i, o, u** » (40 px against 39) and not the roman e's (35
+and 30): a misreading of weight, corrected in the transcription,
+`\VUgras{e}`. 492,524 → 492,528 bytes in `gramatiko.md`, the four
+asterisks; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged; one line of one PDF page. See the
+journal, « The e after "sequata da" is bold ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
