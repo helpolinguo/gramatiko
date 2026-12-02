@@ -7180,3 +7180,42 @@ box. `gramatiko.md` 492,524 -> 492,528 bytes, « **e** »; `chapitri/` the
 one chapter; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
 boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.
+
+## L'infinitivo en -ar
+
+**FOLIO 16'S NOTE (1) SETS « EN » ROMAN AND « -AR » BOLD, WITH NO SPACE
+BETWEEN.** The note's second paragraph (leaf 20): « En la Hispana,
+Italiana, Portugalana lingui, l'infinitivo en-ar recevas la acento. Ido
+imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera
+infinitivi : **-ir, -or**. » The transcription had « **en-ar** » bold
+whole. The commissioner (2 December 2026): « infinitivo en -ar », « -ar »
+bold and « en » roman.
+
+On the photographed spread (spread 11, its left page), each glyph of the
+note's lines cut out and its ink measured -- coarse, the note's letters
+some 5 px high on the photograph:
+
+| glyph | ink, px | ink sum |
+|---|---:|---:|
+| a of « en-ar » | 35 | 24.4 |
+| roman a, « a sua » | 23-24 | 14.2-15.7 |
+| e of « en-ar » | 23 | 14.5 |
+| bold r of « -or » | 27 | 18.0 |
+
+The a is a bold's, the e a roman's; enlarged ten times, « en » has the
+stroke of the roman « entizo » and « ar » that of the bold « -ir, -or ».
+A MISREADING OF WEIGHT, corrected in the transcription: « en » roman,
+« -ar » bold. The space is another matter: 1 to 2 px between n, hyphen
+and a, against 13 for the word space before « en » -- the print has
+none, and the commissioner's « en -ar » corrects it: a TYPO OF THE
+ORIGINAL, set by `\VUcorrige{}{ }`. Both recorded in leaf 20's note; one
+witness, 217 -> 218.
+
+**What moved.** One line of one PDF page (page 18), at 100 dpi against
+`main`'s build, 1,782 px: « en » roman, the space, « -ar » bold, the line
+re-spaced -- TeX reported no box. `gramatiko.md` 492,528 -> 492,529 bytes,
+« en **-ar** »; `chapitri/` the one chapter; `temi/` 171,667 -> 171,668,
+the note quoted under « infinitivo »; `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same boxes, ten lines further down. veraPDF 1a
+PASS; the checks as on `main`.

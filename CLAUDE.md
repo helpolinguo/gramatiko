@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,528 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,667 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,529 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 217 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 218 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-TWO TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-THREE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -300,6 +300,18 @@ and 30): a misreading of weight, corrected in the transcription,
 asterisks; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged; one line of one PDF page. See the
 journal, « The e after "sequata da" is bold ».
+
+**THE TWENTY-THIRD TIME, a weight and a space.** Folio 16's note (1):
+« l'infinitivo **en-ar** », transcribed bold whole. Measured on the
+spread, « en » is roman and « -ar » bold (the a's ink 35 px against
+23-24 for a roman a): a misreading of weight, corrected in the
+transcription. And the print sets no space before « -ar » (1-2 px
+against 13 for a word space), which the commissioner ruled: « en -ar »,
+`en\VUcorrige{}{ }\VUgras{-ar}`. 492,528 → 492,529 bytes in
+`gramatiko.md`, the space; 171,667 → 171,668 in `temi/` (quoted under
+« infinitivo »); `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged; one line of one PDF page. See the
+journal, « L'infinitivo en -ar ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
