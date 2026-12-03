@@ -154,7 +154,7 @@ En **dio, pia, duo, gluo** ed altri simila, **i** e **u** esas vere la prelasta 
 
 Se *monosilaba* (unsilaba) radiko divenas lasta parto di kompozajo o derivajo, la vokali **i**, **u** portas la acento, quale kande li trovesas en simpla vorto. Ex. : **butontrûo, arborglûo, despîa, cadîe.**
 
-Ma, pro ke la nomi di la sep dii semanala ne esas kompozaji (quale *festo-dio, ca-die*) li recevas la acento sur la silabo qua preiras *di* e qua esas reale la prelasta. On do pronuncas : **sûndio, lûndio, mârdio, merkûrdio, jôvdio, venêrdio,** **satûrdio** (3).
+Ma, pro ke la nomi di la sep dii semanala ne esas kompozaji (quale *festo-dio, ca-die*) li recevas la acento sur la silabo qua preiras *di* e qua esas reale la prelasta. On do pronuncas : **sûndio, lûndio, mârdio, merkûrdio, jôvdio, venêrdio, satûrdio** (3).
 
 > (3) Evidente *mardio* ne esas *mar*(o)*dio, saturdio satur*(o)*dio*, e per la 5 *sundio, lundio, merkurdio, jovdio, venerdio*, ni ne intencas dicar : la dio dil suno, dil luno, di Merkurius, di Jupiter, di Venus. (Segun *Progreso*, VI, 135.)
 

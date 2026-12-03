@@ -7297,7 +7297,7 @@ bytes, « merkûrdio, »; `chapitri/` the one chapter (ACENTO TONIKA);
 notes and blocks unchanged. `tools/hbox.txt`: the same boxes, 24 lines
 further down. veraPDF 1a PASS; the checks as on `main`.
 
-## Satûrdio on a line of its own
+## Satûr- / dio
 
 **THE -45 LINE READ TOO TIGHT.** The commissioner, on « Merkûrdio »: « The
 new line feels weird compared with the rest of the book. The text is too
@@ -7315,10 +7315,15 @@ four notes move down that one leading: `\VUnotes{\VUcorrige{108.07mm}{
 111.58mm}}`, 3.51 mm; the white above the rule stays 11.8 pt, and the
 notes end at 472.8 pt, 15 mm above the foot of the page.
 
-**The list on two lines.** « **sûndio, lûndio, mârdio, merkûrdio, jôvdio,
-venêrdio,** » then « **satûrdio** (3). »: the first line ends ragged,
-`\hfil\nl` as LaTeX's own `\\`, so its spaces stay at their natural
-width -- 3.19 pt between words, measured, against 2.74 at -45. Both
+**The list on two lines, broken in the word.** First set ragged after
+« venêrdio, » (`\hfil\nl`), « satûrdio (3). » on a line of its own; the
+commissioner then pointed out the room left on the first line, and
+proposed the word divided, « sa- / tûrdio » or « satûr- / dio ». Trial
+builds, the first line justified: « satûr- » sets its word spaces at 4.37
+pt, « sa- » at 6.58, the natural 3.19 -- and « satûr- / dio » divides the
+word where note (3), on the same page, divides it, « satur(o)dio ». Set so,
+by the transcription's own line-end hyphen, `\cc`: « **sûndio, lûndio,
+mârdio, merkûrdio, jôvdio, venêrdio, satûr-** / **dio** (3). » Both
 changes are in `\VUcorrige`, so that giving `#1` brings back 1925's line
 and 1925's rule. It is the first place where one line of 1925 is two in
 the volume; the ruling says so, in leaf 20's note, in which the -45
@@ -7326,10 +7331,10 @@ paragraph is corrected where it was written. The witness of the -45 line
 is repointed to the two lines; one witness more for the rule, 221 -> 222.
 
 **What moved.** One PDF page (page 18), at 100 dpi against `main`'s build:
-the list's two lines, and the rule and notes below them, lowered.
-`gramatiko.md` 492,541 -> 492,545 bytes -- the list now two bold runs,
-« **...venêrdio,** **satûrdio** », as wherever the transcription closes a
-run at a line's end; `chapitri/` the one chapter; `temi/`, `temi/index.md`
-and `afixi/` unchanged; anchors, paragraphs, notes and blocks unchanged.
-TeX reported no box. The checks as on `main` but their line count, 9,101
--> 9,102, the line added. veraPDF 1a PASS.
+the list's two lines, and the rule and notes below them, lowered. The
+Markdown reads « satûrdio » whole, one bold run: `gramatiko.md` the same
+492,541 bytes as on `main` (the ragged form had made it two runs, 492,545);
+`chapitri/` the one chapter; `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged. TeX reported
+no box. The checks as on `main` but their line count, 9,101 -> 9,102, the
+line added. veraPDF 1a PASS.
