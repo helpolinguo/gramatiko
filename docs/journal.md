@@ -7296,3 +7296,45 @@ bytes, « merkûrdio, »; `chapitri/` the one chapter (ACENTO TONIKA);
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
 notes and blocks unchanged. `tools/hbox.txt`: the same boxes, 24 lines
 further down. veraPDF 1a PASS; the checks as on `main`.
+
+## Satûr- / dio
+
+**THE -45 LINE READ TOO TIGHT.** The commissioner, on « Merkûrdio »: « The
+new line feels weird compared with the rest of the book. The text is too
+tight since merkûrdio was added. » The line is 4.6 % longer than the
+measure with the word in it, and that has to go somewhere: into the
+letters (-45, letters 4.5 % tighter), into the spaces (-22, spaces 1.6
+pt), onto another line, or nowhere, by not adding the word. Put to the
+commissioner, who chose another line.
+
+**Folio 16 had no room for one.** Measured on the PDF: the body's last line
+(« ... kun la chefa ») ends 11.8 pt above the note rule, and the notes
+already reach 462.9 pt down a page of 515.9. A new body line, one leading
+of 9.99 pt, would have left 1.8 pt above the rule. So the rule and the
+four notes move down that one leading: `\VUnotes{\VUcorrige{108.07mm}{
+111.58mm}}`, 3.51 mm; the white above the rule stays 11.8 pt, and the
+notes end at 472.8 pt, 15 mm above the foot of the page.
+
+**The list on two lines, broken in the word.** First set ragged after
+« venêrdio, » (`\hfil\nl`), « satûrdio (3). » on a line of its own; the
+commissioner then pointed out the room left on the first line, and
+proposed the word divided, « sa- / tûrdio » or « satûr- / dio ». Trial
+builds, the first line justified: « satûr- » sets its word spaces at 4.37
+pt, « sa- » at 6.58, the natural 3.19 -- and « satûr- / dio » divides the
+word where note (3), on the same page, divides it, « satur(o)dio ». Set so,
+by the transcription's own line-end hyphen, `\cc`: « **sûndio, lûndio,
+mârdio, merkûrdio, jôvdio, venêrdio, satûr-** / **dio** (3). » Both
+changes are in `\VUcorrige`, so that giving `#1` brings back 1925's line
+and 1925's rule. It is the first place where one line of 1925 is two in
+the volume; the ruling says so, in leaf 20's note, in which the -45
+paragraph is corrected where it was written. The witness of the -45 line
+is repointed to the two lines; one witness more for the rule, 221 -> 222.
+
+**What moved.** One PDF page (page 18), at 100 dpi against `main`'s build:
+the list's two lines, and the rule and notes below them, lowered. The
+Markdown reads « satûrdio » whole, one bold run: `gramatiko.md` the same
+492,541 bytes as on `main` (the ragged form had made it two runs, 492,545);
+`chapitri/` the one chapter; `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged. TeX reported
+no box. The checks as on `main` but their line count, 9,101 -> 9,102, the
+line added. veraPDF 1a PASS.

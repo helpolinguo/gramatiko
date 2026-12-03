@@ -46,7 +46,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,541 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 221 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 222 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED TWENTY-FOUR TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -321,7 +321,14 @@ commissioner ruled « merkûrdio » added. The line did not take it (12.8
 pt overfull with every space at its least): tracked -45, the
 commissioner's choice over -22, whose word spaces fell to 1.6 pt -- and
 the whole line is the `\VUcorrige`, so that giving `#1` brings back
-1925's line untracked. And note (3)'s « sundio, lundio. merkurdio »,
+1925's line untracked. [The -45 line was found too tight against the
+rest of the book and withdrawn: the list now breaks in the word,
+« **satûr-** / **dio** (3). », the first line justified like any other --
+the first place where one line of 1925 is two in the volume, by ruling --
+and folio 16's note rule and notes move down one leading, 9.99 pt, to
+make room; both in `\VUcorrige`. No figure above moves: the Markdown
+reads « satûrdio » whole. See the journal, « Satûr- / dio ».]
+And note (3)'s « sundio, lundio. merkurdio »,
 found while checking, a full stop measured on the spread (3 px high, 1
 below the baseline, against 4 and 3 for the line's commas), ruled a
 comma. 492,529 → 492,541 bytes in `gramatiko.md`, « merkûrdio, »;
