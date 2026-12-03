@@ -11,7 +11,7 @@ Transskribita de https://ido.help/gramatiko/
 
 « Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne darfas recevar l'acento » : **Kâspia, râdie, fîlii, mistêrio;** **tênua; îlua, êlua, sêxue, stâtui, lînguo** (1).
 
-> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.En la Hispana, Italiana, Portugalana lingui, l'infinitivo **en-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
+> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.En la Hispana, Italiana, Portugalana lingui, l'infinitivo en **-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
 
 Pro ke la finali *ia, ie, ii, io*, e *ua, ue, ui, uo* di ca lasta vorti formacas nur un silabo, la *prelasta* esas reale ta, qua preiras li, ed ol portas la acento tote konforme al regulo (2).
 

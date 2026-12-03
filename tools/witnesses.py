@@ -339,6 +339,8 @@ T = [
   '\\VUcorrige{konfuze}{kunfuze}, ma pronuncesar separite', 1),
  ('misreading: folio 15, the e after « sequata da » is bold', 'content/10-part1.tex',
   'sequata da \\VUgras{e} (\\textit{é} F.)', 1),
+ ('misreading and ruling: folio 16, « l infinitivo en -ar », -ar alone bold', 'content/10-part1.tex',
+  "l'infinitivo en\\VUcorrige{}{ }\\VUgras{-ar}\\nl", 1),
  ('typo: folio 16, « tênua; îlua, êlua, sêxue », the semicolon kept', 'content/10-part1.tex',
   '\\VUgras{tênua; îlua, êlua, \\VUcorrige{sêxuo}{sêxue},', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
