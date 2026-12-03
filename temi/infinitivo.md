@@ -14,7 +14,7 @@ Transskribita de https://ido.help/gramatiko/
 
 4. — En Ido, la *acento tonika* ne esas plualtigo o plulongigo dil sono, ma plufortigo di la voco sur un silabo dil vorti. On pozas lu « sur la lasta silabo dil infinitivi e sur la prelasta silabo di la cetera vorti » : **amâr, venîr,** **skribôr; fenêstro, bovîno, malâda, trôno, mêa, puêri, opiniôno**, e. c.
 
-> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.En la Hispana, Italiana, Portugalana lingui, l'infinitivo **en-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
+> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.En la Hispana, Italiana, Portugalana lingui, l'infinitivo en **-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
 
 Por eufonio e mem por bona interkompreno, l'acento tonika havas en Ido tre granda importo. Konseque omna Idisti devas tre atencar olu, e la populi qui pozas la acento sur la lasta silabo devas merkar e memorar bone, ke en Ido nur l'infinitivi *-ar*, *-ir*, *-or* (qui esas lasta silabi) darfas kom tala recevar olu.
 
