@@ -5046,7 +5046,7 @@ photographed spreads before putting it to the commissioner.
 | 88 | Italian | diffati | difatti |
 | 89 | Italian | pero | però |
 | 90 | Spanish | come si | como si |
-| 93 | Italian, under S. | orsu | orsù, left where the author put it |
+| 93 | Italian, under S. | orsu | orsù, left where the author put it [moved to I. on 3 December: « Orsù among the Italian »] |
 
 All thirteen are set by `\VUcorrige`, the 1925 reading the first argument;
 each leaf carries a RULED note.
@@ -5374,7 +5374,8 @@ below.)* Folio 171's « bisenca.. », a double stop kept when every
 other stray stop was corrected: one stop. Both by `\VUcorrige`.
 
 **Kept, again.** Folio 93's « orsù », accented the Italian way under the
-Spanish label « S. »: as ruled. The four French words the print leaves roman
+Spanish label « S. »: as ruled. [Ruled otherwise on 3 December 2026: moved
+to the Italian. See « Orsù among the Italian ».] The four French words the print leaves roman
 where it usually italicises a French gloss — « directeur d'école » (118),
 « comestibles » (143), « le fait d'être mortel » (161), « pisciforme,
 lentiforme » (170): kept roman, all four.
@@ -7296,3 +7297,38 @@ bytes, « merkûrdio, »; `chapitri/` the one chapter (ACENTO TONIKA);
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
 notes and blocks unchanged. `tools/hbox.txt`: the same boxes, 24 lines
 further down. veraPDF 1a PASS; the checks as on `main`.
+
+## Orsù among the Italian
+
+(3 December 2026.) Folio 93, note (2), gives the equivalents of the
+interjection **Nu**: « … F. *eh bien! allons!* --- I. *ebbene! andiamo!*
+--- S. *orsu! pues!* ». « Orsù » is Italian, « come on! », and the print
+gives it unaccented under the Spanish label. Ruled on 27 November
+(« Foreign words misformed in the print »): the accent set, « orsù »,
+« left where the author put it »; kept so at the second look (« Rulings
+looked at again, on the book »). The
+commissioner now rules it moved to the Italian, where the word belongs.
+
+**Where in the Italian.** At the end of the Italian equivalents, « I.
+*ebbene! andiamo! orsù!* --- S. *pues!* »: the word crosses the « --- S. »
+and nothing else moves, the Spanish left with its one word. The
+commissioner named no place; the head of the list, « I. *orsù! ebbene!
+andiamo!* », would have moved two words to move one.
+
+**Set by two `\VUcorrige`.** `\VUcorrige{}{ orsù!}` at the end of the
+Italian run and `\VUcorrige{orsu! }{}` at the head of the Spanish one, the
+second replacing the 27 November `\VUcorrige{orsu}{orsù}`: giving `#1`,
+the line is 1925's « S. *orsu! pues!* » again, unaccented. Both inside
+their `\textit`, so the Markdown reads one italic run each,
+« *ebbene! andiamo! orsù!* », « *pues!* ». The earlier rulings corrected
+where they are written: leaf 97's note, the table of « Foreign words
+misformed in the print » and the second look. One witness, 221 -> 222.
+
+**What moved.** The same characters in another order: one line of one
+PDF page (page 95), at 100 dpi against `main`'s build, from « andiamo! »
+to « pues! », whose end does not move; TeX reported no box.
+`gramatiko.md` 492,541 bytes, unchanged; `chapitri/` the one chapter
+(INTERJECIONI), rearranged; `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
+the checks as on `main`.
