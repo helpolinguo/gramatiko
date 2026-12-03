@@ -7219,3 +7219,30 @@ the note quoted under « infinitivo »; `temi/index.md` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, ten lines further down. veraPDF 1a
 PASS; the checks as on `main`.
+## Tênua; îlua, êlua, sêxue
+
+**FOLIO 16'S TWO LISTS OF THE ACCENT RULE: THE I-LIST GIVES ONE WORD OF
+EACH ENDING, THE U-LIST -UO TWICE.** Leaf 20, after the Academy's decision
+quoted: « « Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne
+darfas recevar l'acento » : **Kâspia, râdie, fîlii, mistêrio; tênua; îlua,
+êlua, sêxuo, stâtui, lînguo** (1). » The i-list runs -ia, -ie, -ii, -io; the
+u-list prints -uo twice. The commissioner ruled (3 December 2026): « tênua;
+îlua, êlua, sêxue », the u-list answering the i-list, -ua, -ue, -ui, -uo.
+
+The ruling first read « tênua, îlua, êlua, sêxue », the semicolon after
+« tênua » made a comma, and was so set; the commissioner withdrew that half
+the same day -- « it is indeed tênua; » -- and the semicolon stays, as
+printed.
+
+On the photographed spread (spread 11, its left page), enlarged five
+times, the print has « sêxuo »: the transcription had it as printed, a typo
+of the original. Set by `\VUcorrige{sêxuo}{sêxue}` in the bold run;
+recorded in leaf 20's note, the withdrawn comma with it; one witness,
+217 -> 218 (218 -> 219 once merged after « L'infinitivo en -ar »).
+
+**What moved.** One word of one PDF page (page 18), at 100 dpi against
+`main`'s build, 784 px -- TeX reported no box. `gramatiko.md` the same
+492,528 bytes, an e for an o; `chapitri/` the one chapter (ACENTO TONIKA);
+`temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes
+and blocks unchanged. `tools/hbox.txt`: the same nine boxes, nine lines
+further down. veraPDF 1a PASS; the checks as on `main`.

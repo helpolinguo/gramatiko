@@ -341,6 +341,8 @@ T = [
   'sequata da \\VUgras{e} (\\textit{é} F.)', 1),
  ('misreading and ruling: folio 16, « l infinitivo en -ar », -ar alone bold', 'content/10-part1.tex',
   "l'infinitivo en\\VUcorrige{}{ }\\VUgras{-ar}\\nl", 1),
+ ('typo: folio 16, « tênua; îlua, êlua, sêxue », the semicolon kept', 'content/10-part1.tex',
+  '\\VUgras{tênua; îlua, êlua, \\VUcorrige{sêxuo}{sêxue},', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
