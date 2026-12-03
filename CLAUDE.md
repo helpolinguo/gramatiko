@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,541 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,537 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 223 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 224 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-FOUR TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-FIVE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -335,6 +335,17 @@ comma. 492,529 → 492,541 bytes in `gramatiko.md`, « merkûrdio, »;
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
 notes and blocks unchanged; two lines of one PDF page. See the journal,
 « Merkûrdio ».
+
+**THE TWENTY-FIFTH TIME, one weight.** Folio 22's § 11: « **infanto** ne
+indikas maskulo plu multe kam **femino** », the second word read bold;
+the commissioner saw it roman. Measured on the spread, enlarged four
+times, mean stroke (ink area over skeleton length): « femino » 1.53 px,
+the roman words of its line and the line above 1.47-1.63, « infanto »
+1.79 -- a misreading of weight, corrected in the transcription.
+492,541 → 492,537 bytes in `gramatiko.md`, the four asterisks; `temi/`,
+`temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes and
+blocks unchanged; one line of one PDF page, re-spaced. See the journal,
+« Maskulo plu multe kam femino ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
