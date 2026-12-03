@@ -7246,3 +7246,53 @@ recorded in leaf 20's note, the withdrawn comma with it; one witness,
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes
 and blocks unchanged. `tools/hbox.txt`: the same nine boxes, nine lines
 further down. veraPDF 1a PASS; the checks as on `main`.
+
+## Merkûrdio
+
+**FOLIO 16 NAMES SEVEN DAYS AND LISTS SIX.** Leaf 20: « Ma, pro ke la nomi
+di la sep dii semanala ne esas kompozaji (quale *festo-dio, ca-die*) li
+recevas la acento sur la silabo qua preiras *di* e qua esas reale la
+prelasta. On do pronuncas : **sûndio, lûndio, mârdio, jôvdio, venêrdio,
+satûrdio** (3). » Wednesday is missing; note (3), called from this list,
+names « merkurdio » among the five days named after the heavens. The
+commissioner asked whether it made sense to add it, and ruled it added
+(3 December 2026): « merkûrdio », accented as the paragraph's own rule
+wants, between « mârdio » and « jôvdio ».
+
+**The line did not take it.** Trial builds, none kept: with the word the
+line is 96.78 mm on the 92.15 mm measure, 12.8 pt overfull with every
+space at its least. One line of 1925 being one line of the volume, the
+line is tracked:
+
+| tracking | line, mm | box warning | word spaces |
+|---:|---:|---|---|
+| 0 | 96.78 | overfull | at their least |
+| -20, -21 | 92.70, 92.50 | overfull | at their least |
+| -22 | 92.30 | none | 1.57 pt, against 3.46 on the line above |
+| -25 to -40 | 92.19-92.28 | none | squeezed, the line full |
+| -45 | 91.17 | none | natural |
+
+I first proposed « about 2 % narrower (-25) », « barely visible »: the
+renderings showed it was not -- the letters near natural, the spaces
+collapsed, « sûndio,lûndio, ». Shown both, the commissioner chose -45:
+the spaces natural, the letters 4.5 % tighter. As built, the gaps between
+the line's words measure 2.74 pt, the tracking taking its kern on each
+side of the space. The tracking belongs to the correction, so the whole
+line is the `\VUcorrige`: 1925's line untracked as its first argument,
+the tracked line with « merkûrdio » as its second.
+
+**And a full stop in note (3).** Checking the note: « e per la 5
+*sundio, lundio. merkurdio, jovdio, venerdio* ». Never recorded; put to
+the commissioner, ruled a comma. On the photographed spread (spread 11),
+where commas and stops look alike at the note's size, the marks measured
+against their local baseline: the mark after « lundio » is 3 px high and
+reaches 1 px below it, the line's three commas 4 px, reaching 3 -- a full
+stop in the print, a typo of the original. Set by `\VUcorrige{.}{,}`.
+Both recorded in leaf 20's note; two witnesses, 219 -> 221.
+
+**What moved.** Two lines of one PDF page (page 18), at 100 dpi against
+`main`'s build -- TeX reported no box. `gramatiko.md` 492,529 -> 492,541
+bytes, « merkûrdio, »; `chapitri/` the one chapter (ACENTO TONIKA);
+`temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
+notes and blocks unchanged. `tools/hbox.txt`: the same boxes, 24 lines
+further down. veraPDF 1a PASS; the checks as on `main`.

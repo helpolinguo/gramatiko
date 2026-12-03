@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,529 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,541 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 219 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 221 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-THREE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-FOUR TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -312,6 +312,22 @@ against 13 for a word space), which the commissioner ruled: « en -ar »,
 « infinitivo »); `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged; one line of one PDF page. See the
 journal, « L'infinitivo en -ar ».
+
+**THE TWENTY-FOURTH TIME, a day of the week, and a word ADDED.** Folio 16
+announces « la nomi di la sep dii semanala » and gives six: « **sûndio,
+lûndio, mârdio, jôvdio, venêrdio, satûrdio** (3) », Wednesday missing,
+where note (3), called from the list, names « merkurdio ». The
+commissioner ruled « merkûrdio » added. The line did not take it (12.8
+pt overfull with every space at its least): tracked -45, the
+commissioner's choice over -22, whose word spaces fell to 1.6 pt -- and
+the whole line is the `\VUcorrige`, so that giving `#1` brings back
+1925's line untracked. And note (3)'s « sundio, lundio. merkurdio »,
+found while checking, a full stop measured on the spread (3 px high, 1
+below the baseline, against 4 and 3 for the line's commas), ruled a
+comma. 492,529 → 492,541 bytes in `gramatiko.md`, « merkûrdio, »;
+`temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
+notes and blocks unchanged; two lines of one PDF page. See the journal,
+« Merkûrdio ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
