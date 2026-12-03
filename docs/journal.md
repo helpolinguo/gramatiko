@@ -7374,3 +7374,40 @@ to « pues! », whose end does not move; TeX reported no box.
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
 the checks as on `main`.
+
+## Maskulo plu multe kam femino
+
+(3 December 2026.) Folio 22, § 11: « La genro (gramatikala) ne existas en
+Ido. … Altravorte, la sexuo di ta ento restas nedeterminita : **infanto**
+ne indikas maskulo plu multe kam **femino**; e tale pri omna substantivi
+di ento anmoza. » The commissioner: none of the words in « maskulo plu
+multe kam femino » is bold. The transcription had « femino » bold, the
+only one of them.
+
+**Measured, not seen.** On the photographed spread (spread 14, left page),
+the two lines enlarged four times, cubic, thresholded (Otsu) and thinned;
+each word's mean stroke is its ink area over its skeleton length:
+
+| word | line | stroke, px |
+|---|---|---:|
+| **infanto** | 1 | 1.79 |
+| nedeterminita, ne, indikas, maskulo, plu, multe | 1 | 1.51-1.63 |
+| femino | 2 | 1.53 |
+| tale, pri, omna, substantivi, ento | 2 | 1.47-1.63 |
+
+« femino » is with the roman words, well below « infanto ». The letters
+agree, at actual size: its « o » 34 px of ink area against 42 for
+« infanto »'s and 31-36 for the roman o's of the two lines; its « n » 48
+against 52 and 49-50. As a control, the « Exemple : » line of § 12, whose
+bold is not in doubt, measured the same way: « infanto », « finko » 1.97
+and 2.12, the roman words 1.45-1.68 -- with « kato » at 1.65, which is why
+one word is never decided on its own figure but against its own line. A
+MISREADING of weight, corrected in the transcription; « infanto » stays
+bold. Recorded in leaf 26's note; one witness, 223 -> 224.
+
+**What moved.** One line of one PDF page (page 24), at 100 dpi against
+`main`'s build, re-spaced: the roman word is narrower. `gramatiko.md`
+492,541 -> 492,537 bytes, the four asterisks; `chapitri/` the one chapter
+(SUBSTANTIVO); `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes,
+6 lines further down. veraPDF 1a PASS; the checks as on `main`.

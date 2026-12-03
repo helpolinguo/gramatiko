@@ -351,6 +351,8 @@ T = [
   '\\textit{sundio, lundio\\VUcorrige{.}{,} merkurdio', 1),
  ('ruling: folio 93, the Italian « orsù » moved from S. to I.', 'content/10-part1.tex',
   '\\textit{ebbene! andiamo!\\VUcorrige{}{ orsù!}} --- S. \\textit{\\VUcorrige{orsu! }{}pues!}', 1),
+ ('misreading: folio 22, § 11, « femino » roman, « infanto » bold', 'content/10-part1.tex',
+  '\\VUgras{infanto} ne indikas maskulo plu multe kam\\nl\nfemino; e tale', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
