@@ -7180,3 +7180,29 @@ box. `gramatiko.md` 492,524 -> 492,528 bytes, « **e** »; `chapitri/` the
 one chapter; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
 boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.
+
+## Tênua, îlua, êlua, sêxue
+
+**FOLIO 16'S TWO LISTS OF THE ACCENT RULE: THE I-LIST GIVES ONE WORD OF
+EACH ENDING, THE U-LIST TWO -UO AND A STRAY SEMICOLON.** Leaf 20, after the
+Academy's decision quoted: « « Ma en plursilaba radiki, **i** e **u**
+nemediate avan vokalo ne darfas recevar l'acento » : **Kâspia, râdie,
+fîlii, mistêrio; tênua; îlua, êlua, sêxuo, stâtui, lînguo** (1). » The
+i-list runs -ia, -ie, -ii, -io and closes on its semicolon; the u-list
+opens on another, after its first word, and prints -uo twice. The
+commissioner ruled (3 December 2026): « tênua, îlua, êlua, sêxue », the
+u-list answering the i-list, -ua, -ue, -ui, -uo.
+
+On the photographed spread (spread 11, its left page), enlarged five
+times, the print has « tênua; » and « sêxuo »: the transcription had them
+as printed. Two typos of the original, set by `\VUcorrige{;}{,}` and
+`\VUcorrige{sêxuo}{sêxue}` in the bold run; recorded in leaf 20's note; one
+witness, 217 -> 218.
+
+**What moved.** One line of one PDF page (page 18), at 100 dpi against
+`main`'s build, 1,607 px -- TeX reported no box. `gramatiko.md` the same
+492,528 bytes, a comma for a semicolon and an e for an o; `chapitri/` the
+one chapter (ACENTO TONIKA); `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same nine boxes, eight lines further down. veraPDF 1a
+PASS; the checks as on `main`.
