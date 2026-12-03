@@ -1590,7 +1590,7 @@ Co explikas, ke on ne dicas : *ka no*. (Videz ica lasta vorto ye la adverbo di
 
 > (1) **Ve** = la Latina e D. *weh! ach!* — E. *alas!* — F. *malheur!*
 
-> (2) **Nu** = D. *nun! nu! wohlan!* — E. *well! very well!* — F. *eh* *bien! allons!* — I. *ebbene! andiamo!* — S. *orsù! pues!*
+> (2) **Nu** = D. *nun! nu! wohlan!* — E. *well! very well!* — F. *eh* *bien! allons!* — I. *ebbene! andiamo! orsù!* — S. *pues!*
 
 > (3) **Fi** = D. *pfui!* — E. *fie! fy!* — F. *fi! foin* (de)! *pouah!* — I. *oibò! eh! via!* — S. *fuera! quita allá! vaya!*
 

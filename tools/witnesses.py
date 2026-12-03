@@ -349,6 +349,8 @@ T = [
   '\\VUnotes{\\VUcorrige{108.07mm}{111.58mm}}{%', 1),
  ('typo: folio 16, note (3), « lundio, merkurdio »', 'content/10-part1.tex',
   '\\textit{sundio, lundio\\VUcorrige{.}{,} merkurdio', 1),
+ ('ruling: folio 93, the Italian « orsù » moved from S. to I.', 'content/10-part1.tex',
+  '\\textit{ebbene! andiamo!\\VUcorrige{}{ orsù!}} --- S. \\textit{\\VUcorrige{orsu! }{}pues!}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
