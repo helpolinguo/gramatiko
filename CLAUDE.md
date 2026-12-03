@@ -327,7 +327,8 @@ rest of the book and withdrawn: the list now breaks in the word,
 the first place where one line of 1925 is two in the volume, by ruling --
 and folio 16's note rule and notes move down one leading, 9.99 pt, to
 make room; both in `\VUcorrige`. No figure above moves: the Markdown
-reads « satûrdio » whole. See the journal, « Satûr- / dio ».] And note (3)'s « sundio, lundio. merkurdio »,
+reads « satûrdio » whole. See the journal, « Satûr- / dio ».]
+And note (3)'s « sundio, lundio. merkurdio »,
 found while checking, a full stop measured on the spread (3 px high, 1
 below the baseline, against 4 and 3 for the line's commas), ruled a
 comma. 492,529 → 492,541 bytes in `gramatiko.md`, « merkûrdio, »;
