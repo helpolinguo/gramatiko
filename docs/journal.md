@@ -18,7 +18,7 @@ même folios, mêmes coupures, mêmes changements de corps.
 | Relevé de structure | fait (§ 3) |
 | Calibration | fait (§ 4), vérifiée sur le folio 11 |
 | Syllabateur ido (`outils/silabifo.py`) | fait (§ 6) |
-| Contrôles automatiques (`outils/controles.py`) | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, non tranché |
+| Contrôles automatiques (`outils/controles.py`) | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] |
 | Transcription | feuillets 5–7 et 9 (relevés), 15 à **238** (227 pages sur 240) ; le corps du volume, les dix appendices, le TABELO et les annonces sont clos |
 | Reste | le liminaire (feuillets 1–4, 8, 9–14) et les gardes (239–240) |
 
@@ -1831,7 +1831,11 @@ est un artefact — la ligne commence par un signe « = » très pâle dont le
 détecteur ne saisit que la moitié droite. L'agrandissement va dans son
 sens, mais la mesure au pixel est brouillée par l'ombre de reliure de ce
 feuillet. **Je laisse le contrôle en échec plutôt que de trancher sur
-une mesure que je sais contaminée.**
+une mesure que je sais contaminée.** [Measured on the photographed spread on
+5 December 2026: the line is flush, 1 px left of the margin, and its
+« = » is the palest glyph that opens a line on the page. The +60 is the
+detector's, and the transcription stands; the flag stays until the check
+is changed. See « The first line of folio 136 is flush », at the end.]
 
 ---
 
@@ -6996,7 +7000,8 @@ unnumbered blocks 249,437 -> 249,439: **that figure counts characters,
 not bytes**. `temi.py` sums `len()` of the blocks' text, as Python counts
 a string, and the page calls them « okteti », CLAUDE.md « bytes »; which
 is also why « bé » -> « be » moved it not at all. Recorded; the label left
-as it is until the commissioner says. `temi/`'s topic files and `afixi/`
+as it is until the commissioner says. [Relabelled « signi » on 5 December 2026,
+the commissioner agreeing: see « Signi », at the end.] `temi/`'s topic files and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes after leaf 192, five lines further down.
 veraPDF 1a PASS; the checks as on `main`.
@@ -7681,6 +7686,65 @@ KOMPARALA's now numbered. `temi/pasivo.md` does not gain the passive
 tables: they do not say « pasiv- », its one term. `afixi/`, `index.html`,
 `gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main`.
 Four witnesses, 244 -> 248.
+
+## The first line of folio 136 is flush
+
+Check 10 has flagged folio 136 since the « 8 quatervicies » entry above:
+the first line of the body, « = *stofo ek silko*; **kotonajo** = … »,
+lies +60 px from the margin on the facsimile and +10 in the composed
+page, which would make its `\VUcontinue` one too many. The surveyor
+held the +60 to be an artefact of a pale « = ». The entry left the flag
+standing because the scan's measurement was clouded by the binding's
+shadow. Measured now on the photographed spread (spread 71, the left
+page). The line opens at the outer margin there, away from the gutter.
+
+**On the spread, the line is flush.** In the band of its x-height, its
+left edge is at x = 133 at every threshold from 130 to 190. The five
+lines below it are at 134-135, the page leaning by 5 px over its
+height. The two paragraphs on the page that open with an indent,
+« Per extenso » and « Aplikata », start at 157 and 158: an indent is
+22-23 px on this photograph. The first line sits 1 px to the LEFT of
+the margin, which no indent does. +60 px at 300 dpi is 5.1 mm, the
+width of an indent: the detector read the line as indented.
+
+**And the « = » is the palest glyph that opens a line on the page.** It
+runs from x 133 to 151. Its darkest pixel is 40, where the « s » of
+« stofo » beside it reaches 6, the first glyphs of the lines below 3
+to 10, and the paper is 213. A detector that counts ink below a fixed
+threshold loses the thin bars of a lightly printed « = » before
+anything else on the line. That is what the surveyor said, and what the
+photograph shows. The detector's own +60 cannot be reproduced here: it
+runs on the scan, which is not in the repository.
+
+**The composed page agrees with 1925.** PDF page 138 at 300 dpi puts the
+« = » at x 148 and the lines below at 144-145: +3 to +4 px, inside the
+check's tolerance of 12 (the check's +10 is its own detector's). The
+`\VUcontinue` is right and the transcription is right. Nothing in it
+changes.
+
+**What is left belongs to the check.** Check 10 will go on flagging
+folio 136 until its detector sees a pale glyph at the head of a line,
+or is told about this one. Neither change can be tested without the
+scan, and neither has been made: put to the commissioner. Corrected
+where written: CLAUDE.md, the status table at the head of this journal,
+the « 8 quatervicies » entry, and leaf 140's note.
+
+## Signi
+
+**`temi/index.md` CALLED CHARACTERS BYTES.** Its paragraph on the
+paragraph numbers gives the size of the text the book leaves
+unnumbered, « 736 bloki, 247,486 okteti, ne portas numero »; `temi.py`
+sums the `len()` of each block, which counts characters, and the entry
+« The Finno-Ugric group in quotation marks » found it out: « bé » ->
+« be », one byte less, did not move the figure. Recorded there and left
+for the commissioner, who agreed on 5 December 2026 to the word for
+what is counted: « signi ». The variable in `tools/temi.py` is renamed
+with it, `bytes_un` -> `chars_un`, and says why.
+
+**What moved.** `temi/index.md` by one byte, « signi » being a letter
+shorter: `temi/` 172,012 -> 172,011 bytes. The figure itself, 247,486,
+does not move; CLAUDE.md already called it characters. Nothing else
+moves. One witness, 248 -> 249.
 
 ## A word printed twice
 
