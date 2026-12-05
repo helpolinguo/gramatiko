@@ -29,7 +29,7 @@ Ni do vidas la Hispana ed Angla lingui ipsa, qui uzas **s** kom plural-marko, un
 
 3e Altraparte, pro ke la siso di la konsonanto **s** facile tedas, kande ol multafoye repetesas sucede, ol esabus quaze netolerebla, se on selektabus lu kom plural-marko. Nam multa substantivi intersequas plu freque kam verbi (2). To esis un plusa motivo por lasar a **s** lua rolo verbala. L'Italiana montras eloquente, ke multa *i* intersequanta fluas sen tedar : *i miei buoni amici*, kontre ke le tro multa **s** finala di la Hispana certe detrimentas l'eufonio di ca bela linguo. Or me sempre opinionis, ke la belsoneso importas en la L. I., ed esas atraktilo. Ido montras, ke me ne eroris pri ca punto.
 
-> (2) En specal artiklo « Verbala rolo dil **s** en la helpo-linguo » ni pluse citis la susteno quan la Sanskrita linguo, la Zenda, l'Armeniana, la Gotika e l'ancien alta Germana donas a **s** kom verbal finalo, en la modi personala : *-asi, -as, ats, -ais, -mas* e. c. (Videz *Bulletin français-Ido de la Langue auxiliaire* no 69-70, p. 266,
+> (2) En specal artiklo « Verbala rolo dil **s** en la helpo-linguo » ni pluse citis la susteno quan la Sanskrita linguo, la Zenda, l'Armeniana, la Gotika e l'ancien alta Germana donas a **s** kom verbal finalo, en la modi personala : *-asi, -as, -ats, -ais, -mas* e. c. (Videz *Bulletin français-Ido de la Langue auxiliaire* no 69-70, p. 266.)
 
 On dicis, ke la finali **-as**, **-is**, **-os**, **-us** meritas la reprocho esar adminime kelke arbitriala. Oportus remplasigar li per altra finali *pure romanala*, e komprenebla da un o du populi adminime. Ma on obliviis, ke por la cetera populi li ne esus min arbitriala, e forsan li esus min facile rikonocebla e memorebla. Altraparte la finali propozita koincidus kun altra gramatikal finali, o plu juste dezinenci (**-o**, **-a**, **-e**, **-i**), e konseque esus ne konciliebla kun la sistemo di la gramatikal finali, indikanta quaze per etiketi la naturo dil vorti e lia kategorio o rolo gramatikala. Do la chanjo di ta verbal dezinenci necesigus la *total* reformo di la finali karakteriziva di Ido, qui esas tante utila kom amortisanti eufoniala, e kom indikili por la lernanti e novici, qui esas ed esos ankore dum longa yari la maxim multi. Ica konsideri potente influis la Komitato dil Delegitaro pri la konservo dil finali supere citita, ed oli ne esis min konvinkanta pose che l'Akademio Idista.
 
@@ -51,7 +51,11 @@ Do **-as**, agnoskez lo, esas vere final sono verbal *naturala*.
 
 E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amesteis, habais, habíais, amarais, temíais, temisteis, partíais, partís*.
 
-> (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?Relate **i,** karakterizivo dil pasinto en Ido, kad ol ne havas bela defenso en omna perfekti Latina, che qui ta vokalo uzesas kinfoyi ek sis? (*Amavi, amavisti* e. c.)E kad **a** por la prezento ne bone defensesas dal infinitivo prezenta dil unesma konjugo Latina, Italiana, Hispana (*-are, -ar*), dal indikativo prezenta (*amas, amat* e. c., *ama, parla, aman*), fine dal participo prezenta (*amant...., amando, aimant* F.)?
+> (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
+>
+> Relate **i,** karakterizivo dil pasinto en Ido, kad ol ne havas bela defenso en omna perfekti Latina, che qui ta vokalo uzesas kinfoyi ek sis? (*Amavi, amavisti* e. c.)
+>
+> E kad **a** por la prezento ne bone defensesas dal infinitivo prezenta dil unesma konjugo Latina, Italiana, Hispana (*-are, -ar*), dal indikativo prezenta (*amas, amat* e. c., *ama, parla, aman*), fine dal participo prezenta (*amant...., amando, aimant* F.)?
 
 Do **-is** esas vere final sono verbal *naturala*.
 
@@ -119,7 +123,17 @@ Fine, kad on inventos plu bona, plu internaciona e min artificala konjugo, kam e
 
 Kelka kritikanti anke propozas chanjar la verbal finali : *-as, -is, -os, -us, -ez,* dicante, ke oli ne esas sufice distingebla (dicernebla). Me opinionas, ke ta aserto ne esas justa. La finali alegita diferas inter su per la bone audebla vokali multe plu bone kam en multa nacionala lingui. Exemple : en D. *er lernt -lernte, wir erwachen -erwachten* diferas per un litero facile misaudebla (2).
 
-> (2) Kad, en la Germana, *fiel* e *fiele,* *fällt* e *fielt,* *werde* e *würde,* *waren* e *wären,* *sprecht* e *spricht* e. c., diferas inter su, por la orelo, plu forte kam *amas, amis, amos, amus, amez* o *amar, amir, amor?*Kad, en l'Angla, *drink, drank, drunk* — *ring, rang, rung* — *sing,* *sang, sung* diferas per altro kam per vokalo, o kad la difero audesas plu bone kam en *esanta, esinta, esonta?*Kad, en la Franca, e por l'orelo, *fais* e *fis,* *lus* e *lis,* *marcha,* *marchait, marché, serai* e *serais* e. c. diferas plu dicerneble kam *esus, esez* o *amita, amata?*Kad, en la Latina, olim internaciona ed uzita, parolita dal maxim diversa nacioni, on ne dicernis e nun ankore ne dicernas aude *leges* de *legis, audiunt* de *audiant, audies* de *audias, sunt* de *sint, erant* de *erunt, fueras* de *fueris, ames* de *amas, amabas* de *amabis* e. c.? Kad on plendis o plendas pro ke li diferas inter su nur per un sola vokalo quale *amos, amus* o *aminte, amante* en Ido?Se en linguo patriala, plu o min neglijata dal nacionani, pri la pronuncado, on dicernas e komprenas vorti o verbal formi diferanta nur per un vokalo, pro quo on ne atingus sama rezultajo en Ido, linguo stranjera a l'uzanti e kom tala plu atence pronuncata?Cetere, ka nia renkontri e kongresi ne sat konvinkive respondis?
+> (2) Kad, en la Germana, *fiel* e *fiele,* *fällt* e *fielt,* *werde* e *würde,* *waren* e *wären,* *sprecht* e *spricht* e. c., diferas inter su, por la orelo, plu forte kam *amas, amis, amos, amus, amez* o *amar, amir, amor?*
+>
+> Kad, en l'Angla, *drink, drank, drunk* — *ring, rang, rung* — *sing,* *sang, sung* diferas per altro kam per vokalo, o kad la difero audesas plu bone kam en *esanta, esinta, esonta?*
+>
+> Kad, en la Franca, e por l'orelo, *fais* e *fis,* *lus* e *lis,* *marcha,* *marchait, marché, serai* e *serais* e. c. diferas plu dicerneble kam *esus, esez* o *amita, amata?*
+>
+> Kad, en la Latina, olim internaciona ed uzita, parolita dal maxim diversa nacioni, on ne dicernis e nun ankore ne dicernas aude *leges* de *legis, audiunt* de *audiant, audies* de *audias, sunt* de *sint, erant* de *erunt, fueras* de *fueris, ames* de *amas, amabas* de *amabis* e. c.? Kad on plendis o plendas pro ke li diferas inter su nur per un sola vokalo quale *amos, amus* o *aminte, amante* en Ido?
+>
+> Se en linguo patriala, plu o min neglijata dal nacionani, pri la pronuncado, on dicernas e komprenas vorti o verbal formi diferanta nur per un vokalo, pro quo on ne atingus sama rezultajo en Ido, linguo stranjera a l'uzanti e kom tala plu atence pronuncata?
+>
+> Cetere, ka nia renkontri e kongresi ne sat konvinkive respondis?
 
 Me finas do kun la propozo : « Nia estimata Akademio konservez la nuna, facila e tre praktikala konjugo! »
 

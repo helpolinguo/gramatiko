@@ -13,9 +13,11 @@ Transskribita de https://ido.help/gramatiko/
 
 > (2) *Kin* ne povis esar *quin*, pro ke ica lasta esas la plural akuzativo di *qua*. Ni do havabus okazione : *la quin, quin il donis ad vu,* *esas plu bela kam la quin, quin il donis ad me.* O : *le quin* (5) *quin* *vu skribis sur ta pagino esas omni tre male desegnita.* Nia skopo ne esas konkordar maxim posible kun la Latina *quin-que*, ma donar formi sat dicernebla de altri. Plu importas por ni certa dicernebleso dil diversa formi, kam sklavatra imito di vorti o formi latina efektiganta al vera koncernati di L. I. konfundi e miskompreni.
 
-Pose : **milion; miliard** (*mil milioni*); **bilion** (1,000,000²); **trilion** (1,000,000³); **quadrilion** (1,000,000⁴); **quintilion,** **sextilion, septilion, oktilion, nonilion, decilion** (singla de ta nombri egalesante la preirinta multipliko per un milion (3).
+Pose : **milion; miliard** (*mil milioni*); **bilion** (1,000,000²); **trilion** (1,000,000³); **quadrilion** (1,000,000⁴); **quintilion,** **sextilion, septilion, oktilion, nonilion, decilion** (singla de ta nombri egalesante la preirinta multipliko per un milion) (3).
 
-> (3) **Milion, miliard, bilion** e. c. recevas *-i* dil pluralo, se to esas necesa : **on spensis milioni por ta edifico.** — Ma : **il recevis plura** **milion,** pro ke plura sat indikas la pluralo.Ta nombri (kande on ne adjuntas *-o*, quo ne esas *necesa*) havas la acento sur la final silabo, pro ke li esas reale abreviuro di *miliono,* *miliardo* e. c.
+> (3) **Milion, miliard, bilion** e. c. recevas *-i* dil pluralo, se to esas necesa : **on spensis milioni por ta edifico.** — Ma : **il recevis plura** **milion,** pro ke plura sat indikas la pluralo.
+>
+> Ta nombri (kande on ne adjuntas *-o*, quo ne esas *necesa*) havas la acento sur la final silabo, pro ke li esas reale abreviuro di *miliono,* *miliardo* e. c.
 
 Ni devas explikar, pro quo ni adoptis por **biliono**, **triliono**,... la senco *Germana* prefere kam la senco E. F. I. S. plu internaciona.
 
@@ -31,7 +33,9 @@ Omna altra nombri, quin on nomizas kompozita, esas expresata per la moyeno di la
 
 **Duadek-e-ok** (28); **sepadek-e-du** (72); o **duadek e ok,** **sepadek e du; mil e okacent e nonadek e ok** (1898) (2).
 
-> (2) Semblas, ke la streketo utilesas por montrar plu klare l'uniono dil nombri adicionata.L'uniformeso konsilas uzar *e* sempre (e ne *ed*) en ta nombri. Do *dek-e-un, dek-e-ok* quale *dek-e-du, dek-e-tri*.
+> (2) Semblas, ke la streketo utilesas por montrar plu klare l'uniono dil nombri adicionata.
+>
+> L'uniformeso konsilas uzar *e* sempre (e ne *ed*) en ta nombri. Do *dek-e-un, dek-e-ok* quale *dek-e-du, dek-e-tri*.
 
 Praktike on ne expresas **un** avan **cent, mil**, e. c.
 
@@ -45,7 +49,15 @@ La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia
 
 3a. On povos sempre, quale nun, substantivigar la nombro-nomi, tam en pluralo kam en singularo : *dekeduo, dekedui; duadeko, duadeki* (1).
 
-> (1) Ta remarki, en *Progreso*, VII, 39, finas per : « E l'aranjo propozita evitos ankore ula dusencesi : on povos distingar facile (mem aude) : *du deki* e *duadeki*. »Cetere sur la 38 pagino dil sama numero trovesas la *motivi* qui inspiris la sistemo propozita al Akademio ed aceptita da olu :I. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.2. Ol impedas omna (mem semblanta) dusencesi quin on objecionis a la nuna sistemo : mem ti qui esus tentata intermixar *tri dek* e *dektri* ne povos miskomprenar *triadek* e *dek e tri*.3. Ta procedo impedas miskompreni di plura sucedanta nombri : *cent ok dek tri* povas komprenesar : 108, 13; od : 100, 83; od : 183. Ma on distingos klare : *cent e ok, dek e tri; (una)cent, okadek e tri;* *cent e okadek e tri* (*Progreso*, II, 353).
+> (1) Ta remarki, en *Progreso*, VII, 39, finas per : « E l'aranjo propozita evitos ankore ula dusencesi : on povos distingar facile (mem aude) : *du deki* e *duadeki*. »
+>
+> Cetere sur la 38 pagino dil sama numero trovesas la *motivi* qui inspiris la sistemo propozita al Akademio ed aceptita da olu :
+>
+> I. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.
+>
+> 2. Ol impedas omna (mem semblanta) dusencesi quin on objecionis a la nuna sistemo : mem ti qui esus tentata intermixar *tri dek* e *dektri* ne povos miskomprenar *triadek* e *dek e tri*.
+>
+> 3. Ta procedo impedas miskompreni di plura sucedanta nombri : *cent ok dek tri* povas komprenesar : 108, 13; od : 100, 83; od : 183. Ma on distingos klare : *cent e ok, dek e tri; (una)cent, okadek e tri;* *cent e okadek e tri* (*Progreso*, II, 353).
 
 114. — Quale on ja vidis en la 3-ma remarko, la nombri darfas esar substantivigata per **-o** (pluralo **-i**): **duo; trio;** **dekeduo; cento; milo.** En ica kazo la unajo kompozanta juntesas a ta substantivo per la prepoziciono **de** : **dekeduo de** **ovi** (ma : **dek e du ovi**).
 
@@ -97,11 +109,15 @@ Existas nur un maniero internaciona dicar la horo, to esas enuncar ol quale on s
 
 On devas nultempe sustracionar, se on volas esar komprenata certe ed evitar konfundi. Do sempre *adjuntez* a horo la duimo, quarimi, minuti, e. c. (1).
 
-> (1) Pri la *horo* dil nasko o morto di ulu, pri la 60 minuti dum qui lu naskis o mortis, kompreneble on ne darfas uzar *kloko*. Ma on dicos tre reguloze : **la horo di lua morto eventis ye kin kloki** **di mea horlojeto.**Esas dezirinda, ke on adoptez la kontado di la hori de *0* a *24*, por evitar la distingo jenanta dil matino e dil vespero per *matine,* *vespere.*
+> (1) Pri la *horo* dil nasko o morto di ulu, pri la 60 minuti dum qui lu naskis o mortis, kompreneble on ne darfas uzar *kloko*. Ma on dicos tre reguloze : **la horo di lua morto eventis ye kin kloki** **di mea horlojeto.**
+>
+> Esas dezirinda, ke on adoptez la kontado di la hori de *0* a *24*, por evitar la distingo jenanta dil matino e dil vespero per *matine,* *vespere.*
 
 Por questionar pri la horo, fakte existas en Ido du manieri, quale en la Angla : **qua kloko esas** e *qua tempo esas?* Se forsan on agus tro severe interdiktante l'unesma, ne esas dubebla, ke la duesma (*qua tempo esas?*) meritas la prefero, pro ke ol esas plu justa. On ya ne questionas nur pri la *horo*, ma reale anke pri la minuti e mem ulfoye sekundi qui adjuntesas a ta horo, do fakte on questionas *pri la tempo,* on deziras *konocar qua tempo esas* (2).
 
-> (2) L'expresuro Angla « qua tempo esas », por questionar pri la horo, certe meritas preferesar. Cetere mem en F. on uzas *temps* en ica senco, precipue en la tekniko : *connaissance des temps; équation* *du temps; temps sidéral, temps solaire vrai* ou *moyen*. (*Progreso*, VII, 399.)Samloke *Progreso* dicas : « On ne povas uzar ordinala nombro (ex. : *quantesma horo o kloko*) pro la motivi expozita olim en la diskuto. » (III, 26-28, 218, 353, 703-4; IV, 378.)
+> (2) L'expresuro Angla « qua tempo esas », por questionar pri la horo, certe meritas preferesar. Cetere mem en F. on uzas *temps* en ica senco, precipue en la tekniko : *connaissance des temps; équation* *du temps; temps sidéral, temps solaire vrai* ou *moyen*. (*Progreso*, VII, 399.)
+>
+> Samloke *Progreso* dicas : « On ne povas uzar ordinala nombro (ex. : *quantesma horo o kloko*) pro la motivi expozita olim en la diskuto. » (III, 26-28, 218, 353, 703-4; IV, 378.)
 
 Quankam : *la duesma, la triesma kloko*, e. c., ne esas *en su* kontrelogika, ni agos plu bone, se ni sempre konservos la nombri kardinala *pri la hori*. Tale ya ni evitos mixar le ordinala kun le kardinala, quale en : **esas la duesma e dek** **minuti.**
 

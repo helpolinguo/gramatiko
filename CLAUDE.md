@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,542 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,434 bytes
-    python3 tools/witnesses.py        # 230 witnesses, exits non-zero if one is lost
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 493,420 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,970 bytes
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
+    python3 tools/witnesses.py        # 244 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-NINE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -359,7 +359,39 @@ unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
 one PDF page, re-spaced. See the journal, « (Strikte) ento, individuo
 povra ».
 
-**THE TWENTY-SEVENTH TIME, four hyphens, and four addresses kept.** The
+**THE TWENTY-SEVENTH TIME, 173 paragraph breaks**, and not one letter.
+The page sets each paragraph of a note as its own `<p>`; `as_markdown()`
+stripped « `</p><p>` » and left nothing, so 93 of the 412 notes came out
+one run, the sentences welded -- « …di Esperanto.La logikisti »
+(folios 21-22), « …adjektivo qualifikanta.Radiko esas » (folio 27) -- from the
+first Markdown. No paragraph of the body holds a `<p>` of its own. Each
+break is now a blank line, quoted as a bare « > »: two paragraphs of one
+quotation, and still ONE block for `temi.py`, which splits on blank lines.
+492,538 → 493,403 bytes in `gramatiko.md`, five a break (« \n>\n> »);
+171,668 → 171,963 in `temi/` (59 breaks), `temi/index.md`'s unnumbered
+blocks 249,440 → 249,810 characters (74), 133,426 → 133,586 in `afixi/`
+(32); anchors, paragraphs, notes and blocks unchanged; the PDF and
+`index.html` not touched. See the journal, « A note's paragraphs, kept
+apart in the Markdown ».
+
+**THE TWENTY-EIGHTH TIME, the unclosed brackets.** The scan the
+twenty-sixth time ran for an opening « ( » that closes nothing found
+twelve more, folios 53 to 207. All twelve looked at on the spreads: none
+misread, every one a fault of the print, and every one ruled corrected
+by the commissioner at the place proposed -- where the book has a parallel,
+as the parallel closes: « (quale : *en montro*). » like its five
+neighbours, « (il dicis : … e. c.); » like folio 106's. Folio 207's note
+(2), which the survey had kept as « cut off in the original », ends
+« p. 266.) ». And on the same spreads two typos never recorded, ruled:
+« sendar hoke ed ibe » between two « hike ed ibe » (folio 126), « -asi,
+-as, ats » (folio 207). 493,403 → 493,416 bytes in `gramatiko.md`;
+171,963 → 171,970 in `temi/`, `temi/index.md`'s unnumbered blocks
+249,810 → 249,815 characters; 133,586 → 133,587 in `afixi/` (under
+« dis- »); anchors, paragraphs, notes and blocks unchanged; one line of
+each of eleven PDF pages, two of the twelfth. See the journal,
+« Unclosed brackets checked against the page ».
+
+**THE TWENTY-NINTH TIME, four hyphens, and four addresses kept.** The
 commissioner ruled that a prefix, as a head, ends in « -. »: folios 122
 and 123 print « **anti.** », « **arki.** », « **auto.** », « **bi.** »,
 where « **bo-.** » and the fourteen heads after it carry the hyphen --
@@ -369,9 +401,9 @@ and the four files would have moved to `anti-.md`…: `KEPT_FILES` in
 `tools/afixi.py` keeps them at `anti.md`, `arki.md`, `auto.md`, `bi.md`,
 the head reading « anti- » in the file and in the index. The page's
 anchors do not move -- `slug()` trims the hyphen, `#prefixi-anti` as
-before. 492,538 → 492,542 bytes in `gramatiko.md`, 133,426 → 133,434 in
+before. 493,416 → 493,420 bytes in `gramatiko.md`, 133,587 → 133,595 in
 `afixi/` (each head twice, the title and the text); `temi/index.md`'s
-unnumbered blocks 249,440 → 249,444 characters; `temi/`'s topics
+unnumbered blocks 249,815 → 249,819 characters; `temi/`'s topics
 unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
 PDF page 124 and three of 125. See the journal, « The prefix headwords
 end in -. ».
@@ -432,7 +464,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,444 characters carry none (the figure moves with
+number; 723 blocks and 249,819 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

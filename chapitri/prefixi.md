@@ -17,7 +17,13 @@ Transskribita de https://ido.help/gramatiko/
 
 Ol signifikas *kontre*, qua expresas la sama ideo en la linguo komuna : **kontreveneno, kontrefebra, kontreverma** (1).
 
-> (1) On questionas, kad ni devas admisar la prefixo *anti-* kun la sama senco kam *kontre-*. *On devas distingar tri kazi* :1a En la teknikala kazi (ex. en la matematikal vortaro) on devas admisar la prefixo *anti* kun specala senco. To nule koncernas la komuna linguo.2a En la linguo komuna, on devas admisar vorti integra, tote pronta, qui kontenas *anti-*, kande li esas internaciona : pro ta motivo ni adoptis *antipodo, antipatio, antisepta*, e. c. ed on devos probable adoptar, *antipatriotismo, antimilitarismo* (same kam *militarismo*), e. c. Ico havas nula detrimento, nam, o la radiko a qua aplikesas *anti-* ne existas en nia linguo, o la kompozajo esas tante konocata, ke nulu povas dubar o nesavar lua senco.3a En la cetera kazi, on devas uzar kom prefixo la prepoziciono *kontre*, qua sola devas expresar ta ideo (segun la principo di unasenceso). Tale ni havas : *kontre-pezo, kontre-veneno*, e. c. E singlu esas libera formacar simila kompozaji, kande li esas necesa e logikala : *kontre-konvulsa, kontre-reumatisma, kontre-religia, kontredinastia, kontre-konstituca*. To rezultas de la strukturo ipsa di la linguo; e se on uzus simile *anti-*, to genitus nur duopla formi, e konseque konstanta hezito en l'uzado. (*Progreso*, februaro 1911, pag. 689.)
+> (1) On questionas, kad ni devas admisar la prefixo *anti-* kun la sama senco kam *kontre-*. *On devas distingar tri kazi* :
+>
+> 1a En la teknikala kazi (ex. en la matematikal vortaro) on devas admisar la prefixo *anti* kun specala senco. To nule koncernas la komuna linguo.
+>
+> 2a En la linguo komuna, on devas admisar vorti integra, tote pronta, qui kontenas *anti-*, kande li esas internaciona : pro ta motivo ni adoptis *antipodo, antipatio, antisepta*, e. c. ed on devos probable adoptar, *antipatriotismo, antimilitarismo* (same kam *militarismo*), e. c. Ico havas nula detrimento, nam, o la radiko a qua aplikesas *anti-* ne existas en nia linguo, o la kompozajo esas tante konocata, ke nulu povas dubar o nesavar lua senco.
+>
+> 3a En la cetera kazi, on devas uzar kom prefixo la prepoziciono *kontre*, qua sola devas expresar ta ideo (segun la principo di unasenceso). Tale ni havas : *kontre-pezo, kontre-veneno*, e. c. E singlu esas libera formacar simila kompozaji, kande li esas necesa e logikala : *kontre-konvulsa, kontre-reumatisma, kontre-religia, kontredinastia, kontre-konstituca*. To rezultas de la strukturo ipsa di la linguo; e se on uzus simile *anti-*, to genitus nur duopla formi, e konseque konstanta hezito en l'uzado. (*Progreso*, februaro 1911, pag. 689.)
 
 **arki-.** — Ta prefixo, pasable internaciona (Greka origine), signifikas : *en eminenta grado*; ol do sempre indikas grado supera : **arkianjelo, arkiduko, arkidiakono**, e. c. (*Progreso*, III, 419. — Decido 649.)
 
@@ -65,7 +71,7 @@ Nultempe uzez **des** kom radiko, ma **kontre** (kontree, kontrea, kontreajo).
 
 > (5) Ni konocis ta fakto plura yari ante ke *Progreso* tusheskis la punto. Ma motivo di « neoportuneso » deskonsilis la quika substituco di *des* a *mal*. Ol suficabus por impedar interkonsento kun l'Espisti : la stroko atingabus tro grave la *netushebla* Fundamento.
 
-**dis-.** — Ta prefixo Greka e Latina origine, nun pasable internaciona, indikas : *separo, disperso, dis-semo*, nam ol signifikas per su « hike ed ibe ». Ex. : **disdonar, disdon(ad)o** = ago donar hike ed ibe, donar parto ad ica, parto ad ita (France *distribuer* (1) **dissendar** = sendar hoke ed ibe; **dispozar** = pozar hike ed ibe, aranjar en diversa loki, manieri, sur diversa plasi (2).
+**dis-.** — Ta prefixo Greka e Latina origine, nun pasable internaciona, indikas : *separo, disperso, dis-semo*, nam ol signifikas per su « hike ed ibe ». Ex. : **disdonar, disdon(ad)o** = ago donar hike ed ibe, donar parto ad ica, parto ad ita (France *distribuer*) (1) **dissendar** = sendar hike ed ibe; **dispozar** = pozar hike ed ibe, aranjar en diversa loki, manieri, sur diversa plasi (2).
 
 > (1) La verbo « *distributar* » rezervesas al idei teknikala : distributar vaporo, gasi e. c.
 

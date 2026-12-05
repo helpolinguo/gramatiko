@@ -29,7 +29,21 @@ Remarkez, ke en la lasta exemplo, **alonge** expresus ideo tre altra. On povas y
 
 60. — **Ante** = en tempo preirinta. Ex. : **To eventis ante** **vua departo, du monati ante nun. Il departis ante me, e** **tamen il arivis pos me. Me esas certa, ke me arivos longe** **ante vu. To eventis ante tri monati** (1).
 
-> (1) L'expresuri « *ante tri monati* » — « *tri monati ante nun* », od altri simila, expresas du idei tre diferanta inter su. La sequanta exempli lo komprenigos bone :**On videskis la danjero ante tri monati** = ante ke pasis tri monati, on videskis la danjero; ma : **on videskis la danjero tri monati ante** **nun** = pasis tri monati depos ke on vidis la danjero.**Lu skribis a me ante ok dii** = lu ne vartis ok dii por skribar a me; ma : **lu skribis a me ok dii ante nun** = pasis ok dii depos ke lu skribis a me.**Li konvinkis ni pri lia yuro ante un duimo de horo** = li ne bezonis un duimo de horo por konvinkar ni; ma : **li konvinkis ni pri lia yuro** **un duimo de horo ante nun** = pasis un duimo de horo depos ke li konvinkis ni.**El naskis ante 9 monati** = el ne vartis 9 monati por naskar; ma : **el naskis 9 monati ante nun** = pasis 9 monati depos ke el naskis.Do, se on parolas pri tempo pasinta depos la ago o fakto aludata, on devas uzar **ante nun**, pos expresir ta tempo, quale en singla duesma frazo supere.En *Progreso* VII, 2, trovesas : « *Me naracos epizodo di mea voyajo* *en Amerika*, **quar yari ante nun** » (ye la 7-ma lineo). Sis linei plu infre : « **Duadek yari ante nun** *me esis samskolano...* » Sep linei plu infre : « *Anke me okupis me pri la ideo* **duadek yari ante nun**. » Itere sur la sama pagino. (Final diskurso da Pro Otto Jespersen al Idista lernanti di sua kurso pri nia linguo, en l'Universitato di *Köbenhavn*.)La granda linguisto, qua posedas admirinde la lingui Angla e Franca, tre certe konocas : *sometime ago* e *il y a quelque temps* di ta du lingui, ed anke *vor einiger Zeit* di la Germana. Do il agas kun plena konoco e ni esos kun ilu en bona societo por dicar : *Kelka tempo ante nun, du yari ante nun* e. c.
+> (1) L'expresuri « *ante tri monati* » — « *tri monati ante nun* », od altri simila, expresas du idei tre diferanta inter su. La sequanta exempli lo komprenigos bone :
+>
+> **On videskis la danjero ante tri monati** = ante ke pasis tri monati, on videskis la danjero; ma : **on videskis la danjero tri monati ante** **nun** = pasis tri monati depos ke on vidis la danjero.
+>
+> **Lu skribis a me ante ok dii** = lu ne vartis ok dii por skribar a me; ma : **lu skribis a me ok dii ante nun** = pasis ok dii depos ke lu skribis a me.
+>
+> **Li konvinkis ni pri lia yuro ante un duimo de horo** = li ne bezonis un duimo de horo por konvinkar ni; ma : **li konvinkis ni pri lia yuro** **un duimo de horo ante nun** = pasis un duimo de horo depos ke li konvinkis ni.
+>
+> **El naskis ante 9 monati** = el ne vartis 9 monati por naskar; ma : **el naskis 9 monati ante nun** = pasis 9 monati depos ke el naskis.
+>
+> Do, se on parolas pri tempo pasinta depos la ago o fakto aludata, on devas uzar **ante nun**, pos expresir ta tempo, quale en singla duesma frazo supere.
+>
+> En *Progreso* VII, 2, trovesas : « *Me naracos epizodo di mea voyajo* *en Amerika*, **quar yari ante nun** » (ye la 7-ma lineo). Sis linei plu infre : « **Duadek yari ante nun** *me esis samskolano...* » Sep linei plu infre : « *Anke me okupis me pri la ideo* **duadek yari ante nun**. » Itere sur la sama pagino. (Final diskurso da Pro Otto Jespersen al Idista lernanti di sua kurso pri nia linguo, en l'Universitato di *Köbenhavn*.)
+>
+> La granda linguisto, qua posedas admirinde la lingui Angla e Franca, tre certe konocas : *sometime ago* e *il y a quelque temps* di ta du lingui, ed anke *vor einiger Zeit* di la Germana. Do il agas kun plena konoco e ni esos kun ilu en bona societo por dicar : *Kelka tempo ante nun, du yari ante nun* e. c.
 
 **El mortis, tri monati ante nun, pos longa sufri. Qua pensabus, du yarcenti ante nun, ke la homi esos konkurencanta** **la uceli per aeroplani e direktebli?**
 
@@ -45,7 +59,11 @@ Remarkez ankore la uzo di **ante** en la frazi sequanta :
 
 > (2) Decido 1611 : Vizante super omno la facila aplikebleso e distingi necesa, l'akademio decidas unanime, ke **ante** e **pos** uzesez nur pri la sucedo di eventi e fakti, ed **avan, dop** pri omno cetera. Pri la *linguala unaji* on uzez **ante, pos**, se on vizas la linguo parolata, pro ke lore la tempo koncernesas nedubeble, ma se on vizas la linguo skribata, on uzez la prepozicioni **avan** e **dop** (e la adverbi **avane** e **dope**) pro ke lore la reprezentata linguo esas en la spaco *.
 
-> * « Yen kelka frazi motivizanta la decido 1611 : Quankam ta cifri esas **avan** la nomi dil vari, me tre kredas, ke li skribesis **pos** ici. Nam, se la cifri esus skribita **ante** la nomi dil vari, e ne **pose**, li ne esus tante mikra. Ma, pro ke restis, **avan** la nomi, kelka spaco libera, on profitis lo por insinuar pose la cifri avan la nomi. — Vu transskribos ta du kolumni de cifri, ica **ante** ed **avan** l'altra. Kad vu komprenis bone? Yes, me devas skribar ica **ante** skribar ita, ma tale ke ol esez **avane**. — Quankam sur la listo dil rekompensoti la prenomi skribesis avan la nomi familiala, vu sorgos lektar li quale se li esus dop ici. Do vu pronuncos la prenomi pos l'altri, ed ici ante iti. »En la multa serchi quin il facis por ica gramatiko en la 6 e duima yari di *Progreso*, l'autoro sempre trovis la prepozicioni *ante, avan* e *pos, dop* uzata quale indikesas dal decido 1611.Decido 1624 : On refuzas unanime apertar nova diskuto pri decido 1611.
+> * « Yen kelka frazi motivizanta la decido 1611 : Quankam ta cifri esas **avan** la nomi dil vari, me tre kredas, ke li skribesis **pos** ici. Nam, se la cifri esus skribita **ante** la nomi dil vari, e ne **pose**, li ne esus tante mikra. Ma, pro ke restis, **avan** la nomi, kelka spaco libera, on profitis lo por insinuar pose la cifri avan la nomi. — Vu transskribos ta du kolumni de cifri, ica **ante** ed **avan** l'altra. Kad vu komprenis bone? Yes, me devas skribar ica **ante** skribar ita, ma tale ke ol esez **avane**. — Quankam sur la listo dil rekompensoti la prenomi skribesis avan la nomi familiala, vu sorgos lektar li quale se li esus dop ici. Do vu pronuncos la prenomi pos l'altri, ed ici ante iti. »
+>
+> En la multa serchi quin il facis por ica gramatiko en la 6 e duima yari di *Progreso*, l'autoro sempre trovis la prepozicioni *ante, avan* e *pos, dop* uzata quale indikesas dal decido 1611.
+>
+> Decido 1624 : On refuzas unanime apertar nova diskuto pri decido 1611.
 
 Ex. : **vu konstruktos la paviliono avan la domo ed ante** ica. — **Lokizez la homini unesme, do ante la homuli, e plasizez eli avan ili.** — **La artiklo uzesas avan la substantivo** **min ofte en Ido kam en la Franca.**
 
@@ -91,7 +109,9 @@ Remarkez, en l'exempli sequanta, quale **di** unionesas a **da** por distingar t
 
 **La konquesto di Anglia da la Normandi igis la duki** **di Normandia rivala kun la reji di Francia.** — **La sendo** **di ta letro da Petrus a Ioannes efektigis la deskonkordo qua** **nun regnas inter li.** — **La religial libri di la Kristani omnaeklezia konstante parolas pri la amo di** (o **da**) **Deo a la** **homi e pri la amo di** (o **da**) **la homi a Deo ed al proximo.** — **La konkordato obtenita del papo da la rejo dil Franci** **stipulis to tre explicite** (2).
 
-> (2) Sen plajiar Ido, la linguo da Zamenhof (se ni dicus : *di* Zamenhof, ol esus la Polona) nultempe povus per sua unika **de** tradukar klare e naturale ta exempli ed altri, quin ni ja donis e povus donar ankore. Tria-dek-e-ok yari de existo e la tota evoluciono di lua lexikografi e skripteri ne ja donis ad olu ica posibleso! Ol esas ankore kondamnita, pri omna analoga kazi, ad aranji plu o min stranja ed obskura, qui sakrifikas la ideo expresenda. Quon signifikas : **la sklavo liberigita de sia mastro?** Kad : *la sklavo* *liberigita* **de** *sua mastro?* o : *la sklavo liberigita* **da** *sua mastro?* Nul vortal ordino povas destruktar l'ambigueso esperantala en ica kazo ed en multega altri analoga. Bela produkturo di blinda e hazardala evoluciono : 38 yari ne emendis la linguo mem pri ta punto grava e tote ne rara!Yen ica frazo : *The governement of the people by the people*. Espo necese tradukos : la regado de la popolo **per** *la popolo!* Ma hike **per** esas tote ne justa, nam E, dicas *by*, ne *through*. E la tota frazo tradukenda esas : « ...ke la guvernado *di* l'populo *da* l'populo e por la populo ne perisos sur la tero ». Se on turnos altre ta frazo, quo restos de l'ideo? Vere quon valoras linguo nekapabla tradukar idei tante simpla sen alterar oli?
+> (2) Sen plajiar Ido, la linguo da Zamenhof (se ni dicus : *di* Zamenhof, ol esus la Polona) nultempe povus per sua unika **de** tradukar klare e naturale ta exempli ed altri, quin ni ja donis e povus donar ankore. Tria-dek-e-ok yari de existo e la tota evoluciono di lua lexikografi e skripteri ne ja donis ad olu ica posibleso! Ol esas ankore kondamnita, pri omna analoga kazi, ad aranji plu o min stranja ed obskura, qui sakrifikas la ideo expresenda. Quon signifikas : **la sklavo liberigita de sia mastro?** Kad : *la sklavo* *liberigita* **de** *sua mastro?* o : *la sklavo liberigita* **da** *sua mastro?* Nul vortal ordino povas destruktar l'ambigueso esperantala en ica kazo ed en multega altri analoga. Bela produkturo di blinda e hazardala evoluciono : 38 yari ne emendis la linguo mem pri ta punto grava e tote ne rara!
+>
+> Yen ica frazo : *The governement of the people by the people*. Espo necese tradukos : la regado de la popolo **per** *la popolo!* Ma hike **per** esas tote ne justa, nam E, dicas *by*, ne *through*. E la tota frazo tradukenda esas : « ...ke la guvernado *di* l'populo *da* l'populo e por la populo ne perisos sur la tero ». Se on turnos altre ta frazo, quo restos de l'ideo? Vere quon valoras linguo nekapabla tradukar idei tante simpla sen alterar oli?
 
 Ido povas distingar tote certe l'autori, la modeli e la proprieteri di artal verko, di portreti, statui, e. c. Ex. : **la portreti da Rafaël** (il facis li); **la portreti de Napoléon** (il esis la modelo, oli reprezentas lu); **la portreti di siorulo X...** (il esas lia proprietero, il posedas li kom kolektero od altre).
 
@@ -171,11 +191,15 @@ Ne dicez « kune kun » quale l'Esperantisti. Ta stranja expresuro ne uzesas
 
 80. — **Lor** = en la tempo di, samtempe kam : **Lor vua** **nasko; lor mea mariajo; lor la tertremo di...; en la realeso,** **la homi esas egala nur lor sua nasko e lor sua morto** (3).
 
-> (3) Ta prepoziciono genitas l'adjektivo lora : **Ti qui vivis en ta** **epoko savas quante teroriganta esis la lora eventi.** — Ol genitas anke la adverbo **lore, de lore, til lore. Se me esus avan la morto,** **mem lore me atestus lo.**En *Progreso*, V, 28 trovesas ico : « Kelkafoye on uzas la prepoziciono lor kun vorti qui indikas *dato* o tempo, t. e. kun nomi di dio, monato, yaro. To esas nejusta : en omna tala kazi on devas uzar *ye* (por preciza indiko), *en* o *dum* (por intervali), ex. : *ye la unesma* *di januaro, ye du kloki; en la printempo; dum la venonta yaro*. — Lor povas (darfas) aplikesar nur a konkreta eventi, nam ol signifikas exakte : « en la tempo di, samtempe kam ». Ex. : *lor mea* *mariajo; lor* la nasko di mea unesma filio; *lor* la lasta aparo di la kometo di Halley, *lor* l'explozo di la kurasnavo *Liberté*. On darfas anke dicar : « dum la milito Ruso-Turka », nam hike on parolas pri ulo, qua duris kelka tempo. »
+> (3) Ta prepoziciono genitas l'adjektivo lora : **Ti qui vivis en ta** **epoko savas quante teroriganta esis la lora eventi.** — Ol genitas anke la adverbo **lore, de lore, til lore. Se me esus avan la morto,** **mem lore me atestus lo.**
+>
+> En *Progreso*, V, 28 trovesas ico : « Kelkafoye on uzas la prepoziciono lor kun vorti qui indikas *dato* o tempo, t. e. kun nomi di dio, monato, yaro. To esas nejusta : en omna tala kazi on devas uzar *ye* (por preciza indiko), *en* o *dum* (por intervali), ex. : *ye la unesma* *di januaro, ye du kloki; en la printempo; dum la venonta yaro*. — Lor povas (darfas) aplikesar nur a konkreta eventi, nam ol signifikas exakte : « en la tempo di, samtempe kam ». Ex. : *lor mea* *mariajo; lor* la nasko di mea unesma filio; *lor* la lasta aparo di la kometo di Halley, *lor* l'explozo di la kurasnavo *Liberté*. On darfas anke dicar : « dum la milito Ruso-Turka », nam hike on parolas pri ulo, qua duris kelka tempo. »
 
 81. — **Malgre** = sen impedesar da..., sen cedar a... Ex. : **Il sucesis malgre omna obstakli; il departis malgre sua** **matro o : malgre la impero di sua patrulo.** Quale on vidas, **malgre** povas havar kom komplemento persono o kozo (1).
 
-> (1) Uli ne dicernas bone la difero di *malgre* e *tamen*.Ica lasta ne esas prepoziciono e havas nula komplemento konseque; ol pleas la rolo di adverbo kun ideo di kontrasto, di opozo : **il esas povra e tamen** (il esas) **jeneroza. Il esas malada, tamen il** **volas laborar.** — *Tamen* = malgre to.
+> (1) Uli ne dicernas bone la difero di *malgre* e *tamen*.
+>
+> Ica lasta ne esas prepoziciono e havas nula komplemento konseque; ol pleas la rolo di adverbo kun ideo di kontrasto, di opozo : **il esas povra e tamen** (il esas) **jeneroza. Il esas malada, tamen il** **volas laborar.** — *Tamen* = malgre to.
 
 82. — **Per** indikas l'instrumento di la ago, to quo uzesas por produktar olu, la moyeno : **skribar per plumo, per** **krayono; sendar per posto; mortigar per hungro; li interbatis per pugni; il suocidis per revolvero; persuadar per** **dolceso; vu kovros la amasi de betravi per palio.**
 
@@ -247,7 +271,9 @@ Metafore : **havar autoritato sur judiciisti; havar yuri sur** **la krono; pre
 
 **Ultre** esas nur prepoziciono. Ni donez un plusa exemplo : « **Ultre mea repasto, me prenis kafeo kun glaseto de brandio** » (1).
 
-> (1) *Ultre* diferas de *plus*. Advere de la matematikal vidpunto la difero ne esas granda, pro ke A + B = B + A (e mem ne sempre!). Ma, en la komuna vivo, l'ordino ne esas indiferenta, sive pro la tempo, sive pro l'importo relativa e tre neegala di l'adicionendi. Exemple, la supera frazo equivalas : « Me prenis mea repasto *plus* mea kafeo. » Esus ridinda dicar : « Me prenis kafeo *plus* mea repasto », kontre ke on povas dicar tre bone : « Me prenis kafeo *ultre* mea repasto. »De to konsequas, ke nultempe on bezonas adverbigar *ultre* : la adverbo uzenda esas sempre *pluse*, qua anuncas l'adjunto di *altra* kozo a l'unesma e predicita. Exemple, F. *en outre* devas sempre tradukesar per *pluse*. Do on ne bezonas desquietesar, kad *ultre* povas uzesar kom adverbo e tale divenar kelkafoye dusenca. Exemple : « Ultre la festino eventis gaya balo. » Ula kritikemi kredas, ke la frazo esas bisenca til la streko. No, nam en l'altra senco on devus dicar : « *Pluse*, la festino eventis... » (e o *kun gaya balo*). On havas nul ambigueso timenda, se on uzas la justa prepoziciono. (*Progreso*, VI, 481.)
+> (1) *Ultre* diferas de *plus*. Advere de la matematikal vidpunto la difero ne esas granda, pro ke A + B = B + A (e mem ne sempre!). Ma, en la komuna vivo, l'ordino ne esas indiferenta, sive pro la tempo, sive pro l'importo relativa e tre neegala di l'adicionendi. Exemple, la supera frazo equivalas : « Me prenis mea repasto *plus* mea kafeo. » Esus ridinda dicar : « Me prenis kafeo *plus* mea repasto », kontre ke on povas dicar tre bone : « Me prenis kafeo *ultre* mea repasto. »
+>
+> De to konsequas, ke nultempe on bezonas adverbigar *ultre* : la adverbo uzenda esas sempre *pluse*, qua anuncas l'adjunto di *altra* kozo a l'unesma e predicita. Exemple, F. *en outre* devas sempre tradukesar per *pluse*. Do on ne bezonas desquietesar, kad *ultre* povas uzesar kom adverbo e tale divenar kelkafoye dusenca. Exemple : « Ultre la festino eventis gaya balo. » Ula kritikemi kredas, ke la frazo esas bisenca til la streko. No, nam en l'altra senco on devus dicar : « *Pluse*, la festino eventis... » (e o *kun gaya balo*). On havas nul ambigueso timenda, se on uzas la justa prepoziciono. (*Progreso*, VI, 481.)
 
 Ne konfundez *ultre* a *exter, trans* o *ecepte*.
 
@@ -289,7 +315,9 @@ Fine remarkez, ke la *supro* o *suprajo* ne esas sempre nek necese la *somito*, 
 
 Existas adverbi derivita qui pleas la rolo di prepozicioni e konseque havas komplemento, quale la vera ed originala prepozicioni. Pri ta komplemento on agas quale pri la komplemento dil vorto fonta : **Koncerne, relate, ecepte** *ulu* od *ulo*, pro ke on dicas **koncernar, relatar, eceptar** *ulu* od *olu* (2).
 
-> (2) Decido 1094 : On adoptas ica regulo : « Por formacar kompozita prepoziciono, on adjuntas a l'adverbo la prepoziciono quan l'originala vorto (verbo o adjektivo) havas : simila *ad*, do : simile *ad*, diversa *de*, do : diverse *de*, koncernar *ulo*, do : koncerne *ulo* » (*Progreso*, VI, 212).Decido 1183 : L'Akademio aprobas ica interpreto di la decido 1094 : Kande la verbo fonta postulas nula prepoziciono, t. e. esas transitiva, l'adverbo derivita postulas anke nula prepoziciono : koncerne *ico*, relate *ico* (*Progreso*, VI, 417).
+> (2) Decido 1094 : On adoptas ica regulo : « Por formacar kompozita prepoziciono, on adjuntas a l'adverbo la prepoziciono quan l'originala vorto (verbo o adjektivo) havas : simila *ad*, do : simile *ad*, diversa *de*, do : diverse *de*, koncernar *ulo*, do : koncerne *ulo* » (*Progreso*, VI, 212).
+>
+> Decido 1183 : L'Akademio aprobas ica interpreto di la decido 1094 : Kande la verbo fonta postulas nula prepoziciono, t. e. esas transitiva, l'adverbo derivita postulas anke nula prepoziciono : koncerne *ico*, relate *ico* (*Progreso*, VI, 417).
 
 **Simile ad, konforme ad**, pro ke on dicas : *simila ad, konforma ad*. Do juste la prepoziciono preiranta la komplemento dil vorto fonta. Same pri : **diverse de** (o *kam*), **aparte de,** **dextre di, sinistre di, funde di, okazione di**, pro ke on dicas : *diversa de* (o *kam*), *aparta de, la dextro di, la sinistro di, la* *fundo di, l'okaziono di*, e. c.
 
@@ -301,7 +329,7 @@ Sempre dicez **pro** e ne *kauze di*, plu o min Franca idiotismo.
 
 To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la Angla ed en la Germana, exemple, la prepozicioni qui *sequas* lia komplemento, o mem *preiras* e *sequas* ta komplemento.
 
-104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*.
+104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*).
 
 > (1) *Me ne povos facar to, ne esante sustenata* inspirus la kompreno : *me ne povos... pro ke me ne esas sustenata*.
 
@@ -319,7 +347,7 @@ En nia linguo ica desfacilajo esas grandaparte vinkita per l'injenioz institucur
 
 Yen kelka exempli ube nia linguo fixigis la verbo kom transitiva : **aludar, bezonar, disponar, diletar, regnar...**
 
-(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**
+(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**)
 
 Duesma moyeno faciligar l'uzado di prepozicioni, e la sola regulo sequenda en nia linguo esas : *selektar la prepozicioni segun lua propra senco*, tote ne segun la verbi od altra vorti, qui akompanas lu. Ex. : *absolvar ulu* de *kulpo;* *adicionar un nombro* **ad** *altra; konvinkar ulu* pri *ulo*, e. c.
 

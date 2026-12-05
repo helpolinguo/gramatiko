@@ -9,7 +9,7 @@ Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli esas skribita hike.
 
 ---
 
-**dis-.** — Ta prefixo Greka e Latina origine, nun pasable internaciona, indikas : *separo, disperso, dis-semo*, nam ol signifikas per su « hike ed ibe ». Ex. : **disdonar, disdon(ad)o** = ago donar hike ed ibe, donar parto ad ica, parto ad ita (France *distribuer* (1) **dissendar** = sendar hoke ed ibe; **dispozar** = pozar hike ed ibe, aranjar en diversa loki, manieri, sur diversa plasi (2).
+**dis-.** — Ta prefixo Greka e Latina origine, nun pasable internaciona, indikas : *separo, disperso, dis-semo*, nam ol signifikas per su « hike ed ibe ». Ex. : **disdonar, disdon(ad)o** = ago donar hike ed ibe, donar parto ad ica, parto ad ita (France *distribuer*) (1) **dissendar** = sendar hike ed ibe; **dispozar** = pozar hike ed ibe, aranjar en diversa loki, manieri, sur diversa plasi (2).
 
 > (1) La verbo « *distributar* » rezervesas al idei teknikala : distributar vaporo, gasi e. c.
 

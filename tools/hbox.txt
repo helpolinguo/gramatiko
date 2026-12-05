@@ -16,13 +16,13 @@ Charter-TLF/m/it/10.2 (-20) Gio-vanni, Jean, Jo-hann,
   6. Overfull \hbox (1.67561pt too wide) in paragraph at lines 1417--1417
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) L'adjektivo elizione-sas en nia lin-guo,
  e ne la sub-stan-tivo (kon-traste
-  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3748--3749
+  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3754--3755
 []\T1/XCharter-TLF/m/n/10.2 (-20) Esas ad-jun-tenda la se-quanta ad-verbi kom-p
 ozita o de-rivita :
-  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6423--6423
+  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6454--6454
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) 2. Ol impedas omna (mem sem-blanta) duse
 ncesi quin on ob-je-cio-nis
-  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6782--6788
+  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6820--6826
 \T1/XCharter-TLF/m/n/10.2 (-20) voco --- sem-pre devas se-quar la verbo hel-pan
 ta, e se-p-a-re-sar de
  10. Overfull \hbox (1.35205pt too wide) in paragraph at lines 350--360
@@ -31,33 +31,33 @@ nar ne-me-di-ate de
  11. Overfull \hbox (1.19894pt too wide) in paragraph at lines 350--360
 \T1/XCharter-TLF/m/n/10.2 (-20) nemediate for-ma-cita de verbo ne po-vas havar 
 la senco di parti-
- 12. Overfull \hbox (1.94257pt too wide) in paragraph at lines 797--801
+ 12. Overfull \hbox (1.94257pt too wide) in paragraph at lines 804--808
 \T1/XCharter-TLF/m/it/10.2 (-20) malaudar\T1/XCharter-TLF/m/n/10.2 (-20) . Ulu 
 qua esas preske surda, o quan la sono preske ne
- 13. Overfull \hbox (1.58153pt too wide) in paragraph at lines 1006--1012
+ 13. Overfull \hbox (1.58153pt too wide) in paragraph at lines 1013--1019
 []\T1/XCharter-TLF/m/n/10.2 (-20) *\T1/ntxtlf/b/n/9.99594 ko-. \T1/XCharter-TLF
 /m/n/10.2 (-20) --- Ol renkon-tre-sas en \T1/ntxtlf/b/n/9.99594 kos-i-nuso, ko-
- 14. Overfull \hbox (3.28659pt too wide) in paragraph at lines 1069--1086
+ 14. Overfull \hbox (3.28659pt too wide) in paragraph at lines 1076--1093
 []\T1/XCharter-TLF/m/n/10.2 (-20) Ula pre-fixi o su-fixi ed ula pre-pozi-cioni 
 nee-vite-ble kolizionas
- 15. Overfull \hbox (1.40306pt too wide) in paragraph at lines 2209--2211
+ 15. Overfull \hbox (1.40306pt too wide) in paragraph at lines 2216--2218
 []\T1/XCharter-TLF/m/n/10.2 (-20) Granda dif-ero anke in-ter \T1/XCharter-TLF/m
 /it/10.2 (-20) ant \T1/XCharter-TLF/m/n/10.2 (-20) e \T1/XCharter-TLF/m/it/10.2
- 16. Overfull \hbox (3.21242pt too wide) in paragraph at lines 2342--2349
+ 16. Overfull \hbox (3.21242pt too wide) in paragraph at lines 2349--2356
 \T1/XCharter-TLF/m/it/10.2 (-20) bestii drinkas. \T1/XCharter-TLF/m/n/10.2 (-20
 ) Cetere, en \T1/XCharter-TLF/m/it/10.2 (-20) ...erio\T1/XCharter-TLF/m/n/10.2
- 17. Overfull \hbox (6.95995pt too wide) in paragraph at lines 2559--2570
+ 17. Overfull \hbox (6.95995pt too wide) in paragraph at lines 2566--2577
 \T1/XCharter-TLF/m/n/10.2 (-20) stantivi no-mizanta la \T1/XCharter-TLF/m/it/10
 .2 (-20) loko des-tinita \T1/XCharter-TLF/m/n/10.2 (-20) (ad ob-jekto od ago).
- 18. Overfull \hbox (1.45787pt too wide) in paragraph at lines 5250--5265
+ 18. Overfull \hbox (1.45787pt too wide) in paragraph at lines 5257--5272
 \T1/XCharter-TLF/m/n/10.2 (-20) traste a hom-\T1/XCharter-TLF/m/it/10.2 (-20) i
 n\T1/XCharter-TLF/m/n/10.2 (-20) -o), la kauzo esas ev-i-dente, ke on donas a \
- 19. Overfull \hbox (2.63052pt too wide) in paragraph at lines 5491--5495
+ 19. Overfull \hbox (2.63052pt too wide) in paragraph at lines 5498--5502
 \T1/XCharter-TLF/m/n/10.2 (-20) pri ta punto la cien-coza filo-zofi-isto L. \T1
 /XCharter-TLF/m/sc/10.2 (-20) Coutu-rat\T1/XCharter-TLF/m/n/10.2 (-20) , nia re
- 20. Overfull \hbox (11.09404pt too wide) in paragraph at lines 5847--5856
+ 20. Overfull \hbox (11.09404pt too wide) in paragraph at lines 5859--5868
 []\T1/XCharter-TLF/m/n/10.2 (-20) Pri la duesma propozo di S$[]$ \T1/XCharter-T
 LF/m/sc/10.2 (-20) de Janko\T1/XCharter-TLF/m/n/10.2 (-20) . (Vid. p. 199.) S$[
- 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6629--6640
+ 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6653--6664
 \T1/XCharter-TLF/m/n/10.2 (-20) la verbo \T1/XCharter-TLF/m/it/10.2 (-20) havar
  \T1/XCharter-TLF/m/n/10.2 (-20) kom hel-panto kon-ju-gala en la kom-pozita tem

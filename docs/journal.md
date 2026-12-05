@@ -7435,7 +7435,9 @@ looked for by neither. Run now on `gramatiko.md` (which carries no
 tables), block by block: twelve more brackets open and close neither in
 their block nor in the five after it, at folios 53, 65, 86, 87, 89, 94,
 101, 107, 126, 197, 205 and 207 -- not yet checked against the
-page, put to the commissioner.
+page, put to the commissioner. [Checked since, all twelve faults of the
+print, ruled corrected: « Unclosed brackets checked against the
+page ».]
 
 **What moved.** One line of one PDF page (page 30), at 100 dpi against
 `main`'s build, re-spaced to take the bracket; TeX reported no box.
@@ -7444,6 +7446,100 @@ page, put to the commissioner.
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
 the checks as on `main`.
+
+## A note's paragraphs, kept apart in the Markdown
+
+(5 December 2026.) Found while checking « (strikte) »: in `gramatiko.md`,
+« …mem plu facile kam *patroj*, *lingvoj* di Esperanto.La logikisti, a qui
+ni jus respondis… » -- two paragraphs of the note that runs from folio 21
+to 22, welded with not even a space. The reading page is right, each
+paragraph of a note its own `<p>`; `as_markdown()` in
+`tools/machine_readable.py` stripped every tag, « `</p><p>` » with the
+rest, and put nothing in its place.
+
+**Measured.** In the blocks the Markdown is built from, 173 « `</p><p>` »,
+all in notes -- 93 of the 412 -- and none in a paragraph of the body. A
+first count, of « word.Word » in `gramatiko.md`, gave 44: the welds after
+a full stop only. The others follow a colon or a guillemet, « …por
+preventar hezito :« On klozas… », and that count could not see them.
+
+**The fix.** Each break becomes a blank line before the tags go, and
+`body_of()` quotes it as a bare « > » with no trailing space. In Markdown
+that is two paragraphs of one quotation. For `temi.py`, which splits a
+chapter into blocks on blank lines, a « > » line is not blank: each note
+stays one block, the counts unchanged (1643 blocks searched, the same
+blocks found). `afixi.py` looks for its heads at the start of a line,
+which a « > » line never matches.
+
+**What moved.** No letter, no pixel. `gramatiko.md` 492,538 -> 493,403
+bytes, five a break (« \n>\n> »: 173 x 5 = 865); « word.Word » welds 44
+-> 0. `chapitri/` 31 of the 49 files; `temi/` 171,668 -> 171,963 (59
+breaks quoted), `temi/index.md`'s unnumbered blocks 249,440 -> 249,810
+characters (74); `afixi/` 133,426 -> 133,586 (32), in 17 of the 65 files.
+Anchors, paragraphs, notes and blocks unchanged; the PDF and `index.html`
+not touched, the generator of neither having changed. One witness, 225 ->
+226.
+
+## Unclosed brackets checked against the page
+
+(5 December 2026.) The twelve opening brackets that « (Strikte) ento,
+individuo povra » found closing nowhere -- neither in their block nor in
+the five after it -- each looked at on its photographed spread, the line
+enlarged two to four times. **None is a misreading**: every one is open in
+the print, with no « ) » after it on the page. Put to the commissioner,
+each with a place to close it, following the book where it has a
+parallel; ruled « all as proposed ».
+
+| folio | as printed | set |
+|---|---|---|
+| 53 | **…cirkum la suno** (on do parolos **pri la movo (jiro) di la tero.** | « …di la tero). », as « (desfidante a sua propra habileso). » three lines above |
+| 65, note | pozar *ipsa* (o mem *ipse* apud la vorto | « (o mem *ipse*) apud » |
+| 86 | (quale : *en montro*. | « (quale : *en montro*). », as the five « (quale : …) » before it |
+| 87 | (Altra avantajo di la verbi transitiva… **da plura autori.** -- a whole paragraph | « …autori.) » |
+| 89, note (1) | (On tacas la majora, qua konsideresas kom tro konocata od evidenta. — | « …evidenta.) — » |
+| 94 | **decilion** (singla de ta nombri… per un milion (3). -- the one « ) » the note call's | « …per un milion) (3). » |
+| 101 | (e ne : **reto la mondo kovranta**, e mem mine : **la mondo kovranta reto.** | « …reto). », as « (e ne : … estimata). » the line above |
+| 107 | (il dicis : **me ja esis skribinta** o **skribabis**, e. c.; | « e. c.); », as folio 106's « (il dicis : *me skribis*, e. c.); » |
+| 126 | (France *distribuer* (1) **dissendar** | « (France *distribuer*) (1) » |
+| 197 | (ne obliviez, ke la questiono… sed (ma) di praktikal komodeso... | « …komodeso...) » |
+| 205 | (ex. : L. *hic* = *hi-ce*, … nia *cis* (L.), e. c. (*Progreso*, II, p. 25.) | « e. c.) (*Progreso*… » |
+| 207, note (2) | (Videz *Bulletin français-Ido…* nº 69-70, p. 266, | « p. 266.) » |
+
+Set by `\VUcorrige{}{)}`; at folio 207 by `\VUcorrige{,}{.)}`, the comma
+the note ends on. At folios 53 and 101 the stop is inside the bold run, so
+the bracket goes before it by two: `\VUcorrige{.}{}` takes the stop out of
+the run, `\VUcorrige{}{).}` sets « ). » after it, and giving `#1` the line
+is 1925's again, the stop bold.
+
+**Folio 207 had been kept.** Leaf 211's survey note: « the note is cut off
+in the original. Kept as it stands » -- folio 208 carries no note, checked
+to the pixel. That was the survey's call, not a ruling; the commissioner
+now closes it, and the leaf note is corrected where it is written.
+
+**Two typos never recorded, found on the same spreads.** Folio 126:
+« **dissendar** = sendar hoke ed ibe », where the line above reads « ago
+donar hike ed ibe » and the line below « pozar hike ed ibe »; « hoke » is
+no word of Ido. Folio 207, note (2): « *-asi, -as, ats, -ais, -mas* »,
+« ats » alone without its hyphen. Put to the commissioner with the
+brackets and ruled the same way: « hike », `\VUcorrige{hoke}{hike}`;
+« -ats », `\VUcorrige{}{-}`. Each leaf carries a RULED note; thirteen
+witnesses, one a corrected line, 226 -> 239 -- a count of
+`\VUcorrige{}{)}` would have counted the leaf notes that quote it.
+
+**What moved.** At 100 dpi against `main`'s build, one line of each of
+eleven pages (PDF 55, 67, 88, 89, 91, 96, 103, 109, 128, 199, 207) and
+the two last lines of page 209; TeX reported no new box. `gramatiko.md`
+493,403 -> 493,416 bytes: twelve brackets, the stop moved into « ). »
+twice for nothing, « , » to « .) » one, the hyphen one, « hike » none.
+`chapitri/` 11 files; `temi/` 171,963 -> 171,970, `temi/index.md`'s
+unnumbered blocks 249,810 -> 249,815 characters; `afixi/` 133,586 ->
+133,587 (« dis- »). Anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same boxes, further down. veraPDF 1a PASS; the
+checks as on `main`. [The figures were first written against the `main`
+before « A note's paragraphs, kept apart in the Markdown », which merged
+ahead of this entry: 492,538 -> 492,551, 171,668 -> 171,675, 249,440 ->
+249,445, 133,426 -> 133,427, witnesses 225 -> 238. The same differences;
+the PDF of the merge is pixel-identical to the one first built.]
 
 ## The prefix headwords end in -.
 
@@ -7478,14 +7574,20 @@ Considered and left: renaming the four, for a uniform directory. The
 rule is that a correction does not move an address; the commissioner may
 rule otherwise.
 
-Five witnesses, one a head and one for the kept names: 225 -> 230.
+Five witnesses, one a head and one for the kept names: 239 -> 244.
 
 **What moved.** At 100 dpi against `main`'s build, one line of PDF page
 124 and three of page 125, nothing else; TeX reported no new box
 (`tools/hbox.txt`: the same boxes, 11 lines further down), and the soft
-hyphens are 909 as before. `gramatiko.md` 492,538 -> 492,542 bytes;
-`chapitri/` the one chapter (PREFIXI); `afixi/` 133,426 -> 133,434, each
+hyphens are 909 as before. `gramatiko.md` 493,416 -> 493,420 bytes;
+`chapitri/` the one chapter (PREFIXI); `afixi/` 133,587 -> 133,595, each
 head being in its file twice, title and text, and the index's four
-rows; `temi/index.md`'s unnumbered blocks 249,440 -> 249,444 characters;
+rows; `temi/index.md`'s unnumbered blocks 249,815 -> 249,819 characters;
 `temi/`'s topics unchanged; anchors, paragraphs, notes and blocks
 unchanged. veraPDF 1a PASS; the checks as on `main`.
+[The figures were first written against the `main` before « A note's
+paragraphs, kept apart in the Markdown » and « Unclosed brackets checked
+against the page », both merged ahead of this entry: 492,538 -> 492,542,
+133,426 -> 133,434, 249,440 -> 249,444, witnesses 225 -> 230. The same
+differences; the merge's PDF differs from that `main`'s on pages 124 and
+125 only, by the same 1,696 and 5,509 pixels.]

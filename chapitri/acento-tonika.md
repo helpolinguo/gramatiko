@@ -11,7 +11,9 @@ Transskribita de https://ido.help/gramatiko/
 
 « Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne darfas recevar l'acento » : **Kâspia, râdie, fîlii, mistêrio;** **tênua; îlua, êlua, sêxue, stâtui, lînguo** (1).
 
-> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.En la Hispana, Italiana, Portugalana lingui, l'infinitivo en **-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
+> (1) La cirkonflexo indikas nur la *tonika acento*, ne la longeso di la silabo. Yen la texto ipsa dil decido (57), koncernanta ica acento : « L'acento esas sur la lasta silabo dil infinitivi, e sur la prelasta silabo di la cetera vorti. Ma en plursilaba radiki, **i** e **u** nemediate avan vokalo ne povas recevar l'acento. » — *Progreso*, III, 322.
+>
+> En la Hispana, Italiana, Portugalana lingui, l'infinitivo en **-ar** recevas la acento. Ido imitas ta lingui e, pro analogeso, extensas ta acentizo a sua cetera infinitivi : **-ir**, **-or**.
 
 Pro ke la finali *ia, ie, ii, io*, e *ua, ue, ui, uo* di ca lasta vorti formacas nur un silabo, la *prelasta* esas reale ta, qua preiras li, ed ol portas la acento tote konforme al regulo (2).
 
@@ -41,4 +43,10 @@ Ma, kontraste, altri devas atencar, ke l'aplikado dil acento ne incitez li ad en
 
 Sentiginte la acento sur la silabo prelasta, evitez sentigar quaze duesma acento sur la dezinenco : *Esperântô, harmôniô*. Certe la dezinenco devas audesar klare, ma por ico ne esas necesa, ke on acentizez lu anke. L'Italiani pruvas lo konstante en sua linguo; ni imitez li pri co en Ido (2).
 
-> (2) Okazione di « Profilaktol », *metan, formol, amin*, qui recevas internacione la acento sur la lasta silabo, on trovas en *Progreso*, II, 679, la konsidero sequanta :« On devas distingar du kazi o klasi : la *propra nomi*, quale *Profilaktol*, qui esas stranjera vorti en nia linguo e konseque havas specala ortografio ed anke acentizo; e la *komuna nomi*, qui apartenas a nia linguo e devas sequar la generala reguli, sive pri la gramatikal finali, sive pri l'acentizo. »Ta remarkigo esas guido pri ta nomi stranjera relate Ido. Samtempe ol furnisas respondo por la distraktita kritikeri qui objecionas a ni ta vorti, quale se oli apartenus a la linguo e devus havar la dezinenci e la acento dil nomi komuna. Per quo *Profilaktol*, *etil* ed altra vorti kemiala apartenas a Ido plu multe kam *Kashmir*, *Kamerun, Bengal, Portugal, Tonkin* e. c. qui havas nek la acentizo, nek la dezinenci dil Ido vorti komuna ?Pri la decido koncerne la tonika acento en Ido e la studiado qua preparis lu, videz l'apendico unesma, ye la fino dil gramatiko. L'acentizo en Espo esas pura imito dil acentizo Polona.
+> (2) Okazione di « Profilaktol », *metan, formol, amin*, qui recevas internacione la acento sur la lasta silabo, on trovas en *Progreso*, II, 679, la konsidero sequanta :
+>
+> « On devas distingar du kazi o klasi : la *propra nomi*, quale *Profilaktol*, qui esas stranjera vorti en nia linguo e konseque havas specala ortografio ed anke acentizo; e la *komuna nomi*, qui apartenas a nia linguo e devas sequar la generala reguli, sive pri la gramatikal finali, sive pri l'acentizo. »
+>
+> Ta remarkigo esas guido pri ta nomi stranjera relate Ido. Samtempe ol furnisas respondo por la distraktita kritikeri qui objecionas a ni ta vorti, quale se oli apartenus a la linguo e devus havar la dezinenci e la acento dil nomi komuna. Per quo *Profilaktol*, *etil* ed altra vorti kemiala apartenas a Ido plu multe kam *Kashmir*, *Kamerun, Bengal, Portugal, Tonkin* e. c. qui havas nek la acentizo, nek la dezinenci dil Ido vorti komuna ?
+>
+> Pri la decido koncerne la tonika acento en Ido e la studiado qua preparis lu, videz l'apendico unesma, ye la fino dil gramatiko. L'acentizo en Espo esas pura imito dil acentizo Polona.
