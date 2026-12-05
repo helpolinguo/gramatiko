@@ -287,7 +287,12 @@ of accented words, « **skribôr; fenêstro, bovîno, malâda, trôno, mêa,
 puêri opiniôno** », every word followed by its comma but « puêri ».
 Ruled « puêri, opiniôno »: `\VUcorrige{}{,}` in the bold run. A crease of
 the photographed page crosses the very place; enlarged eight times, no
-comma's head shows under it -- to be confirmed on the scan. 492,523 →
+comma's head shows under it -- to be confirmed on the scan. [It is
+printed: the commissioner's close photograph of the page, 5 December
+2026, shows its ink under the crease, as dark as the letters' -- a
+misreading, corrected in the transcription, the `\VUcorrige` gone; no
+figure below moves, the comma being set either way. See the journal,
+« The comma after puêri is printed ».] 492,523 →
 492,524 bytes in `gramatiko.md`, 171,666 → 171,667 in `temi/` (the list
 is quoted under « infinitivo »); `temi/index.md` and `afixi/` unchanged;
 anchors, paragraphs, notes and blocks unchanged; one line of one PDF
