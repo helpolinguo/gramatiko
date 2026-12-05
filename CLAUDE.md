@@ -37,18 +37,20 @@ Two of them are expected to speak, and a third figure that moves without
 a reason is a defect, not a detail:
 
 * **check 11 (carding)** fails on **7** pages, all under 3.8 mm;
-* **check 10** flags folio **136**, which has never been settled.
+* **check 10** flags folio **136**, a false alarm: measured on the
+  photographed spread on 5 December 2026, its first line is flush, as
+  composed, and the detector misses the pale « = » that opens it.
 
 Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
     python3 tools/machine_readable.py # 49 chapters, 1731 blocks, 495,503 bytes
-    python3 tools/temi.py             # 9 topics over 1669 blocks, 172,012 bytes
+    python3 tools/temi.py             # 9 topics over 1669 blocks, 172,011 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
-    python3 tools/witnesses.py        # 248 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 249 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-ONE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -432,6 +434,15 @@ asterism or a centred line now counts in the chapter -- the rank is the
 block's place in `chapitri/`, and a rank that skipped them could not be
 counted. `afixi/`, the page and the PDF unchanged. See the journal,
 « The Markdown carries what the book sets apart ».
+
+**THE THIRTY-FIRST TIME, one byte, a word.** `temi/index.md` gives the
+size of what the book leaves unnumbered, and `temi.py` counts it in
+CHARACTERS, the `len()` of each block, which is how the eighteenth time
+saw « bé » → « be » leave it where it was. The page called the figure
+« okteti », bytes, from its first run. Relabelled « signi », the
+commissioner agreeing: 172,012 → 172,011 bytes in `temi/`, the word
+one letter shorter; the figure, 247,486, does not move, nor does
+anything else. See the journal, « Signi ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
