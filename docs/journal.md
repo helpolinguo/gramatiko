@@ -7850,14 +7850,16 @@ on the photographed spreads: spread 115, the TABELO prints « 13 »;
 spread 9, folio 12 carries « PRONUNCO DIL KONSONANTI E DIGRAMI. » and
 « 3. — B = b ». A typo of 1925. It is kept as printed and recorded in
 leaf 229's note, and put to the commissioner with « 12 » as the
-proposal.
+proposal: RULED the same day, the proposal adopted. Set by
+`\VUcorrige{13}{12}`, the 1925 reading kept as its first argument.
 
 **And our link follows the misprint.** `\VUindex` makes each entry a
 link to the folio its number names, so this one opens folio 13, a page
 after the chapter's start. Tried: `\VUcorrige{13}{12}` as the number
 sets « 12 », the link opens folio 12 (`\pdfmatch` and `\numexpr` see
 the set reading), and `tools/tags.py` and the PDF/A pass. Reverted
-until the ruling.
+until the ruling. [Set since, on the ruling: the link opens folio 12, PDF
+page 14, where it opened page 15.]
 
 **How the entries were matched.** Each of the 264 `\VUindex` and
 `\VUindexNu` entries was compared with the text of the folio it names,
@@ -7912,4 +7914,12 @@ aside, the 18 hits of the one and the 19 of the other (the notices'
 colon: « Progr., VI », « (qual., demons., nedefin., posedala) »,
 « (pron. : bo) ».
 
-**What moved.** Nothing: a comment in the transcription and this entry.
+**What moved.** [Before the ruling, nothing: a comment in the
+transcription and this entry.] With « 12 » set: one line of PDF page 227
+at 100 dpi against `main`'s build, 42 px, the one digit -- « 2 » and
+« 3 » being of a width, the leader dots do not move; the text layer that
+line alone; and the entry's link, PDF page 15 -> 14. The Markdown and
+the reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
+`temi/`, `afixi/` and `index.html` unchanged. `tools/hbox.txt`
+unchanged, its last box well above leaf 229. veraPDF 1a PASS; the checks
+as on `main`. One witness, 250 -> 251.
