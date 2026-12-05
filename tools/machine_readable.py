@@ -56,6 +56,18 @@ def as_markdown(h: str) -> str:
     """
     h = re.sub(r'<a[^>]*class="fol"[^>]*>.*?</a>', '', h, flags=re.S)
 
+    # A NOTE OF SEVERAL PARAGRAPHS CAME OUT AS ONE RUN, THE SENTENCES WELDED.
+    # The page sets each paragraph of a note as its own <p>; the tag
+    # stripping below took « </p><p> » away and left nothing in its place,
+    # so the note of folios 21-22 read « …lingvoj di Esperanto.La logikisti, a qui
+    # ni… » and folio 27's « …adjektivo qualifikanta.Radiko esas nomala… ».
+    # MEASURED: 173 such breaks in 93 of the 412 notes, and in nothing
+    # else -- no paragraph of the body holds a <p> of its own. Each is now
+    # a blank line, which body_of() quotes as a bare « > »: the note stays
+    # ONE block for temi.py, which splits on blank lines, and becomes two
+    # paragraphs of one quotation for whoever reads the Markdown.
+    h = re.sub(r'</p>\s*<p\b[^>]*>', '\n\n', h)
+
     # A WORD BROKEN ACROSS A LINE OF THE FACSIMILE COMES BACK AS TWO RUNS.
     # The transcription reopens the emphasis on the second half, so
     # « maledukita », set over two lines, is <i>male</i><i>dukita</i>. The
@@ -206,8 +218,12 @@ def main() -> None:
         for b in c['blocks']:
             if not b['text']:
                 continue
-            lines.append(('> ' + b['text'].replace('\n', '\n> ')) if b['kind'] == 'noto'
-                       else b['text'])
+            # A note is quoted line by line; the blank line between two of
+            # its paragraphs is quoted as a bare « > », with no trailing
+            # space, so that it is not a blank line to temi.py either.
+            lines.append('\n'.join(('> ' + x) if x else '>'
+                                   for x in b['text'].split('\n'))
+                         if b['kind'] == 'noto' else b['text'])
         return '\n\n'.join(lines)
 
     # One file per chapter.

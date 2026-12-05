@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,538 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 225 witnesses, exits non-zero if one is lost
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 493,403 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,963 bytes
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,586 bytes
+    python3 tools/witnesses.py        # 226 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -359,6 +359,21 @@ unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
 one PDF page, re-spaced. See the journal, « (Strikte) ento, individuo
 povra ».
 
+**THE TWENTY-SEVENTH TIME, 173 paragraph breaks**, and not one letter.
+The page sets each paragraph of a note as its own `<p>`; `as_markdown()`
+stripped « `</p><p>` » and left nothing, so 93 of the 412 notes came out
+one run, the sentences welded -- « …di Esperanto.La logikisti »
+(folios 21-22), « …adjektivo qualifikanta.Radiko esas » (folio 27) -- from the
+first Markdown. No paragraph of the body holds a `<p>` of its own. Each
+break is now a blank line, quoted as a bare « > »: two paragraphs of one
+quotation, and still ONE block for `temi.py`, which splits on blank lines.
+492,538 → 493,403 bytes in `gramatiko.md`, five a break (« \n>\n> »);
+171,668 → 171,963 in `temi/` (59 breaks), `temi/index.md`'s unnumbered
+blocks 249,440 → 249,810 characters (74), 133,426 → 133,586 in `afixi/`
+(32); anchors, paragraphs, notes and blocks unchanged; the PDF and
+`index.html` not touched. See the journal, « A note's paragraphs, kept
+apart in the Markdown ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -415,7 +430,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,440 characters carry none (the figure moves with
+number; 723 blocks and 249,810 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

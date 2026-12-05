@@ -39,7 +39,9 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **Sive... sive** = D. *ob... ob..., sei es* (dass)... *sei es* (dass)...; E. *either... or, whether... or whether, be it that... be it that;* I. *sia... sia...*; F. *soit... soit, soit... que... soit que*; S. *bien...* *bien, sea que... sea que* (4).
 
-> (4) « Segun mea (personal) opiniono, skribis So Couturat, *sive* havas esence la senco etimologiala, di *od se*; e se on uzas (e darfas uzar) ol kelkafoye vice simpla *od*, ico venas de elipso (di la verbo) ». — *Progreso*, VII, 411.Segun ta expliko, sive esas plu vere subordinala kam koordinala. Uzez do *o(d)... o(d)...* se li unionas vorti ne verba : *me drinkos o* *vino o biro*, qua egalesas : *o vino o biro esos mea drinkajo*. Ma uzez *sive... sive... avan verbo* expresata o tacata : *Sive tu volos, sive tu* *ne volos, ni certe vizitos li. Sive (tu esas) richa, sive (tu esas) povra,* *tu devas helpar tua proximo segun tua moyeni.*
+> (4) « Segun mea (personal) opiniono, skribis So Couturat, *sive* havas esence la senco etimologiala, di *od se*; e se on uzas (e darfas uzar) ol kelkafoye vice simpla *od*, ico venas de elipso (di la verbo) ». — *Progreso*, VII, 411.
+>
+> Segun ta expliko, sive esas plu vere subordinala kam koordinala. Uzez do *o(d)... o(d)...* se li unionas vorti ne verba : *me drinkos o* *vino o biro*, qua egalesas : *o vino o biro esos mea drinkajo*. Ma uzez *sive... sive... avan verbo* expresata o tacata : *Sive tu volos, sive tu* *ne volos, ni certe vizitos li. Sive (tu esas) richa, sive (tu esas) povra,* *tu devas helpar tua proximo segun tua moyeni.*
 
 **Nek... nek** = D. *weder... noch...*; E. *neither... nor...*; F. *ni...* *ni...*; I. *nè... nè...*; S. *ni... ni...* (1).
 
@@ -49,7 +51,15 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **Yen.** (Videz infre la noto 2.)
 
-> (2) Pos examenir lo dicita pri *yen* So Couturat, en *Progreso*, VII, 208, konkluzas :« On uzez *yen* kande ol guvernas *nomo*, e *yen ke* kande ol guvernas propoziciono. »Altralatere, en solida artiklo pri **yen ke**, barono S.de Szentkereszty dicas juste : « La maxim preciza defino esas certe (VII, 208) : « Interjeciono esas izolita vorto, qua equivalas integra frazo. » Ja de co rezultas, ke *yen ke* esas lo justa, kande *yen* guvernas propoziciono. » (VII, 289.)Ma nur prepozicioni recevas *ke* por divenar konjuncioni; do *yen* esas reale prepoziciono. Cetere, se ol ne esus prepoziciono, kad ol havus komplemento? Ka ni ne dicas : *yen mea matro; yen ili*, tot same kam ni dicas : *por mea matro, kun ili?* Do *yen*, sola, ne esas konjunciono.Konsiderante *yen* kom prepoziciono, l'akademio decidis (aprilo 1925) ke ol divenas konjunciono per l'adjunto di *ke*, quale omna prepoziciono en Ido. (Vid. § 109.)
+> (2) Pos examenir lo dicita pri *yen* So Couturat, en *Progreso*, VII, 208, konkluzas :
+>
+> « On uzez *yen* kande ol guvernas *nomo*, e *yen ke* kande ol guvernas propoziciono. »
+>
+> Altralatere, en solida artiklo pri **yen ke**, barono S.de Szentkereszty dicas juste : « La maxim preciza defino esas certe (VII, 208) : « Interjeciono esas izolita vorto, qua equivalas integra frazo. » Ja de co rezultas, ke *yen ke* esas lo justa, kande *yen* guvernas propoziciono. » (VII, 289.)
+>
+> Ma nur prepozicioni recevas *ke* por divenar konjuncioni; do *yen* esas reale prepoziciono. Cetere, se ol ne esus prepoziciono, kad ol havus komplemento? Ka ni ne dicas : *yen mea matro; yen ili*, tot same kam ni dicas : *por mea matro, kun ili?* Do *yen*, sola, ne esas konjunciono.
+>
+> Konsiderante *yen* kom prepoziciono, l'akademio decidis (aprilo 1925) ke ol divenas konjunciono per l'adjunto di *ke*, quale omna prepoziciono en Ido. (Vid. § 109.)
 
 108. — Yen la *subordinal* konjuncioni :
 

@@ -27,13 +27,17 @@ L'aktiva voco esas formacata per la verbal radiko, a qua on adjuntas la sequanta
 
 **-is** por l'indikativo pasinta : **am-is** (3).
 
-> (3) L'Idal *preterito* expresas omna indikatival tempi pasinta qui ne esas antea pasinti : *imparfait, passé défini, passé indéfini* di la Franca. Ica lasta linguo havas, pri la pasinta tempi dil indikativo, distingo qua ne korespondas a ta dil cetera lingui. Esabus eroro imitar lu en Ido, e tante plu ke ol ne esas reale necesa. Se stranjero dicas a Franco : « je *voyais* votre mère hier, o : je *vis*, vice j'*ai vu* votre mère hier : me vidis vua matro hiere » kad ta Franco ne komprenas perfekte, ke la stranjero dicas *vidir* lua matro? To komprenigas, ke Ido povas kunfuzar la 3 tempi di la Franca en la tempo **-is** (preterito) sen ula detrimento por l'ideo expresenda.Tamen, kande to esas utila, la Franca « imparfait » (imperfekto) povas tradukesar per la preterito (*esis*) di la verbo *esar* e la participo prezenta dil uzata verbo : *me esis manjanta, kande vu* *arivis.*
+> (3) L'Idal *preterito* expresas omna indikatival tempi pasinta qui ne esas antea pasinti : *imparfait, passé défini, passé indéfini* di la Franca. Ica lasta linguo havas, pri la pasinta tempi dil indikativo, distingo qua ne korespondas a ta dil cetera lingui. Esabus eroro imitar lu en Ido, e tante plu ke ol ne esas reale necesa. Se stranjero dicas a Franco : « je *voyais* votre mère hier, o : je *vis*, vice j'*ai vu* votre mère hier : me vidis vua matro hiere » kad ta Franco ne komprenas perfekte, ke la stranjero dicas *vidir* lua matro? To komprenigas, ke Ido povas kunfuzar la 3 tempi di la Franca en la tempo **-is** (preterito) sen ula detrimento por l'ideo expresenda.
+>
+> Tamen, kande to esas utila, la Franca « imparfait » (imperfekto) povas tradukesar per la preterito (*esis*) di la verbo *esar* e la participo prezenta dil uzata verbo : *me esis manjanta, kande vu* *arivis.*
 
 **-os** por l'indikativo futura : **am-os.**
 
 **-us** por la kondicionalo prezenta : me **am-us** (4).
 
-> (4) Pri **s** en *as, is, os, us* videz la 7-ma apendico : « Verbal rolo di **s** en la helpolinguo. »« L'akademio repulsis chanjar la tri tempi di l'indikativo : e ton lu facis bone. En nia konjugo la regulozeso dil tri vokali *amas*, *amis*, *amos* esas preferinda kam ula naturala formi (internaciona ne existas) pro ke per ta unika regulo on lernas anke la tri tempi di la cetera modi : *amar, amir, amor; amanta, aminta, amonta; amata,* *amita, amota*... Ta formi esas komoda e mem necesa. Pri la pasinta infinitivo *amir* cadie on ne plus dubas; pri la futura formi *amor*, *amonta, amota* on semblas ankore havar dubi, ma tote neyuste. Se me dicas : *Me konjektas ke me vidos il* (t. e. en futuro), lore esas postulo di la logiko, ke on povez dicar : *Me konjektas vidor il*, por expresar futuro kontraste kun la prezento : *vidar il.* — Se me dicas: « *En la publikigota artiklo mencionez to* », me indikas, ke on certe publikigos artiklo, ed esas mala helpilo dicar, quale plura vivanta lingui : *la publikigenda artiklo*, nam ne traktesas artiklo qua *devas* esar publikigata, ma ula qua *esos* publikigata. Esus regretinda kulpo imitar, sub pretexto di internacioneso, caregarde la nacionala lingui, qui ne havas tala formo, e koaktar ni dicar ulo altra kam ni pensas, ed expektar ke l'audanto divinos quon ni vizas : vere plu importanta kam l'internacioneso (propre dicite hike nur la nacionaleso) esas furnisar per nia linguo a la homi qui pensas logikale *ula instrumento apta expresar lia idei klare e precize.* E ton nia konjugo kun lua tri tempi facas admirinde. Ni do konservez lua sistemo ». — (P. de Janko, *Progreso*, *IV*, aprilo, 1911.)
+> (4) Pri **s** en *as, is, os, us* videz la 7-ma apendico : « Verbal rolo di **s** en la helpolinguo. »
+>
+> « L'akademio repulsis chanjar la tri tempi di l'indikativo : e ton lu facis bone. En nia konjugo la regulozeso dil tri vokali *amas*, *amis*, *amos* esas preferinda kam ula naturala formi (internaciona ne existas) pro ke per ta unika regulo on lernas anke la tri tempi di la cetera modi : *amar, amir, amor; amanta, aminta, amonta; amata,* *amita, amota*... Ta formi esas komoda e mem necesa. Pri la pasinta infinitivo *amir* cadie on ne plus dubas; pri la futura formi *amor*, *amonta, amota* on semblas ankore havar dubi, ma tote neyuste. Se me dicas : *Me konjektas ke me vidos il* (t. e. en futuro), lore esas postulo di la logiko, ke on povez dicar : *Me konjektas vidor il*, por expresar futuro kontraste kun la prezento : *vidar il.* — Se me dicas: « *En la publikigota artiklo mencionez to* », me indikas, ke on certe publikigos artiklo, ed esas mala helpilo dicar, quale plura vivanta lingui : *la publikigenda artiklo*, nam ne traktesas artiklo qua *devas* esar publikigata, ma ula qua *esos* publikigata. Esus regretinda kulpo imitar, sub pretexto di internacioneso, caregarde la nacionala lingui, qui ne havas tala formo, e koaktar ni dicar ulo altra kam ni pensas, ed expektar ke l'audanto divinos quon ni vizas : vere plu importanta kam l'internacioneso (propre dicite hike nur la nacionaleso) esas furnisar per nia linguo a la homi qui pensas logikale *ula instrumento apta expresar lia idei klare e precize.* E ton nia konjugo kun lua tri tempi facas admirinde. Ni do konservez lua sistemo ». — (P. de Janko, *Progreso*, *IV*, aprilo, 1911.)
 
 **-ez** por l'imperativo prezenta : ni **am-ez** (1).
 
@@ -61,13 +65,19 @@ La verbo **esar** ipsa recevas la diversa dezinenci quin ni jus vidis : **es-a
 
 *antea volitivo* : **esez fininta** o **finabez** (1).
 
-> (1) La formi kun **-ab-** unesme refuzita, pose admisita por probo, fine sancionita unanime dal Akademio (decido 748), sempre plu praktikesas en Ido kom plu kurta, plu lejera e plu facile docebla.Memorez bone, ke la formo **-abas** ne darfas uzesar, nam l'Akademio ne adoptis lu, pro ke ol ne esas necesa.Praktike on ne havas l'okaziono dicar : *esez aminta o amabez.* Ma on povas tre bone dicar : **esez fininta o finabez** (ica laboro ante mea retroveno).
+> (1) La formi kun **-ab-** unesme refuzita, pose admisita por probo, fine sancionita unanime dal Akademio (decido 748), sempre plu praktikesas en Ido kom plu kurta, plu lejera e plu facile docebla.
+>
+> Memorez bone, ke la formo **-abas** ne darfas uzesar, nam l'Akademio ne adoptis lu, pro ke ol ne esas necesa.
+>
+> Praktike on ne havas l'okaziono dicar : *esez aminta o amabez.* Ma on povas tre bone dicar : **esez fininta o finabez** (ica laboro ante mea retroveno).
 
 On darfas formacar altra tempi sekundara, sive en l'aktivo, sive en la pasivo (quan ni vidos sube) per la kombino dil verbo **esar** kun la cetera participi : **il esis lektanta; me** **esis departonta** (2); **il ne esas mortinta** (3).
 
 > (2) **Me esis departonta** signifikas : « me (lore) preparis me, o me esis ja pronta por departar quik », granda difero kun la simpla: me departos.
 
-> (3) **Il ne esas mortinta** dicas, ke il ne *esas en la stando* di homo qua *mortis.* Simile : *nun ni esas arivinta* dicas altro kam ni *arivis* : ol montras la stando rezultanta de *arivir.* Komparante : **il ne esas** **mortinta, nun ni esas arivinta** a : *il ne mortis, ni arivis*, on vidas la granda difero existanta inter l'unesmi e la duesmi. Per ici on quaze konstatas ed enuncas la rezulto di iti : *il ne esas mortinta,* pro ke il ne mortis, e *ni esas arivinta*, pro ke ni arivis.(En la 6-ma apendico on trovos la motivi gravega e decidigiva pro qui la verbo *havar* nultempe servas kom helpanto en la Idala konjugo, malgre l'exemplo di lingui romanala e di E. D.)
+> (3) **Il ne esas mortinta** dicas, ke il ne *esas en la stando* di homo qua *mortis.* Simile : *nun ni esas arivinta* dicas altro kam ni *arivis* : ol montras la stando rezultanta de *arivir.* Komparante : **il ne esas** **mortinta, nun ni esas arivinta** a : *il ne mortis, ni arivis*, on vidas la granda difero existanta inter l'unesmi e la duesmi. Per ici on quaze konstatas ed enuncas la rezulto di iti : *il ne esas mortinta,* pro ke il ne mortis, e *ni esas arivinta*, pro ke ni arivis.
+>
+> (En la 6-ma apendico on trovos la motivi gravega e decidigiva pro qui la verbo *havar* nultempe servas kom helpanto en la Idala konjugo, malgre l'exemplo di lingui romanala e di E. D.)
 
 43. — La *participi pasiva* esas formacata per la sequanta sufixi, a qui on adjuntas la dezinenco (*-a*) dil adjektivi :
 
@@ -83,7 +93,11 @@ La *voco pasiva* formacas lua chefa tempi per la verbo **esar** sequata nemediat
 
 *Indikativo pasinta* : **me esis amata** (1) (on amis me).
 
-> (1) La *perfekto* propre dicata (qua expresas *nuna stando* rezultanta de ago tote pasinta) logike tradukesas per : **me esas amita** (olim).— L'exempli : **Il ne esas mortinta; nun ni esas arivinta** di la noto 3-ma, pag. 48, korespondas, en la voco aktiva, a **me esas amita** di la voco pasiva. En ta omna exempli, l'uzo dil *perfekto* expresas *nuna* *stando* pro ago *facita* dal subjekto o *subisita* da olu.La pasinta participo pasiva (**-ita**) indikas, ke la ago subisita dal subjekto esas nun tote finita : **l'imprimo di ta libro duris tre longe;** **ol esis imprimata dum sis monati ed erste de 8 dii ol esas imprimita.** — Tam longe kam on serchas la solvo di problemo, ta problemo *esas* *solvata;* ma venas instanto pos qua ol *esas solvita.* — **La domo esis** **konstruktata dum un yaro; ma depos du monati ol esas konstruktita.**« Por savar, kande vu hezitas, *qua tempo devas uzesar en la pasivo,* *tradukez per l'aktivo.* Kad on arestas e kondamnas nun persono? Se yes, lu esas *arestato, kondamnato.* Se ne, se on ja arestis o kondamnis lu, on devas uzar la pasinto : *arestito, kondamnito;* ne importas kad l'efekto di la ago ankore duras o ne. Mem liberigita, l'arestito restos arestito; mem indulgita, la kondamnito restos kondamnito (t. e. ulu, quan on kondamnis ultempe). Per ta facila procedo (qua divenas balde mashinala ed instintala per kustumo) *on ne povas erorar.* « La pordo esas klozata » (on klozas ol nun); « la pordo esas klozita » (ol esas nun en la stando qua rezultas de ke on *klozis* olu). — Du participi preske sempre postulas la sama tempo : *konocata* devas generale esar en la prezento, nam : « Me esas konocata » signifikas : « on konocas me » (same *reputata*, konsiderata, e. c.). — Kontraste, *fatigita, konvinkita* devas generale esar en la pasinto. Nam, kande on dicas : me esas fatigita, konvinkita, la efekto ne esas *nun* produktata, ma *ja* produktita. « Me fatigesis promenante e nun me esas fatigita. » — « Me konvinkesis da omno, quon me audis o vidis, pro to me ne plus dubas; me esas konvinkita » (segun *Progreso*, III, 396.)
+> (1) La *perfekto* propre dicata (qua expresas *nuna stando* rezultanta de ago tote pasinta) logike tradukesas per : **me esas amita** (olim).— L'exempli : **Il ne esas mortinta; nun ni esas arivinta** di la noto 3-ma, pag. 48, korespondas, en la voco aktiva, a **me esas amita** di la voco pasiva. En ta omna exempli, l'uzo dil *perfekto* expresas *nuna* *stando* pro ago *facita* dal subjekto o *subisita* da olu.
+>
+> La pasinta participo pasiva (**-ita**) indikas, ke la ago subisita dal subjekto esas nun tote finita : **l'imprimo di ta libro duris tre longe;** **ol esis imprimata dum sis monati ed erste de 8 dii ol esas imprimita.** — Tam longe kam on serchas la solvo di problemo, ta problemo *esas* *solvata;* ma venas instanto pos qua ol *esas solvita.* — **La domo esis** **konstruktata dum un yaro; ma depos du monati ol esas konstruktita.**
+>
+> « Por savar, kande vu hezitas, *qua tempo devas uzesar en la pasivo,* *tradukez per l'aktivo.* Kad on arestas e kondamnas nun persono? Se yes, lu esas *arestato, kondamnato.* Se ne, se on ja arestis o kondamnis lu, on devas uzar la pasinto : *arestito, kondamnito;* ne importas kad l'efekto di la ago ankore duras o ne. Mem liberigita, l'arestito restos arestito; mem indulgita, la kondamnito restos kondamnito (t. e. ulu, quan on kondamnis ultempe). Per ta facila procedo (qua divenas balde mashinala ed instintala per kustumo) *on ne povas erorar.* « La pordo esas klozata » (on klozas ol nun); « la pordo esas klozita » (ol esas nun en la stando qua rezultas de ke on *klozis* olu). — Du participi preske sempre postulas la sama tempo : *konocata* devas generale esar en la prezento, nam : « Me esas konocata » signifikas : « on konocas me » (same *reputata*, konsiderata, e. c.). — Kontraste, *fatigita, konvinkita* devas generale esar en la pasinto. Nam, kande on dicas : me esas fatigita, konvinkita, la efekto ne esas *nun* produktata, ma *ja* produktita. « Me fatigesis promenante e nun me esas fatigita. » — « Me konvinkesis da omno, quon me audis o vidis, pro to me ne plus dubas; me esas konvinkita » (segun *Progreso*, III, 396.)
 
 *Indikativo futura* : **me esos amata** (on amos me).
 
@@ -107,7 +121,9 @@ L'*antea tempi* dil voco pasiva esas formacata per la sama helpo-verbo (esar) se
 
 *Antea volitivo* : (to) **esez finita** (on finabez to) (1).
 
-> (1) Ultre lia funciono en la konjugo, la participi (aktiva o pasiva) pleas la rolo di adjektivi, sive kom epiteto : *vazo ruptita,* sive kom atributo : *il esas erudita.* Li anke povas formacar substantivi : *la mortanto, la vivanti.* Fine per **-e** li povas divenar adverbi : *mortante il dicis. Sendez omno afrankite.*Irgu qua examenis sen prejudiko nia sis participi, en lia funcioni diversa, povas nur gratular ni havar per li, e sen kompliko, richeso tante utila por la facila e justa expresado dil pensi.
+> (1) Ultre lia funciono en la konjugo, la participi (aktiva o pasiva) pleas la rolo di adjektivi, sive kom epiteto : *vazo ruptita,* sive kom atributo : *il esas erudita.* Li anke povas formacar substantivi : *la mortanto, la vivanti.* Fine per **-e** li povas divenar adverbi : *mortante il dicis. Sendez omno afrankite.*
+>
+> Irgu qua examenis sen prejudiko nia sis participi, en lia funcioni diversa, povas nur gratular ni havar per li, e sen kompliko, richeso tante utila por la facila e justa expresado dil pensi.
 
 Ma per la sufixo **-ab**, quan la verbo **esar** recevas en : **esabis** (antea pasinto), **esabos** (antea futuro), **esabus** (antea kondicionalo), **esabez** (antea volitivo) (2) on tre bone povas indikar l'anteeso en la quar supera tempi, konservante la participo **-ata** di la chefa tempi :
 
@@ -141,7 +157,11 @@ Exempli : **komencar, durar, finar, cesar : mea laboro** **komencas, duras, 
 
 Ma, se parolesas pri ulu quan me igas laborar, me dicos : **me komencigas, durigas, cesigas, finigas lua laboro.** Exemple : **la pueri cesis ludar** (o : sua ludo); ma : **cesigez** **la pueri ludar** (o : la ludo dil pueri), o : **igez ke la pueri** **cesez ludar** (o : cesez sua ludo). Quale on vidas, la Franca verbo *continuer* (ne cesar to quon on agas), tradukesas per **durar** (2). Lasta exemplo : **Ne povante durar ipsa ta laboro,** **me durigos olu da mea fratulo.**
 
-> (2) « Letro *duras* dum skribesar, ed anke dum lektesar); e mem plu juste, nam *durar* nule implikas kontinueso. Cetere, quo esas plu naturala kam : *Me duras parolar, skribar?* Ma analoge, on devas dicar : *Me durigas mea diskurso o letro* » (*Progreso*, IV, 594).Decido 1615 : On decidas, ke *durar*, *durigar* suficas, repulsante *kontinuacar*, qua obtenis un voco. — Kom noto pri ca decido trovesas : « *Grammaire Complète* (sancionita dal komisitaro konstanta dil *Delegitaro*) fixigas pri durar, durigar, pag. 35, regulo 32.Kontinuigar = igar kontinua, sen ula rupto di kontinueso. Ex. : *Durez ta laboro e, se vu ne povos ipsa durar lu, durigez lu da altru.* *Ma ol esez kontinuigata til parfino sen la maxim kurta interrupto.* »
+> (2) « Letro *duras* dum skribesar, ed anke dum lektesar); e mem plu juste, nam *durar* nule implikas kontinueso. Cetere, quo esas plu naturala kam : *Me duras parolar, skribar?* Ma analoge, on devas dicar : *Me durigas mea diskurso o letro* » (*Progreso*, IV, 594).
+>
+> Decido 1615 : On decidas, ke *durar*, *durigar* suficas, repulsante *kontinuacar*, qua obtenis un voco. — Kom noto pri ca decido trovesas : « *Grammaire Complète* (sancionita dal komisitaro konstanta dil *Delegitaro*) fixigas pri durar, durigar, pag. 35, regulo 32.
+>
+> Kontinuigar = igar kontinua, sen ula rupto di kontinueso. Ex. : *Durez ta laboro e, se vu ne povos ipsa durar lu, durigez lu da altru.* *Ma ol esez kontinuigata til parfino sen la maxim kurta interrupto.* »
 
 Lo sama esas praktikata pri la verbi **chanjar, movar, turnar, pendar,** e. c. (Videz la lexiko).
 
@@ -183,7 +203,13 @@ Ma, pro ke esas permisata omna metafori klara e naturala, on darfas uzar la verb
 
 En la realeso por frazi tal quala : **importas departar frue,** la subjekto esas : **departar frue.** Pro to, en la kazi analoga on devas uzar l'adjektivo kom atributo (e ne la adverbo quale en Esperanto) : **necesa esas** o : **esas necesa departar** **frue** (1).
 
-> (1) Vice **oportas** uzez prefere la verbo **mustar** kun subjekti : *mea* *patrulo mustas departar. Me, tu il, vu* e. c. *mustas departar frue.***Mustar** implikas neceseso absoluta, neeskartebla : *ni mustas* *mortar; vu mustas repozar.***Devar** implikas obligo : *ni devas respektar* ed *obediar nia gepatri.***Povar** implikas posibleso, e **darfar**, yuro, permiso : *me povus venjar* *me, ma me ne darfas, nam omno interdiktas lo ad me.*
+> (1) Vice **oportas** uzez prefere la verbo **mustar** kun subjekti : *mea* *patrulo mustas departar. Me, tu il, vu* e. c. *mustas departar frue.*
+>
+> **Mustar** implikas neceseso absoluta, neeskartebla : *ni mustas* *mortar; vu mustas repozar.*
+>
+> **Devar** implikas obligo : *ni devas respektar* ed *obediar nia gepatri.*
+>
+> **Povar** implikas posibleso, e **darfar**, yuro, permiso : *me povus venjar* *me, ma me ne darfas, nam omno interdiktas lo ad me.*
 
 Quante sorgoze la konjugo-sistemo di Ido esis longatempe diskutata en *Progreso* pruvas konvinkive la numeri sequanta : 10 — 11 — 13 — 14 — 15 — 18 — 19 — 22 — 23 — 24 — 26 — 28 — 31-32 — 33 — 36 — 37 — 38 — 40.
 
