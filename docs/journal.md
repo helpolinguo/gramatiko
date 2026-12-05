@@ -7681,3 +7681,41 @@ KOMPARALA's now numbered. `temi/pasivo.md` does not gain the passive
 tables: they do not say « pasiv- », its one term. `afixi/`, `index.html`,
 `gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main`.
 Four witnesses, 244 -> 248.
+
+## A word printed twice
+
+**ONE IN THE WHOLE VOLUME, AND IT IS IN THE TABELO.** A scan for a word
+set twice in a row (« la la », « di di »), a typo the seventh and
+twelfth times' scans did not look for. Two passes:
+
+* `gramatiko.md`, emphasis and links stripped, the text continuous
+  across lines and pages: **62** hits. **10** have a space between the
+  two words, and every one is meant. Seven quote a form and then use the
+  same word: « **tote ne** ne equivalas », « *eble eble* », « la
+  substituco di **o** a **a** », « Il chanjis a *a* sua infinitivo »,
+  « ne ne-utro », « -e e. c. », « -e e semblas ». One is « D. e E. »,
+  two languages. Two are a heading followed by its first word, « VORTO /
+  Vorto », « DERIVADO / Derivado ». **52** have punctuation between,
+  and are all meant too: correlatives and their glosses, « sive...
+  sive », « D. weder... noch »; an example that repeats its word, « Dankez
+  Deo, Deo esez dankata », « en-irar, irar en »; and a sentence that
+  ends on the word the next one opens with, « kam eli. Eli meritis ».
+* The text layer of `gramatiko.pdf`, for what the Markdown does not
+  carry (title pages, TABELO, notices): **14** hits. They are the same
+  ones; the cover's letterspaced lines read letter by letter (three);
+  « exerco X X VI » twice, which is pdftotext guessing a space between
+  two capital X's from their spacing, where pypdf reads « XXVI » and the
+  text layer holds no space; and the TABELO's coordinating
+  conjunctions, folio 227, « **e ed** », then « **od od** ».
+
+**« Od od » is a typo of the print.** The entry names the conjunction by
+its two forms, as « e ed » does above it, and the forms are « o » and
+« od »: folio 89 heads its paragraph « Od, o ». On the photographed
+spread (spread 116, enlarged six times), the print reads « od od », and
+so does the transcription. Kept as printed and recorded in leaf 231's
+note. Put to the commissioner, with « o od », like « e ed », as the
+proposal.
+
+**What moved.** Nothing: a comment in the transcription and this
+entry.
+
