@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,538 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,542 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 225 witnesses, exits non-zero if one is lost
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,434 bytes
+    python3 tools/witnesses.py        # 230 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -359,6 +359,23 @@ unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
 one PDF page, re-spaced. See the journal, « (Strikte) ento, individuo
 povra ».
 
+**THE TWENTY-SEVENTH TIME, four hyphens, and four addresses kept.** The
+commissioner ruled that a prefix, as a head, ends in « -. »: folios 122
+and 123 print « **anti.** », « **arki.** », « **auto.** », « **bi.** »,
+where « **bo-.** » and the fourteen heads after it carry the hyphen --
+confirmed on the spread, enlarged six times. Set by
+`\VUgras{anti\VUcorrige{}{-}.}`. The heads name the files of `afixi/`,
+and the four files would have moved to `anti-.md`…: `KEPT_FILES` in
+`tools/afixi.py` keeps them at `anti.md`, `arki.md`, `auto.md`, `bi.md`,
+the head reading « anti- » in the file and in the index. The page's
+anchors do not move -- `slug()` trims the hyphen, `#prefixi-anti` as
+before. 492,538 → 492,542 bytes in `gramatiko.md`, 133,426 → 133,434 in
+`afixi/` (each head twice, the title and the text); `temi/index.md`'s
+unnumbered blocks 249,440 → 249,444 characters; `temi/`'s topics
+unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
+PDF page 124 and three of 125. See the journal, « The prefix headwords
+end in -. ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -415,7 +432,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,440 characters carry none (the figure moves with
+number; 723 blocks and 249,444 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

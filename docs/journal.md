@@ -7444,3 +7444,48 @@ page, put to the commissioner.
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
 the checks as on `main`.
+
+## The prefix headwords end in -.
+
+(5 December 2026.) The commissioner: « As a head, all prefixes should end
+with -. for instance anti-. or pre-. »
+
+**What the book prints.** PREFIXI opens each prefix on its head in bold,
+a full stop and a dash, as SUFIXI does: « **-ach-.** — », « **bo-.** — ».
+Nineteen heads; fifteen carry the hyphen, from « **bo-.** » to
+« **ri-.** », and the first four do not: « **anti.** » (folio 122),
+« **arki.** », « **auto.** », « **bi.** » (folio 123). On the spread
+(spread 64), enlarged six times: no hyphen, where « **bo-.** », on the
+same page as the last three, has one -- the print, not a misreading.
+The 43 suffix heads all carry both hyphens, the three technical prefixes
+(« ***equi-.** », « ***ko-.** », « **mono-.** ») theirs. Ruled corrected,
+set by `\VUgras{anti\VUcorrige{}{-}.}` and its three like it; recorded in
+the notes of leaves 126 and 127.
+
+**Two kinds of address, and neither moves.** The reading page derives
+its anchor from the head, and `slug()` trims a final hyphen as it trims
+the stop: « anti-. » gives `prefixi-anti`, as « anti. » did, and
+« bo-. » `prefixi-bo`. The set of identifiers is the same as `main`'s,
+compared whole; only the label of the headword list reads « anti- ».
+But `afixi/` names each file after its head, and the four would have
+gone from `anti.md` to `anti-.md` -- moved, beside `bo-.md`, and the old
+address answering nothing. `KEPT_FILES` in `tools/afixi.py` keeps them
+where they were published: the file's title and the index read
+« anti- », the link points to `anti.md`. The tool stops if a kept head is
+no longer found, which would bring the file back under a new name
+silently -- the same guard as `KEPT_ADDRESSES` in `tools/html.py`.
+Considered and left: renaming the four, for a uniform directory. The
+rule is that a correction does not move an address; the commissioner may
+rule otherwise.
+
+Five witnesses, one a head and one for the kept names: 225 -> 230.
+
+**What moved.** At 100 dpi against `main`'s build, one line of PDF page
+124 and three of page 125, nothing else; TeX reported no new box
+(`tools/hbox.txt`: the same boxes, 11 lines further down), and the soft
+hyphens are 909 as before. `gramatiko.md` 492,538 -> 492,542 bytes;
+`chapitri/` the one chapter (PREFIXI); `afixi/` 133,426 -> 133,434, each
+head being in its file twice, title and text, and the index's four
+rows; `temi/index.md`'s unnumbered blocks 249,440 -> 249,444 characters;
+`temi/`'s topics unchanged; anchors, paragraphs, notes and blocks
+unchanged. veraPDF 1a PASS; the checks as on `main`.

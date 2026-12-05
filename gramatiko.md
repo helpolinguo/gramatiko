@@ -2044,7 +2044,7 @@ Advere pri kelka vorti o radiki, quale l'adverbo **ne-**, la radiko **-es**, ula
 
 ## PREFIXI
 
-**anti.** — Ta prefixo esis l'objekto di la sequanta decido 883 (*Progreso*, VI, 113) :
+**anti-.** — Ta prefixo esis l'objekto di la sequanta decido 883 (*Progreso*, VI, 113) :
 
 « On repulsas **anti-** kom prefixo generale aplikebla (2), ed adoptas ol kom prefixo rezervenda a la ciencala e teknikala terminaro. » (3).
 
@@ -2056,13 +2056,13 @@ Ol signifikas *kontre*, qua expresas la sama ideo en la linguo komuna : **kont
 
 > (1) On questionas, kad ni devas admisar la prefixo *anti-* kun la sama senco kam *kontre-*. *On devas distingar tri kazi* :1a En la teknikala kazi (ex. en la matematikal vortaro) on devas admisar la prefixo *anti* kun specala senco. To nule koncernas la komuna linguo.2a En la linguo komuna, on devas admisar vorti integra, tote pronta, qui kontenas *anti-*, kande li esas internaciona : pro ta motivo ni adoptis *antipodo, antipatio, antisepta*, e. c. ed on devos probable adoptar, *antipatriotismo, antimilitarismo* (same kam *militarismo*), e. c. Ico havas nula detrimento, nam, o la radiko a qua aplikesas *anti-* ne existas en nia linguo, o la kompozajo esas tante konocata, ke nulu povas dubar o nesavar lua senco.3a En la cetera kazi, on devas uzar kom prefixo la prepoziciono *kontre*, qua sola devas expresar ta ideo (segun la principo di unasenceso). Tale ni havas : *kontre-pezo, kontre-veneno*, e. c. E singlu esas libera formacar simila kompozaji, kande li esas necesa e logikala : *kontre-konvulsa, kontre-reumatisma, kontre-religia, kontredinastia, kontre-konstituca*. To rezultas de la strukturo ipsa di la linguo; e se on uzus simile *anti-*, to genitus nur duopla formi, e konseque konstanta hezito en l'uzado. (*Progreso*, februaro 1911, pag. 689.)
 
-**arki.** — Ta prefixo, pasable internaciona (Greka origine), signifikas : *en eminenta grado*; ol do sempre indikas grado supera : **arkianjelo, arkiduko, arkidiakono**, e. c. (*Progreso*, III, 419. — Decido 649.)
+**arki-.** — Ta prefixo, pasable internaciona (Greka origine), signifikas : *en eminenta grado*; ol do sempre indikas grado supera : **arkianjelo, arkiduko, arkidiakono**, e. c. (*Progreso*, III, 419. — Decido 649.)
 
-**auto.** — Quale **anti-**, ta prefixo repulsesis « kom prefixo generale aplikebla », ed adoptesis kom prefixo rezervenda a la ciencala e teknikala terminaro (2).
+**auto-.** — Quale **anti-**, ta prefixo repulsesis « kom prefixo generale aplikebla », ed adoptesis kom prefixo rezervenda a la ciencala e teknikala terminaro (2).
 
 > (2) En noto : Sama remarki kam pri *anti-*. L'ideo di *auto-* povas tradukesar per *su-* (ex. : *su-defenso*) o per *propra* (ex. : *propr-amo*).
 
-**bi.** — Ta ciencal o teknikala prefixo « signifikas ofte « dufoye », sed anke « duopla », « du kune » dicas Sro Couturat (*Progreso*, III, 3); ol esas impozata da l'internacioneso; e pluse ol esas tre oportuna por supresar la dusencesi » : se on uzus, exemple, *du* (vice *bi-*) en *biplani, bicikli*, on hezitus omnafoye, kande on parolus pri *du plani, du cikli*. — Ex. : *biciklo, bipedo, bipeda, bilingua, bidenta, bikonkava, bikonvexa, bimanua*, e. c.
+**bi-.** — Ta ciencal o teknikala prefixo « signifikas ofte « dufoye », sed anke « duopla », « du kune » dicas Sro Couturat (*Progreso*, III, 3); ol esas impozata da l'internacioneso; e pluse ol esas tre oportuna por supresar la dusencesi » : se on uzus, exemple, *du* (vice *bi-*) en *biplani, bicikli*, on hezitus omnafoye, kande on parolus pri *du plani, du cikli*. — Ex. : *biciklo, bipedo, bipeda, bilingua, bidenta, bikonkava, bikonvexa, bimanua*, e. c.
 
 **bo-.** — Ta prefixo, Franca per *beau-* (pron. : *bo*) esas heredita de Esperanto senkonteste. Ol indikas : *parenteso per* *mariajo* : **bopatrulo** = *patrulo di la spozino* (relate elua spozo); **bofratulo** = *fratulo di la spozino* (relate elua spozo). Ta prefixo quik adoptesis.
 

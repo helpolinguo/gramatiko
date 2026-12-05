@@ -355,6 +355,21 @@ T = [
   '\\VUgras{infanto} ne indikas maskulo plu multe kam\\nl\nfemino; e tale', 1),
  ('typo: folio 28, « (strikte) ento, individuo povra »', 'content/10-part1.tex',
   '(strikte\\VUcorrige{}{)} \\textit{ento, individuo povra}', 1),
+ # Folios 122-123: THE PREFIX HEADWORDS END IN « -. ». « anti. », « arki. »,
+ # « auto. », « bi. » are printed without the hyphen that « bo-. » and the
+ # fourteen after it carry; ruled 5 December 2026, set by \VUcorrige. One
+ # witness a head, and one for the file names they keep: afixi/anti.md is
+ # an address, and the head « anti- » must not move it.
+ ('prefix head: folio 122, « anti-. »', 'content/20-part2.tex',
+  '\\VUgras{anti\\VUcorrige{}{-}.} --- Ta prefixo esis', 1),
+ ('prefix head: folio 123, « arki-. »', 'content/20-part2.tex',
+  '\\VUgras{arki\\VUcorrige{}{-}.} --- Ta prefixo, pasable', 1),
+ ('prefix head: folio 123, « auto-. »', 'content/20-part2.tex',
+  '\\VUgras{auto\\VUcorrige{}{-}.} --- Quale', 1),
+ ('prefix head: folio 123, « bi-. »', 'content/20-part2.tex',
+  '\\VUgras{bi\\VUcorrige{}{-}.} --- Ta ciencal', 1),
+ ('prefix head: the four files keep their addresses', 'tools/afixi.py',
+  "'anti-': 'anti',", 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',

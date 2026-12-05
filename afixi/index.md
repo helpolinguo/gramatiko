@@ -55,10 +55,10 @@ La grandeso esas indikata por ke on povez selektar ANTE deskargar. La exemplo es
 | [-ur-](-ur-.md) | sufixo | konstrukturo | 4 Ko |
 | [-uy-](-uy-.md) | sufixo | inkuyo | 1 Ko |
 | [-yun-](-yun-.md) | sufixo | bovyuno | 2 Ko |
-| [anti](anti.md) | prefixo | antipodo | 2 Ko |
-| [arki](arki.md) | prefixo | arkianjelo | 1 Ko |
-| [auto](auto.md) | prefixo |  | 1 Ko |
-| [bi](bi.md) | prefixo | biciklo | 1 Ko |
+| [anti-](anti.md) | prefixo | antipodo | 2 Ko |
+| [arki-](arki.md) | prefixo | arkianjelo | 1 Ko |
+| [auto-](auto.md) | prefixo |  | 1 Ko |
+| [bi-](bi.md) | prefixo | biciklo | 1 Ko |
 | [bo-](bo-.md) | prefixo | bopatrulo | 1 Ko |
 | [des-](des-.md) | prefixo | desafabla | 4 Ko |
 | [dis-](dis-.md) | prefixo | disdonar | 1 Ko |

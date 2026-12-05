@@ -67,6 +67,22 @@ HEAD = re.compile(r'^\*{2,3}(-?[^\s*]+?)\.?\*\*\.?\s*[—–]\s', re.M)
 # The first bold run of a body, which is the first example the book prints.
 EXAMPLE = re.compile(r'\*\*([^*]+?)\*\*')
 
+# FILES A CORRECTION OF THE TEXT RENAMED, AND WHICH STAY WHERE THEY WERE.
+# A file is named after its head, and four prefix heads are printed
+# without their hyphen -- « anti. », « arki. », « auto. », « bi. », where
+# « bo-. » and the fourteen after it carry one. The commissioner ruled on
+# 5 December 2026 that every prefix head ends in « -. », and the four are
+# set « anti-. » &c. by \VUcorrige. The head now reads « anti- », in the
+# file's title and in the index; the file goes on being anti.md, the
+# address it was published at. This is html.py's KEPT_ADDRESSES at the
+# scale of a file: a correction must not move an address.
+KEPT_FILES = {
+    'anti-': 'anti',
+    'arki-': 'arki',
+    'auto-': 'auto',
+    'bi-': 'bi',
+}
+
 SOURCES = [
     ('sufixi', 'sufixo'),
     ('prefixi', 'prefixo'),
@@ -171,12 +187,20 @@ def main():
                 f'Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli '
                 f'esas skribita hike.', '',
                 '---', '', body, ''])
-            (OUT / f'{affix}.md').write_text(page, 'utf-8')
+            name = KEPT_FILES.get(affix, affix)
+            (OUT / f'{name}.md').write_text(page, 'utf-8')
             rows.append({
-                'afixo': affix, 'speco': kind, 'chapitro': stem,
+                'afixo': affix, 'dosiero': name, 'speco': kind,
+                'chapitro': stem,
                 'exemplo': first_example(affix, kind, body),
                 'okteti': len(page.encode('utf-8')),
             })
+
+    # A kept name whose head is no longer found keeps nothing: the file
+    # would come back under the head's own name, a new address, silently.
+    lost = sorted(set(KEPT_FILES) - {r['afixo'] for r in rows})
+    if lost:
+        raise SystemExit(f'afixi.py: KEPT_FILES heads not found: {lost}')
 
     table = [HEADER, '',
              '# Afixi', '',
@@ -192,7 +216,7 @@ def main():
              '| afixo | speco | exemplo | grandeso |',
              '| --- | --- | --- | ---: |']
     for r in rows:
-        table.append(f'| [{r["afixo"]}]({r["afixo"]}.md) | {r["speco"]} | '
+        table.append(f'| [{r["afixo"]}]({r["dosiero"]}.md) | {r["speco"]} | '
                      f'{r["exemplo"]} | {r["okteti"] // 1024 or 1} Ko |')
     (OUT / 'index.md').write_text('\n'.join(table) + '\n', 'utf-8')
 
