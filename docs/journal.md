@@ -7444,3 +7444,36 @@ page, put to the commissioner.
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
 the checks as on `main`.
+
+## A note's paragraphs, kept apart in the Markdown
+
+(5 December 2026.) Found while checking « (strikte) »: in `gramatiko.md`,
+« …mem plu facile kam *patroj*, *lingvoj* di Esperanto.La logikisti, a qui
+ni jus respondis… » -- two paragraphs of the note that runs from folio 21
+to 22, welded with not even a space. The reading page is right, each
+paragraph of a note its own `<p>`; `as_markdown()` in
+`tools/machine_readable.py` stripped every tag, « `</p><p>` » with the
+rest, and put nothing in its place.
+
+**Measured.** In the blocks the Markdown is built from, 173 « `</p><p>` »,
+all in notes -- 93 of the 412 -- and none in a paragraph of the body. A
+first count, of « word.Word » in `gramatiko.md`, gave 44: the welds after
+a full stop only. The others follow a colon or a guillemet, « …por
+preventar hezito :« On klozas… », and that count could not see them.
+
+**The fix.** Each break becomes a blank line before the tags go, and
+`body_of()` quotes it as a bare « > » with no trailing space. In Markdown
+that is two paragraphs of one quotation. For `temi.py`, which splits a
+chapter into blocks on blank lines, a « > » line is not blank: each note
+stays one block, the counts unchanged (1643 blocks searched, the same
+blocks found). `afixi.py` looks for its heads at the start of a line,
+which a « > » line never matches.
+
+**What moved.** No letter, no pixel. `gramatiko.md` 492,538 -> 493,403
+bytes, five a break (« \n>\n> »: 173 x 5 = 865); « word.Word » welds 44
+-> 0. `chapitri/` 31 of the 49 files; `temi/` 171,668 -> 171,963 (59
+breaks quoted), `temi/index.md`'s unnumbered blocks 249,440 -> 249,810
+characters (74); `afixi/` 133,426 -> 133,586 (32), in 17 of the 65 files.
+Anchors, paragraphs, notes and blocks unchanged; the PDF and `index.html`
+not touched, the generator of neither having changed. One witness, 225 ->
+226.

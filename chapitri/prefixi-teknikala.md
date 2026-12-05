@@ -9,7 +9,11 @@ Transskribita de https://ido.help/gramatiko/
 
 Ni vidis *anti-*, *auto-* (1), *bi-*, *quadri-*; restas studienda le sequanta pure teknikala.
 
-> (1) Same kam pri *anti*, on devas en la komuna linguo admisar vorti integra, tote pronta, qui kontenas *auto*, kande li esas internaciona : *automobilo, autografo, autobiografio, autodidakta* e. c.Kompreneble restas tote exter ico la uzo di *su* en vorti quale *su-levo, su-kusho, su-tenado* (on vere tenas su per la ago di la muskuli), *su-ocido, su-amo, su-admiro* e. c.« Same kam ni substantivigas sen skrupulo, e mem kun granda komodeso, la pasiva verbi (*konstrukteso, konvinkeso*, e. c.), ni povas e devas substantivigar la reflektiva verbi, kun la reflektiva pronomo. Do on darfas uzar vorti quale *su-levo, su-kusho*, por l'ago *levar,* *kushar su* (komparez *su-ocido* a *hom-ocido*). Remarko : Esperanto uzis *kushi* en ne transitiva senco (la senco di *jacar*), tale ke ol povis expresar *kushar* nur per *kushigi*, e *kushar su* per *kushighi!* Ed on ne havis la necesa analogeso inter *levar* e *kushar* (la du transitiva). » *Progreso*, V, 284.
+> (1) Same kam pri *anti*, on devas en la komuna linguo admisar vorti integra, tote pronta, qui kontenas *auto*, kande li esas internaciona : *automobilo, autografo, autobiografio, autodidakta* e. c.
+>
+> Kompreneble restas tote exter ico la uzo di *su* en vorti quale *su-levo, su-kusho, su-tenado* (on vere tenas su per la ago di la muskuli), *su-ocido, su-amo, su-admiro* e. c.
+>
+> « Same kam ni substantivigas sen skrupulo, e mem kun granda komodeso, la pasiva verbi (*konstrukteso, konvinkeso*, e. c.), ni povas e devas substantivigar la reflektiva verbi, kun la reflektiva pronomo. Do on darfas uzar vorti quale *su-levo, su-kusho*, por l'ago *levar,* *kushar su* (komparez *su-ocido* a *hom-ocido*). Remarko : Esperanto uzis *kushi* en ne transitiva senco (la senco di *jacar*), tale ke ol povis expresar *kushar* nur per *kushigi*, e *kushar su* per *kushighi!* Ed on ne havis la necesa analogeso inter *levar* e *kushar* (la du transitiva). » *Progreso*, V, 284.
 
 ***equi-.** — Ol signifikas *egala* (plu o min evidente) : **equiangula, equiaxa, equilaterala,** e. c., sen parolar pri **equilibro,** **equinoxo, equipolo, equivalo.** On ne povis uzar *egal-* en ta omna vorti, qui esas maxim ofte internaciona.
 

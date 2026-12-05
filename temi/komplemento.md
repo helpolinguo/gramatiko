@@ -20,7 +20,9 @@ Pri lia komplemento l'adverbi kondutas quale la vorti de qui li derivas : **ko
 
 ## § 54 — [ADVERBI](../chapitri/adverbi.md)
 
-> (3) « Me pagis a lu *cirkume* dek franki » : esus nejusta dicar : « Me pagis cirkum dek franki », nam « dek franki » esas la komplemento *direta* di « pagis », e « cirkume » nur modifikas ol (igante ol min preciza).On adoptis **cirkum** vice *cirke* kom prepoziciono precize por povar distingar la prepoziciono *cirkum* de l'adverbo *cirkume*. « Ni drinkis *cirkume* dek glasi » (t. e. : « dek glasi cirkume » : *dek glasi* esas l'objekto direta). « Ni sidis *cirkum* dek glasi » (o : « cirkum la tablo » : hike *cirkum* esas prepoziciono, on ne povas sidar... la glasi o la tablo). Inverse : « Ni drinkis *cirkum* la tablo », ne « *cirkume* » quo implikus, ke ni drinkis (preske) la tablo. (*Progreso*, VII, 479.)
+> (3) « Me pagis a lu *cirkume* dek franki » : esus nejusta dicar : « Me pagis cirkum dek franki », nam « dek franki » esas la komplemento *direta* di « pagis », e « cirkume » nur modifikas ol (igante ol min preciza).
+>
+> On adoptis **cirkum** vice *cirke* kom prepoziciono precize por povar distingar la prepoziciono *cirkum* de l'adverbo *cirkume*. « Ni drinkis *cirkume* dek glasi » (t. e. : « dek glasi cirkume » : *dek glasi* esas l'objekto direta). « Ni sidis *cirkum* dek glasi » (o : « cirkum la tablo » : hike *cirkum* esas prepoziciono, on ne povas sidar... la glasi o la tablo). Inverse : « Ni drinkis *cirkum* la tablo », ne « *cirkume* » quo implikus, ke ni drinkis (preske) la tablo. (*Progreso*, VII, 479.)
 
 ## § 7 — [ARTIKLO](../chapitri/artiklo.md)
 
@@ -36,7 +38,15 @@ Kontraste, nul detrimento en ke prepoziciono-prefixa igas transitiva netransitiv
 
 ## § 107 — [KONJUNCIONI](../chapitri/konjuncioni.md)
 
-> (2) Pos examenir lo dicita pri *yen* So Couturat, en *Progreso*, VII, 208, konkluzas :« On uzez *yen* kande ol guvernas *nomo*, e *yen ke* kande ol guvernas propoziciono. »Altralatere, en solida artiklo pri **yen ke**, barono S.de Szentkereszty dicas juste : « La maxim preciza defino esas certe (VII, 208) : « Interjeciono esas izolita vorto, qua equivalas integra frazo. » Ja de co rezultas, ke *yen ke* esas lo justa, kande *yen* guvernas propoziciono. » (VII, 289.)Ma nur prepozicioni recevas *ke* por divenar konjuncioni; do *yen* esas reale prepoziciono. Cetere, se ol ne esus prepoziciono, kad ol havus komplemento? Ka ni ne dicas : *yen mea matro; yen ili*, tot same kam ni dicas : *por mea matro, kun ili?* Do *yen*, sola, ne esas konjunciono.Konsiderante *yen* kom prepoziciono, l'akademio decidis (aprilo 1925) ke ol divenas konjunciono per l'adjunto di *ke*, quale omna prepoziciono en Ido. (Vid. § 109.)
+> (2) Pos examenir lo dicita pri *yen* So Couturat, en *Progreso*, VII, 208, konkluzas :
+>
+> « On uzez *yen* kande ol guvernas *nomo*, e *yen ke* kande ol guvernas propoziciono. »
+>
+> Altralatere, en solida artiklo pri **yen ke**, barono S.de Szentkereszty dicas juste : « La maxim preciza defino esas certe (VII, 208) : « Interjeciono esas izolita vorto, qua equivalas integra frazo. » Ja de co rezultas, ke *yen ke* esas lo justa, kande *yen* guvernas propoziciono. » (VII, 289.)
+>
+> Ma nur prepozicioni recevas *ke* por divenar konjuncioni; do *yen* esas reale prepoziciono. Cetere, se ol ne esus prepoziciono, kad ol havus komplemento? Ka ni ne dicas : *yen mea matro; yen ili*, tot same kam ni dicas : *por mea matro, kun ili?* Do *yen*, sola, ne esas konjunciono.
+>
+> Konsiderante *yen* kom prepoziciono, l'akademio decidis (aprilo 1925) ke ol divenas konjunciono per l'adjunto di *ke*, quale omna prepoziciono en Ido. (Vid. § 109.)
 
 ## [LA PLURALO EN IDO](../chapitri/la-pluralo-en-ido.md) — bloko 7 (sen numero en la libro)
 
@@ -70,7 +80,9 @@ Memorez bone, ke la verbo *konfundar* postulas **kun** o **ad** por sua nedireta
 
 81. — **Malgre** = sen impedesar da..., sen cedar a... Ex. : **Il sucesis malgre omna obstakli; il departis malgre sua** **matro o : malgre la impero di sua patrulo.** Quale on vidas, **malgre** povas havar kom komplemento persono o kozo (1).
 
-> (1) Uli ne dicernas bone la difero di *malgre* e *tamen*.Ica lasta ne esas prepoziciono e havas nula komplemento konseque; ol pleas la rolo di adverbo kun ideo di kontrasto, di opozo : **il esas povra e tamen** (il esas) **jeneroza. Il esas malada, tamen il** **volas laborar.** — *Tamen* = malgre to.
+> (1) Uli ne dicernas bone la difero di *malgre* e *tamen*.
+>
+> Ica lasta ne esas prepoziciono e havas nula komplemento konseque; ol pleas la rolo di adverbo kun ideo di kontrasto, di opozo : **il esas povra e tamen** (il esas) **jeneroza. Il esas malada, tamen il** **volas laborar.** — *Tamen* = malgre to.
 
 ## § 82 — [PREPOZICIONI](../chapitri/prepozicioni.md)
 
@@ -128,7 +140,11 @@ Konseque on povas donar ica regulo : ek du pronomi (sen final *n*) qui trovesa
 
 128. — Inversigita, l'*atributo* povas produktar ambigueso e miskompreno, quale sen **n** la direta komplemento inversigita.
 
-> (2) En *Progreso*, VII, p. 103, en *Remarko* da Sro Couturat : « L'ordino ne suficas por evitar la dusenceso. Yen exemplo : « *Quon* divenus l'uneso di la L. I. qua esas la kondiciono di lua progreso e di lua suceso? » Esas neposibla, en tala frazo, transportar *divenus* til la fino, pos omna komplementi e relativa propozicioni, qui povus esar mem plu multa e plu longa. Do l'akuzativo esas utila kun *divenar*, malgre omna teoriala objecioni. Cetere kad l'atributo di *divenar* ne indikas anke la objekto, la skopo? Ol darfas do indikesar per l'akuzativo same kam ordinara komplemento. »Ed en VII, p. 351, on trovas sub la plumo di Paul de Janko : « Semblas a me tote indiferenta kad on nomizas kom akuzativo o kom formo di atributo la formo F. *que*, qua korespondas en Ido a la formo : *quon*.L'utileso di omna du restas la sama. Pluse me remarkigas, ke la sama rezoni kam pri *divenar*, valoras anke por la verbo *esar*, konseque ke on devos anke uzar ta formo kun ica, malgre ke to semblos a multi kom mem plu stranja kam l'akuzativo kun *divenar*. Fakte se me devas dicar : *Quon divenas aquo per varmigo?* me devos anke dicar : *Quon esos pos varmigo la nuna aquo?* Respondo : *Ol* *esos vaporo*. La sama formo uzesas anke en F. : *Que sera l'eau après* *avoir été chauffée?* e qua shokesas da la vorto « akuzativo » povas parolar anke en Ido pri formo di atributo, nam ne la nomizo importas ma l'expreso klara e preciza. »
+> (2) En *Progreso*, VII, p. 103, en *Remarko* da Sro Couturat : « L'ordino ne suficas por evitar la dusenceso. Yen exemplo : « *Quon* divenus l'uneso di la L. I. qua esas la kondiciono di lua progreso e di lua suceso? » Esas neposibla, en tala frazo, transportar *divenus* til la fino, pos omna komplementi e relativa propozicioni, qui povus esar mem plu multa e plu longa. Do l'akuzativo esas utila kun *divenar*, malgre omna teoriala objecioni. Cetere kad l'atributo di *divenar* ne indikas anke la objekto, la skopo? Ol darfas do indikesar per l'akuzativo same kam ordinara komplemento. »
+>
+> Ed en VII, p. 351, on trovas sub la plumo di Paul de Janko : « Semblas a me tote indiferenta kad on nomizas kom akuzativo o kom formo di atributo la formo F. *que*, qua korespondas en Ido a la formo : *quon*.
+>
+> L'utileso di omna du restas la sama. Pluse me remarkigas, ke la sama rezoni kam pri *divenar*, valoras anke por la verbo *esar*, konseque ke on devos anke uzar ta formo kun ica, malgre ke to semblos a multi kom mem plu stranja kam l'akuzativo kun *divenar*. Fakte se me devas dicar : *Quon divenas aquo per varmigo?* me devos anke dicar : *Quon esos pos varmigo la nuna aquo?* Respondo : *Ol* *esos vaporo*. La sama formo uzesas anke en F. : *Que sera l'eau après* *avoir été chauffée?* e qua shokesas da la vorto « akuzativo » povas parolar anke en Ido pri formo di atributo, nam ne la nomizo importas ma l'expreso klara e preciza. »
 
 Esus kulpo uzar la **n** por indikar (quale en Esperanto) la komplemento direta, se ol ne preiras la subjekto, o por indikar la dati, la disto, la preco, e. c., o por la translaco *aden* loko (1). La **n** inversigala devas ne uzesar exter la limiti fixigita supere. Tale ol restas, ne kaptilo e kompliko neutila en 8 foyi ek 10 adminime dil uzado Esperantala, ma nur moyeno impedar, mem preventar miskompreno, o sequar en traduko — se to utilesas — la ordino dil texto originala.
 
@@ -148,7 +164,11 @@ La rolo di la **n** inversigala esas nur avertar pri ul inversigo e *quik* imped
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 148 (sen numero en la libro)
 
-> (1) « Quankam la verbi derivita per **if** esas esence netransitiva, pro ke li expresas generale kompleta ideo (li kontenas en su la nociono dil objekto : **versifar** = *facar versi*), ni vidas nula detrimento en donar a li, en ecepta kazi, komplemento direta, exemple por dicar : **urinifar sango.** To esas kozo tote analoga a *vivar* (mizeroza) *vivo, dormar* (profunda) *dormo*, e. c., ube l'ideo ipsa di la verbo (di l'ago) divenas komplemento direta. — On povas anke dicar : **urinifar kun sango,** nam reale la sango mixesas kun urino. La mediki havos la teknikala vorto **hematurio.** » (*Progreso*, V, 350.)Sro H. objecionas, ke *sangifar, urinifar* devus ne havar la nuna senco, ma la senco : produktar sango, urino; exemple : *la nutrivi* *sangifas; la reni urinifas.*Ni previdis ta objeciono kande ni kompozis la vortolibri. Yen nia respondo. La sufixo *-if* (same kam la ceteri) esas destinata a la komuna uzado e devas uzesar segun la komuna raciono. Or en nia lingui, la verbi qui signifikas l'ekfluo od ekpulso di sango, urino, derivas de la vorti *sango, urino*; ta derivo esas naturala e komoda, ed on darfas indikar ol per *-if,* sequante la vulgara kompreno. Nur tre poka homi konocas la reala (interna) produktado di sango, urino; ma li povas expresar ol per ta vorti ipsa, o, se li preferos, per « ciencala » ed okulta vorti, quale *hematopoyezo!* La L. I. ne esas facita nur por li, ma por la maxim multi, do devas sequar la vulgara koncepti. E ni devas ne havar plu multa skrupuli, dicante *sangifar,* kam kande ni dicas, ke la suno *su levas* o *su kushas.* (*Progreso*, IV, 282.)
+> (1) « Quankam la verbi derivita per **if** esas esence netransitiva, pro ke li expresas generale kompleta ideo (li kontenas en su la nociono dil objekto : **versifar** = *facar versi*), ni vidas nula detrimento en donar a li, en ecepta kazi, komplemento direta, exemple por dicar : **urinifar sango.** To esas kozo tote analoga a *vivar* (mizeroza) *vivo, dormar* (profunda) *dormo*, e. c., ube l'ideo ipsa di la verbo (di l'ago) divenas komplemento direta. — On povas anke dicar : **urinifar kun sango,** nam reale la sango mixesas kun urino. La mediki havos la teknikala vorto **hematurio.** » (*Progreso*, V, 350.)
+>
+> Sro H. objecionas, ke *sangifar, urinifar* devus ne havar la nuna senco, ma la senco : produktar sango, urino; exemple : *la nutrivi* *sangifas; la reni urinifas.*
+>
+> Ni previdis ta objeciono kande ni kompozis la vortolibri. Yen nia respondo. La sufixo *-if* (same kam la ceteri) esas destinata a la komuna uzado e devas uzesar segun la komuna raciono. Or en nia lingui, la verbi qui signifikas l'ekfluo od ekpulso di sango, urino, derivas de la vorti *sango, urino*; ta derivo esas naturala e komoda, ed on darfas indikar ol per *-if,* sequante la vulgara kompreno. Nur tre poka homi konocas la reala (interna) produktado di sango, urino; ma li povas expresar ol per ta vorti ipsa, o, se li preferos, per « ciencala » ed okulta vorti, quale *hematopoyezo!* La L. I. ne esas facita nur por li, ma por la maxim multi, do devas sequar la vulgara koncepti. E ni devas ne havar plu multa skrupuli, dicante *sangifar,* kam kande ni dicas, ke la suno *su levas* o *su kushas.* (*Progreso*, IV, 282.)
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 158 (sen numero en la libro)
 

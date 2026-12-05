@@ -21,7 +21,11 @@ Transskribita de https://ido.help/gramatiko/
 
 **j** = *j* en la Franca, o *s* en la vorto Angla *vision*. Ma, se on ne povas pronuncar ol tale, on darfas donar a ta konsonanto la sono di *g* en la Angla *gin*, o di *g* en l'Italiana *giardino* (1).
 
-> (1) Segun la decido 646 : « On fixigas kom normala sono di la litero **j**, la *j* Franca; nur per tolero (por ti qui ne povas pronuncar ol tale) on admisas la pronunco di la *j* Angla (quan ni reprezentos per *dj*). »Yen la motivi di ca decido : 1e un litero devas havar un sono; or *tolero* di pronuncado ne violacas ta principo; 2e per ta metodo on povas transskribar exakte propra nomi, quon on ne povus facar kun **j** havanta du soni, nek kun **j** havanta duopla sono (*dj*). — Ek *Progreso*, IV, 689.On remarkez, ke **j** esas necese pronuncata quale *j* Franca en plura Ido-vorti kontenanta *dj : adjuntar, adjutanto, adjudikar, budjeto* ec. — Kande *j* sequas *n*, on preske koakte sonigas *d* inter la du konsonanti (ex. : en *manjar : man-*(d)*-jar*).
+> (1) Segun la decido 646 : « On fixigas kom normala sono di la litero **j**, la *j* Franca; nur per tolero (por ti qui ne povas pronuncar ol tale) on admisas la pronunco di la *j* Angla (quan ni reprezentos per *dj*). »
+>
+> Yen la motivi di ca decido : 1e un litero devas havar un sono; or *tolero* di pronuncado ne violacas ta principo; 2e per ta metodo on povas transskribar exakte propra nomi, quon on ne povus facar kun **j** havanta du soni, nek kun **j** havanta duopla sono (*dj*). — Ek *Progreso*, IV, 689.
+>
+> On remarkez, ke **j** esas necese pronuncata quale *j* Franca en plura Ido-vorti kontenanta *dj : adjuntar, adjutanto, adjudikar, budjeto* ec. — Kande *j* sequas *n*, on preske koakte sonigas *d* inter la du konsonanti (ex. : en *manjar : man-*(d)*-jar*).
 
 **k** = *k* en la Germana, Franca, Angla (*keck, képi, keep*, e. c.) e generale en la lingui uzanta ica konsonanto.
 

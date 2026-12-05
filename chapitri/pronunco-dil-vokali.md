@@ -13,7 +13,13 @@ Transskribita de https://ido.help/gramatiko/
 
 **e**, **o** apertita o klozita, se nur on audigas li en maniero donanta dicernebleso senduba. — Notez bone, ke la vokalo **e** nultempe esas muta, quale en Franca linguo (1).
 
-> (1) Por obtenar plu granda fixeso en la pronunco di ta du vokali, on darfas sequar la yena indiko, qua esas ne regulo ma konsilo utila por preventar hezito :« On *klozas* la vokali **e**, **o** en silabo *apertita* (finanta per vokalo). Ex. : *mé, bôné, dômô.*On *apertas* la vokali **e**, **o** en silabo *klozita* (finanta per konsonanto). Ex. : *sèmpré, fénèstrô, pòrdô, òmna, mèntô.* »Tale la pronunco esas plu fixa ed eufonioza. Ma co esas nur konsilo e nule regulo obliganta. Nur importas, ma *tre importas*, la klara pronunco di ta vokali e lia rispektiva dicernebleso de la ceteri (Segun *Progreso*, VII, 400).
+> (1) Por obtenar plu granda fixeso en la pronunco di ta du vokali, on darfas sequar la yena indiko, qua esas ne regulo ma konsilo utila por preventar hezito :
+>
+> « On *klozas* la vokali **e**, **o** en silabo *apertita* (finanta per vokalo). Ex. : *mé, bôné, dômô.*
+>
+> On *apertas* la vokali **e**, **o** en silabo *klozita* (finanta per konsonanto). Ex. : *sèmpré, fénèstrô, pòrdô, òmna, mèntô.* »
+>
+> Tale la pronunco esas plu fixa ed eufonioza. Ma co esas nur konsilo e nule regulo obliganta. Nur importas, ma *tre importas*, la klara pronunco di ta vokali e lia rispektiva dicernebleso de la ceteri (Segun *Progreso*, VII, 400).
 
 **u** sempre devas esar pronuncata quale *u* Italiana o Germana; nultempe quale *u* Franca o *ü* Germana. Ol sonas quale la Franca grupo *ou*.
 

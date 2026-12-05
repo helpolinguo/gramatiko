@@ -25,7 +25,11 @@ Cetere l'eliziono en la artiklo esas *darfo*, nule obligo.
 
 On darfas uzar la formo **a l'**, **da l'**, **de l'**, **di l'** e la kontraktaji **al, dal, del, dil**, vice **a la, da la, de la, di la**, sempre reguloza, do senhezite uzebla (1).
 
-> (1) Dec. 588 : On admisas l'eliziono di l'artiklo avan konsonanto dop la vorti *da*, *de*, *di*. Ex. : *da l'regulo, de l'regulo, di l'regulo.*Dec. 713 : On adoptas la formi : *dal regulo e da l'regulo*, kun o sen apostrofo, pos la tri prepozicioni *da*, *de*, *di*.Dec. 949 : On admisas **al** (un vorto) kom abreviuro di *a la*, apud l'abreviuro *a l'* ja existanta. Pro analogeso a *dal*, *del*, *dil* ja admisita.
+> (1) Dec. 588 : On admisas l'eliziono di l'artiklo avan konsonanto dop la vorti *da*, *de*, *di*. Ex. : *da l'regulo, de l'regulo, di l'regulo.*
+>
+> Dec. 713 : On adoptas la formi : *dal regulo e da l'regulo*, kun o sen apostrofo, pos la tri prepozicioni *da*, *de*, *di*.
+>
+> Dec. 949 : On admisas **al** (un vorto) kom abreviuro di *a la*, apud l'abreviuro *a l'* ja existanta. Pro analogeso a *dal*, *del*, *dil* ja admisita.
 
 7. — On uzas l'artiklo definita en la du sequanta kazi :
 

@@ -15,4 +15,6 @@ Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli esas skribita hike.
 
 > (2) Ido : *socio, sociala, socialismo*; Espo : *societo, societa, socialismo.*
 
-> (3) Ido : *turo* (ne *turmo*), *turismo*; Esp. : *turo* (la *turmo* di Ido), *turismo* kom vorto specala.Til nun *ismo* ne uzesas en Espo kom vorto aparta!
+> (3) Ido : *turo* (ne *turmo*), *turismo*; Esp. : *turo* (la *turmo* di Ido), *turismo* kom vorto specala.
+>
+> Til nun *ismo* ne uzesas en Espo kom vorto aparta!

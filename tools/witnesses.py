@@ -355,6 +355,8 @@ T = [
   '\\VUgras{infanto} ne indikas maskulo plu multe kam\\nl\nfemino; e tale', 1),
  ('typo: folio 28, « (strikte) ento, individuo povra »', 'content/10-part1.tex',
   '(strikte\\VUcorrige{}{)} \\textit{ento, individuo povra}', 1),
+ ('Markdown: the paragraphs of a note kept apart, not welded', 'tools/machine_readable.py',
+  "h = re.sub(r'</p>\\s*<p\\b[^>]*>', '\\n\\n', h)", 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',
