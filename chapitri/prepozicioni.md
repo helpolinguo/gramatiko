@@ -329,7 +329,7 @@ Sempre dicez **pro** e ne *kauze di*, plu o min Franca idiotismo.
 
 To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la Angla ed en la Germana, exemple, la prepozicioni qui *sequas* lia komplemento, o mem *preiras* e *sequas* ta komplemento.
 
-104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*.
+104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*).
 
 > (1) *Me ne povos facar to, ne esante sustenata* inspirus la kompreno : *me ne povos... pro ke me ne esas sustenata*.
 
@@ -347,7 +347,7 @@ En nia linguo ica desfacilajo esas grandaparte vinkita per l'injenioz institucur
 
 Yen kelka exempli ube nia linguo fixigis la verbo kom transitiva : **aludar, bezonar, disponar, diletar, regnar...**
 
-(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**
+(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**)
 
 Duesma moyeno faciligar l'uzado di prepozicioni, e la sola regulo sequenda en nia linguo esas : *selektar la prepozicioni segun lua propra senco*, tote ne segun la verbi od altra vorti, qui akompanas lu. Ex. : *absolvar ulu* de *kulpo;* *adicionar un nombro* **ad** *altra; konvinkar ulu* pri *ulo*, e. c.
 

@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 493,403 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,963 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,586 bytes
-    python3 tools/witnesses.py        # 226 witnesses, exits non-zero if one is lost
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 493,416 bytes
+    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,970 bytes
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,587 bytes
+    python3 tools/witnesses.py        # 239 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-EIGHT TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -374,6 +374,23 @@ blocks 249,440 → 249,810 characters (74), 133,426 → 133,586 in `afixi/`
 `index.html` not touched. See the journal, « A note's paragraphs, kept
 apart in the Markdown ».
 
+**THE TWENTY-EIGHTH TIME, the unclosed brackets.** The scan the
+twenty-sixth time ran for an opening « ( » that closes nothing found
+twelve more, folios 53 to 207. All twelve looked at on the spreads: none
+misread, every one a fault of the print, and every one ruled corrected
+by the commissioner at the place proposed -- where the book has a parallel,
+as the parallel closes: « (quale : *en montro*). » like its five
+neighbours, « (il dicis : … e. c.); » like folio 106's. Folio 207's note
+(2), which the survey had kept as « cut off in the original », ends
+« p. 266.) ». And on the same spreads two typos never recorded, ruled:
+« sendar hoke ed ibe » between two « hike ed ibe » (folio 126), « -asi,
+-as, ats » (folio 207). 493,403 → 493,416 bytes in `gramatiko.md`;
+171,963 → 171,970 in `temi/`, `temi/index.md`'s unnumbered blocks
+249,810 → 249,815 characters; 133,586 → 133,587 in `afixi/` (under
+« dis- »); anchors, paragraphs, notes and blocks unchanged; one line of
+each of eleven PDF pages, two of the twelfth. See the journal,
+« Unclosed brackets checked against the page ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -430,7 +447,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,810 characters carry none (the figure moves with
+number; 723 blocks and 249,815 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 27 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone
