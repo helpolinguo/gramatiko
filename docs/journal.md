@@ -7949,8 +7949,6 @@ those checks' last word with the scan, not seen since « Folios 82 and
 
 **What moved.** Nothing but this journal and CLAUDE.md.
 
-as on `main`. One witness, 250 -> 251.
-
 ## The book's references to itself
 
 **ONE REFERENCE OF 52 IS WRONG: FOLIO 46 SENDS THE READER TO « LA 7-MA
