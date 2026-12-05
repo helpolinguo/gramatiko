@@ -110,17 +110,165 @@ def as_markdown(h: str) -> str:
     return re.sub(r' *\n *', '\n', h).strip()
 
 
+class CellCollector(HTMLParser):
+    """The cells of the first <table> of a fragment: [(row, [cell])], each
+    cell {'html', 'cls', 'rowspan'}. Only the first table: a table with
+    braces comes out twice on the page, in columns and in groups, and the
+    columns are the reading."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.rows, self.cell, self.state = [], None, 0   # 0 before, 1 in, 2 after
+
+    def handle_starttag(self, tag, attrs):
+        if self.state == 2:
+            return
+        if tag == 'table':
+            self.state = 1
+        elif self.state == 1 and tag == 'tr':
+            self.rows.append([])
+        elif self.state == 1 and tag == 'td':
+            a = dict(attrs)
+            self.cell = {'html': [], 'cls': a.get('class') or '',
+                         'rowspan': int(a.get('rowspan') or 1)}
+            self.rows[-1].append(self.cell)
+        elif self.cell is not None and tag not in ('svg', 'path'):
+            self.cell['html'].append(self.get_starttag_text() or '')
+
+    def handle_endtag(self, tag):
+        if self.state != 1:
+            return
+        if tag == 'table':
+            self.state = 2
+        elif tag == 'td':
+            self.cell = None
+        elif self.cell is not None and tag not in ('svg', 'path'):
+            self.cell['html'].append('</%s>' % tag)
+
+    def handle_data(self, d):
+        if self.cell is not None:
+            self.cell['html'].append(d)
+
+    def handle_entityref(self, n):
+        if self.cell is not None:
+            self.cell['html'].append('&%s;' % n)
+
+    def handle_charref(self, n):
+        if self.cell is not None:
+            self.cell['html'].append('&#%s;' % n)
+
+
+def inline(h: str) -> str:
+    """A cell or a line of a table, as Markdown on one line."""
+    return re.sub(r'\s*\n\s*', ' ', as_markdown(h)).replace('|', '\\|')
+
+
+def row_markdown(cells) -> str:
+    """One row of a Markdown table; an empty cell is one space."""
+    return '|' + '|'.join(' %s ' % c if c else ' ' for c in cells) + '|'
+
+
+def table_markdown(h: str) -> str:
+    """A table of the book, as a Markdown table.
+
+    The grid is the page's: a cell spanning rows is written in the first of
+    them, and the rows below leave its column empty. The BRACES are drawing
+    -- tools/tags.py makes them artifacts of the PDF -- and a column that
+    holds nothing but braces goes. A first row with an empty first cell, in
+    a table of three rows or more whose other rows all fill it, is a row of
+    column heads, as the tags read it (« Singularo / Pluralo », folio 32);
+    any other table gets an empty head, Markdown wanting one.
+    """
+    k = CellCollector()
+    k.feed(h)
+    grid, below = [], {}              # below: (row, col) taken by a rowspan
+    for r, row in enumerate(k.rows):
+        line, j = [], 0
+        for c in row:
+            while (r, j) in below:
+                line.append(None)
+                j += 1
+            line.append(c)
+            for q in range(1, c['rowspan']):
+                below[(r + q, j)] = True
+            j += 1
+        while (r, j) in below:
+            line.append(None)
+            j += 1
+        grid.append(line)
+    width = max(len(line) for line in grid)
+    for line in grid:
+        line += [None] * (width - len(line))
+    keep = [j for j in range(width)
+            if any(line[j] is not None and 'ak' not in line[j]['cls'].split()
+                   for line in grid)]
+    cells = [[inline(''.join(line[j]['html'])) if line[j] is not None else ''
+              for j in keep] for line in grid]
+    if not any(re.search(r'[^\W\d_]', x) for row in cells for x in row):
+        return ''                     # folio 220's diagram: dots, no letter
+    if len(cells) >= 3 and not cells[0][0] and all(r[0] for r in cells[1:]):
+        head, rows = cells[0], cells[1:]
+    else:
+        head, rows = [''] * len(keep), cells
+    return '\n'.join([row_markdown(head),
+                      '|' + '|'.join(' --- ' for _ in keep) + '|']
+                     + [row_markdown(r) for r in rows])
+
+
+def groups_markdown(h: str) -> str:
+    """A brace drawn alone, with no table under it -- folio 220's family,
+    « Ludovikus » over four names: the head, then its members, a column
+    each, as the PDF's tags read it."""
+    title = re.search(r'<div class="gr-t">(.*?)</div>', h, re.S)
+    members = re.findall(r'<div class="gr-m">(.*?)</div>', h, re.S)
+    names = [inline(x) for m in members
+             for x in re.split(r'<span class="ec"></span>', m)]
+    head = [inline(title.group(1)) if title else ''] + [''] * (len(names) - 1)
+    return '\n'.join([row_markdown(head),
+                      '|' + '|'.join(' --- ' for _ in names) + '|',
+                      row_markdown(names)])
+
+
+def rangi_markdown(h: str) -> str:
+    """A run of the book's set-off lines (\\VUrang): a table, a brace, or
+    lines each on its own (the passive of folio 50, the address of folio
+    223), which keep their breaks."""
+    if '<table' in h:
+        return table_markdown(h)
+    if 'class="gr-t"' in h:
+        return groups_markdown(h)
+    lines = re.findall(r'<div class="rango"[^>]*>(.*?)</div>', h, re.S)
+    return '  \n'.join(inline(x) for x in lines)
+
+
 class BlockCollector(HTMLParser):
-    """Gathers the body's top-level blocks: headings, paragraphs, notes.
+    """Gathers the body's top-level blocks: headings, paragraphs, notes,
+    and what the book sets apart from them.
 
     NO REGULAR EXPRESSION IS USED HERE, and that is deliberate: a paragraph
     may contain a table, a group, a list -- hence other "div"s. A regular
     expression looking for the closing "/div" counts one too many or one
     too few as soon as the nesting varies, and that is exactly what lost
     one paragraph in 1230. A parser counts the depth; it cannot go wrong.
+
+    THE MARKDOWN CARRIED THREE KINDS OF BLOCK, AND THE BOOK SETS NINE.
+    Headings, paragraphs and notes; everything else on the page was dropped
+    without a word -- the eight tables (« rangi »: the personal pronouns of
+    folio 32, the passive of folio 50, the scales of the millions of folio
+    94), the thirteen centred lines (« cen »: the Academy's signatures, the
+    half-titles, « FINO. »), the thirteen subheadings (« sub2 »: « (Apendico
+    1ma.) » under each appendix's title, « Derivado per dezinenci »), two
+    signatures set flush right (« fer »), three asterisms (« orn ») and, at
+    folio 224, Beaufront's own notice that he gives « tra » and « trans »
+    here, omitted from p. 82 (« avizo »). All are the book's text, and all
+    now come through, in their place. Not carried: the portrait (« fig »),
+    which stands before the first chapter, and the page's own furniture --
+    its header, its table of contents (« parto »), and the editor's bracket
+    in the notice of folio 224 (« edit »), which is the page's word and not
+    Beaufront's.
     """
 
-    KINDS = ('tit', 'p', 'noto')
+    KINDS = ('tit', 'p', 'noto', 'cen', 'sub2', 'fer', 'orn', 'avizo', 'rangi')
 
     def __init__(self):
         super().__init__(convert_charrefs=False)
@@ -148,8 +296,15 @@ class BlockCollector(HTMLParser):
         if tag == 'div':
             self.profundo -= 1
             if self.profundo == 0:
-                self.current['text'] = as_markdown(''.join(self.pieces))
-                self.blocks.append(self.current)
+                h = ''.join(self.pieces)
+                if self.current['kind'] == 'rangi':
+                    self.current['text'] = rangi_markdown(h)
+                else:
+                    h = re.sub(r'<span class="edit">.*?</span>', '', h,
+                               flags=re.S)
+                    self.current['text'] = as_markdown(h)
+                if self.current['text']:
+                    self.blocks.append(self.current)
                 self.current = None
                 return
         self.pieces.append('</%s>' % tag)
@@ -202,12 +357,29 @@ def main() -> None:
 
     # Group by chapter, keeping the order.
     chapters, current = [], None
+    # A SUBHEADING BEFORE THE CHAPTER'S FIRST PARAGRAPH IS ITS SUBTITLE --
+    # « (Apendico 1ma.) » under L'ACENTIZO EN IDO, and so for the ten
+    # appendices; « Derivado per dezinenci » and « (Nemediata derivado.) »
+    # under REGULI DI DERIVADO. It is written under the title, in the
+    # file's head, and is not a block: temi.py cites an unnumbered block
+    # by its RANK in its chapter, and a subtitle counted as the chapter's
+    # first block moved every citation of the ten appendices by one --
+    # 60 citations of temi/ in all, for a line that belongs to the title.
     for b in blocks:
         if b['kind'] == 'tit':
-            current = {'id': b['id'], 'title': chapter_title(b['text']), 'blocks': []}
+            current = {'id': b['id'], 'title': chapter_title(b['text']),
+                       'subtitles': [], 'blocks': []}
             chapters.append(current)
-        elif current is not None:
+        elif current is None:
+            continue
+        elif b['kind'] == 'sub2' and not any(x['kind'] == 'p'
+                                             for x in current['blocks']):
+            current['subtitles'].append(b['text'])
+        else:
             current['blocks'].append(b)
+
+    def head_of(c):
+        return ''.join(x + '\n\n' for x in c['subtitles'])
 
     CHAPTERS.mkdir(exist_ok=True)
     for stale in CHAPTERS.glob('*.md'):
@@ -232,7 +404,7 @@ def main() -> None:
         body = body_of(c)
         path = CHAPTERS / f'{c["id"]}.md'
         path.write_text(
-            f'{HEADER}\n# {c["title"]}\n\n'
+            f'{HEADER}\n# {c["title"]}\n\n{head_of(c)}'
             f'Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, '
             f'L. de Beaufront, 1925.\n{SOURCE_LINE}\n---\n\n{body}\n',
             encoding='utf-8')
@@ -257,6 +429,8 @@ def main() -> None:
             f'{len(chapters)} chapitri\n', SOURCE_LINE, '---\n']
     for c in chapters:
         whole.append(f'## {c["title"]}\n')
+        if c['subtitles']:
+            whole.append(head_of(c).rstrip('\n') + '\n')
         whole.append(body_of(c) + '\n')
     (ROOT / 'gramatiko.md').write_text('\n'.join(whole), encoding='utf-8')
 

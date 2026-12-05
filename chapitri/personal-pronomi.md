@@ -9,6 +9,12 @@ Transskribita de https://ido.help/gramatiko/
 
 29. — La personal pronomi esas :
 
+| | Singularo | Pluralo |
+| --- | --- | --- |
+| 1-ma persono : | **me** (1) | **ni** |
+| 2-ma persono : | **vu** | **vi** |
+| 3-ma persono : | **lu** | **li** |
+
 > (1) L'esperantista pronomo *mi* havas la praktikal desavantajo tre grava, ke la orelo povas facile konfundar lu a *ni*, aparte en telefono. Do lu esis forjetenda. Pluse, la pronomo *me* di Ido, qua remplasas lu, donas la posedali *mea*, *mei*, certe plu komprenebla sen lerno da multa homi, nome dal latinisti, kam *mia*, *miaj* di Espo.
 
 Por la duesma persono singulara existas anke formo familiara : **tu**, quan on darfas uzar nur ad amiki tre intima, a frati o parenti kun qui on uzas, en sua linguo matrala, formo familiara korespondanta.

@@ -2,6 +2,8 @@
 
 # LA PLURALO EN IDO
 
+*(Apendico 2ma.)*
+
 Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
@@ -48,6 +50,8 @@ Restas vere por la pluralo per **-s** nur *du* susteni : la Angla e la Hispana
 > (1) On ne audacis til nun alegar la Portugalana. Ma ni ne desesperez. Pro quo ne? Quale en ta linguo, ni skribus *actos* e pronuncus *à 'tush.*
 >
 > Ma on ne obliviis citar kom susteno, por **s** plurala, linguo klasika, la Latina, en qua ta vokalo finas omnainstante nominativo o genitivo *singulara*, tante vere ol esas marko di *pluralo!*
+
+⁂
 
 Nun ni videz la susteno dil pluralo per **-i**.
 

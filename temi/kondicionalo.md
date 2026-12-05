@@ -4,7 +4,7 @@
 
 La bloki dil *Kompleta Gramatiko Detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
 
-Termini serchata : `kondicional` — 21 bloki.
+Termini serchata : `kondicional` — 22 bloki.
 
 Transskribita de https://ido.help/gramatiko/
 
@@ -14,11 +14,11 @@ Transskribita de https://ido.help/gramatiko/
 
 > (1) En qui la liganta vokali *a, i, o, u* reprezentas rispektive la prezento, la pasinto, la futuro, la kondicionalo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 34 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 35 (sen numero en la libro)
 
 Pro ke, se ni atribuas karakteriziva vokalo al prezento (*a*), **altra** (*i*) al pasinto, ne esas kontrelogika o nekoheranta atribuar anke specal vokalo (*o*) a la futuro. Facar ek ta vokalo la simbolo dil futuro en la tota konjugo ne esas plu arbitriala, ed alteras mine la Latina kam selektar (quale ula Latinisti) la partikulo *pos* kom signo di ta tempo, o transportar sur la finalo la acento dil infinitivo latina por facar ek lu kondicionalo : *amarè, audirè*, e. c., kande on povabus evitar omna barbarismo, uzante *amarem, audirem*, e. c. Stranja maniero, vere, restar ciencoza e naturala!
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 44 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 45 (sen numero en la libro)
 
 Ma on objecionas, ke li esas prezenta en la lingui supere mencionita. Me agnoskas lo; ma li restas adminime infinitivi, en Ido; e ke *i* simbolizas en li la pasinto, quale en la tota konjugo, certe ne povas jenar la adepto, nek supercharjar lua memorado. Kad esus por lu plu facila memorar, ke *du* simbolizas la pasinto, *pos* la futuro, *fe* l'imperfekto, *vell* la kondicionalo, *dum* (pos-pozita) l'imperativo, quale en altra sistemi plu o min laborita? Kad vere Ido ne darfas, kun adminime yuro tam granda e cienco egala, donar ica principo : en *omna* dezinenco verbala, **a** simbolizas la prezento, **i** la pasinto, **o** la futuro? Kad ol esas per to min simpla o min koheranta kam altri?
 
@@ -77,6 +77,11 @@ Rezume on darfus dicar : la *volitivo* (modo dil skopo vizata o persequata), h
 *Antea kondicionalo* : **me esus amita** (on amabus me).
 
 Ma per la sufixo **-ab**, quan la verbo **esar** recevas en : **esabis** (antea pasinto), **esabos** (antea futuro), **esabus** (antea kondicionalo), **esabez** (antea volitivo) (2) on tre bone povas indikar l'anteeso en la quar supera tempi, konservante la participo **-ata** di la chefa tempi :
+
+**me esabis amata** (antea pasinto).  
+**me esabos amata** (antea futuro).  
+**me esabus amata** (antea kondicionalo).  
+(to) **esabez finita** (pos du hori; — antea volitivo).
 
 ## § 50 — [VERBO](../chapitri/verbo.md)
 

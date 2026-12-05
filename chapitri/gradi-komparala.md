@@ -7,6 +7,15 @@ Transskribita de https://ido.help/gramatiko/
 
 ---
 
+| | | | | |
+| --- | --- | --- | --- | --- |
+| 28. | | Supereso | **plu** ..... | **kam** |
+| | Komparativo | egaleso | **tam** ..... | **kam** |
+| | | infreso | **min** ..... | **kam** |
+| | | Supereso | **maxim** | de o ek |
+| Superlativo | relatanta | infreso | **minim** | |
+| | absoluta | | **tre** | |
+
 Kande parolesas nur pri du objekti, on darfas remplasigar la superlativo relatanta per la komparativo : **la plu yuna** **de mea du fratuli,** vice : **la maxim yuna de (o ek) mea** **du fratuli.**
 
 La Franca vorto *encore*, avan komparativo, tradukesas per *mem*. Ex. : **Petrus esas plu bona kam Paulus, ma Ioannes** **e Maria esas mem plu bona.**

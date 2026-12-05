@@ -38,3 +38,5 @@ En noto Sro Couturat adjuntis :
 > (4) Quankam, segun III-201, *kalveso* ne esas kompleta senhareso (tre vere), tamen en la vivo ordinara *kalva, kalvo, kalveso, kalvulo,* *kalvino* solvas sat bone la questiono, e juste pro ico me propozigis *kalv* DFIS, qua adoptesis. Ex. : *la kalvuli esas plu multa kam la* *kalvini.*
 
 > (1) *Progreso*, VII, p. 218, noto.
+
+FINO.

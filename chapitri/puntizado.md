@@ -2,6 +2,8 @@
 
 # PUNTIZADO
 
+*(Apendico 8-ma.)*
+
 Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
@@ -50,6 +52,10 @@ Pro ke la parentezi esas esence destinata ad *inkluzar*, on darfas nultempe uzar
 *Kramponi* [] ed *Embracili* {} uzesas, en matematiko, kom parentezi di duesma o triesma grado, ex. : { ...[...(...)...]...}. En la « prozo », on povas uzar la *kramponi* en simila kazo, o kom aparta parentezi. On uzas l'*embracilo* (unika) por korespondigar un lineo (unlatere) a plura linei (altralatere), tale :
 
 La *pinto* devas turnesar ad l'unika lineo, e la *branchi* (la konkaveso) ad la plura linei (e ne inverse!). Ni konsilas uzar minim ofte l'embracilo, pro ke ol komplikas e desfaciligas la kompostado. Ol esas utila nur en sinoptikala tabeli. Ol povas uzesar anke horizontale, ex. en genealogikal arbori :
+
+| Ludovikus | | | |
+| --- | --- | --- | --- |
+| Petrus | Paulus | Ioannes | Maria |
 
 *Streketo* (-) esas ortografiala signo, e funcionas kom ligilo. Ol unionas la parti di vorto kompozita (V. ye *Kompozado*). Ol indikas anke la seko di vorto de un lineo ad altra, pri qua ni quik parolos.
 

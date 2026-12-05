@@ -263,6 +263,8 @@ Metafore : **havar autoritato sur judiciisti; havar yuri sur** **la krono; pre
 
 > (2) Segun *Progreso*, IV, 661. — Videz, p. 224, **tra** e **trans**, omisita pos **til.**
 
+*Hike ni pozas la du prepozicioni* **tra** e **trans** *omisita* pos til p. 82.
+
 **Tra** = de un latero od extremajo a l'altra, interne. Ex. : **Li pasis tra la foresto. Il sinkis sua espado tra ilua pektoro.**
 
 **Trans** = adsur l'altra latero. Ex. : **On pasas tra la rivero** **per vadeyo e trans olu per ponto. Ne irez trans la lago, nam** **ibe vu jenesus dal turisti.**

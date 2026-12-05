@@ -4687,18 +4687,29 @@ on the page as built:
 | `fer`, `orn`, `fig` | 6 | two signatures set flush right, three asterisms, the portrait's caption |
 | `parto` | 4 | the headings of the book's four divisions: the `.md` has chapters and no parts |
 
+[Corrected 5 December 2026. `parto` is the page's own table of contents,
+not the book: the half-titles themselves are among the `cen`. And the
+count missed a kind: `sub2`, 13 subheadings, « (Apendico 1ma.) » under
+each appendix's title, « Derivado per dezinenci ». See « The Markdown
+carries what the book sets apart ».]
+
 Each checked against the text of both files, markup stripped: « 1-ma
 persono », « esabis amata », « Miliono », « La prezidanto », « Pro quo ne
 havar », « Unesma parto » are on the page and nowhere in `gramatiko.md`.
 (`avizo` and `kapo` are dropped too, rightly: they are the page's own
-notices, not the book.)
+notices, not the book.) [Wrong for `avizo`: its text is Beaufront's,
+folio 224, « *Hike ni pozas la du prepozicioni* **tra** e **trans**
+*omisita* pos til p. 82. », and only the bracket that follows it is the
+page's.]
 
 The table of folio 94 is the one that holds the other seven exponents:
 « Miliono … 1,000² … 1,000,000 », down to « Quadriliono … 1,000⁵ …
 1,000,000⁴ ». And since `temi/` searches the chapters, the passive tables
 of folio 50 cannot be in `temi/pasivo.md` either. Not corrected here: how a
 table with braces and groups becomes Markdown is a decision of its own,
-and it wants its own change.
+and it wants its own change. [Made: « The Markdown carries what the book
+sets apart ». The passive tables are in `gramatiko.md` now, and still not
+in `temi/pasivo.md`: they do not say « pasiv- », which is its term.]
 
 ---
 
@@ -7591,3 +7602,80 @@ against the page », both merged ahead of this entry: 492,538 -> 492,542,
 133,426 -> 133,434, 249,440 -> 249,444, witnesses 225 -> 230. The same
 differences; the merge's PDF differs from that `main`'s on pages 124 and
 125 only, by the same 1,696 and 5,509 pixels.]
+
+## The Markdown carries what the book sets apart
+
+(5 December 2026.) Recorded the fourth time and left: `BlockCollector`
+in `tools/machine_readable.py` kept three kinds of block of the page,
+`tit`, `p` and `noto`, and dropped every other without a word. Counted
+again on the page as built, it dropped nine kinds, and six of them are
+the book:
+
+| kind | blocks | what | now |
+| --- | ---: | --- | --- |
+| `rangi` | 8 | the tables and set-off lines | 4 Markdown tables, 3 runs of lines; folio 220's diagram of dots, no letter, not at all |
+| `cen` | 13 | the Academy's signatures and date, the half-titles, « FINO. », « Qua. », « Pro quo ne havar en la tempi kompozita? » | a paragraph each |
+| `sub2` | 13 | « (Apendico 1ma.) » … « (Apendico 10-ma.) », « (Mediata derivado.) », « Derivado per dezinenci », « (Nemediata derivado.) » | the chapter's subtitle, under its title |
+| `fer` | 2 | « L. de Beaufront. », « L. B. », set flush right | a paragraph each |
+| `orn` | 3 | the asterism « ⁂ » (folios 186, 207, 212) | a paragraph each |
+| `avizo` | 1 | folio 224, « *Hike ni pozas la du prepozicioni* **tra** e **trans** *omisita* pos til p. 82. » | a paragraph, without the page's bracket |
+| `fig` | 1 | the portrait and its caption | not carried: it stands before the first chapter |
+| `parto`, `kapo` | | the page's table of contents and header | not carried: the page's, not the book's |
+
+**The tables.** Read from the page's `<table>`, in the page's grid: a
+cell spanning rows is written in the first of them, the rows below leave
+its column empty -- « Komparativo » in the row of « egaleso », « de o
+ek » in the row of « maxim ». The braces go, a column holding nothing but
+braces with them: they are drawing, and `tools/tags.py` makes them
+artifacts of the PDF for the same reason. A first row with an empty first
+cell, in a table of three rows or more whose other rows all fill it, is a
+row of column heads, as the tags read it -- « Singularo / Pluralo »
+(folio 32), « En E. F. I. S. / En D. » (folio 94); the comparatives of
+folio 31 have none, and get an empty head, Markdown wanting one. Folio
+220's family, a brace with no table under it, is a head and a row,
+« Ludovikus » over « Petrus | Paulus | Ioannes | Maria ». The set-off
+lines -- the two passives of folio 50, the address of folio 223 -- keep
+their breaks, two spaces at each line's end. Rendered by pandoc as GFM:
+four tables, every row of each with the same number of cells.
+
+**The subtitles are not blocks.** Counted as their chapter's first block,
+« (Apendico 1ma.) » moved every rank of the ten appendices by one, and
+`temi/` cites an unnumbered block by its rank: 60 citations moved, for a
+line that belongs to the title. A subheading that comes before its
+chapter's first paragraph is written under the title, in the file's
+head -- all thirteen are -- and the ranks of the appendices stay.
+
+**What did move: 25 citations**, by one to three ranks, in KONJUGO-SISTEMO
+DI IDO (two asterisms, folios 207 and 212, and the centred « Pro quo ne
+havar en la tempi kompozita? », folio 212) and LA PLURALO EN IDO (one
+asterism, folio 186). The rank is a
+block's place in `chapitri/`, which now holds those lines; a rank that
+skipped them could not be counted by a reader, and a citation that
+cannot be counted is no citation. Considered and left: not carrying the
+asterisms, which is the only way to keep those 25 -- the asterism is the
+book's mark between two sections, and the Markdown is the book.
+
+**§ 28 EXISTS.** Folio 31 sets « 28. » in the first cell of the table of
+the degrees of comparison, with no dash, the table being the paragraph;
+confirmed on the spread (spread 18). `temi.py` reads the paragraph number
+at the head of a block, « 28. — », and it never saw this one, the
+Markdown carrying no table: « absent: [28] » from its first run, and
+`temi/index.md` published « § 28 ne existas en la transskripturo. La
+chapitro GRADI KOMPARALA … ne portas numero ». `TABLE_PARAGRAPH` reads a
+number in the first cell of a table's first row: 139 -> 140 numbered
+paragraphs, « absent: none », 27 -> 26 chapters without a number; the
+index's false line is gone, and the branch that wrote it with it.
+Corrected where written: README, CLAUDE.md (« THE BOOK NUMBERS LESS THAN
+HALF »), the fourth time's entry above.
+
+**What moved.** `gramatiko.md` 493,420 -> 495,503 bytes, 1692 -> 1731
+blocks: 39 inserted, compared block by block with `main`'s, and not one
+changed or removed. `chapitri/` 21 files and the index. `temi.py`
+searches 1669 blocks where it searched 1643 (the 13 subtitles are not
+among them); `temi/kondicionalo.md` 21 -> 22 blocks, folio 50's « me
+esabus amata (antea kondicionalo) »; `temi/` 171,970 -> 172,012 bytes;
+its unnumbered blocks 723 -> 736, 249,819 -> 247,486 characters, GRADI
+KOMPARALA's now numbered. `temi/pasivo.md` does not gain the passive
+tables: they do not say « pasiv- », its one term. `afixi/`, `index.html`,
+`gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main`.
+Four witnesses, 244 -> 248.

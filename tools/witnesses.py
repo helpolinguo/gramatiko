@@ -357,6 +357,18 @@ T = [
   '(strikte\\VUcorrige{}{)} \\textit{ento, individuo povra}', 1),
  ('Markdown: the paragraphs of a note kept apart, not welded', 'tools/machine_readable.py',
   "h = re.sub(r'</p>\\s*<p\\b[^>]*>', '\\n\\n', h)", 1),
+ # THE MARKDOWN CARRIES WHAT THE BOOK SETS APART: its tables, centred
+ # lines, subheadings, signatures, asterisms and the notice of folio 224,
+ # which it dropped from the first; and § 28, which opens the table of
+ # folio 31, is found by temi.py at last.
+ ('Markdown: nine kinds of block, not three', 'tools/machine_readable.py',
+  "KINDS = ('tit', 'p', 'noto', 'cen', 'sub2', 'fer', 'orn', 'avizo', 'rangi')", 1),
+ ('Markdown: the personal pronouns of folio 32', 'gramatiko.md',
+  '| 1-ma persono\u202f: | **me** (1) | **ni** |', 1),
+ ('Markdown: the subtitle of an appendix, under its title', 'chapitri/l-acentizo-en-ido.md',
+  "# L'ACENTIZO EN IDO\n\n*(Apendico 1ma.)*\n\nEk *Kompleta", 1),
+ ('temi: § 28 opens the table of folio 31', 'tools/temi.py',
+  'm = PARAGRAPH.match(b) or TABLE_PARAGRAPH.match(b)', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

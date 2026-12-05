@@ -18,15 +18,15 @@ Kontraste, nul detrimento en ke prepoziciono-prefixa igas transitiva netransitiv
 
 Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 45 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 46 (sen numero en la libro)
 
 Ma, on objecionas ankore, pro quo *sis* participi, kande *2* suficas a multa lingui? On ne dicas, kompreneble, ke pro la jus mencionita principo pri *a*, *i*, *o* en dezinenco verbala, la lerno e memoro pri la participi reduktesas a *2* kozi : **nt** participo aktiva, **t** participo pasiva. Yen fakte la *sis* participi! On ne dicas, ke la participi futura (*-ont, -ot*), multe min frequa, lernesas pos la ceteri, okazione. On ne dicas de quanta dubi, miskompreni o perifrazi liberigas ta participi. On ne dicas ke li genitas multega substantivi tre preciza, quin nia lingui kareas nur koakte e kun multa desavantaji. Ton omna on tacas por blamar mokante kun semblanta justeso e yusteso. Ma bone ridos, qua laste ridos. Yes; e kande Ido vere sucesabos, on laudos me ne propozir lu *tro* simpla, e ne sakrifikir la just expreso dil pensi a simpleso exajerita.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 51 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 54 (sen numero en la libro)
 
 Pluse, quale on devus tradukar D. *Ich habe geschlafen,* *Wir haben uns gefreut, Du bist tapfer gewesen?* Frazi quale : *Me havas dormita, Ni havas joyita, Tu havas brava esita,* semblas certe nelogikala ad omnu. Sed (ma) on ne darfus uzar *esar* vice *havar* en la alegita frazi, pro ke *esar* esus definota (destinota) nur por formacar la tempi di la pasivo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 54 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 57 (sen numero en la libro)
 
 Fine, kad on inventos plu bona, plu internaciona e min artificala konjugo, kam esas la nuna? Me dubas. La konjugo propozita en no 22 semblas nulkaze esar facila, precipue en la pasivo. Ni videz nur quanta sufixi esas por ol necesa : *-as, -avas, -iras, -it, -avit, -irit, -olas, avolas, -irolas,* do triople multa kam en nuna Ido! Mem se ta sufixi igus omna nuna analizala verbformi superflua, la konjugo esus malgre to min facila kam la nuna. *Amesavolas* o *amesirolas* ne esas plu simpla kam : *esos amita* o *esos amota*. E quala longa rubandatra vorti! *Amesavolas* ed *amesirolas* ankore konvenas, ma ne plus la vorti : *diminutesavolas, kalumniesavolas* o mem *familiarigesirolas*. On sentas justa angoro en pronuncar tala longaji! (1).
 

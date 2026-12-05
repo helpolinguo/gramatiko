@@ -2,6 +2,8 @@
 
 # KONJUGO-SISTEMO DI IDO
 
+*(Apendico 6ma.)*
+
 Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
@@ -30,6 +32,8 @@ Ni do vidas la Hispana ed Angla lingui ipsa, qui uzas **s** kom plural-marko, un
 3e Altraparte, pro ke la siso di la konsonanto **s** facile tedas, kande ol multafoye repetesas sucede, ol esabus quaze netolerebla, se on selektabus lu kom plural-marko. Nam multa substantivi intersequas plu freque kam verbi (2). To esis un plusa motivo por lasar a **s** lua rolo verbala. L'Italiana montras eloquente, ke multa *i* intersequanta fluas sen tedar : *i miei buoni amici*, kontre ke le tro multa **s** finala di la Hispana certe detrimentas l'eufonio di ca bela linguo. Or me sempre opinionis, ke la belsoneso importas en la L. I., ed esas atraktilo. Ido montras, ke me ne eroris pri ca punto.
 
 > (2) En specal artiklo « Verbala rolo dil **s** en la helpo-linguo » ni pluse citis la susteno quan la Sanskrita linguo, la Zenda, l'Armeniana, la Gotika e l'ancien alta Germana donas a **s** kom verbal finalo, en la modi personala : *-asi, -as, -ats, -ais, -mas* e. c. (Videz *Bulletin français-Ido de la Langue auxiliaire* no 69-70, p. 266.)
+
+⁂
 
 On dicis, ke la finali **-as**, **-is**, **-os**, **-us** meritas la reprocho esar adminime kelke arbitriala. Oportus remplasigar li per altra finali *pure romanala*, e komprenebla da un o du populi adminime. Ma on obliviis, ke por la cetera populi li ne esus min arbitriala, e forsan li esus min facile rikonocebla e memorebla. Altraparte la finali propozita koincidus kun altra gramatikal finali, o plu juste dezinenci (**-o**, **-a**, **-e**, **-i**), e konseque esus ne konciliebla kun la sistemo di la gramatikal finali, indikanta quaze per etiketi la naturo dil vorti e lia kategorio o rolo gramatikala. Do la chanjo di ta verbal dezinenci necesigus la *total* reformo di la finali karakteriziva di Ido, qui esas tante utila kom amortisanti eufoniala, e kom indikili por la lernanti e novici, qui esas ed esos ankore dum longa yari la maxim multi. Ica konsideri potente influis la Komitato dil Delegitaro pri la konservo dil finali supere citita, ed oli ne esis min konvinkanta pose che l'Akademio Idista.
 
@@ -102,6 +106,10 @@ Ma on objecionas, ke li esas prezenta en la lingui supere mencionita. Me agnoska
 Ma, on objecionas ankore, pro quo *sis* participi, kande *2* suficas a multa lingui? On ne dicas, kompreneble, ke pro la jus mencionita principo pri *a*, *i*, *o* en dezinenco verbala, la lerno e memoro pri la participi reduktesas a *2* kozi : **nt** participo aktiva, **t** participo pasiva. Yen fakte la *sis* participi! On ne dicas, ke la participi futura (*-ont, -ot*), multe min frequa, lernesas pos la ceteri, okazione. On ne dicas de quanta dubi, miskompreni o perifrazi liberigas ta participi. On ne dicas ke li genitas multega substantivi tre preciza, quin nia lingui kareas nur koakte e kun multa desavantaji. Ton omna on tacas por blamar mokante kun semblanta justeso e yusteso. Ma bone ridos, qua laste ridos. Yes; e kande Ido vere sucesabos, on laudos me ne propozir lu *tro* simpla, e ne sakrifikir la just expreso dil pensi a simpleso exajerita.
 
 La nuna Greka kareas omna infinitivo. Ka ni devus imitar olu? No, tre certe. La Angla e la Germana havas nur *1* personal pronomo : *they, sie* por la triesma persono plurala, e ni havas *tri*. Ka ni esas pro to blaminda? Certe no. La Franca posedas nur *son, sa, ses* kom posedal adjektivo por la triesma persono. Ka ni devus imitar lu, quale agis granda kritikero? Ha certe no, nam ico esas ne simpleso, ma deplorinda mizero. En « Les vrais principes de la Langue Auxiliaire » me pozis la limito netranspasebla dil simpleso por ta linguo : *la* *klara e justa expreso dil pensi.*
+
+⁂
+
+**Pro quo ne** *havar* **en la tempi kompozita?**
 
 Ca punto di nia konjugo meritas exameno aparta.
 

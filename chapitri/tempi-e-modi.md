@@ -118,3 +118,9 @@ Se on admisus la sintaxo : *la atakanti la religio*, on devus aceptar ol, pro 
 > (2) « *Exercaro* », lasta frazo dil exerco XXVI.
 
 140. — Pri la *sintezala formi* atencez ico : se li esas plu kurta e konciza, li riskas divenar kelkafoye obskura. Exemple : « por bone *praktikeblesar* » certe prizentas a multi kelka obskureso. L'ideo esas nekontesteble plu klara en : « por *esar* bone *praktikebl*a ». Evitez generale soldar la verbo *esar* a vorti ja derivita o kompozita. Se on abreviis *amatesar* en *amesar*, to ne esas por admisar tal formi kam *ameblesar* o *amindesar*. Same esas preferinda dicar : *divenar* *amoza*, *divenar mizeroza*, kam *amozeskar*, *mizerozeskar*.
+
+DUESMA PARTO
+
+VORTIFADO
+
+PER DERIVO O PER KOMPOZO
