@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,537 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 492,538 bytes
     python3 tools/temi.py             # 9 topics over 1643 blocks, 171,668 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,426 bytes
-    python3 tools/witnesses.py        # 224 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 225 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-FIVE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED TWENTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -346,6 +346,18 @@ the roman words of its line and the line above 1.47-1.63, « infanto »
 `temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes and
 blocks unchanged; one line of one PDF page, re-spaced. See the journal,
 « Maskulo plu multe kam femino ».
+
+**THE TWENTY-SIXTH TIME, one bracket.** Folio 28 glosses three
+substantivised adjectives the same way, « **richo** = (strikte) *ento,
+individuo richa* », « **blindo** = (strikte) … », and between them prints
+« **povro** = (strikte *ento, individuo povra* », the bracket never
+closed; confirmed on the spread, ruled « (strikte) »: `\VUcorrige{}{)}`.
+The seventh time's scan looked for a closing mark with nothing open, never
+for an opening one that closes nothing: this one passed it. 492,537 →
+492,538 bytes in `gramatiko.md`; `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
+one PDF page, re-spaced. See the journal, « (Strikte) ento, individuo
+povra ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename

@@ -353,6 +353,8 @@ T = [
   '\\textit{ebbene! andiamo!\\VUcorrige{}{ orsù!}} --- S. \\textit{\\VUcorrige{orsu! }{}pues!}', 1),
  ('misreading: folio 22, § 11, « femino » roman, « infanto » bold', 'content/10-part1.tex',
   '\\VUgras{infanto} ne indikas maskulo plu multe kam\\nl\nfemino; e tale', 1),
+ ('typo: folio 28, « (strikte) ento, individuo povra »', 'content/10-part1.tex',
+  '(strikte\\VUcorrige{}{)} \\textit{ento, individuo povra}', 1),
  ('typo: folio 207, « pri ca punto. »', 'content/20-part2.tex',
   'pri ca punto\\VUcorrige{}{.}', 1),
  ('second look: folio 171, one stop', 'content/20-part2.tex',

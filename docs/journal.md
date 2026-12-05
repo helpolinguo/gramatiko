@@ -7411,3 +7411,36 @@ bold. Recorded in leaf 26's note; one witness, 223 -> 224.
 (SUBSTANTIVO); `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes,
 6 lines further down. veraPDF 1a PASS; the checks as on `main`.
+
+## (Strikte) ento, individuo povra
+
+(5 December 2026.) Folio 28 continues § 24 with three substantivised
+adjectives, each glossed alike: « **richo** = (strikte) *ento, individuo
+richa* e (konvencione, praktike) *homo richa* », « **blindo** = (strikte)
+*ento, individuo blinda* … », and between them « **povro** = (strikte
+*ento, individuo povra* e (konvencione, praktike) *homo povra* ». The
+commissioner: « (strikte) ento, individuo povra ».
+
+**On the spread** (spread 17, left page), enlarged four times: no bracket
+after « strikte » on the « povra » line, where the lines above and below
+have one -- a typo of the original, not a misreading. Ruled corrected,
+set by `\VUcorrige{}{)}`, roman like the other two. Recorded in leaf
+32's note; one witness, 224 -> 225.
+
+**Why no scan had found it.** « Typos the survey did not record », its
+step (4), looked for a closing « » » or « ) » with nothing open before it;
+« Unclosed quotations checked against the page » then took the opening
+« « » that closes nothing. The opening « ( » that closes nothing was
+looked for by neither. Run now on `gramatiko.md` (which carries no
+tables), block by block: twelve more brackets open and close neither in
+their block nor in the five after it, at folios 53, 65, 86, 87, 89, 94,
+101, 107, 126, 197, 205 and 207 -- not yet checked against the
+page, put to the commissioner.
+
+**What moved.** One line of one PDF page (page 30), at 100 dpi against
+`main`'s build, re-spaced to take the bracket; TeX reported no box.
+`gramatiko.md` 492,537 -> 492,538 bytes; `chapitri/` the one chapter
+(ADJEKTIVO QUALIFIKANTA); `temi/`, `temi/index.md` and `afixi/`
+unchanged; anchors, paragraphs, notes and blocks unchanged.
+`tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
+the checks as on `main`.
