@@ -129,9 +129,23 @@ Ma per la sufixo **-ab**, quan la verbo **esar** recevas en : **esabis** (ante
 
 > (2) En Espo la korespondanti esas ica charmanta formi : *estis* *estinta, estos estinta, estus estinta.* La frazo : *kande ni esabis tre* *obediera li rekompensis ni* tradukesas ad Espo per : *kiam ni estis* *estinta tre obediema ili rekompencis ni.* Esperanto regretinde tro ofte oblivias la oreli sentema.
 
+**me esabis amata** (antea pasinto).  
+**me esabos amata** (antea futuro).  
+**me esabus amata** (antea kondicionalo).  
+(to) **esabez finita** (pos du hori; — antea volitivo).
+
 Tale la tota konjugo pasiva postulas nur un sola participo (*-ata*), quo esas plu simpla e ne min preciza.
 
 44. — On povas obtenar por la voco pasiva *sintezal* (exakte : *kunjuntal*) formi plu kurta, kunjuntante, por abreviar, la verbal radiko e la verbo **esar** :
+
+**amesar** = (*am*(*at*)*esar*) esar amata.  
+**amesir** = (*am*(*at*)*esir*) esir amata.  
+**amesor** = (*am*(*at*)*esor*) esor amata.  
+me **amesas** = (*am*(*at*)*esas*) me esas amata.  
+me **amesis** = (*am*(*at*)*esis*) me esis amata.  
+me **amesos** = (*am*(*at*)*esos*) me esos amata.  
+me **amesus** = (*am*(*at*)*esus*) me esus amata.  
+**amesez** = (*am*(*at*)*esez*) esez amata (3).
 
 > (3) La lerno dil regulo : *amesar* = *esar amata* ne esas jenanta; tote kontree, ta formi esas vere tre komoda. (E. Ferrand, *Progreso*, IV, 210.) Til nun (aprilo 1911) nulu plendis pri reala dusenceso di *ameso* e simila vorti. (*Progreso*, IV, 90.)
 

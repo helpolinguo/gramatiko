@@ -64,7 +64,7 @@ Ma, exter la domeno omnadia, ne esas certa ed on ne pruvis, ke l'akuzativo esas 
 >
 > Finante, ni donez la decidiganta motivo di la substituco dil Ido-pluralo ad olta di Espo; ta motivo esas, ke l'Ido-pluralo esas tam facile pronuncebla da omni (ye la nominativo o ye l'akuzativo) kam ne esas tala por tota populi la pluralo di Espo, precipue ye l'akuzativo. Ex. : *Me amas chiujn tiujn, kiujn vi amas, kaj mi malamas* *chiujn tiujn, kiujn vi malamas.* En Ido : *me amas ti omna quin vu* *amas, e me odias ti omna quin vu odias.*
 
-## [LA PLURALO EN IDO](../chapitri/la-pluralo-en-ido.md) — bloko 26 (sen numero en la libro)
+## [LA PLURALO EN IDO](../chapitri/la-pluralo-en-ido.md) — bloko 27 (sen numero en la libro)
 
 > (*) En Espo : *chiuspecaj legomoj : terpomoj, karotoj, napoj,* *brasikoj, pizoj, artishokoj, kaj diversaj fruktoj : pomoj, piroj,* *vinberoj, juglandoj* k. t. p. Akuzative : *chiuspecajn legomojn : terpomojn, karotojn, napojn, brasikojn, pizojn, artishokojn, kaj diversajn fruktojn; pomojn, pirojn, vinberojn, juglandojn* e. c. Uf!
 >

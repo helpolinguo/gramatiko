@@ -24,7 +24,7 @@ Por eufonio e mem por bona interkompreno, l'acento tonika havas en Ido tre grand
 
 Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 23 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 24 (sen numero en la libro)
 
 > (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
 >
@@ -32,35 +32,35 @@ Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la pa
 >
 > E kad **a** por la prezento ne bone defensesas dal infinitivo prezenta dil unesma konjugo Latina, Italiana, Hispana (*-are, -ar*), dal indikativo prezenta (*amas, amat* e. c., *ama, parla, aman*), fine dal participo prezenta (*amant...., amando, aimant* F.)?
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 34 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 35 (sen numero en la libro)
 
 Pro ke, se ni atribuas karakteriziva vokalo al prezento (*a*), **altra** (*i*) al pasinto, ne esas kontrelogika o nekoheranta atribuar anke specal vokalo (*o*) a la futuro. Facar ek ta vokalo la simbolo dil futuro en la tota konjugo ne esas plu arbitriala, ed alteras mine la Latina kam selektar (quale ula Latinisti) la partikulo *pos* kom signo di ta tempo, o transportar sur la finalo la acento dil infinitivo latina por facar ek lu kondicionalo : *amarè, audirè*, e. c., kande on povabus evitar omna barbarismo, uzante *amarem, audirem*, e. c. Stranja maniero, vere, restar ciencoza e naturala!
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 38 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 39 (sen numero en la libro)
 
 Justifikinte *-as, -is, -os, -us, -ez*, restas justifikenda **-ir**, **-or** dil infinitivi pasinta e futura.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 39 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 40 (sen numero en la libro)
 
 Fakte nia kontrediceri *chikanas* nur pri l'infinitivo futura, nam generale li ipsa uzas infinitivo pasinta (1) kun infinitivo prezenta. Li anke ne kontestas pri **-r** kom karakterizivo dil modo infinitiva. Do reale kontestesas nur la vokalo simbolizanta la tempo (*-i, -o*) e la bezono ipsa di futura infinitivo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 40 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 41 (sen numero en la libro)
 
 > (1) Che li ta infinitivo esas kompozita per la verbo *havar* o *esar* e pasinta participo; che ni ol esas simpla do plu kurta : *-ir*, quale la prezenta *-ar*. Yen la tota difero. Kad on volus donar solid expliko pro quo l'infinitivo prezenta devas esar simpla, ma la pasinta, kompozita.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 42 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 43 (sen numero en la libro)
 
 Altraparte *-ar, -ir* en Ido semblas a me tam natural sono verbala kam en la infinitivi Latina, Italiana, Hispana, Franca en *-ire, -ir*, od en l'infinitivi Germana en *-ieren*, ankore tante produktiva (2).
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 43 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 44 (sen numero en la libro)
 
 > (2) Pri l'infinitivo futura, ni remarkigos ke ol trovas kelka susteno en la Latina : *fore* = *esor*, di qua l'*e* finala audesas apene pro la tonika acento.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 44 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 45 (sen numero en la libro)
 
 Ma on objecionas, ke li esas prezenta en la lingui supere mencionita. Me agnoskas lo; ma li restas adminime infinitivi, en Ido; e ke *i* simbolizas en li la pasinto, quale en la tota konjugo, certe ne povas jenar la adepto, nek supercharjar lua memorado. Kad esus por lu plu facila memorar, ke *du* simbolizas la pasinto, *pos* la futuro, *fe* l'imperfekto, *vell* la kondicionalo, *dum* (pos-pozita) l'imperativo, quale en altra sistemi plu o min laborita? Kad vere Ido ne darfas, kun adminime yuro tam granda e cienco egala, donar ica principo : en *omna* dezinenco verbala, **a** simbolizas la prezento, **i** la pasinto, **o** la futuro? Kad ol esas per to min simpla o min koheranta kam altri?
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 46 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 47 (sen numero en la libro)
 
 La nuna Greka kareas omna infinitivo. Ka ni devus imitar olu? No, tre certe. La Angla e la Germana havas nur *1* personal pronomo : *they, sie* por la triesma persono plurala, e ni havas *tri*. Ka ni esas pro to blaminda? Certe no. La Franca posedas nur *son, sa, ses* kom posedal adjektivo por la triesma persono. Ka ni devus imitar lu, quale agis granda kritikero? Ha certe no, nam ico esas ne simpleso, ma deplorinda mizero. En « Les vrais principes de la Langue Auxiliaire » me pozis la limito netranspasebla dil simpleso por ta linguo : *la* *klara e justa expreso dil pensi.*
 
@@ -92,7 +92,7 @@ Ti qui dezirus simpligar ed uniformigar « komplete » la regulo di acentizo
 >
 > Finante, ni donez la decidiganta motivo di la substituco dil Ido-pluralo ad olta di Espo; ta motivo esas, ke l'Ido-pluralo esas tam facile pronuncebla da omni (ye la nominativo o ye l'akuzativo) kam ne esas tala por tota populi la pluralo di Espo, precipue ye l'akuzativo. Ex. : *Me amas chiujn tiujn, kiujn vi amas, kaj mi malamas* *chiujn tiujn, kiujn vi malamas.* En Ido : *me amas ti omna quin vu* *amas, e me odias ti omna quin vu odias.*
 
-## [LA PLURALO EN IDO](../chapitri/la-pluralo-en-ido.md) — bloko 21 (sen numero en la libro)
+## [LA PLURALO EN IDO](../chapitri/la-pluralo-en-ido.md) — bloko 22 (sen numero en la libro)
 
 > (3) Zamenhof adoptis lu en sua reformo di 1894, e lore il dicis, ke ta pluralo esas plu harmonianta kun la fizionomio di Esperanto. Il chanjis a *a* sua infinitivo **-i**, e donis **-e** kom karakterizivo a l'adjektivo ed a l'adverbo.
 

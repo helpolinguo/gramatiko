@@ -99,14 +99,14 @@ so a reader can see what was searched for and judge it.
 | topic | blocks | | topic | blocks |
 | --- | ---: | --- | --- | ---: |
 | akuzativo (the `-n` ending) | 47 | | pasivo | 41 |
-| subjekto | 41 | | kondicionalo | 20 |
+| subjekto | 41 | | kondicionalo | 22 |
 | komplemento | 53 | | imperativo | 10 |
 | participo | 47 | | negado | 10 |
 | infinitivo | 35 | | | |
 
 **MEASURED, AND IT CHANGED THE DESIGN: Beaufront numbered less than half of
-his own book.** 139 paragraphs carry a number, § 1 to § 140 — but 723 blocks,
-some 249 kB, carry none, and 27 of the 49 chapters have no number anywhere,
+his own book.** 140 paragraphs carry a number, § 1 to § 140 — but 736 blocks,
+some 247,000 characters, carry none, and 26 of the 49 chapters have no number anywhere,
 `sufixi.md` (88 kB) and `vortordino.md` among them. A first cut of `temi.py`
 keyed everything to the numbers and so dropped all of it — including the one
 passage where Beaufront argues against the accusative outright, which is the
@@ -117,11 +117,12 @@ the book gives it one. A block inside § 126 is cited `§ 126`; a block in an
 unnumbered chapter is cited by chapter and rank. Every citation stays
 checkable against a printed copy and nothing is out of reach.
 
-Two facts about the numbering, recorded in `temi/index.md` because a model
-citing a number needs them: **§ 28 does not exist** in the transcription —
-GRADI KOMPARALA, which sits between § 27 and § 29, carries no number at all;
-and **§ 55 appears twice**, both times in ADVERBI, so citing "§ 55" does not
-identify one of them.
+One fact about the numbering, recorded in `temi/index.md` because a model
+citing a number needs it: **§ 55 appears twice**, both times in ADVERBI, so
+citing "§ 55" does not identify one of them. A second was recorded here,
+« **§ 28 does not exist** », and it was false: folio 31 sets « 28. » in the
+first cell of the table of the degrees of comparison, and `temi.py` could
+not see it while the Markdown carried no table.
 
 **There was a third, and it is fixed: § 32.** The count above read 138 before
 it. `\parplein` marks a page's last line as full and infers from that that
@@ -196,7 +197,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **244** witnesses.
+It exits non-zero if any fix has gone missing. It checks **248** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

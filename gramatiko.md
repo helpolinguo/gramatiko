@@ -12,6 +12,16 @@ Transskribita de https://ido.help/gramatiko/
 
 L'Akademio Idista konstatas, ke la linguala formo prizentita en ica **Kompleta Gramatiko detaloza di la linguo** **internaciona Ido** esas la oficala formo di la Linguo internaciona **Ido**, quala ol rezultis de la labori di la Linguala Komitato di la Delegitaro por l'adopto di Linguo Internaciona, di lua konstanta komisitaro e la decidi dil Akademio Idista.
 
+*La prezidanto :*
+
+F. Schneeberger.
+
+*La vice-sekretario :*
+
+J. Guignon.
+
+*15 julio 1925.*
+
 ## Averto (1)
 
 > (1) L'unesma parto di ca averto esas nur la vortopa tradukuro di olta qua aparis France en 1908, lor l'edito di *Grammaire complète*.
@@ -46,7 +56,15 @@ Nun ni finos, durante la traduko quan ni interruptis :
 
 Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu.
 
+L. de Beaufront.
+
 Me falius devo di yusteso e gratitudo, se me ne dankus hike Sro Camille Chandelliez, ex-docero dil grupo Esperantista en *Troyes*, Francia. Konvertita ad Ido per plurmonata lekto e studio di *Progreso*, il ofris a me sua serchi e noti, sua remarki e kritiki sagaca. Il helpis me tre efike klarigar ula punti, nome l'adjektivi-pronomi nedefinita. Ad ilu komplete debesas l'apendico pri la puntizado, la letri e adresi, segun *Progreso*. Il esis mea unesma lektero e konstanta kritikero. Ica gramatiko debas multo a lua helpado. Ton me joyas dicar publike e gratitudoze.
+
+L. B.
+
+Ia PARTO
+
+MORFOLOGIO E SINTAXO
 
 ## ALFABETO
 
@@ -430,6 +448,15 @@ Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino di
 
 ## GRADI KOMPARALA
 
+| | | | | |
+| --- | --- | --- | --- | --- |
+| 28. | | Supereso | **plu** ..... | **kam** |
+| | Komparativo | egaleso | **tam** ..... | **kam** |
+| | | infreso | **min** ..... | **kam** |
+| | | Supereso | **maxim** | de o ek |
+| Superlativo | relatanta | infreso | **minim** | |
+| | absoluta | | **tre** | |
+
 Kande parolesas nur pri du objekti, on darfas remplasigar la superlativo relatanta per la komparativo : **la plu yuna** **de mea du fratuli,** vice : **la maxim yuna de (o ek) mea** **du fratuli.**
 
 La Franca vorto *encore*, avan komparativo, tradukesas per *mem*. Ex. : **Petrus esas plu bona kam Paulus, ma Ioannes** **e Maria esas mem plu bona.**
@@ -449,6 +476,12 @@ La Franca vorto *encore*, avan komparativo, tradukesas per *mem*. Ex. : **Petr
 ## PERSONAL PRONOMI
 
 29. — La personal pronomi esas :
+
+| | Singularo | Pluralo |
+| --- | --- | --- |
+| 1-ma persono : | **me** (1) | **ni** |
+| 2-ma persono : | **vu** | **vi** |
+| 3-ma persono : | **lu** | **li** |
 
 > (1) L'esperantista pronomo *mi* havas la praktikal desavantajo tre grava, ke la orelo povas facile konfundar lu a *ni*, aparte en telefono. Do lu esis forjetenda. Pluse, la pronomo *me* di Ido, qua remplasas lu, donas la posedali *mea*, *mei*, certe plu komprenebla sen lerno da multa homi, nome dal latinisti, kam *mia*, *miaj* di Espo.
 
@@ -852,9 +885,23 @@ Ma per la sufixo **-ab**, quan la verbo **esar** recevas en : **esabis** (ante
 
 > (2) En Espo la korespondanti esas ica charmanta formi : *estis* *estinta, estos estinta, estus estinta.* La frazo : *kande ni esabis tre* *obediera li rekompensis ni* tradukesas ad Espo per : *kiam ni estis* *estinta tre obediema ili rekompencis ni.* Esperanto regretinde tro ofte oblivias la oreli sentema.
 
+**me esabis amata** (antea pasinto).  
+**me esabos amata** (antea futuro).  
+**me esabus amata** (antea kondicionalo).  
+(to) **esabez finita** (pos du hori; — antea volitivo).
+
 Tale la tota konjugo pasiva postulas nur un sola participo (*-ata*), quo esas plu simpla e ne min preciza.
 
 44. — On povas obtenar por la voco pasiva *sintezal* (exakte : *kunjuntal*) formi plu kurta, kunjuntante, por abreviar, la verbal radiko e la verbo **esar** :
+
+**amesar** = (*am*(*at*)*esar*) esar amata.  
+**amesir** = (*am*(*at*)*esir*) esir amata.  
+**amesor** = (*am*(*at*)*esor*) esor amata.  
+me **amesas** = (*am*(*at*)*esas*) me esas amata.  
+me **amesis** = (*am*(*at*)*esis*) me esis amata.  
+me **amesos** = (*am*(*at*)*esos*) me esos amata.  
+me **amesus** = (*am*(*at*)*esus*) me esus amata.  
+**amesez** = (*am*(*at*)*esez*) esez amata (3).
 
 > (3) La lerno dil regulo : *amesar* = *esar amata* ne esas jenanta; tote kontree, ta formi esas vere tre komoda. (E. Ferrand, *Progreso*, IV, 210.) Til nun (aprilo 1911) nulu plendis pri reala dusenceso di *ameso* e simila vorti. (*Progreso*, IV, 90.)
 
@@ -1536,6 +1583,8 @@ Metafore : **havar autoritato sur judiciisti; havar yuri sur** **la krono; pre
 
 > (2) Segun *Progreso*, IV, 661. — Videz, p. 224, **tra** e **trans**, omisita pos **til.**
 
+*Hike ni pozas la du prepozicioni* **tra** e **trans** *omisita* pos til p. 82.
+
 **Tra** = de un latero od extremajo a l'altra, interne. Ex. : **Li pasis tra la foresto. Il sinkis sua espado tra ilua pektoro.**
 
 **Trans** = adsur l'altra latero. Ex. : **On pasas tra la rivero** **per vadeyo e trans olu per ponto. Ne irez trans la lago, nam** **ibe vu jenesus dal turisti.**
@@ -1819,6 +1868,13 @@ Pose : **milion; miliard** (*mil milioni*); **bilion** (1,000,000²); **trilio
 > Ta nombri (kande on ne adjuntas *-o*, quo ne esas *necesa*) havas la acento sur la final silabo, pro ke li esas reale abreviuro di *miliono,* *miliardo* e. c.
 
 Ni devas explikar, pro quo ni adoptis por **biliono**, **triliono**,... la senco *Germana* prefere kam la senco E. F. I. S. plu internaciona.
+
+| | En E. F. I. S. | En D. |
+| --- | --- | --- |
+| **Miliono** ..... | 1,000² | 1,000,000 |
+| **Biliono** ..... | 1,000³ | 1,000,000² |
+| **Triliono** .... | 1,000⁴ | 1,000,000³ |
+| **Quadriliono** ... | 1,000⁵ | 1,000,000⁴ |
 
 e. c. On vidas, ke en l'unesma kolumno existas nula koincido inter la *nombro* implikita en la *nomo* (*bi, tri, quadri*,...) e la exponento di la potenco (la relato esas : l'exponento = *n* + *1*, *n* esante la nombro implikita en la nomo); dum ke en la duesma (kolumno) ta nombri esas konstante egala. Esas do plu natural e komoda, konsiderar **biliono**, **triliono**, e. c., quale la sucedanta potenci di **miliono**. Plue, on ne bezonas **biliono** por 1,000³, pro ke on havas ja la vorto plu vulgara **miliardo**. Fine la Germana metodo furnisas la moyeno expresar plu granda nombri (quo povos esar tre utila en la cienci) : **decilion** signifikas 1,000¹¹ en l'unesma sistemo, ma 1,000²⁰ en la duesma. (*Progreso*, I, 710.)
 
@@ -2150,6 +2206,12 @@ Se on admisus la sintaxo : *la atakanti la religio*, on devus aceptar ol, pro 
 
 140. — Pri la *sintezala formi* atencez ico : se li esas plu kurta e konciza, li riskas divenar kelkafoye obskura. Exemple : « por bone *praktikeblesar* » certe prizentas a multi kelka obskureso. L'ideo esas nekontesteble plu klara en : « por *esar* bone *praktikebl*a ». Evitez generale soldar la verbo *esar* a vorti ja derivita o kompozita. Se on abreviis *amatesar* en *amesar*, to ne esas por admisar tal formi kam *ameblesar* o *amindesar*. Same esas preferinda dicar : *divenar* *amoza*, *divenar mizeroza*, kam *amozeskar*, *mizerozeskar*.
 
+DUESMA PARTO
+
+VORTIFADO
+
+PER DERIVO O PER KOMPOZO
+
 ## ELEMENTI DI VORTO
 
 Vorto povas konsistar ek diversa elementi, quale **bofratino,** exemple, en qua on dicernas :
@@ -2185,6 +2247,10 @@ Ni nomizas * *morfemo* to omna quo soldesas a radiko por determinar lu : afixi
 **Dezinenci.** — La dezinenci (o flexioni) povas indikar nur la speco gramatikala di vorto, to esas la rolo di ta vorto en la frazo. La dezinenci tote ne influas la senco, la ideo quan la radiko expresas. Chanjo di senco povas obtenesar nur per afixi o per kompozo.
 
 ## REGULI DI DERIVADO *
+
+*Derivado per dezinenci*
+
+*(Nemediata derivado.)*
 
 > ***Bibliografio.** — La precipua verki pri la Derivado esas : L. Couturat : *Etude sur la Dérivation dans la Langue internationale*, 1907, ma lore ne vendita, 2ma edituro (1910) e tradukuro : *Studio pri la Derivado en Linguo internaciona* (Paris che Delagrave). — *Dérivation et composition dans la Langue internationale* (*Ido*) par L. Lebasnier, directeur d'école (Paris, che Chaix, 1912) : tre klara broshuro por skolani. — Plura artikli en *Progreso* Ni 8 e 10, ed un (pri l'adjektivo substantivigita) en no 38. De ta artikli, ni furnisas en noti extraktaji suficanta por evitar konsulto di la revuo e precipue por la maxim multi qui ne havas lu.
 
@@ -2233,6 +2299,8 @@ Precipue, *verbo darfas derivesar nemediate de adjektivo* *nur se la radiko di t
 Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevarieba, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
 
 ## DERIVADO PER AFIXI
+
+*(Mediata derivado.)*
 
 Kontre ke en la derivado per dezinenci (o nemediata derivado), suficas soldar dezinenco a radiko, quale ni vidis, por obtenar vorto kompleta, en la derivado per afixi (o mediata derivado), on devas unesme adjuntar e soldar a la radiko afixo od afixi, ante pozar la dezinenco an la fino dil toto. Ex. : **arki-duk(o), para-pluv(o), pian-ist(o), distil-eri(o); bo-frat-in(o), retro-ag-iv-es(o).**
 
@@ -3092,7 +3160,11 @@ En noto Sro Couturat adjuntis :
 
 > (1) *Progreso*, VII, p. 218, noto.
 
+FINO.
+
 ## L'ACENTIZO EN IDO
+
+*(Apendico 1ma.)*
 
 Quale dicesas tre juste en *Progreso*, I, 383, « La questiono di l'acento esas un ek le maxim desfacila, quan on devas solvar en L. I. artificala, se on volas konciliar maxim bone posible la regulozeso e la naturaleso. Unlatere, on devas havar regulo generala e simpla pri acentizo, e ne, quale en omna lingui, fidar a l'uzado kom sola regulo o guidilo. Altralatere, on devas respektar maxim ofte posible la « natural » acentizo di la vivanta lingui, por ne ofensar la fonetikal kustumi di lia adepti, ed igar la L. I. leda e desaminda ad li. »
 
@@ -3160,6 +3232,8 @@ On ne devas parolar pri « ecepti », pro ke ni adoptas regulo diversa por d
 
 ## LA PLURALO EN IDO
 
+*(Apendico 2ma.)*
+
 Ta punto esas dominacata da du kozi : 1e la verbal rolo di **s** (2), unesma motivo decidiganta por ne adoptar ta konsonanto kom plural-marko; 2e ne posibleso (adjuntante *n* a **s**) obtenar finalo facile pronuncebla ed eufonioza, duesma motivo decidiganta por eskartar **s** kom plural-marko (3).
 
 > (2) Videz l'Apendico « Konjugo-sistemo di Ido ».
@@ -3202,6 +3276,8 @@ Restas vere por la pluralo per **-s** nur *du* susteni : la Angla e la Hispana
 >
 > Ma on ne obliviis citar kom susteno, por **s** plurala, linguo klasika, la Latina, en qua ta vokalo finas omnainstante nominativo o genitivo *singulara*, tante vere ol esas marko di *pluralo!*
 
+⁂
+
 Nun ni videz la susteno dil pluralo per **-i**.
 
 La Slava lingui (susteno extreme importanta) e la Rumaniana kun l'Italiana (2).
@@ -3233,6 +3309,8 @@ La tempo e la homaro facos la selekto, e me esas tre certa ke fine li decidos e 
 > En Espo la *j* plurala ne trovesas *en ni, vi, ili*, tamen plurala; e *li,* *shi, ghi* qui rimifas kun *ni, vi, ili* ne esas plurala, ma singulara.
 
 ## GENRO E MASKULISMO
+
+*(Apendico 3-ma.)*
 
 Maxim ofte la genro indikesas, en la lingui posedanta olu, da gramatikal formo partikulara, ma ulfoye, mem en ta lingui, ol esas expresata dal vortolibro, altradice dal nomo ipsa dil anmoza ento (ex. : F. *père, mère; oncle, tante;* *bœuf, vache, cheval, jument*). Sioro A. Meillet lo remarkigis en sua kurso pri Gramatiko generala, che la *Sorbonne*. Il anke memorigis, ke multa lingui ignoras la genro. Exemple, la Angla posedas lu nur en la pronomi *he, she, it*. La genro ne existas en la grupo « Finno-ugriana », en la Turka. Ula lingui perdis lu, qui lu posedis, exemple la lingui Iraniana, l'Armeniana, qua ne mem havas feminal sufixo por formacar *rej-ino*, me supozas (1). « Do, konkluzas Sro Meillet, la genro *gramatikala* nule esas universala e necesa kategorio... ». « L'Europani tendencas atribuar a la genro tro granda importo, pro ke en lia lingui l'artiklo konstante akompanas la substantivo e memorigas lua genro (ecepte en E.). » (2).
 
@@ -3345,6 +3423,8 @@ Kompreneble, se altra vorto, exemple pronomo personala, ja indikas la sexuo, la 
 Semblas a ni, ke ta sistemo sustenesas da la raciono, e ke ol havas la merito esar tam logikala e simpla kam praktikala.
 
 ## SUBSTANTIVIGO DIL ADJEKTIVO
+
+*(Apendico 4-ma.)*
 
 Unesme importas precizigar bone la justa signifiko dil vorto « adjektivo » (qualifikanta). Yen to, quon skribis pri ta punto la ciencoza filozofiisto L. Couturat, nia regretata pioniro :
 
@@ -3476,11 +3556,15 @@ La artiklo (quan ni tre konsilas rilektar) finas per tre pruvanta frazi Germana 
 
 ## CA, TA e QUA
 
+*(Apendico 5ma.)*
+
 Esas eroro kredar, ke nia demonstrativi esas arbitrie selektita; sed (ma), pro ke en ta fako mankas internaciona formi, on devis serchar l'internacioneso en la primitiva (Indo-europana) formi. Or la Indo-europana demonstrativi havas la sequanta radiki : 1e **sa, ta**; 2e **k**, qua divenis *h* o *c*, ed indikas proxima objekto : « la preciza senco di *k* esas bone definita per la fakto, ke ol esas la demonstrativo qua, juntita kun la vorto *dio*, donas la senco di *cadie* »(1). 3e por la fora objekti, on havas tri radiki : **w**, **n**, **l**. La radiko **w** esas orientala; la radiko **n** trovesas precipue en la Slava lingui ed en D. *jene*; la radiko **l** trovesas en L. *ille*. Nu, ta tri lasta radiki ne povus uzesar, nam la sola qua esas sat internaciona, **l**, uzesas ja por l'artiklo e la pronomi (personala). La k ne povas uzesar sub ta formo, qua karakterizas la relativ-questionala pronomi, nek sub la formo h, desfacile pronuncebla e dicernebla; restas do la tri formi : *sa, ta, ca*. Ma, se on adoptas **s** por la posedala pronomo di 3a persono (qua esas pasable internaciona), restas nur la du radiki **c** e **t**, de qui **c** necese koncernas la proximeso (ex. : L. *hic* = *hi-ce*, Romanala lingui : *cil*, **cist**, nia *cis* (L.), e. c.) (*Progreso*, II, p. 25.)
 
 > (1) A. Meillet, *Introduction à l'étude comparative des langues* *indo-européennes*, p. 293-599.
 >
 > Cf. Brugmann, *Abrégé de grammaire comparée*, § 495.
+
+**Qua.**
 
 Ni ja dicis, por justigar (justifikar) la quaze-digramo **qu**, ke ol explikesas per la Indo-europana fonetiko, ube ol reprezentas la antiqua *labio-velala* artikulado. On respondis a ni, ke ni ne devas sorgar pri la antiqua o prehistorial fonetiko, ma nur pri la moderna. To semblas tre justa, ma nur per ta « prehistorial » serchado on povas trovar l'origino komuna di ula importanta vorti di nia moderna lingui, e konseque lia formo *internaciona*. To esas aparte vera pri la pronomi questionala. La Indo-europana radiko esas (duopla formo) *quo, quei*, qua divenis en E. *what, which* (qui pronuncesas reale *hwat, hwich*), ed en D. *wer, was* (la palatal o velal elemento, ankore reprezentata en E. da *h*, tote desaparis). Quale on remarkis (1), E. *what* = L. *quod*. Tale la maxim internaciona formo di la radiko esas vere *qu*, e tote ne *ki* (Esperanto). Kompreneble, la **u** qua sequas **q** esas konsonanto, quan la fonetikisti reprezentas ofte per *w* (2).
 
@@ -3489,6 +3573,8 @@ Ni ja dicis, por justigar (justifikar) la quaze-digramo **qu**, ke ol explikesas
 > (2) A. Meillet, *Introduction*, p. 295; K. Brugmann, *Abrégé de* *grammaire comparée*, § 497.
 
 ## KONJUGO-SISTEMO DI IDO
+
+*(Apendico 6ma.)*
 
 Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
 
@@ -3513,6 +3599,8 @@ Ni do vidas la Hispana ed Angla lingui ipsa, qui uzas **s** kom plural-marko, un
 3e Altraparte, pro ke la siso di la konsonanto **s** facile tedas, kande ol multafoye repetesas sucede, ol esabus quaze netolerebla, se on selektabus lu kom plural-marko. Nam multa substantivi intersequas plu freque kam verbi (2). To esis un plusa motivo por lasar a **s** lua rolo verbala. L'Italiana montras eloquente, ke multa *i* intersequanta fluas sen tedar : *i miei buoni amici*, kontre ke le tro multa **s** finala di la Hispana certe detrimentas l'eufonio di ca bela linguo. Or me sempre opinionis, ke la belsoneso importas en la L. I., ed esas atraktilo. Ido montras, ke me ne eroris pri ca punto.
 
 > (2) En specal artiklo « Verbala rolo dil **s** en la helpo-linguo » ni pluse citis la susteno quan la Sanskrita linguo, la Zenda, l'Armeniana, la Gotika e l'ancien alta Germana donas a **s** kom verbal finalo, en la modi personala : *-asi, -as, -ats, -ais, -mas* e. c. (Videz *Bulletin français-Ido de la Langue auxiliaire* no 69-70, p. 266.)
+
+⁂
 
 On dicis, ke la finali **-as**, **-is**, **-os**, **-us** meritas la reprocho esar adminime kelke arbitriala. Oportus remplasigar li per altra finali *pure romanala*, e komprenebla da un o du populi adminime. Ma on obliviis, ke por la cetera populi li ne esus min arbitriala, e forsan li esus min facile rikonocebla e memorebla. Altraparte la finali propozita koincidus kun altra gramatikal finali, o plu juste dezinenci (**-o**, **-a**, **-e**, **-i**), e konseque esus ne konciliebla kun la sistemo di la gramatikal finali, indikanta quaze per etiketi la naturo dil vorti e lia kategorio o rolo gramatikala. Do la chanjo di ta verbal dezinenci necesigus la *total* reformo di la finali karakteriziva di Ido, qui esas tante utila kom amortisanti eufoniala, e kom indikili por la lernanti e novici, qui esas ed esos ankore dum longa yari la maxim multi. Ica konsideri potente influis la Komitato dil Delegitaro pri la konservo dil finali supere citita, ed oli ne esis min konvinkanta pose che l'Akademio Idista.
 
@@ -3586,6 +3674,10 @@ Ma, on objecionas ankore, pro quo *sis* participi, kande *2* suficas a multa lin
 
 La nuna Greka kareas omna infinitivo. Ka ni devus imitar olu? No, tre certe. La Angla e la Germana havas nur *1* personal pronomo : *they, sie* por la triesma persono plurala, e ni havas *tri*. Ka ni esas pro to blaminda? Certe no. La Franca posedas nur *son, sa, ses* kom posedal adjektivo por la triesma persono. Ka ni devus imitar lu, quale agis granda kritikero? Ha certe no, nam ico esas ne simpleso, ma deplorinda mizero. En « Les vrais principes de la Langue Auxiliaire » me pozis la limito netranspasebla dil simpleso por ta linguo : *la* *klara e justa expreso dil pensi.*
 
+⁂
+
+**Pro quo ne** *havar* **en la tempi kompozita?**
+
 Ca punto di nia konjugo meritas exameno aparta.
 
 Unesme ni konstatez ico : Judikata dal komuna raciono, la verbo *havar* kom helpanto konjugala en la kompozita tempi esas *absurdajo*. Nam verbo, qua esence indikas la posedo, quale *havar*, ne darfas, mem ne povas logike divenar simpla marko di tempo, e fakte analoga a dezinenco, por indikar l'anteeso : j'*avais* aimé (lore), j'*aurai* aimé (lore), o **simple** la pasinto : j'*ai* aimé (me amis). Esas neposibla komprenigar ed admisigar ta gramatikal idiotismo dal populi qui ne havas lu; or li esas nekontebla. La L. I. qua destinesas ad omni, devas konseque evitar ta eroro (nule naturala reale, pro ke ol esas absurda); pro to Ido evitis lu.
@@ -3624,6 +3716,8 @@ L'artiklo esis sequata da la yena remarko : « Ne nur D. ed F. havas verbi q
 
 ## VORTORDINO
 
+*(Apendico 7-ma.)*
+
 Quale ni ja vidis en la sintaxo, la *normala vortordino* esas : 1e subjekto, 2e verbo, 3e komplemento direta, singla ek oli esante akompanata da sua omna komplementi. La komplementi nedireta povas esar lokizata irgaplase, ma li prefere sequas la verbo. Ex. : **La filiulo di nia olda vicini** **retrovenis de Paris, ube il kompris multa ludili por sua infantino.**
 
 Omna rupto dil ordino normala nomizesas *inversigo*, sive pro ke la komplemento direta preiras la verbo : **elun ne ilun** **me vokis,** sive pro ke la subjekto sequas lu : **venez, venez,** **klameskis l'instruktisto.** L'inversigi povas esar postulata dal bezono insistar sur vorto, pozante lu avane, quale *elun* en l'unesma exemplo, o dal deziro (en la traduki) sequar l'ordino dil texto originala.
@@ -3649,6 +3743,8 @@ Ek *Progreso*, VII, 161 : « *Quo esas verajo decidar nur* *povas intelekto.
 > (2) Okazione ni volas refutar un foyo pluse ti qui asertas, ke l'akuzativo esas necesa por posibligar l'inversigi, quin ula lingui tante prizas. Yen exemplo di D. frazo hazarde prenita : « *Das* *Wissen eignet sich das Kind* bereits in allerfrühester Jugend an... » Ube esas l'akuzativo? *Das Wissen* o *das Kind?* Nur la senco e la komuna raciono indikas ol, e posibligas komprenar ta frazo. E to eventas tre ofte en D., nam l'akuzativo esas identa a la nominativo en la pluralo, ed en la feminal e neutra singularo, do mezvalore 5 foyi ek 6! Esas do multe plu simpla e plu sekura sequar sempre la normala vortordino, e dicar ex. en Ido : « L'infanto aquiras la savo ja en la maxim frua yuneso. »
 
 ## PUNTIZADO
+
+*(Apendico 8-ma.)*
 
 *Punto* (.) uzesas por separar la *frazi*, t. e. expresuri di integra e kompleta pensi tote nedependanta. Bona precepto di stilo esas ta, quan Sro Peus recevis de ula sua maestro : *Uzez multa punti*, t. e. facez kurta frazi. En matematiko, la punto uzesas : 1e en longa nombri por separar la mili, ex. : 9.365.724 plu klara kam 9365724; 2e en algebro lu havas la sama signifiko kam × (1).
 
@@ -3694,6 +3790,10 @@ Pro ke la parentezi esas esence destinata ad *inkluzar*, on darfas nultempe uzar
 
 La *pinto* devas turnesar ad l'unika lineo, e la *branchi* (la konkaveso) ad la plura linei (e ne inverse!). Ni konsilas uzar minim ofte l'embracilo, pro ke ol komplikas e desfaciligas la kompostado. Ol esas utila nur en sinoptikala tabeli. Ol povas uzesar anke horizontale, ex. en genealogikal arbori :
 
+| Ludovikus | | | |
+| --- | --- | --- | --- |
+| Petrus | Paulus | Ioannes | Maria |
+
 *Streketo* (-) esas ortografiala signo, e funcionas kom ligilo. Ol unionas la parti di vorto kompozita (V. ye *Kompozado*). Ol indikas anke la seko di vorto de un lineo ad altra, pri qua ni quik parolos.
 
 *Seko di la Vorti*. [D. 485]. On admisas kompleta libereso en la seko di la vorti de lineo a lineo, ecepte ke singla parto devas kontenar vokalo, e ke la digrami o diftongi devas ne dividesar. Ex. on darfas sekar tale la vorto *mustar* : *mu-star*, *mus-tar*, o *must-ar*. Ma *neutro*, *mashino* sekesas *neu-tro*, *ma-shino*, e ne *ne-utro*, *mas-hino*. *On nultempe uzez duopla* *streko* (=) rezervenda a la signo di egaleso, nek iterez la streketo ye komenco di la lineo sequanta.
@@ -3718,15 +3818,24 @@ Pri ca du lasta signi, on propozis sequar l'exemplo di la Hispana, t. e. pozar l
 
 ## NOMI. ADRESI
 
+*(Apendico 9-ma.)*
+
 [D. 1144] ... l'Akademio rekomendas enuncar la personal nomi komencante per la prenomo. (Ica decido ne koncernas la nomi en listi, adresari, e. c., ube on pozas la familial nomo unesme, por l'alfabetal ordino.)
 
 On rekomendas por l'adresi la sistemo (Franca), qua komencas per la nomo di persono e finas per l'urbo e la lando, ed on repulsas la sistemo inversa (Rusa) [*Progr.*, IV, 470; VI, 52; VII, 162].
 
 Exemplo di korekta adreso :
 
+Monsieur Louis Legrand  
+64, rue Notre-Dame  
+*Sens (Yonne)*  
+France
+
 Se on volas indikar, dop nomo di persono, ta di lua urbo o lando (ex. : nomo di delegito, en raporto pri kongreso), ni konsilas pozar ta lasta nomo *inter parentezi*, ex. : *S*ro *Martin* (*Paris*), e ne, segun la Germana kustumo, separar la du nomi per streketo : *S*ro *Martin-Paris*, qua kredigas, ke la nomo di la persono esas *Martin-Paris*.
 
 ## FORMULI DI POLITESO EN LETRI
+
+*(Apendico 10-ma.)*
 
 Ta formuli esas afero di nacionala kustumo e stilo, e la simpla traduko di tala nacionala formuli genitus ne nur senfina diverseso, ma frazi stranja, nekomprenebla o miskomprenebla. Semblis do necesa fixigar, per konvenciono, to quo devas konsideresar kom *polita* formuli.
 

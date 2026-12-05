@@ -2,6 +2,8 @@
 
 # CA, TA e QUA
 
+*(Apendico 5ma.)*
+
 Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
@@ -12,6 +14,8 @@ Esas eroro kredar, ke nia demonstrativi esas arbitrie selektita; sed (ma), pro k
 > (1) A. Meillet, *Introduction à l'étude comparative des langues* *indo-européennes*, p. 293-599.
 >
 > Cf. Brugmann, *Abrégé de grammaire comparée*, § 495.
+
+**Qua.**
 
 Ni ja dicis, por justigar (justifikar) la quaze-digramo **qu**, ke ol explikesas per la Indo-europana fonetiko, ube ol reprezentas la antiqua *labio-velala* artikulado. On respondis a ni, ke ni ne devas sorgar pri la antiqua o prehistorial fonetiko, ma nur pri la moderna. To semblas tre justa, ma nur per ta « prehistorial » serchado on povas trovar l'origino komuna di ula importanta vorti di nia moderna lingui, e konseque lia formo *internaciona*. To esas aparte vera pri la pronomi questionala. La Indo-europana radiko esas (duopla formo) *quo, quei*, qua divenis en E. *what, which* (qui pronuncesas reale *hwat, hwich*), ed en D. *wer, was* (la palatal o velal elemento, ankore reprezentata en E. da *h*, tote desaparis). Quale on remarkis (1), E. *what* = L. *quod*. Tale la maxim internaciona formo di la radiko esas vere *qu*, e tote ne *ki* (Esperanto). Kompreneble, la **u** qua sequas **q** esas konsonanto, quan la fonetikisti reprezentas ofte per *w* (2).
 

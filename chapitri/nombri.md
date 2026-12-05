@@ -21,6 +21,13 @@ Pose : **milion; miliard** (*mil milioni*); **bilion** (1,000,000²); **trilio
 
 Ni devas explikar, pro quo ni adoptis por **biliono**, **triliono**,... la senco *Germana* prefere kam la senco E. F. I. S. plu internaciona.
 
+| | En E. F. I. S. | En D. |
+| --- | --- | --- |
+| **Miliono** ..... | 1,000² | 1,000,000 |
+| **Biliono** ..... | 1,000³ | 1,000,000² |
+| **Triliono** .... | 1,000⁴ | 1,000,000³ |
+| **Quadriliono** ... | 1,000⁵ | 1,000,000⁴ |
+
 e. c. On vidas, ke en l'unesma kolumno existas nula koincido inter la *nombro* implikita en la *nomo* (*bi, tri, quadri*,...) e la exponento di la potenco (la relato esas : l'exponento = *n* + *1*, *n* esante la nombro implikita en la nomo); dum ke en la duesma (kolumno) ta nombri esas konstante egala. Esas do plu natural e komoda, konsiderar **biliono**, **triliono**, e. c., quale la sucedanta potenci di **miliono**. Plue, on ne bezonas **biliono** por 1,000³, pro ke on havas ja la vorto plu vulgara **miliardo**. Fine la Germana metodo furnisas la moyeno expresar plu granda nombri (quo povos esar tre utila en la cienci) : **decilion** signifikas 1,000¹¹ en l'unesma sistemo, ma 1,000²⁰ en la duesma. (*Progreso*, I, 710.)
 
 Omna altra nombri, quin on nomizas kompozita, esas expresata per la moyeno di la simpla nombri, segun la maniero sequanta :

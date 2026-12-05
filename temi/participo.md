@@ -34,7 +34,7 @@ Anke la participi kun -e esas fakte adverbi di maniero : *manjante, kantante; 
 
 Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 23 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 24 (sen numero en la libro)
 
 > (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
 >
@@ -42,19 +42,19 @@ Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la pa
 >
 > E kad **a** por la prezento ne bone defensesas dal infinitivo prezenta dil unesma konjugo Latina, Italiana, Hispana (*-are, -ar*), dal indikativo prezenta (*amas, amat* e. c., *ama, parla, aman*), fine dal participo prezenta (*amant...., amando, aimant* F.)?
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 40 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 41 (sen numero en la libro)
 
 > (1) Che li ta infinitivo esas kompozita per la verbo *havar* o *esar* e pasinta participo; che ni ol esas simpla do plu kurta : *-ir*, quale la prezenta *-ar*. Yen la tota difero. Kad on volus donar solid expliko pro quo l'infinitivo prezenta devas esar simpla, ma la pasinta, kompozita.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 45 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 46 (sen numero en la libro)
 
 Ma, on objecionas ankore, pro quo *sis* participi, kande *2* suficas a multa lingui? On ne dicas, kompreneble, ke pro la jus mencionita principo pri *a*, *i*, *o* en dezinenco verbala, la lerno e memoro pri la participi reduktesas a *2* kozi : **nt** participo aktiva, **t** participo pasiva. Yen fakte la *sis* participi! On ne dicas, ke la participi futura (*-ont, -ot*), multe min frequa, lernesas pos la ceteri, okazione. On ne dicas de quanta dubi, miskompreni o perifrazi liberigas ta participi. On ne dicas ke li genitas multega substantivi tre preciza, quin nia lingui kareas nur koakte e kun multa desavantaji. Ton omna on tacas por blamar mokante kun semblanta justeso e yusteso. Ma bone ridos, qua laste ridos. Yes; e kande Ido vere sucesabos, on laudos me ne propozir lu *tro* simpla, e ne sakrifikir la just expreso dil pensi a simpleso exajerita.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 50 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 53 (sen numero en la libro)
 
 « On propozis (no 19, p. 398) formacar la kompozita tempi di l'aktivo per la verbo *havar* e la pasinta participo, pro ke la lingui D. E. F. I. S. uzas kune la helpanta verbo *havar*. Sed (ma), kad la mencionita lingui formacas la kompozita tempi di l'aktivo tute (tote) e sen ecepto per *havar?* No, nam oli havas multa ecepti, ex. : D. por *mortar*, *vekar*, *venar*, *irar*, *saltar*, di qui la tempi kompozita formacesas per *esar*. On devus do admisar en Ido ecepti qui esas, quale on savas, granda malfacileso (desfacileso) por omna lernanto.
 
-## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 53 (sen numero en la libro)
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 56 (sen numero en la libro)
 
 Ni videz quale altra Indogermana lingui, quin ni devas konsiderar pri ca questiono, formacas la kompozita tempi di l'aktivo. La Slava lingui formacas oli per la helpanta verbo *esar* e la aktiva participo, exakte same kam en Ido. Konseque Ido en la formaco di la komp. tempi ne agas arbitriale, sed (ma) ol apogas su sur granda parto di l'Indogermana linguaro, nome sur la Slava lingui. Pluse la nuna participi esas tre aplikebla e praktikala quale atributi, kozo, quan on devas bone konsiderar ante enduktar altra konjugo!
 

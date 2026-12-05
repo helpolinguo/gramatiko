@@ -39,4 +39,12 @@ Nun ni finos, durante la traduko quan ni interruptis :
 
 Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu.
 
+L. de Beaufront.
+
 Me falius devo di yusteso e gratitudo, se me ne dankus hike Sro Camille Chandelliez, ex-docero dil grupo Esperantista en *Troyes*, Francia. Konvertita ad Ido per plurmonata lekto e studio di *Progreso*, il ofris a me sua serchi e noti, sua remarki e kritiki sagaca. Il helpis me tre efike klarigar ula punti, nome l'adjektivi-pronomi nedefinita. Ad ilu komplete debesas l'apendico pri la puntizado, la letri e adresi, segun *Progreso*. Il esis mea unesma lektero e konstanta kritikero. Ica gramatiko debas multo a lua helpado. Ton me joyas dicar publike e gratitudoze.
+
+L. B.
+
+Ia PARTO
+
+MORFOLOGIO E SINTAXO

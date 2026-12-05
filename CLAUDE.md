@@ -43,12 +43,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1692 blocks, 493,420 bytes
-    python3 tools/temi.py             # 9 topics over 1643 blocks, 171,970 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1731 blocks, 495,503 bytes
+    python3 tools/temi.py             # 9 topics over 1669 blocks, 172,012 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
-    python3 tools/witnesses.py        # 244 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 248 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED TWENTY-NINE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -100,7 +100,7 @@ superscript digits; the 179 letter ones (« 1ro », « 2e ») stay flat.
 Markdown does not carry at all: it keeps headings, paragraphs and notes,
 and drops the 8 tables and 13 centred lines of the page — the pronouns of
 folio 32 and the passive of folio 50 among them. Recorded in the journal;
-not yet corrected.
+corrected the thirtieth time.
 
 **THE FIFTH TIME, the Spanish accents, set by decision.** Nine Spanish
 words the transcription reads without their accents, as the volume very
@@ -408,6 +408,31 @@ unchanged; anchors, paragraphs, notes and blocks unchanged; one line of
 PDF page 124 and three of 125. See the journal, « The prefix headwords
 end in -. ».
 
+**THE THIRTIETH TIME, what the book sets apart, and § 28.** The Markdown
+kept three kinds of block of the page, headings, paragraphs and notes,
+and dropped the rest from the first: the tables -- the pronouns of folio
+32, the passive of folio 50, the millions of folio 94 --, the centred
+lines, and, not counted the fourth time, thirteen subheadings
+(« (Apendico 1ma.) »…), two signatures, three asterisms and Beaufront's
+own notice at folio 224 that he gives *tra* and *trans* there. All come
+through now, in their place: the tables as Markdown tables, the
+braces dropped as the PDF's tags drop them, folio 220's diagram of dots,
+which has no letter, not at all; a subheading before its chapter's first
+paragraph is its subtitle, under the title and not a block. 1692 →
+1731 blocks, 39 inserted and not one changed; 493,420 → 495,503 bytes in
+`gramatiko.md`; `temi.py` searches 1669 blocks where it searched 1643,
+and `temi/kondicionalo.md` gains folio 50's « antea kondicionalo »:
+171,970 → 172,012 bytes. **And § 28 exists**: folio 31 sets « 28. » in
+the table's first cell, with no dash -- `temi/index.md` published « § 28
+ne existas » for as long as it had no tables to read. `TABLE_PARAGRAPH`
+in `tools/temi.py` reads it: 140 numbered paragraphs, 26 chapters
+without a number. The cost: 25 citations of `temi/` by rank move by one
+to three, in KONJUGO-SISTEMO DI IDO and LA PLURALO EN IDO, where an
+asterism or a centred line now counts in the chapter -- the rank is the
+block's place in `chapitri/`, and a rank that skipped them could not be
+counted. `afixi/`, the page and the PDF unchanged. See the journal,
+« The Markdown carries what the book sets apart ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -463,16 +488,17 @@ grammar composed here rather than quoted would be indistinguishable, to
 a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
-**THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 139 paragraphs carry a
-number; 723 blocks and 249,819 characters carry none (the figure moves with
+**THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 140 paragraphs carry a
+number; 736 blocks and 247,486 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
-this line said 249,254 long after it stopped being true), and 27 of the 49
+this line said 249,254 long after it stopped being true), and 26 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone
 drops more than half the corpus — `temi.py` did, in its first cut, and
 lost the passage where Beaufront argues against the accusative. Cite by
 number where there is one, by chapter and block rank where there is not.
-And two numbers do not behave: **§ 28 does not exist** and **§ 55 is
-used twice**.
+And one number does not behave: **§ 55 is used twice**. This line said
+« **§ 28 does not exist** » until the thirtieth time, and it was false:
+§ 28 opens the table of folio 31, which the Markdown did not carry.
 
 **§ 32 WAS THE THIRD, AND IT IS NOW FIXED — the count above was 138,
 and the line for html.py above still read « 856 anchors, 1230 paragraphs »

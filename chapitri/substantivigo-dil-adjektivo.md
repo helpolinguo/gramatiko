@@ -2,6 +2,8 @@
 
 # SUBSTANTIVIGO DIL ADJEKTIVO
 
+*(Apendico 4-ma.)*
+
 Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
