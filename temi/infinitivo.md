@@ -88,7 +88,7 @@ Infinitivo, o participo havanta komplemento, konstitucas propoziciono : **me v
 
 ## § 104 — [PREPOZICIONI](../chapitri/prepozicioni.md)
 
-104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*.
+104. — Omna prepozicioni darfas uzesar avan infinitivo ed en la sama kazi por qui on uzus li avan equivalanta substantivo. Ex. : **il kantas pos drinkir** (quale : *pos drinko*); **il manjas ante departar** (quale : *ante sua departo*); **me ne** **povus facar to sen esar sustenata** (1) (quale : *sen susteno*); **vu facas ad ilu troa honoro per diskutar kun ilu** (quale : *per vua diskuto*); **il esas malada pro tro laborir** (quale : *pro troa laboro*); **mea laboro konsistos en montrar** (quale : *en montro*).
 
 ## § 105 — [PREPOZICIONI](../chapitri/prepozicioni.md)
 

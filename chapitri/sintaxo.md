@@ -21,7 +21,7 @@ L'*adverbo* devas preirar o sequar nemediate la vorto quan ol relatas. Ma la adv
 
 La *participo* — en la tempi kompozita dil aktiva o pasiva voco — sempre devas sequar la verbo helpanta, e separesar de olu nur da adverbo relatanta la verbo : **li esas tre amata;** **ica soldato esis grave vundata.** Ta regulo justifikesas dal fakto, ke la du vorti unionita kompozas simpla verbal formo (**amesas, vundesis**).
 
-*Adjektivo* o *participo* sempre devas *sequesar* da sua komplementi direta o nedireta, e lu devas *sequar* nemediate sua substantivo : **la homo estimata da omni** (e ne : **la da omni** **estimata homo**, o : **la homo da omni estimata**). **La fervoyi** **formacas reto kovranta la mondo** (e ne : **reto la mondo kovranta**, e mem mine : **la mondo kovranta reto.**
+*Adjektivo* o *participo* sempre devas *sequesar* da sua komplementi direta o nedireta, e lu devas *sequar* nemediate sua substantivo : **la homo estimata da omni** (e ne : **la da omni** **estimata homo**, o : **la homo da omni estimata**). **La fervoyi** **formacas reto kovranta la mondo** (e ne : **reto la mondo kovranta**, e mem mine : **la mondo kovranta reto**).
 
 Lasta exemplo, qua montras bone l'importo di vortordino logikala : « **Il ne povas tolerar to quo esas segun lua konvinkeso absolute erora.** » *Erora* semblas relatar *konvinkeso*. Se la ideo esas : *erora segun lua konvinkeso*, on devas dicar : « **Il ne povas tolerar to quo esas absolute erora segun lua** **konvinkeso.** »
 

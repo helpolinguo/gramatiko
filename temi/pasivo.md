@@ -44,7 +44,7 @@ Precize pro ke **per** indikas instrumento, moyeno, lu ne darfas uzesar avan la 
 
 ## § 106 — [PREPOZICIONI](../chapitri/prepozicioni.md)
 
-(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**
+(Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**)
 
 ## [REGULI DI DERIVADO *](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
 

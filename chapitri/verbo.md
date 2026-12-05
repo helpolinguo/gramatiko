@@ -149,7 +149,7 @@ Lo sama esas praktikata pri la verbi **chanjar, movar, turnar, pendar,** e. c. (
 
 **Mea chapelo pendis an arboro; me pendis mea chapelo** **an arboro;** — **vu pendigos me.**
 
-**La tero movas (jiras) cirkum la suno** (on do parolos **pri la movo (jiro) di la tero.**
+**La tero movas (jiras) cirkum la suno** (on do parolos **pri la movo (jiro) di la tero**).
 
 **Natante la fisho movas sua flosi e kaudo; ta navo movesas** **da** (o **per**) **vaporo.**
 
