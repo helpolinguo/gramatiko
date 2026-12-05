@@ -7776,10 +7776,16 @@ twelfth times' scans did not look for. Two passes:
 its two forms, as « e ed » does above it, and the forms are « o » and
 « od »: folio 89 heads its paragraph « Od, o ». On the photographed
 spread (spread 116, enlarged six times), the print reads « od od », and
-so does the transcription. Kept as printed and recorded in leaf 231's
-note. Put to the commissioner, with « o od », like « e ed », as the
-proposal.
+so does the transcription. Recorded in leaf 231's note and put to the
+commissioner, with « o od », like « e ed », as the proposal; RULED the
+same day, the proposal adopted. Set by `\VUcorrige{od}{o}`, the 1925
+reading kept as its first argument.
 
-**What moved.** Nothing: a comment in the transcription and this
-entry.
+**What moved.** One line of PDF page 229, at 100 dpi against `main`'s
+build: 136 px, « o od » where « od od » stood, and one leader dot
+more, 49 -> 50; the text layer that line alone. The Markdown and the
+reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
+`temi/`, `afixi/` and `index.html` unchanged, and no figure in CLAUDE.md
+moves. `tools/hbox.txt` unchanged. veraPDF 1a PASS; the checks as on
+`main`. One witness, 249 -> 250.
 
