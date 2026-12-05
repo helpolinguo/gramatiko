@@ -41,6 +41,16 @@ a reason is a defect, not a detail:
   photographed spread on 5 December 2026, its first line is flush, as
   composed, and the detector misses the pale « = » that opens it.
 
+**Checks 8 to 12 compare the PDF with the scan, and without it they raise
+at once.** No container has had the scan since the journal's « Folios 82
+and 98: two notes chained again »: the two figures above are as those
+checks last gave them, not seen since, and a run without the scan
+compares checks 1 to 7 only -- say « 1 to 7; 8 to 12 raise without the
+scan », never « the checks », which the journal wrote 29 times for that
+and has bracketed. And check 4 speaks once, at folio 174's « sen /
+fingro », a false alarm: the note sets « sen fingro » against
+« senfingro » (README.md, under the checks).
+
 Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
