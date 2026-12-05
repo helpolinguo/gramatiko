@@ -7923,3 +7923,74 @@ the reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
 `temi/`, `afixi/` and `index.html` unchanged. `tools/hbox.txt`
 unchanged, its last box well above leaf 229. veraPDF 1a PASS; the checks
 as on `main`. One witness, 250 -> 251.
+
+## The book's references to itself
+
+**ONE REFERENCE OF 52 IS WRONG: FOLIO 46 SENDS THE READER TO « LA 7-MA
+APENDICO » FOR THE s OF THE VERB.** Note (4) of folio 46 reads « Pri
+**s** en *as, is, os, us* videz la 7-ma apendico : « Verbal rolo di s
+en la helpolinguo. » ». The seventh appendix is VORTORDINO (folio 215).
+The verbal s is argued in the sixth, KONJUGO-SISTEMO DI IDO, at folio
+207 -- « 2e La sisanta s, tre facile pronuncebla ed audebla, konvenas
+tre bone kom tala por la verbo… To esis un plusa motivo por lasar a s
+lua rolo verbala » --, and folio 207's note (2) gives the quoted title
+to an article apart: « En specal artiklo « Verbala rolo dil s en la
+helpo-linguo » ni pluse citis la susteno… ». No appendix bears it.
+Confirmed on the photographed spread (spread 26, the left page): the
+print reads « 7-ma ». Recorded in leaf 50's note and put to the
+commissioner, the proposal « 6-ma », the title left as printed, being
+the article's.
+
+**How the references were read.** Every line of the transcription
+holding « p. N », « pag. N », « pagino N », « § N », « paragrafo N » or
+« apendico » was listed with its folio, a page's notes parsed apart from
+its body so that a reference to « noto 2, pag. 37 » is set beside that
+note and the call that leads to it. A reference into another work --
+*Progreso*, the « Grammaire Complète », the *Compte Rendu*, Brugmann's
+§ 495 and § 497, Meillet -- was set aside, and so was folio 174's
+« (p. 217-8) », which stands inside a quotation of *Progreso*, VII, 495,
+and means that volume's pages. What remains, the book's own:
+
+* **11 references to a §**, every one to the paragraph it names: § 4
+  (the accent), § 6 (elision), § 17 (proper names), § 28 (the degrees of
+  comparison, the table of folio 31), § 33, § 35, § 39, § 49, § 52,
+  § 109, and « ye la fino di § 131 », which does end « La linguo ne
+  havas subjuntivo ».
+* **27 references to a page**, every one to a page that holds what it
+  names: « la prelasta alineo koncernanta u, p. 12 » and « p. 12, ye la
+  2-ma alineo » (the diphthongs), « la 38-ma paragrafo (p. 43) »,
+  « noto 2, pag. 37 » twice (« Kozo »
+  havas hike la tota ampleso…), « noto 2 dil pagino 40 », « noto 3-ma,
+  pag. 48 », « noto 2, pag. 61 », « pag. 64 » (*kom* and *quale*),
+  « noto 2 dil pag. 88 » (*nam*), « p. 96 por 679 », « pag. 95 ye la
+  2-ma remarko », « pagino 30 » (la plaso dil adjektivo), « verbi mixita
+  p. 52 » (§ 46), « p. 224 » and « til p. 82 » (each sending to the
+  other), « noto 1 p. 140 », « p. 132 », « p. 168 » twice, « pagino
+  196 », « pag. 196, noto 2 », « p. 198 » and « p. 199 » (Sro de Janko's
+  first and second proposal), « pag. 55 », « p. 217 », « p. 221 ». Two
+  name the page where a passage opens rather than the line: « V. p.
+  217 » for the full stop's other use, which folio 218 gives, the
+  section « Punto (.) » opening on 217; and « pag. 55 » for the end of
+  the verb chapter, whose answer to the critics of -as, -is, -os, -us
+  opens on 55 and runs to 56. The book's way, as with the TABELO's
+  « participi » (« The TABELO's page numbers », above).
+* **14 references to an appendix**, by number or by title, 13 right:
+  the first (the accent), the second (the plural), the third twice
+  (genro, « -o, -a e. c. kom sexual karakterizivi ») and once by title,
+  « Genro e maskulismo »; the fourth three times and once by title; the
+  fifth (« la justifiko dil formi selektita », ca, ta, qua); the sixth
+  twice by number -- for the motives against *havar* (folio 212, « Pro
+  quo ne havar en la tempi kompozita? ») and for « La konjugo-sistemo di
+  Ido » e « Verbal dezinenci Idala » -- and once by title. The fourteenth
+  is folio 46's.
+
+Not checked: the references by name alone -- « Videz la sufixo -al »,
+« videz ica », « Videz ye la *verbi reciproka* ».
+
+**What moved.** A comment in the transcription and this entry. The PDF
+built from this branch is identical to `main`'s at 100 dpi on all 236
+pages, and in its text, so `main`'s file is kept; the Markdown, `temi/`,
+`afixi/` and `index.html` unchanged. `tools/hbox.txt`: the same boxes,
+the three that follow leaf 50 in the first part twelve lines further
+down, the note being twelve lines long. The checks: 1 to 7 as on `main`; 8 to 12 raise without the
+scan.
