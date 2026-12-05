@@ -6307,7 +6307,7 @@ words with their spaces where they were (pdftotext's layout mode now reads
 « GRAMATI KO » on the half-title from the wider gap, as it already read
 its « L I NG UO »: the space characters are not there); the reading page
 and the Markdown, which begin at leaf 8, unchanged; veraPDF 2a PASS; the
-checks as on `main`, check 2 reading `\VUespaceMots` through
+checks as on `main` [1 to 7; 8 to 12 raise without the scan], check 2 reading `\VUespaceMots` through
 SKIP_THEN_TEXT and the page through TRANSPARENT. Witnesses 173 -> 176,
 and one repointed: « title of folio 3 compressed » named `\VUetroit{0.702}`.
 README's count had stayed at 170 through « Nine hyphens that are the words'
@@ -6513,7 +6513,7 @@ boxes, `tools/hbox.txt` moving only in line numbers. `gramatiko.md`
 492,514 -> 492,516 bytes, `temi/` 171,664 -> 171,666 (the note is quoted
 under « pasivo »), `afixi/` 133,424 -> 133,426 (under -es-);
 `temi/index.md`'s unnumbered bytes 249,435 -> 249,437; anchors, paragraphs,
-notes and blocks unchanged. veraPDF 2a PASS; the checks as on `main`,
+notes and blocks unchanged. veraPDF 2a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan],
 check 2 OK.
 
 ## The pages set tight are letter-spaced
@@ -6584,7 +6584,7 @@ px), and `\VUpageSerre` sets 8.26 pt, not 10.2: corrected where it stands.
 -- and no other; the overfull boxes the same 21, the underfull one fewer;
 `tools/hbox.txt` unchanged; pdfplumber's text of the three pages the same
 characters (pdftotext: the nine guesses above). veraPDF 2a PASS; the
-checks as on `main`, check 2 OK. The reading page and the Markdown
+checks as on `main` [1 to 7; 8 to 12 raise without the scan], check 2 OK. The reading page and the Markdown
 unchanged: they come from the transcription. Witnesses 181 -> 184.
 
 **Not done, and seen on the way**: on leaf 4, 1925 leaves more white
@@ -6623,7 +6623,7 @@ title +0.01 bp, the eleven lines within 0.16 bp.
 **What moved.** One PDF page at 100 dpi (page 2, leaf 4), no other;
 pdftotext's text the same lines (one blank line fewer between the title
 and the first quotation); no box more or less; veraPDF 2a PASS; the checks
-as on `main`. The reading page and the Markdown start at leaf 8:
+as on `main` [1 to 7; 8 to 12 raise without the scan]. The reading page and the Markdown start at leaf 8:
 unchanged. Witnesses 184 -> 186 (181 -> 183 when written, before « The
 pages set tight are letter-spaced » came in).
 
@@ -6686,7 +6686,7 @@ star's, go with the geometry.
 **What moved.** The cover alone (PDF page 1, at 100 dpi), inside the
 emblem's box; its centre within 0.06 mm of the cut-out's; the cover's text
 the same. 2,157,787 bytes, 11 KB less. veraPDF 2a PASS; the checks as on
-`main`. The preamble's « the only place in the volume where the
+`main` [1 to 7; 8 to 12 raise without the scan]. The preamble's « the only place in the volume where the
 transcription ... becomes a facsimile », written of the fleuron, was never
 true -- the portrait and the emblem were cut from the scan too --
 corrected where it stands. Witnesses 186 -> 189, one repointed (« vignette
@@ -6754,7 +6754,7 @@ commissioner; they are the stem, and are kept.
 
 **What moved.** One PDF page (234, folio 232) at 100 dpi, inside the
 fleuron's box; its text the same; 4,790 bytes of outlines. veraPDF 2a
-PASS; the checks as on `main`. Witnesses 191 -> 194.
+PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan]. Witnesses 191 -> 194.
 ## The portrait, descreened and restored
 
 **THE PLATE'S SCREEN WAS AS FINE AS THE SCAN, AND THE FACE CAME OUT AS A
@@ -6806,7 +6806,7 @@ halftone's grain bore eight, a continuous tone would come out in steps of
 **What moved.** One PDF page (5, leaf 7) at 100 dpi, inside the plate's
 box; its text the same; the PDF 100,759 bytes heavier than `main`'s,
 `index.html` 116,332 bytes lighter. veraPDF 2a PASS; the checks as on
-`main`. Witnesses 191 -> 197 (194 -> 200 once merged after the fleuron).
+`main` [1 to 7; 8 to 12 raise without the scan]. Witnesses 191 -> 197 (194 -> 200 once merged after the fleuron).
 
 **The seam, seen by the commissioner.** « On the bottom (particularly
 the bottom left) of the more detailed image, the transition makes it
@@ -6929,7 +6929,7 @@ opaque grey drawn where ink and its mask were. The text of all 236 pages
 identical (pdftotext). Everything in the volume is now DeviceGray, the
 output intent kept: PDF/A-1 admits DeviceGray under one. The reading
 page's portrait differs in 3 px of 622,050, one step of its 32 levels.
-The checks as on `main`. Witnesses 200 -> 206.
+The checks as on `main` [1 to 7; 8 to 12 raise without the scan]. Witnesses 200 -> 206.
 
 ## Be, ce, de, fe
 
@@ -6975,7 +6975,7 @@ full stops »): set by `\VUcorrige{,}{.}`, the ruling recorded in leaf
 in `chapitri/` (ACENTO TONIKA); `temi/` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
 boxes, each five lines further down, after the five lines of leaf 20's
-note. veraPDF 1a PASS; the checks as on `main`.
+note. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## The Finno-Ugric group in quotation marks
 
@@ -7004,7 +7004,7 @@ as it is until the commissioner says. [Relabelled « signi » on 5 December 2026
 the commissioner agreeing: see « Signi », at the end.] `temi/`'s topic files and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes after leaf 192, five lines further down.
-veraPDF 1a PASS; the checks as on `main`.
+veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Vira, virina
 
@@ -7029,7 +7029,7 @@ bytes (« *vira,* *virina* »); `chapitri/` the one chapter;
 `temi/index.md`'s unnumbered blocks 249,439 -> 249,440 characters;
 `temi/`'s topic files and `afixi/` unchanged; anchors, paragraphs, notes
 and blocks unchanged. `tools/hbox.txt`: the same boxes after leaf 195, six
-lines further down. veraPDF 1a PASS; the checks as on `main`.
+lines further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 ## Ankau
 
 **ZAMENHOF'S « ANKAÙ » ON FOLIO 191, RULED A THIRD TIME: « ANKAU ».** Note
@@ -7057,7 +7057,7 @@ one chapter; `temi/index.md` unchanged, its unnumbered blocks counted in
 characters; `temi/`'s topic files and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes
 after leaf 195, five lines further down. veraPDF 1a PASS; the checks as on
-`main`.
+`main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Puêri, opiniôno
 
@@ -7088,7 +7088,7 @@ run; the ruling, and the crease, recorded in leaf 20's note; one witness,
 (ACENTO TONIKA); `temi/` 171,666 -> 171,667 bytes, the list being quoted
 under « infinitivo »; `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
-boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.
+boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Da J. Guignon, da L. de Beaufront e L. Couturat
 
@@ -7111,7 +7111,7 @@ two witnesses, 212 -> 214.
 re-spaced to its shorter word -- TeX reported no box for either. Leaf 238
 is outside the reading page and the Markdown: `index.html`, `gramatiko.md`,
 `chapitri/`, `temi/` and `afixi/` do not move, nor does `tools/hbox.txt`.
-veraPDF 1a PASS; the checks as on `main`.
+veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Sro Camille
 
@@ -7139,7 +7139,7 @@ reported no box. `index.html`: the small-capital span starts at
 « Camille »; `gramatiko.md`, which carries no small capitals, and
 `chapitri/`, `temi/`, `afixi/`, `tools/hbox.txt` unchanged; anchors,
 paragraphs, notes and blocks unchanged. veraPDF 1a PASS; the checks as on
-`main`.
+`main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Kunfuze
 
@@ -7163,7 +7163,7 @@ reported no box. `gramatiko.md` the same 492,524 bytes, a u for an o;
 `chapitri/` the one chapter (PRONUNCO DIL VOKALI); `temi/` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same nine boxes, six lines further down. veraPDF 1a
-PASS; the checks as on `main`.
+PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## The e after "sequata da" is bold
 
@@ -7200,7 +7200,7 @@ note; nothing else moves.]
 box. `gramatiko.md` 492,524 -> 492,528 bytes, « **e** »; `chapitri/` the
 one chapter; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same nine
-boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main`.
+boxes, eight lines further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## L'infinitivo en -ar
 
@@ -7239,7 +7239,7 @@ re-spaced -- TeX reported no box. `gramatiko.md` 492,528 -> 492,529 bytes,
 the note quoted under « infinitivo »; `temi/index.md` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, ten lines further down. veraPDF 1a
-PASS; the checks as on `main`.
+PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 ## Tênua; îlua, êlua, sêxue
 
 **FOLIO 16'S TWO LISTS OF THE ACCENT RULE: THE I-LIST GIVES ONE WORD OF
@@ -7266,7 +7266,7 @@ recorded in leaf 20's note, the withdrawn comma with it; one witness,
 492,528 bytes, an e for an o; `chapitri/` the one chapter (ACENTO TONIKA);
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes
 and blocks unchanged. `tools/hbox.txt`: the same nine boxes, nine lines
-further down. veraPDF 1a PASS; the checks as on `main`.
+further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Merkûrdio
 
@@ -7316,7 +7316,7 @@ Both recorded in leaf 20's note; two witnesses, 219 -> 221.
 bytes, « merkûrdio, »; `chapitri/` the one chapter (ACENTO TONIKA);
 `temi/`, `temi/index.md` and `afixi/` unchanged; anchors, paragraphs,
 notes and blocks unchanged. `tools/hbox.txt`: the same boxes, 24 lines
-further down. veraPDF 1a PASS; the checks as on `main`.
+further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Satûr- / dio
 
@@ -7357,7 +7357,7 @@ Markdown reads « satûrdio » whole, one bold run: `gramatiko.md` the same
 492,541 bytes as on `main` (the ragged form had made it two runs, 492,545);
 `chapitri/` the one chapter; `temi/`, `temi/index.md` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged. TeX reported
-no box. The checks as on `main` but their line count, 9,101 -> 9,102, the
+no box. The checks as on `main` [1 to 7; 8 to 12 raise without the scan] but their line count, 9,101 -> 9,102, the
 line added. veraPDF 1a PASS.
 
 ## Orsù among the Italian
@@ -7393,7 +7393,7 @@ to « pues! », whose end does not move; TeX reported no box.
 (INTERJECIONI), rearranged; `temi/`, `temi/index.md` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
-the checks as on `main`.
+the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## Maskulo plu multe kam femino
 
@@ -7430,7 +7430,7 @@ bold. Recorded in leaf 26's note; one witness, 223 -> 224.
 492,541 -> 492,537 bytes, the four asterisks; `chapitri/` the one chapter
 (SUBSTANTIVO); `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
 paragraphs, notes and blocks unchanged. `tools/hbox.txt`: the same boxes,
-6 lines further down. veraPDF 1a PASS; the checks as on `main`.
+6 lines further down. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## (Strikte) ento, individuo povra
 
@@ -7465,7 +7465,7 @@ page ».]
 (ADJEKTIVO QUALIFIKANTA); `temi/`, `temi/index.md` and `afixi/`
 unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
-the checks as on `main`.
+the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 
 ## A note's paragraphs, kept apart in the Markdown
 
@@ -7555,7 +7555,7 @@ twice for nothing, « , » to « .) » one, the hyphen one, « hike » none.
 unnumbered blocks 249,810 -> 249,815 characters; `afixi/` 133,586 ->
 133,587 (« dis- »). Anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, further down. veraPDF 1a PASS; the
-checks as on `main`. [The figures were first written against the `main`
+checks as on `main` [1 to 7; 8 to 12 raise without the scan]. [The figures were first written against the `main`
 before « A note's paragraphs, kept apart in the Markdown », which merged
 ahead of this entry: 492,538 -> 492,551, 171,668 -> 171,675, 249,440 ->
 249,445, 133,426 -> 133,427, witnesses 225 -> 238. The same differences;
@@ -7604,7 +7604,7 @@ hyphens are 909 as before. `gramatiko.md` 493,416 -> 493,420 bytes;
 head being in its file twice, title and text, and the index's four
 rows; `temi/index.md`'s unnumbered blocks 249,815 -> 249,819 characters;
 `temi/`'s topics unchanged; anchors, paragraphs, notes and blocks
-unchanged. veraPDF 1a PASS; the checks as on `main`.
+unchanged. veraPDF 1a PASS; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 [The figures were first written against the `main` before « A note's
 paragraphs, kept apart in the Markdown » and « Unclosed brackets checked
 against the page », both merged ahead of this entry: 492,538 -> 492,542,
@@ -7686,7 +7686,7 @@ esabus amata (antea kondicionalo) »; `temi/` 171,970 -> 172,012 bytes;
 its unnumbered blocks 723 -> 736, 249,819 -> 247,486 characters, GRADI
 KOMPARALA's now numbered. `temi/pasivo.md` does not gain the passive
 tables: they do not say « pasiv- », its one term. `afixi/`, `index.html`,
-`gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main`.
+`gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 Four witnesses, 244 -> 248.
 
 ## The first line of folio 136 is flush
@@ -7789,7 +7789,7 @@ more, 49 -> 50; the text layer that line alone. The Markdown and the
 reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
 `temi/`, `afixi/` and `index.html` unchanged, and no figure in CLAUDE.md
 moves. `tools/hbox.txt` unchanged. veraPDF 1a PASS; the checks as on
-`main`. One witness, 249 -> 250.
+`main` [1 to 7; 8 to 12 raise without the scan]. One witness, 249 -> 250.
 
 ## The comma after puêri is printed
 
@@ -7922,6 +7922,33 @@ line alone; and the entry's link, PDF page 15 -> 14. The Markdown and
 the reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
 `temi/`, `afixi/` and `index.html` unchanged. `tools/hbox.txt`
 unchanged, its last box well above leaf 229. veraPDF 1a PASS; the checks
+as on `main` [1 to 7; 8 to 12 raise without the scan]. One witness, 250 -> 251.
+
+## The checks as on main, without the scan
+
+**« THE CHECKS AS ON `main` » MEANT CHECKS 1 TO 7.** Checks 8 to 12
+compare the PDF with the scan, which is not in the repository, and
+without it they raise at once, on `main` as on any branch. The entries
+up to « Nine hyphens that are the words' own » said so each time --
+« checks 8 to 12 not run, for want of the scan ». From the entry after
+it to « The TABELO's page numbers, against the book », 29 times, the
+journal wrote « the checks as on `main` » alone. True, the outputs being
+the same; but it reads as twelve checks passed, and five did not run.
+The last run, on `main` after « The TABELO's page numbers »: checks 1, 2,
+3, 5, 6, 7 OK; check 4 its one false alarm, folio 174's « sen /
+fingro », which README.md explains; 8, 9, 10, 11 and 12 « the check
+raised an exception », OpenCV's resize given an empty image, the page
+it should have read.
+
+Each of the 29 is bracketed where it is written, « [1 to 7; 8 to 12
+raise without the scan] ». CLAUDE.md says it once, under the two checks
+expected to speak: check 11's seven pages and check 10's folio 136 are
+those checks' last word with the scan, not seen since « Folios 82 and
+98: two notes chained again », and a run without the scan reports 1 to
+7 by name.
+
+**What moved.** Nothing but this journal and CLAUDE.md.
+
 as on `main`. One witness, 250 -> 251.
 
 ## The book's references to itself
