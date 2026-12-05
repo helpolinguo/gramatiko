@@ -369,6 +369,9 @@ T = [
   "# L'ACENTIZO EN IDO\n\n*(Apendico 1ma.)*\n\nEk *Kompleta", 1),
  ('temi: § 28 opens the table of folio 31', 'tools/temi.py',
   'm = PARAGRAPH.match(b) or TABLE_PARAGRAPH.match(b)', 1),
+ # The index counts the unnumbered text in CHARACTERS, and said bytes.
+ ('temi: the unnumbered text counted in « signi », not « okteti »', 'tools/temi.py',
+  "'numerizas omno** : %s bloki, %s signi, ne portas numero", 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
