@@ -7447,6 +7447,39 @@ unchanged; anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, 5 lines further down. veraPDF 1a PASS;
 the checks as on `main`.
 
+## A note's paragraphs, kept apart in the Markdown
+
+(5 December 2026.) Found while checking « (strikte) »: in `gramatiko.md`,
+« …mem plu facile kam *patroj*, *lingvoj* di Esperanto.La logikisti, a qui
+ni jus respondis… » -- two paragraphs of the note that runs from folio 21
+to 22, welded with not even a space. The reading page is right, each
+paragraph of a note its own `<p>`; `as_markdown()` in
+`tools/machine_readable.py` stripped every tag, « `</p><p>` » with the
+rest, and put nothing in its place.
+
+**Measured.** In the blocks the Markdown is built from, 173 « `</p><p>` »,
+all in notes -- 93 of the 412 -- and none in a paragraph of the body. A
+first count, of « word.Word » in `gramatiko.md`, gave 44: the welds after
+a full stop only. The others follow a colon or a guillemet, « …por
+preventar hezito :« On klozas… », and that count could not see them.
+
+**The fix.** Each break becomes a blank line before the tags go, and
+`body_of()` quotes it as a bare « > » with no trailing space. In Markdown
+that is two paragraphs of one quotation. For `temi.py`, which splits a
+chapter into blocks on blank lines, a « > » line is not blank: each note
+stays one block, the counts unchanged (1643 blocks searched, the same
+blocks found). `afixi.py` looks for its heads at the start of a line,
+which a « > » line never matches.
+
+**What moved.** No letter, no pixel. `gramatiko.md` 492,538 -> 493,403
+bytes, five a break (« \n>\n> »: 173 x 5 = 865); « word.Word » welds 44
+-> 0. `chapitri/` 31 of the 49 files; `temi/` 171,668 -> 171,963 (59
+breaks quoted), `temi/index.md`'s unnumbered blocks 249,440 -> 249,810
+characters (74); `afixi/` 133,426 -> 133,586 (32), in 17 of the 65 files.
+Anchors, paragraphs, notes and blocks unchanged; the PDF and `index.html`
+not touched, the generator of neither having changed. One witness, 225 ->
+226.
+
 ## Unclosed brackets checked against the page
 
 (5 December 2026.) The twelve opening brackets that « (Strikte) ento,
@@ -7490,16 +7523,20 @@ no word of Ido. Folio 207, note (2): « *-asi, -as, ats, -ais, -mas* »,
 « ats » alone without its hyphen. Put to the commissioner with the
 brackets and ruled the same way: « hike », `\VUcorrige{hoke}{hike}`;
 « -ats », `\VUcorrige{}{-}`. Each leaf carries a RULED note; thirteen
-witnesses, one a corrected line, 225 -> 238 -- a count of
+witnesses, one a corrected line, 226 -> 239 -- a count of
 `\VUcorrige{}{)}` would have counted the leaf notes that quote it.
 
 **What moved.** At 100 dpi against `main`'s build, one line of each of
 eleven pages (PDF 55, 67, 88, 89, 91, 96, 103, 109, 128, 199, 207) and
 the two last lines of page 209; TeX reported no new box. `gramatiko.md`
-492,538 -> 492,551 bytes: twelve brackets, the stop moved into « ). »
+493,403 -> 493,416 bytes: twelve brackets, the stop moved into « ). »
 twice for nothing, « , » to « .) » one, the hyphen one, « hike » none.
-`chapitri/` 11 files; `temi/` 171,668 -> 171,675, `temi/index.md`'s
-unnumbered blocks 249,440 -> 249,445 characters; `afixi/` 133,426 ->
-133,427 (« dis- »). Anchors, paragraphs, notes and blocks unchanged.
+`chapitri/` 11 files; `temi/` 171,963 -> 171,970, `temi/index.md`'s
+unnumbered blocks 249,810 -> 249,815 characters; `afixi/` 133,586 ->
+133,587 (« dis- »). Anchors, paragraphs, notes and blocks unchanged.
 `tools/hbox.txt`: the same boxes, further down. veraPDF 1a PASS; the
-checks as on `main`.
+checks as on `main`. [The figures were first written against the `main`
+before « A note's paragraphs, kept apart in the Markdown », which merged
+ahead of this entry: 492,538 -> 492,551, 171,668 -> 171,675, 249,440 ->
+249,445, 133,426 -> 133,427, witnesses 225 -> 238. The same differences;
+the PDF of the merge is pixel-identical to the one first built.]

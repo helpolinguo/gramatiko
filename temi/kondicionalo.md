@@ -42,7 +42,13 @@ Tale ordinante la vorti dil exemplo : **se vu skribus ipsa,** **ke vu aceptas 
 
 133. — Quale ni dicis ye la fino di § 131, Ido ne havas *subjuntivo*, modo reale ne necesa, e quan logike remplasas en Ido l'*indikativo*, la *volitivo* o la *kondicionalo*, segun la kazi (1).
 
-> (1) Ni dicas, ke en Ido la modi indikativa, volitiva o kondicionala remplasas *logike* la subjuntivo di altra lingui, pro la motivi sequanta :Se la fakto o ideo prizentesas *kom certa*, l'indikativo devas uzesar, pro ke lu esas atribuita a la certeso; se la fakto, ideo prizentesas *kom kondicionala*, kom dependanta de eventualajo, de supozo ne prizentata kom certa (komparez : *se il venus* a *se il venos*), la kondicionalo devas uzesar, pro ke lu esas atribuita al eventualaji, al idei kondicionala.Se la fakto o ideo prizentesas kom implikanta volo, deziro, *skopo* *vizata*, la *volitivo* esas uzenda, pro ke lu esas atribuita al indiko dil kozi vizata, imperata, irgamaniere volata.Ma qua fakto o ideo ne apartenas (en la modi personala) al tri supera domeni? Pro quo do ni havus quaresma modo personala (subjuntivo), logike e bone expresata dal tri enuncita, quin Ido posedas? Quale ni povus logike e praktikale konstitucar lua propra domeno? Kande on vidas quante nia lingui intermixas sua indikativo e sua subjuntivo, quante li deskonkordas pri ta punto, quante la sama linguo posedas subtilaji, kontredici e mem stultaji, por distingar od intrikar la du domeni, on benedikas Ido ne mem probir havar subjuntivo apud la tri altra modi personala.
+> (1) Ni dicas, ke en Ido la modi indikativa, volitiva o kondicionala remplasas *logike* la subjuntivo di altra lingui, pro la motivi sequanta :
+>
+> Se la fakto o ideo prizentesas *kom certa*, l'indikativo devas uzesar, pro ke lu esas atribuita a la certeso; se la fakto, ideo prizentesas *kom kondicionala*, kom dependanta de eventualajo, de supozo ne prizentata kom certa (komparez : *se il venus* a *se il venos*), la kondicionalo devas uzesar, pro ke lu esas atribuita al eventualaji, al idei kondicionala.
+>
+> Se la fakto o ideo prizentesas kom implikanta volo, deziro, *skopo* *vizata*, la *volitivo* esas uzenda, pro ke lu esas atribuita al indiko dil kozi vizata, imperata, irgamaniere volata.
+>
+> Ma qua fakto o ideo ne apartenas (en la modi personala) al tri supera domeni? Pro quo do ni havus quaresma modo personala (subjuntivo), logike e bone expresata dal tri enuncita, quin Ido posedas? Quale ni povus logike e praktikale konstitucar lua propra domeno? Kande on vidas quante nia lingui intermixas sua indikativo e sua subjuntivo, quante li deskonkordas pri ta punto, quante la sama linguo posedas subtilaji, kontredici e mem stultaji, por distingar od intrikar la du domeni, on benedikas Ido ne mem probir havar subjuntivo apud la tri altra modi personala.
 
 ## § 134 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 

@@ -17,7 +17,13 @@ Transskribita de https://ido.help/gramatiko/
 
 Ol signifikas *kontre*, qua expresas la sama ideo en la linguo komuna : **kontreveneno, kontrefebra, kontreverma** (1).
 
-> (1) On questionas, kad ni devas admisar la prefixo *anti-* kun la sama senco kam *kontre-*. *On devas distingar tri kazi* :1a En la teknikala kazi (ex. en la matematikal vortaro) on devas admisar la prefixo *anti* kun specala senco. To nule koncernas la komuna linguo.2a En la linguo komuna, on devas admisar vorti integra, tote pronta, qui kontenas *anti-*, kande li esas internaciona : pro ta motivo ni adoptis *antipodo, antipatio, antisepta*, e. c. ed on devos probable adoptar, *antipatriotismo, antimilitarismo* (same kam *militarismo*), e. c. Ico havas nula detrimento, nam, o la radiko a qua aplikesas *anti-* ne existas en nia linguo, o la kompozajo esas tante konocata, ke nulu povas dubar o nesavar lua senco.3a En la cetera kazi, on devas uzar kom prefixo la prepoziciono *kontre*, qua sola devas expresar ta ideo (segun la principo di unasenceso). Tale ni havas : *kontre-pezo, kontre-veneno*, e. c. E singlu esas libera formacar simila kompozaji, kande li esas necesa e logikala : *kontre-konvulsa, kontre-reumatisma, kontre-religia, kontredinastia, kontre-konstituca*. To rezultas de la strukturo ipsa di la linguo; e se on uzus simile *anti-*, to genitus nur duopla formi, e konseque konstanta hezito en l'uzado. (*Progreso*, februaro 1911, pag. 689.)
+> (1) On questionas, kad ni devas admisar la prefixo *anti-* kun la sama senco kam *kontre-*. *On devas distingar tri kazi* :
+>
+> 1a En la teknikala kazi (ex. en la matematikal vortaro) on devas admisar la prefixo *anti* kun specala senco. To nule koncernas la komuna linguo.
+>
+> 2a En la linguo komuna, on devas admisar vorti integra, tote pronta, qui kontenas *anti-*, kande li esas internaciona : pro ta motivo ni adoptis *antipodo, antipatio, antisepta*, e. c. ed on devos probable adoptar, *antipatriotismo, antimilitarismo* (same kam *militarismo*), e. c. Ico havas nula detrimento, nam, o la radiko a qua aplikesas *anti-* ne existas en nia linguo, o la kompozajo esas tante konocata, ke nulu povas dubar o nesavar lua senco.
+>
+> 3a En la cetera kazi, on devas uzar kom prefixo la prepoziciono *kontre*, qua sola devas expresar ta ideo (segun la principo di unasenceso). Tale ni havas : *kontre-pezo, kontre-veneno*, e. c. E singlu esas libera formacar simila kompozaji, kande li esas necesa e logikala : *kontre-konvulsa, kontre-reumatisma, kontre-religia, kontredinastia, kontre-konstituca*. To rezultas de la strukturo ipsa di la linguo; e se on uzus simile *anti-*, to genitus nur duopla formi, e konseque konstanta hezito en l'uzado. (*Progreso*, februaro 1911, pag. 689.)
 
 **arki.** — Ta prefixo, pasable internaciona (Greka origine), signifikas : *en eminenta grado*; ol do sempre indikas grado supera : **arkianjelo, arkiduko, arkidiakono**, e. c. (*Progreso*, III, 419. — Decido 649.)
 

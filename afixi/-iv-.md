@@ -17,7 +17,9 @@ Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli esas skribita hike.
 
 > (3) *Fero esas bona konduktivo di elektro.*
 
-> (4) *Esar responsiva pri..., responsar pri...* dicesas en Esperanto : *respondi pri...*, deplorinda imituro di la Franca, quan on akuzis ni sequar, e quan reale tro sequis Zamenhof, ankore nun imitata da sua fidela o nefidela dicipuli en ta eroro.La sufixo *-iv* esas konforma a l'uzado di nia lingui : *lénitif,* *sédatif, carminatif*, e. c. Nula sufixo esas plu « naturala » kam lu, quankam la Esp-isti ne volas agnoskar lo ed opozas ad ol omnaspeca ne sincera shikani.
+> (4) *Esar responsiva pri..., responsar pri...* dicesas en Esperanto : *respondi pri...*, deplorinda imituro di la Franca, quan on akuzis ni sequar, e quan reale tro sequis Zamenhof, ankore nun imitata da sua fidela o nefidela dicipuli en ta eroro.
+>
+> La sufixo *-iv* esas konforma a l'uzado di nia lingui : *lénitif,* *sédatif, carminatif*, e. c. Nula sufixo esas plu « naturala » kam lu, quankam la Esp-isti ne volas agnoskar lo ed opozas ad ol omnaspeca ne sincera shikani.
 
 La qualeso abstraktita devas esar expresata per la soldo di **-es** al sufixo **-iv**, do : **iveso.** Ex. : **konduktiveso** (F. *conductibilité*), **rezistiveso** (F. *capacité de résistance, résistivité*), **responsiveso** (F. *responsabilité*); **mortiveso** (F. *mortalité*, le fait d'être mortel, *mortiva*); **ne-mortiveso** (F. *immortalité*).
 

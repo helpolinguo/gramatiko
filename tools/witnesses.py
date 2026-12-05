@@ -355,6 +355,8 @@ T = [
   '\\VUgras{infanto} ne indikas maskulo plu multe kam\\nl\nfemino; e tale', 1),
  ('typo: folio 28, « (strikte) ento, individuo povra »', 'content/10-part1.tex',
   '(strikte\\VUcorrige{}{)} \\textit{ento, individuo povra}', 1),
+ ('Markdown: the paragraphs of a note kept apart, not welded', 'tools/machine_readable.py',
+  "h = re.sub(r'</p>\\s*<p\\b[^>]*>', '\\n\\n', h)", 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
