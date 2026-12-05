@@ -7184,7 +7184,9 @@ on the same line: a MISREADING of weight, corrected in the transcription,
 `sequata da \VUgras{e}`; recorded in leaf 19's note; one witness, 216 ->
 217. The « F. » in the same bracket looks heavy too on the photograph;
 not measured -- no other capital F of the page could be singled out to
-measure it against -- and not changed.
+measure it against -- and not changed. [Settled 5 December 2026 by the
+commissioner: « The F. is Roman », as transcribed. Recorded in leaf 19's
+note; nothing else moves.]
 
 **What moved.** One line of one PDF page (page 17), at 100 dpi against
 `main`'s build, 1,411 px: the bold e, the line re-spaced -- TeX reported no
