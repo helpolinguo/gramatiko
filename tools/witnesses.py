@@ -376,6 +376,11 @@ T = [
  # (docs/journal.md, « A word printed twice »).
  ('typo: folio 227, the TABELO\'s « o od »', 'content/20-part2.tex',
   '{\\VUcorrige{od}{o} od}{89}', 1),
+ # Leaf 229, the TABELO: « Pronunco dil konsonanti e digrami ... 13 »,
+ # the chapter opening on folio 12, ruled « 12 » (docs/journal.md, « The
+ # TABELO's page numbers, against the book »).
+ ('typo: the TABELO sends « Pronunco dil konsonanti e digrami » to folio 12', 'content/20-part2.tex',
+  '{\\VUgras{Pronunco dil konsonanti e digrami}}{\\VUcorrige{13}{12}}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
