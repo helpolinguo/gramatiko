@@ -7745,3 +7745,82 @@ with it, `bytes_un` -> `chars_un`, and says why.
 shorter: `temi/` 172,012 -> 172,011 bytes. The figure itself, 247,486,
 does not move; CLAUDE.md already called it characters. Nothing else
 moves. One witness, 248 -> 249.
+
+## The TABELO's page numbers, against the book
+
+**ONE NUMBER IS WRONG: « PRONUNCO DIL KONSONANTI E DIGRAMI ... 13 ».**
+The chapter's title and its § 3 stand on folio 12, under the end of the
+vowels. 40 entries of the TABELO are a chapter's title word for word,
+and 37 give the folio of that title: « Pronunco dil vokali » 11,
+« Gradi komparala » 31, « Pronomo « lo » » 39… Of the other three,
+« Verbo : » carries no number, and « Vortordino » (100) is a paragraph
+of SINTAXO named like the appendix, whose own entry, 215, is right. The
+third is this one. Confirmed
+on the photographed spreads: spread 115, the TABELO prints « 13 »;
+spread 9, folio 12 carries « PRONUNCO DIL KONSONANTI E DIGRAMI. » and
+« 3. — B = b ». A typo of 1925. It is kept as printed and recorded in
+leaf 229's note, and put to the commissioner with « 12 » as the
+proposal.
+
+**And our link follows the misprint.** `\VUindex` makes each entry a
+link to the folio its number names, so this one opens folio 13, a page
+after the chapter's start. Tried: `\VUcorrige{13}{12}` as the number
+sets « 12 », the link opens folio 12 (`\pdfmatch` and `\numexpr` see
+the set reading), and `tools/tags.py` and the PDF/A pass. Reverted
+until the ruling.
+
+**How the entries were matched.** Each of the 264 `\VUindex` and
+`\VUindexNu` entries was compared with the text of the folio it names,
+taken from the transcription. The macros were dropped, `\VUcorrige`
+was read as set, and words broken at a line's end were joined. The
+first pass lost twelve entries, and the fault was the extractor's,
+not the book's. A title's text came out welded to its letterspacing
+(« 0 70mmgradi komparala »). Pages set without a folio, such as folio
+11, opening the body, were missed. With both fixed, of the 256 entries
+that carry a number:
+
+* **213** are found on the folio they name, word for word.
+* **7** are found one folio off. Six are the book's way: « Koordinala »
+  and « Subordinala » (88, 90) name paragraphs that open « Yen la
+  *koordinal* konjuncioni »; « adavane » (94) is set « (ad)avane »
+  there; « Vortordino » (100) is § 125, « l'ordino » on folio 100;
+  « participi » and « absoluta participo » (112) are § 137, which opens
+  on 112 and names the absolute participle overleaf. The seventh is
+  « Pronunco dil konsonanti e digrami ».
+* **36** do not quote their folio word for word. Most paraphrase it
+  (« Verbo de radiko neverbala »), set a number before an appendix's
+  title (« 1. L'acentizo en Ido »), or give a form with its variant
+  (« ad (a) », § 57: « Ad (o a, kande eufonio permisas… »); one is
+  « od od », the typo of the entry « A word printed twice ». They were
+  scored by the share of their words' stems found on the folio named:
+  28 find them all, « ad (a) » and « od od » have no word long enough
+  to score, and six fall short. Each of the six is the book's way.
+  « Adjektivo qualifikanta e lua plaso » (27) opens the chapter whose
+  « plaso » comes on 30. « Verbo de radiko neverbala » (121) reads
+  « radiko ne esas verbala » there. « 5e Prepoziciono o nombro-nomo
+  kun adjektivo » (168) lacks one word of five. « addope » (94) is set
+  « (ad)dope ». « infinitivi » (112) is § 136, whose infinitives,
+  « pruvir », « pruvor », « existar, existir, existor », fill folio 112
+  without the word. « indikativo (prezenta, pasinta, futura) » (106)
+  has its words on 109, in § 133, but 106 opens § 131, on the tenses
+  kept in indirect speech. Its number is the one already read « 1(6 »,
+  a broken zero (leaf 233's note). Not ruled a typo.
+* The numbers that run backwards follow the book's grouping:
+  « pasiva » 48 after « netransitiva » 51, « ultre » 82 after « trans »
+  224, « imperativo o volitivo » 107 e 110 after 109. Each number of
+  « transitiva » (46 e 51), « reflektiva » (53 e 54) and « imperativo
+  o volitivo » was checked alone.
+
+The limit: an entry whose words are common can find them on a wrong
+folio and pass. The exact match catches a heading quoted whole, as this
+one was, and a paraphrase is only checked word by word.
+
+**Punctuation doubled or clashing, scanned in passing:** none. In
+`gramatiko.md` and in the PDF's text layer, ellipses and « Ex. : » set
+aside, the 18 hits of the one and the 19 of the other (the notices'
+« Sophienstr., 7 ») are all abbreviations followed by a comma or a
+colon: « Progr., VI », « (qual., demons., nedefin., posedala) »,
+« (pron. : bo) ».
+
+**What moved.** Nothing: a comment in the transcription and this entry.
+
