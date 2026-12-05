@@ -197,18 +197,22 @@ def main() -> None:
     L += ['| %s | [../chapitri/%s](../chapitri/%s) |' % (t, h, h)
           for t, h in chapters()]
     unnumbered = [b for b in P if b[0] is None]
-    bytes_un = sum(len(b[4]) for b in unnumbered)
+    # CHARACTERS, NOT BYTES: len() of the text, as Python counts a string.
+    # The index called them « okteti » until 5 December 2026, and the
+    # eighteenth time showed it: « bé » -> « be », one byte less, moved
+    # the figure not at all. Relabelled « signi ».
+    chars_un = sum(len(b[4]) for b in unnumbered)
     chapters_un = sorted({b[2] for b in unnumbered
                           if not any(x[0] is not None and x[1] == b[1]
                                      for x in P)})
     L += ['', '## Pri la numeri dil paragrafi', '',
           'La libro numerizas %d paragrafi, de § %d a § %d, ma **ol ne '
-          'numerizas omno** : %s bloki, %s okteti, ne portas numero, e %d '
+          'numerizas omno** : %s bloki, %s signi, ne portas numero, e %d '
           'chapitri havas nula numero. Pro to la citaji hike uzas la numero '
           'kande ol existas, e la chapitro kun la rango dil bloko kande ol '
           'ne existas.'
           % (len(set(nums)), min(nums), max(nums), f'{len(unnumbered):,}',
-             f'{bytes_un:,}', len(chapters_un)), '',
+             f'{chars_un:,}', len(chapters_un)), '',
           'Chapitri sen numero : %s.' % ', '.join(chapters_un), '',
           '', '']   # the count is filled in below, once the list is known
     quirks = len(absent) + len(twice)
