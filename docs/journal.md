@@ -7075,7 +7075,9 @@ before, the comma's head is as large as the dot of an i, and plain. So
 read: no comma in the print, a typo of the original, not a misreading of
 the transcription. The crease makes it a reading, not a certainty: to be
 confirmed on the 300 dpi scan when it is at hand, which would make it a
-misreading if a comma shows. Set by `\VUcorrige{}{,}` inside the bold
+misreading if a comma shows. [It shows, and not on the scan: on the
+commissioner's close photograph of the page, 5 December 2026. A
+misreading; see « The comma after puêri is printed ».] Set by `\VUcorrige{}{,}` inside the bold
 run; the ruling, and the crease, recorded in leaf 20's note; one witness,
 211 -> 212.
 
@@ -7789,3 +7791,47 @@ reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
 moves. `tools/hbox.txt` unchanged. veraPDF 1a PASS; the checks as on
 `main`. One witness, 249 -> 250.
 
+## The comma after puêri is printed
+
+**THE COMMA IS THERE, UNDER THE CREASE: A MISREADING, NOT A TYPO.** The
+twenty-first time read folio 16's list (leaf 20) as « ... trôno, mêa,
+puêri opi- », the one word without its comma, and the commissioner ruled
+it corrected (« Puêri, opiniôno », above). The reading was made on the
+photographed spread enlarged eight times, with a crease of the page
+crossing the place, and was written down as a reading to be confirmed.
+The scan is still out of reach -- the Drive connector refuses a file of
+167 MB -- and the commissioner photographed the page of the book close
+instead (5 December 2026, 1764 x 824 px, the line « ...ôno, mêa, puêri,
+opi- » on rows 380-489, ascenders to descenders): « There is a comma ».
+
+Measured on that photograph. The crease runs down to the left at about
+one pixel across for two down (fitted on 80 rows clear of the type,
+x = 1343.3 - 0.4955 y). Above the line and below it, 6 px either side
+of that path:
+
+* the crease alone (rows 300-429 and 490-559): dark (grey < 120) over
+  5.5 px of width, its darkest grey 68 (median by row);
+* rows 444-476, just after the « i » of « puêri » and clear of it (the
+  i's last ink is at x 1097-1112, the window starts at 1107-1113): 9.5 px
+  wide, darkest grey 15 -- the letters of « puêri » give 9;
+* the ink in excess of the crease's own lies on rows 434-480; the line's
+  two other commas, after « trôno » and « mêa », lie on 421-478 and
+  431-488, the line sloping down to the right in the photograph.
+
+Type's ink, at a comma's height and depth, where the crease alone is pale
+and thin. The excess comes to a quarter of a whole comma's ink (22,504
+against 96,258 and 96,902, grey below the paper's 214 summed): the rest
+is under the crease's own shadow, or folded into it.
+
+**What changed.** The comma is in the transcription, « mêa, puêri,
+opi- », and `\VUcorrige{}{,}` is gone; the ruling's note in leaf 20 is
+bracketed WITHDRAWN where it is written, and so are the twenty-first
+time in CLAUDE.md and the entry above. The witness is repointed to the
+plain comma, not deleted: the count does not move.
+
+**What moved.** Nothing outside the source. `\VUcorrige` sets its second
+argument, and the comma was set before as it is now: the PDF is the same
+at 100 dpi on every page, and so is its text; `gramatiko.md`, `temi/`,
+`temi/index.md` and `afixi/` byte-identical; anchors, paragraphs, notes
+and blocks unchanged. `tools/hbox.txt`: the same boxes, seven lines
+further down, the note being seven lines longer.
