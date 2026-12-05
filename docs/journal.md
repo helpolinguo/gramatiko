@@ -7746,6 +7746,49 @@ shorter: `temi/` 172,012 -> 172,011 bytes. The figure itself, 247,486,
 does not move; CLAUDE.md already called it characters. Nothing else
 moves. One witness, 248 -> 249.
 
+## A word printed twice
+
+**ONE IN THE WHOLE VOLUME, AND IT IS IN THE TABELO.** A scan for a word
+set twice in a row (« la la », « di di »), a typo the seventh and
+twelfth times' scans did not look for. Two passes:
+
+* `gramatiko.md`, emphasis and links stripped, the text continuous
+  across lines and pages: **62** hits. **10** have a space between the
+  two words, and every one is meant. Seven quote a form and then use the
+  same word: « **tote ne** ne equivalas », « *eble eble* », « la
+  substituco di **o** a **a** », « Il chanjis a *a* sua infinitivo »,
+  « ne ne-utro », « -e e. c. », « -e e semblas ». One is « D. e E. »,
+  two languages. Two are a heading followed by its first word, « VORTO /
+  Vorto », « DERIVADO / Derivado ». **52** have punctuation between,
+  and are all meant too: correlatives and their glosses, « sive...
+  sive », « D. weder... noch »; an example that repeats its word, « Dankez
+  Deo, Deo esez dankata », « en-irar, irar en »; and a sentence that
+  ends on the word the next one opens with, « kam eli. Eli meritis ».
+* The text layer of `gramatiko.pdf`, for what the Markdown does not
+  carry (title pages, TABELO, notices): **14** hits. They are the same
+  ones; the cover's letterspaced lines read letter by letter (three);
+  « exerco X X VI » twice, which is pdftotext guessing a space between
+  two capital X's from their spacing, where pypdf reads « XXVI » and the
+  text layer holds no space; and the TABELO's coordinating
+  conjunctions, folio 227, « **e ed** », then « **od od** ».
+
+**« Od od » is a typo of the print.** The entry names the conjunction by
+its two forms, as « e ed » does above it, and the forms are « o » and
+« od »: folio 89 heads its paragraph « Od, o ». On the photographed
+spread (spread 116, enlarged six times), the print reads « od od », and
+so does the transcription. Recorded in leaf 231's note and put to the
+commissioner, with « o od », like « e ed », as the proposal; RULED the
+same day, the proposal adopted. Set by `\VUcorrige{od}{o}`, the 1925
+reading kept as its first argument.
+
+**What moved.** One line of PDF page 229, at 100 dpi against `main`'s
+build: 136 px, « o od » where « od od » stood, and one leader dot
+more, 49 -> 50; the text layer that line alone. The Markdown and the
+reading page do not carry the TABELO: `gramatiko.md`, `chapitri/`,
+`temi/`, `afixi/` and `index.html` unchanged, and no figure in CLAUDE.md
+moves. `tools/hbox.txt` unchanged. veraPDF 1a PASS; the checks as on
+`main`. One witness, 249 -> 250.
+
 ## The TABELO's page numbers, against the book
 
 **ONE NUMBER IS WRONG: « PRONUNCO DIL KONSONANTI E DIGRAMI ... 13 ».**
@@ -7823,4 +7866,3 @@ colon: « Progr., VI », « (qual., demons., nedefin., posedala) »,
 « (pron. : bo) ».
 
 **What moved.** Nothing: a comment in the transcription and this entry.
-
