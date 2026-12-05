@@ -7964,7 +7964,8 @@ helpo-linguo » ni pluse citis la susteno… ». No appendix bears it.
 Confirmed on the photographed spread (spread 26, the left page): the
 print reads « 7-ma ». Recorded in leaf 50's note and put to the
 commissioner, the proposal « 6-ma », the title left as printed, being
-the article's.
+the article's: RULED the same day, the proposal adopted. Set by
+`\VUcorrige{7}{6}`, the 1925 reading kept as its first argument.
 
 **How the references were read.** Every line of the transcription
 holding « p. N », « pag. N », « pagino N », « § N », « paragrafo N » or
@@ -8012,10 +8013,16 @@ and means that volume's pages. What remains, the book's own:
 Not checked: the references by name alone -- « Videz la sufixo -al »,
 « videz ica », « Videz ye la *verbi reciproka* ».
 
-**What moved.** A comment in the transcription and this entry. The PDF
-built from this branch is identical to `main`'s at 100 dpi on all 236
-pages, and in its text, so `main`'s file is kept; the Markdown, `temi/`,
-`afixi/` and `index.html` unchanged. `tools/hbox.txt`: the same boxes,
-the three that follow leaf 50 in the first part twelve lines further
-down, the note being twelve lines long. The checks: 1 to 7 as on `main`; 8 to 12 raise without the
-scan.
+**What moved.** [Before the ruling: a comment in the transcription and
+this entry. The PDF built from this branch was identical to `main`'s at
+100 dpi on all 236 pages, and in its text, so `main`'s file was kept;
+the Markdown, `temi/`, `afixi/` and `index.html` unchanged.] With
+« 6-ma » set: one line of PDF page 48 at 100 dpi against `main`'s build,
+49 px, the one digit, « 6 » and « 7 » being of a width; the text layer
+that line alone. The one digit in `gramatiko.md`, `chapitri/verbo.md`,
+`temi/infinitivo.md` (the note is quoted there) and `index.html`; no
+figure moves, a digit for a digit. veraPDF 1a PASS. One witness,
+251 -> 252, in CLAUDE.md and README.md. `tools/hbox.txt`: the same
+boxes, the three that follow leaf 50 in the first part thirteen lines
+further down, the note being thirteen lines long. The checks: 1 to 7 as
+on `main`; 8 to 12 raise without the scan.
