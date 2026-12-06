@@ -51,11 +51,15 @@ and the twelve checks run against it:
     make -f build.mk validate # PDF/A-1a, by veraPDF
     make -f build.mk checks   # the twelve checks
 
-Two of them are expected to speak, and a third figure that moves without
-a reason is a defect, not a detail:
+One of them is expected to speak [two until 6 December 2026: check 11
+failed on 5 pages, all under 3.8 mm -- folios 22, 131, 147, 176 and
+183, the worst 3.77 mm -- until four were set on their measured whites
+and leading and the fifth found a weld of the detection: see the
+journal, « Check 11's five pages, 6 December 2026 »], and a second
+figure that moves without a reason is a defect, not a detail:
 
-* **check 11 (carding)** fails on **5** pages, all under 3.8 mm --
-  folios 22, 131, 147, 176 and 183, the worst 3.77 mm;
+* **check 11 (carding)** passes -- on 6 December 2026 its worst drift
+  was 14 px (1.19 mm), folio 63, within its tolerance;
 * **check 10** flags folio **136**, a false alarm: measured on the
   photographed spread on 5 December 2026, its first line is flush, as
   composed, and the detector misses the pale « = » that opens it.
@@ -85,7 +89,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 343 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 349 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

@@ -1820,6 +1820,25 @@ def check_11(pages, r, tol_px=14):
                  'the other, the counts agree by accident — vertical drift '
                  'not measured' % (pg['folio'] or ('f%s' % leaf), k, k + 1))
             continue
+        # A WELD THE WIDTHS DO NOT SEE. Folio 147 was accused of 44 px
+        # (3.77 mm), the worst drift of the book, and it is right: the
+        # descenders of « bar : papero, plumo » touch the ascenders of
+        # « Ta sufixo darfas » under them, and the composed page's detection
+        # makes one band of the two (1075-1148 px); the scan's loses a line
+        # near the foot of the page. 40 for 40, and lines 21 to 30 paired
+        # one apart -- by a whole pitch, 41 px, plus 3. _slipped asks two
+        # consecutive pairs to disagree in width, and « Ta sufixo » against
+        # « plikendo » are both full lines. The composed page's bands are
+        # counted against the transcription's lines, as check 9 does: over
+        # the 151 pages measured, folio 147 alone disagrees, 39 for 40.
+        text_bands = len(cl) - _folio_band(pg, cl)
+        lg_all = [l for l in pg['lines'] if l['text']]
+        if text_bands != len(lg_all):
+            r.warn('folio %s: %d composed lines for %d transcribed — two '
+                 'lines welded on the composed page, the counts agree by '
+                 'accident — vertical drift not measured'
+                 % (pg['folio'] or ('f%s' % leaf), text_bands, len(lg_all)))
+            continue
         examined += 1
         d = np.array([c['y0'] - a['y0'] for a, c in zip(fl, cl)], float)
         res = d - np.median(d)

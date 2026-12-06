@@ -638,8 +638,10 @@ T = [
   "if not raw or not pg['folio']:", 1),
  ('check 10: a line flush right at its recess', 'tools/checks.py',
   "_AU_FER = re.compile(r'\\\\VUauFer\\{([\\d.]+)mm\\}')", 1),
+ # Repointed on 6 December 2026: the regex reads « passes » besides
+ # « fails on **N** pages », and is split over two lines.
  ('verify: checks 10 and 11 held to CLAUDE.md\'s lines', 'tools/verify.py',
-  "fails on \\*\\*(\\d+)\\*\\* pages,", 1),
+  "(?:passes|fails on '", 1),
  # Check 9 paired some pages one line off, and named each pair after the
  # line under it (journal, « Check 9 pairs its lines as they stand »).
  ('check 9: the fit started from the data', 'tools/pair_up.py',
@@ -652,6 +654,21 @@ T = [
   'line_of = {j: (k, lg_band[k]) for k, j in enumerate(text_bands)}', 1),
  ('check 9: a line long enough on both pages', 'tools/checks.py',
   "(larg_c > 0.45 * max(l['x1'] - l['x0'] for l in raw))", 1),
+ # Check 11's five pages (journal, « Check 11's five pages, 6 December
+ # 2026 »): four set on their measured leading, whites and ordinates, the
+ # fifth a weld of the composed page's detection.
+ ('check 11: a welded composed band is not measured', 'tools/checks.py',
+  'if text_bands != len(lg_all):\n            r.warn(\'folio %s: %d composed lines for %d transcribed — two \'', 1),
+ ('folio 131: its own leading, 10.41 pt', 'content/20-part2.tex',
+  '\\VUinterlignePage{10.41pt}\n\n\\VUcontinue\n\\VUgras{bi-,} l\'Akademio (1)', 1),
+ ('folio 176: FINO. from where it stands', 'content/20-part2.tex',
+  '\\VUcentreA{82.21mm}{10.63pt}{-23}{FINO.}', 1),
+ ('folio 183: the rule under its paragraph', 'content/20-part2.tex',
+  '\\VUsaut{0.39mm}\n\\VUfilet{7.9mm}\n\\VUsaut{4.50mm}', 1),
+ ('folio 22: no white between two notes', 'content/10-part1.tex',
+  'samtempe fora e proxima.\n\n(1) Darfas uzesar metafore', 1),
+ ('verify: check 11 expected to pass', 'tools/verify.py',
+  "ok('check 11 passes')", 1),
  ('html.py: the template\'s JavaScript \\d escaped', 'tools/html.py',
   "/^\\\\d+$/", 1),
  ('title of folio 3 compressed', 'content/00-front-matter.tex',

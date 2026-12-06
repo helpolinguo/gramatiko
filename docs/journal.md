@@ -9380,3 +9380,188 @@ Witnesses 338 -> 343: five added, for the starts, the width cost, the
 widths given, the naming by band and the length on both pages. Check 10's
 « no folio removed from a leaf without one » is repointed into
 `_folio_band()`.
+
+---
+
+## Check 11's five pages, 6 December 2026
+
+On the Mac's run, check 11 failed on five pages, all under 3.8 mm: folios
+22, 131, 147, 176 and 183, the worst 3.77 mm. Four of them were the
+volume's, and one was the detector's. Now it fails on none. Its worst
+drift is 14 px (1.19 mm), at folio 63, over 150 pages.
+
+Everything was measured from `scan/cache`, the composed page at 300 dpi
+and the photographed spreads. This container has the scan's pages for
+leaves 8, 39, 52, 134 and 199 only, and none of the five. So
+`tools/baselines.py` and `tools/carding.py` could not run on them;
+`tools/note_white.py`, below, makes the Mac's run the confirmation.
+
+### Folio 176: « FINO. » 83 px low
+
+The page holds the end of the second part's last paragraph, three
+lines, then its note, then « FINO. » alone at mid-page. Paired by rank,
+the note was at -12 px and « FINO. » at +83 px (7.03 mm).
+
+`\VUcentreA` places its line at `#1 - \VUmargeSup` below WHERE IT
+STANDS. Every other use of it stands at the head of its page, where
+that is the top of the text block; so do `\VUnotes`, `\VUsignature` and
+`\VUplancheA`, whose comments say so. This one stands under the text,
+in the reading order. It therefore counted from one leading under the
+baseline of « homi » (1)… ». The vbox began at 442 px, and 89.24 mm,
+which is « FINO. »'s top in the scan's frame (1054 px), set the
+capitals at 1209.
+
+The scan sets them 837 px under the top of « dicar ». The composed
+page's « dicar » is at 287, so the target is 1126 px; the body's offset
+gives the same, 72 px + 1054. Set: **82.21 mm**, the value that gives
+1126 from where the macro stands. Measured after: +0 px.
+
+Tried in thought and abandoned:
+- **moving the line to the head of the page.** « FINO. » would then come
+  before « dicar » in the reading page, the Markdown and the tags.
+- **`\vskip-\pagetotal` inside `\VUcentreA`.** It would change the
+  meaning of every apparatus page's ordinate, since there `\pagetotal`
+  already holds `\topskip`. The value is set on this page alone, and
+  its leaf comment says it is not an ordinate from the edge of the
+  paper.
+
+The note, 12 px high under its rule, is within the tolerance and left
+as it is.
+
+### Folio 183: the rule under its paragraph
+
+The lines above the title were right. The title was at +36 px, the
+subtitle at +19 and the text under them at +12.
+
+Measured on the baselines:
+- **on the photographed spread** (spread 94, at a scale of 2.0 to the
+  scan's: 283 px of the scan from « 16 reguli » to « Ta punto », top to
+  top), from the baseline of « 16 reguli »: the centred rule at
+  22.7 px, the title's baseline at 70.0, the subtitle's at 94.0 and the
+  body's at 141.5;
+- **on the composed page:** 96.0, 177.0, 211.0 and 295.0 px.
+
+1925 draws the rule a line and a tenth under the paragraph and then
+leaves a wide white before the title. We drew it two lines and a third
+under it. The rule therefore stood 50 px (4.22 mm) too far down, and
+the three whites under it were 15, 13 and 10 px short.
+
+Set:
+
+| white | before | after |
+|---|---|---|
+| paragraph to rule | 4.61 mm | 0.39 mm |
+| rule to title | 3.20 mm | 4.50 mm |
+| title to subtitle | 0.87 mm | 2.00 mm |
+| subtitle to text | 3.60 mm | 4.41 mm |
+
+After: title +1 px, subtitle -3, text 0.
+
+The subtitle's size, 5.67 pt, looked too small on the enlarged
+photograph. Measured, it is not: its x-height is 0.58 of the body's.
+
+### Folio 131: a page of its own leading
+
+The lines climbed from +20 px at the head of the page to -30 at its
+foot. That is not the whites but the pitch.
+
+Measured over the 26 body lines whose top is an ascender's, by least
+squares (one offset above the title, one below), the pitch is
+**43.20 px**, residual 1.7 px. On the spread (spread 68), baseline to
+baseline, it is 21.56 and 21.60 px at a scale of 2.00, that is 43.16 and
+43.24. Against 41.47 everywhere else, that gives
+`\VUinterlignePage{10.41pt}`, 43.20 x 72.27/300. Leaf 34 has 10.38.
+
+The body then fell within 2 px, but the notes, which `\VUnotes` places
+at an ordinate, stood 22 px high against it. `align_notes --write` took
+them from 143.55 to 145.42 mm (-22.1 px to -0.1). After: every line
+within ±2 px, except those whose top is an x-height (-6 to -10, as on
+every page).
+
+### Folio 22: no white between two notes
+
+The block of notes opens on the end of folio 21's note, then this
+page's note (1). The transcription set a `\VUblancAlinea` between them
+(since 11 August), and the composed page put 41 px between those two
+note lines where its notes are 33 apart. The scan's notes are 33 px
+apart there, as everywhere in the block: 1567 to 1861, 32.7 px a line.
+That is what the journal found at leaf 34: « le fac-similé ne laisse
+aucun blanc entre deux notes ». Taken out. After: note (1)'s three
+lines at +1, +9 (a top that is an ascender's) and +4.
+
+**The same white stands in three other blocks of notes, not changed:**
+- **folio 13**, before « Yen la motivi », inside note (1). The scan's
+  tops leave no white there, but the composed page's band tops do not
+  bear the same reading.
+- **folio 21**, before « Se o sola suficas », inside note (1). The scan
+  lost a line there, but its two lines across the gap are 74 px apart,
+  2 x 32.7 + 8.6: 1925 has the white. Kept.
+- **folio 23**, before note (2). The scan's two lines across it are
+  67 px apart, against 74 on the composed page. 1925 has no white
+  there. The page is not measured by check 11, since its scan lost a
+  line, and its notes as a whole stand some 14 px low.
+
+These are left for the baselines on the scan's pages, by
+`tools/note_white.py`.
+
+### Folio 147: a weld, and the page right
+
+Paired by rank, lines 21 to 30 were 44 px low: one pitch, 41, plus 3.
+
+The composed page is right. The descenders of « *bar* : *papero,
+plumo,* e. c. » touch the ascenders of « Ta sufixo darfas » under them,
+and the detection makes one band of the two (1075-1148 px, 73 px
+high). `_split_bands` finds the split but refuses it, the short line's
+ink being under 40 % of the median. The scan's detection loses a line
+near the foot of the page. That makes 40 for 40.
+
+`_slipped`, written for folio 195, did not see it: it asks two
+consecutive pairs to disagree in width, and « Ta sufixo » against
+« plikendo » are both full lines.
+
+Check 11 now counts the composed page's bands, the folio aside, against
+the transcription's lines, as check 9 does. Over the 151 pages it
+measured, folio 147 alone disagrees, 39 for 40. It is now said not
+measurable rather than accused.
+
+Tried in thought and abandoned: pairing check 11's lines with
+`pair_up`, as check 9 now does. `pair_up` fits a scale, which absorbs a
+uniform drift like folio 131's. Its 16 px gap leaves unpaired the lines
+that stand far from their place, like « FINO. ». Both are what check
+11 exists to see.
+
+### align_notes' four pages
+
+From the cache, before anything else on this branch, `align_notes
+--write` set four blocks of notes. A second pass gives every one within
+0.2 px.
+
+| folio | gap | before | after |
+|---|---|---|---|
+| 199 | -10.0 px | 140.72 mm | 141.57 mm |
+| 203 | -11.7 px | 123.02 mm | 124.01 mm |
+| 214 | +6.7 px | 100.67 mm | 100.11 mm |
+| 217 | +4.8 px | 108.12 mm | 107.71 mm |
+
+### After
+
+- **Check 11:** 0 failures, worst drift 14 px (1.19 mm, folio 63) over
+  150 pages; folio 147 is said not measurable.
+- **Check 9:** five pages that left lines unmatched now pair whole:
+  folios 131 (3 lines), 176, 183, 214 and 217 (1 each). Its weight notes
+  do not change.
+- **Checks 10 and 12:** unchanged.
+- **The produced files:** identical; only the PDF moves. The
+  overfull-box inventory, `tools/hbox.txt`, moves only in its line
+  numbers.
+- **`verify`:** veraPDF 1a PASS; checks 1 to 7 as on `main`; 8 raises;
+  9 to 12 on the cache alone, NOT CHECKED, with 0, 2, 0 and 3 failures.
+  Run on a canned with-scan output, it says check 11 passes, and fails
+  when one FAILED line is put back.
+
+`CLAUDE.md`'s line for check 11 now reads « passes », and `verify`
+reads either form.
+
+Witnesses 343 -> 349: six added, for the guard, the four pages and
+`verify`'s « passes ». The witness of `verify`'s check 11 regex is
+repointed, the regex being split over two lines.
