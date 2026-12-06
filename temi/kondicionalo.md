@@ -32,7 +32,7 @@ Partikulare, l'imperativo (o plu juste *volitivo*) indikas sempre intenco o dezi
 
 ## § 132 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 
-Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo),ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
+Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo), ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
 
 Remarkez, en la lasta exemplo, ke se tradukas la Franca konjunciono *que* di : *il serait plus aimable* **que** *vous écriviez* *vous-même*, e. c., de quo rezultas ke la kondicionalo esas substitucata en Ido al subjuntivo di la Franca. Vu facus kulpo, se vu tradukus o : **esus plu afabla ke vu skribas,** o : **esus plu afabla ke vu skribus** o **skribez.** Memorez bone ta exemplo ed imitez lu omnafoye, kande *que* povos chanjesar a *se*.
 
@@ -52,7 +52,7 @@ Tale ordinante la vorti dil exemplo : **se vu skribus ipsa,** **ke vu aceptas 
 
 ## § 134 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 
-134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle scrait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
+134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle serait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
 
 ## § 135 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 
