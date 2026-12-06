@@ -303,7 +303,7 @@ Ultre ta primitiv adverbi di maniero, Ido havas mult altri derivita o kompozita,
 
 **Afrankite** = (de *afrankar, afrankita*) : **la sendo kustos** **de vu tri franki** (kun la afranko) **afrankite.**
 
-**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance) : **Marchar retroe esas kontrenatura e nefacila** (2).
+**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance : **Marchar retroe esas kontrenatura e nefacila** (2).
 
 > (2) **Retroe** (komp. *troe*) trovesas en « Dictionnaire Français-Ido », p. 463 : *reculons* (à), **retroe**, e 2 linei plu supre on devas lektar anke *retroe* por « en reculant », vice *retro* qua esas imprimeroro.
 

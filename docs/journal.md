@@ -8630,3 +8630,10 @@ the doubtful letters enlarged five times.
   and « u » upright with their serifs, like the « l » of « Latina » -- the
   gender vowel set apart as « **icu, ecu, ocu** » are. Corrected in the
   transcription.
+* **Folio 66, « Retroe (de la prefixo *retro*) = per iro inversa del
+  avanco, / desavance) : »** -- a « ) » that closes nothing, clear on the
+  spread: the one bracket of the two lines is closed after « *retro* ».
+  Taken out rather than a bracket opened, which would have wanted the
+  comma replaced too: two glosses separated by a comma, « per » and a noun
+  and then the adverb, as in « **Itere** (de *iterar*) = per itero,
+  iterante. » a few lines up. Ruled corrected: `\VUcorrige{)}{}`.
