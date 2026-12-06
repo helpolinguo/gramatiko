@@ -31,7 +31,7 @@ Kande **au**, **eu** formacanta diftongo (4) renkontresas kom silabo prelasta, l
 
 > (4) Videz p. 12, ye la 2-ma alineo.
 
-En la nombri, inter 20 e 100, la acento restas sur la radiko *du*, *tri*, *quar* e. c. Ex. : **dûa-dek** (o **dûadek**), **trîa-dek** (o **trîadek**), **quâra-dek** (o **quâradek**), e. c. — Komprenebla en **dek-e-un, dek-e-du, dek-e-tri**, e. c. ne la konjunciono *e*, ma la nombro *dek* esas acentizata.
+En la nombri, inter 20 e 100, la acento restas sur la radiko *du*, *tri*, *quar* e. c. Ex. : **dûa-dek** (o **dûadek**), **trîa-dek** (o **trîadek**), **quâra-dek** (o **quâradek**), e. c. — Kompreneble en **dek-e-un, dek-e-du, dek-e-tri**, e. c. ne la konjunciono *e*, ma la nombro *dek* esas acentizata.
 
 La monosilabi darfas esar acentizata o ne (tam en prozo kam en poezio) segun la kuntexto e l'intenco dil autoro (1).
 

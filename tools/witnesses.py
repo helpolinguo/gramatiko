@@ -294,7 +294,9 @@ T = [
  ("ruling: nine \\cc the words' own hyphens, part 2", 'content/20-part2.tex',
   'la substituco dil Ido-\\nl', 1),
  ('page: a compound broken at its hyphen is one word, an affix is not', 'tools/html.py',
-  'def compound_break(h):', 1),
+  "def compound_break(h, rest=''):", 1),
+ ('page: a bold compound alone on its line runs on in the same emphasis', 'tools/html.py',
+  "return rest.lstrip().startswith(same.get(m.group(2), ()))", 1),
  ('preamble: the word space of a title line, widened by measure', 'preamble.tex',
   '\\newcommand{\\VUespaceMots}[2]', 1),
  ('title page: the title, a narrow face, open-spaced', 'content/00-front-matter.tex',
@@ -392,6 +394,31 @@ T = [
  # call »).
  ('brackets: folio 120, « pordo gardenala) (3). »', 'content/20-part2.tex',
   '\\VUgras{pordo gardenala}\\VUcorrige{}{)} (3).', 1),
+ # Folios 17, 95, 96: MISREADINGS found checking the book's numbers
+ # (docs/journal.md, « The book's numbers »), each on its spread.
+ ('misreading: folio 17, « Kompreneble en », the adverb', 'content/10-part1.tex',
+  'e. c. --- Kompreneble en\\nl', 1),
+ ('misreading: folio 95, note (1), « Kompreneble la acento »', 'content/10-part1.tex',
+  '(1) Kompreneble la acento tonika', 1),
+ ("misreading: folio 95, « dek-e-un », the hyphen the word's own", 'content/10-part1.tex',
+  '\\VUgras{dek-}\\nl\n\\VUgras{e-un, dek-e-du', 1),
+ ('misreading: folio 96, note (1), the first motive « 1. »', 'content/10-part1.tex',
+  '1. Ica aranjo konservas', 1),
+ # Folio 98: two numbers of the print ruled corrected (docs/journal.md,
+ # « The book's numbers »).
+ ('typo: folio 98, 246 read « duacent e quaradek e sis »', 'content/10-part1.tex',
+  'per duacent \\VUcorrige{a}{e} quaradek e sis}', 1),
+ ('typo: folio 98, « micentope (kinadekope) », fifty', 'content/10-part1.tex',
+  '(\\VUcorrige{dek e kinope}{kinadekope})', 1),
+ # Folio 96: « = 3,14159... » opened its line on nothing; ruled « π ».
+ ('ruling: folio 96, « π = 3,14159... »', 'content/10-part1.tex',
+  '\\VUcorrige{}{π} = 3,14159...', 1),
+ ("preamble: « π » drawn from mathdesign's Charter italic", 'preamble.tex',
+  '\\DeclareUnicodeCharacter{03C0}{\\VUpi}', 1),
+ ("PDF/A-1: π's metric, its width the Type 1 program's", 'fonts/vupi.pl',
+  '(CHARWD R 0.707)', 1),
+ ("PDF/A-1: π's metric, made at every build", 'build.mk',
+  'pltotf fonts/vupi.pl vupi.tfm', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

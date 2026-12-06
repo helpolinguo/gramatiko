@@ -32,9 +32,9 @@ e. c. On vidas, ke en l'unesma kolumno existas nula koincido inter la *nombro* i
 
 Omna altra nombri, quin on nomizas kompozita, esas expresata per la moyeno di la simpla nombri, segun la maniero sequanta :
 
-1e Se li konstitucas adiciono, on indikas olu per *e* : **deke-un, dek-e-du, dek-e-tri, dek-e-quar**, e. c., o **dek e un, dek** **e du, dek e tri**, e. c. (1).
+1e Se li konstitucas adiciono, on indikas olu per *e* : **dek-e-un, dek-e-du, dek-e-tri, dek-e-quar**, e. c., o **dek e un, dek** **e du, dek e tri**, e. c. (1).
 
-> (1) Komprenebla la acento tonika esas nek sur *e*, nek sur *a*, ma sur la nombral silabo (*un, du, tri, dek* e. c.) dil unesma elemento.
+> (1) Kompreneble la acento tonika esas nek sur *e*, nek sur *a*, ma sur la nombral silabo (*un, du, tri, dek* e. c.) dil unesma elemento.
 
 2e Se li konstitucas multipliko on indikas olu per *a* ye la fino dil unesma nombro : **dua-dek** (20); **tria-dek** (30); **quara-dek** (40); **kina-dek** (50), e. c., o **duadek, triadek,** **quaradek**, e. c.
 
@@ -52,7 +52,7 @@ Remarki : 1a. Super la mili, on sequos la kustumo enuncar la nombri dil mili, 
 
 La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia sucedanta cifri. Ol konvenas precipue por la decimala nombri longa o senfina, exemple :
 
-= 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
+π = 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
 
 3a. On povos sempre, quale nun, substantivigar la nombro-nomi, tam en pluralo kam en singularo : *dekeduo, dekedui; duadeko, duadeki* (1).
 
@@ -60,7 +60,7 @@ La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia
 >
 > Cetere sur la 38 pagino dil sama numero trovesas la *motivi* qui inspiris la sistemo propozita al Akademio ed aceptita da olu :
 >
-> I. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.
+> 1. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.
 >
 > 2. Ol impedas omna (mem semblanta) dusencesi quin on objecionis a la nuna sistemo : mem ti qui esus tentata intermixar *tri dek* e *dektri* ne povos miskomprenar *triadek* e *dek e tri*.
 >
@@ -100,11 +100,11 @@ Por enuncar fraciono komplikita, on obtenas plu granda klareso uzante la prepozi
 
 120. — La *nombro dil foyi* indikesas per la radiko **foy** generale sequata dal adverbal dezinenco **e** : **dufoye**; o, se konvenas, dal dezinenco **a** : **trifoya voko** = *voko repetita* *3 foyi.*
 
-Notez bone, ke la Franca vorto « fois » ne tradukesas per *foy* ma per *opl* en la senco multiplikanta : **triople quar** **esas dekedu** (*3 fois 4 font 12*). On darfas anke uzar la prepoziciono **per**, precipue kande la nombri esas kelke komplikita: **okadek e tri per duacent a quaradek e sis**=83×246. Plu simpla enunco : *ok, tri per du, quar, sis*.
+Notez bone, ke la Franca vorto « fois » ne tradukesas per *foy* ma per *opl* en la senco multiplikanta : **triople quar** **esas dekedu** (*3 fois 4 font 12*). On darfas anke uzar la prepoziciono **per**, precipue kande la nombri esas kelke komplikita: **okadek e tri per duacent e quaradek e sis**=83×246. Plu simpla enunco : *ok, tri per du, quar, sis*.
 
 121. — L'expresuri **distributiva** obtenesas per la sufixo **op**, sequata dal dezinenco konvenanta : **duope** = per rangi o serii de *du*; **triope** = per rangi o serii de *tri*, e. c. **Unope,** un separite, aparte, **single. La soldati marchas quarope.** — **Se li formacos rangi duopa e ne quaropa, lia defilo duros** **duople plu longe.** — **Marchez unope.**
 
-La questional adverbo korespondanta esas **quantope :** **quantope vu vendas la nuci** (quantanombre per un foyo?) **centope** o **micentope** (dek e kinope). On darfas anke dicar : **pokope, multope** = *ye mikra quanti, ye granda quanti* (2).
+La questional adverbo korespondanta esas **quantope :** **quantope vu vendas la nuci** (quantanombre per un foyo?) **centope** o **micentope** (kinadekope). On darfas anke dicar : **pokope, multope** = *ye mikra quanti, ye granda quanti* (2).
 
 > (2) Evitez sorge uzar la sufixo distributiva **op** en senco kolektala por qua ol esas neutila, la kardinal adverbo suficante. Dicar : **Ta du** **amiki promenas sempre duope** esus tam kontrelogika kam dicar France ...*se promènent toujours deux à deux*. Quale li povus facar ico, nam *li esas nur du?*
 
