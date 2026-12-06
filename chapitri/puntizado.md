@@ -41,7 +41,7 @@ En matematiko, en la nombri decimala, la *integri* separesas de la *decimali* pe
 
 *Punto-komo* (;) uzesas por separar propozicioni o frazi gramatikale nedependanta, ma ligita per la senco.
 
-*Bi-punto* (:) uzesas por anuncar expliko : ol dikas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
+*Bi-punto* (:) uzesas por anuncar expliko : ol dicas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
 
 *Puntaro* (...) indikas interrupto di la frazo, sive da altra parolanto, sive da la parolanto ipsa, qua haltas por retenar o chanjar l'expreso di sua penso. La Germani uzas vice to la *Gedankenstrich* (vortope : *penso-streko*) ma to esas mala uzado, nam la *streko* havas altra senco e necesa uzado. (Vid. p. 221).
 

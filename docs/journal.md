@@ -8456,3 +8456,6 @@ the doubtful letters enlarged five times.
 * **Folio 216, « nur da adverbo relanta la verbo »** -- the syllable -at-
   dropped; no « relar » in Ido, « relatanta » 11 times. Ruled corrected:
   `\VUcorrige{relanta}{relatanta}`.
+* **Folio 219, « Bi-punto (:) … ol dikas, ke »** -- a k for a c; no «
+  dikar » in Ido, the forms of « dicar » 382 times. Ruled corrected:
+  `\VUcorrige{dikas}{dicas}`.
