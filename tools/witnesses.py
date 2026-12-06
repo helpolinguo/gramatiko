@@ -509,6 +509,8 @@ T = [
   'nam E. dicas \\textit{by}', 1),
  ("ruling: folio 107, « (quale en l'indikativo), ma »", 'content/10-part1.tex',
   "(quale en l'indikativo),\\VUcorrige{}{ }ma kom", 1),
+ ('ruling: folio 139, « ma nur -a. Ex. : »', 'content/20-part2.tex',
+  'ma nur \\textit{\\VUcorrige{a-}{-a}}\\VUcorrige{}{.} Ex. :', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

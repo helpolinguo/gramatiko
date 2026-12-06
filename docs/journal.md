@@ -8686,3 +8686,12 @@ the doubtful letters enlarged five times.
   compositor left out. Scanned for, a comma followed straight by a letter
   is this one alone in the transcription. Ruled corrected:
   `),\VUcorrige{}{ }ma`, as folio 16's « en -ar » was given its space.
+* **Folio 139, « ordinare on ne uzas *-ala*, ma nur *a-* Ex. : omnadia,
+  singladia … »** -- two faults of the print, clear on the spread
+  enlarged seven times: the ending set with its hyphen after it, where the
+  same sentence writes « *-ala* » hyphen first -- compounds take not
+  *-ala* but plain *-a*, *omnadia*, *internaciona* --; and no stop before
+  « Ex. : », which every other « Ex. : » of the book has a mark before («
+  …to. Ex. : », « …e. c. Ex. : », « …o). Ex. : »). Ruled corrected, « ma
+  nur *-a*. Ex. : »: `\textit{\VUcorrige{a-}{-a}}\VUcorrige{}{.}`, the
+  ending italic as printed, the stop roman.
