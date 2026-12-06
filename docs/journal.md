@@ -8517,3 +8517,10 @@ the doubtful letters enlarged five times.
   contact, an r added; « kontrakto » here alone, « kontakt- » three times,
   of things touching. The r clean, enlarged four times. Ruled corrected:
   `\VUcorrige{kontrakto}{kontakto}`.
+* **Folio 145, « la tristiganta novajo quan vu savigas da me »** -- the
+  list read « da » as a slip for « a me ». It is the book's own rule for
+  *-ig-* with a transitive root, ten pages on: « vidigar ulo da ulu =
+  *igar, ke ulo videsez da ulu* » (folio 155), « me sendigos a vu ta libro
+  da Petrus », « me vidigis mea domo da Ioannes » (folio 156) -- the news
+  made known *by* me. **Kept as printed**; « a me », the commissioner
+  adds, would be an error.
