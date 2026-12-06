@@ -9132,6 +9132,10 @@ that line and check 10's folio from CLAUDE.md, rather than keeping its own
 **To confirm on the Mac, with the whole scan.** `_core_x0()` reads the
 page's image, and here only five leaves had one. `make -f build.mk verify`
 there is the with-scan branch's first run on real ground.
+[Confirmed the same evening: checks 8 to 12 ran on this branch, on the
+Mac, with the whole scan. See « Confirmed on the Mac » below. `make
+verify` itself did not run there: its with-scan branch read that output
+here.]
 
 **Not done, and why.**
 - **The other four pages over `align_notes`' 4 px threshold** (folios 199,
@@ -9160,3 +9164,67 @@ Witnesses 331 -> 338, seven added: folio 130's ordinate, the four
 detectors, the leaf without a folio, `verify` reading CLAUDE.md. The PDF
 differs on page 132 alone; `gramatiko.md`, `temi/`, `afixi/` and the page
 do not move.
+
+### Confirmed on the Mac
+
+The commissioner ran `tools/checks.py 8 9 10 11 12` on this branch, at
+08bf2c9, with the whole scan:
+- check 8: 236 juxtapositions;
+- check 9: silent;
+- check 10: folio 136 alone;
+- check 11 on the **5 pages**, folios 22, 131, 147, 176 and 183, the worst
+  3.77 mm at folio 147. Folio 195 is now the note of the slip, so 151
+  pages are measured where there were 152;
+- check 12: silent, 123 pages judged. Folios 29, 139, 159, 161 and 171
+  are « not judged », for a stray trace in the margin, as in the first
+  run.
+
+Compared line for line with the first run, the failures are the first run's
+17 less exactly those fixed here. The notes go 1243 -> 1246:
+- check 10, two fewer. Folios f8, f9 and f15 now have their endings
+  verified, and folio f9's line 28 newly asks to be looked at. Folio
+  f238's count reads 26 composed lines where it read 25: its first band
+  is no longer dropped as a folio it does not have.
+- check 11, one more: folio 195.
+- check 9, four more, all on folio 130 (below).
+
+Checks 1 to 7 ran here on the branch. Joined to the Mac's 8 to 12, they
+went through `verify`'s with-scan branch, as above. Nothing differs from
+what CLAUDE.md writes down.
+
+**Check 9 pairs some pages one line off.** Folio 130's notes under check
+9 went from 10 to 14, one pair at +722 % and the next at -86 %. Check 9
+matches the lines by POSITION (`pair_up.matched`); check 11 matches them by
+rank. Folio 130 by rank, the folio aside: every composed line falls 71-89
+px below its facsimile line, so the pairing is right. Check 9 pairs
+facsimile line k with composed line k+1 on 28 of its 36 pairs. It set
+« sam-centra … (Progreso, » against « III, 2.) », and so gives +722 %
+and -86 %.
+
+It did the same before the notes were moved: the 10 notes it gave there
+were the same noise.
+
+Over the book, take the 147 pages where pairing by rank is clean: equal
+counts, and every line within 20 px of the median offset, the folio
+aside. Check 9 pairs 137 of them the same way and 10 otherwise:
+
+| folio | pairs off rank |
+|------:|---------------:|
+| 37    | 2 of 33        |
+| 119   | 19 of 42       |
+| 130   | 28 of 36       |
+| 132   | 11 of 30       |
+| 188   | 28 of 36       |
+| 205   | 18 of 30       |
+| 219   | 25 of 33       |
+| 226   | 12 of 33       |
+| 227   | 5 of 35        |
+| 228   | 10 of 33       |
+
+It also names each line by its rank among the PAIRS: `txt[k]` for the
+quoted text, `lg[k]` for the size group. So on a page with an unmatched
+line, the text quoted and the group it is judged in can be another
+line's.
+
+Check 9 only notes, and it is held to no figure; nothing above moves.
+Not corrected on this branch.
