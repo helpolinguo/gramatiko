@@ -8606,3 +8606,12 @@ the doubtful letters enlarged five times.
   full page of its flexion; « 293-294 », what Beaufront paraphrases,
   would change two. The likeliest end, not one the scans prove. Ruled
   corrected: `293-\VUcorrige{599}{299}`.
+* **The back cover, « *Vollständiges Wurzelwörterbuch Ido-Deutsch* …
+  bindita fr. Suisa 4.50 plus afranko; broshita fr. Suisa 5.50 »** -- the
+  bound copy cheaper than the paperback, where the *Taschenwörterbuch* on
+  the next line has them the usual way round (« brosh. fr. S. 2.50; bind.
+  fr. S. 3.00 »). As printed on the photographed back cover (spread 120).
+  A bookseller's price, not Beaufront's text, which nothing in the book
+  can check; and a fault, if it is one, that cannot be placed -- the words
+  swapped or the figures, with « plus afranko » standing by the bound copy
+  alone. **Kept as printed**, a leaf note recording the inversion.
