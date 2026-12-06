@@ -507,6 +507,8 @@ T = [
   '\\textit{ma (anke).}\\VUcorrige{ »}{} La du parti', 1),
  ('misreading: folio 73, note (2), « nam E. dicas by »', 'content/10-part1.tex',
   'nam E. dicas \\textit{by}', 1),
+ ("ruling: folio 107, « (quale en l'indikativo), ma »", 'content/10-part1.tex',
+  "(quale en l'indikativo),\\VUcorrige{}{ }ma kom", 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

@@ -8681,3 +8681,8 @@ the doubtful letters enlarged five times.
   the transcription; the tenth of the list. A smear that lengthens a stop
   into a comma is the stain of folios 54 and 56 again: the photograph
   shows the ink and the dirt as one.
+* **Folio 107, « (quale en l'indikativo),ma kom plu o min dubebla »** --
+  no space after the comma, in a full justified line: a space the
+  compositor left out. Scanned for, a comma followed straight by a letter
+  is this one alone in the transcription. Ruled corrected:
+  `),\VUcorrige{}{ }ma`, as folio 16's « en -ar » was given its space.
