@@ -2457,10 +2457,10 @@ function findAnchor(h){
  if(el)return el;
  var t=[].slice.call(document.querySelectorAll('[id]'));
  for(i=0;i<t.length;i++){x=t[i].id;
-  if(x.indexOf(id+'-')===0&&!/^\d+$/.test(x.slice(id.length+1)))return t[i];}
- var nu=id.replace(/-\d+$/,'');
+  if(x.indexOf(id+'-')===0&&!/^\\d+$/.test(x.slice(id.length+1)))return t[i];}
+ var nu=id.replace(/-\\d+$/,'');
  for(i=0;i<t.length;i++){x=t[i].id;
-  if(x===nu||x.replace(/-\d+$/,'')===nu)return t[i];}
+  if(x===nu||x.replace(/-\\d+$/,'')===nu)return t[i];}
  /* THE SHORTENED anchor. The day the detection of headwords stopped
     taking example sentences for entries, twenty-four addresses
     disappeared, and three grew shorter:

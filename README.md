@@ -25,6 +25,8 @@ main.tex             the volume: one \input per part
 preamble.tex         every setting and every macro, each justified by measurement
 content/*.tex        the transcription itself — the source of everything
 build.mk             make -f build.mk           -> gramatiko.pdf
+                     make -f build.mk all       -> it, and everything generated
+                     make -f build.mk verify    -> every check, against CLAUDE.md
                      make -f build.mk checks    -> the checks
 index.html           the reading page      }  generated: see below
 gramatiko.md         the book laid flat    }
@@ -38,6 +40,13 @@ docs/transcription-brief.md  how a leaf is surveyed
 ```
 
 ## Building
+
+```sh
+make -f build.mk all             # all of what follows but the checks
+make -f build.mk verify          # the checks, held to the figures CLAUDE.md writes down
+```
+
+Or one step at a time:
 
 ```sh
 make -f build.mk                 # gramatiko.pdf
@@ -198,7 +207,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **324** witnesses.
+It exits non-zero if any fix has gone missing. It checks **331** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

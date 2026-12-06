@@ -18,7 +18,8 @@ vupi.tfm
 scan/
 
 # What the checks write out for the eye: juxtapositions at 300 dpi, ink
-# renderings. Rebuilt by `make -f build.mk controles`.
+# renderings. Rebuilt by `make -f build.mk checks` (this said « controles »,
+# the French name of the target dfab5b7 renamed, until 6 December 2026).
 checks/
 
 # veraPDF and its dependencies, fetched by Maven for « make -f build.mk
