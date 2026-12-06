@@ -8545,3 +8545,8 @@ the doubtful letters enlarged five times.
   »** -- « od », or, for « ad », to: one speaks to someone; the book's own
   « voko od interpelo » two lines up is the « od » it means. A clean round
   o, enlarged six times. Ruled corrected: `\VUcorrige{od}{ad}`.
+* **Folio 73, note (2), « The governement of the people by the people »**
+  -- Lincoln's English with the French « gouvernement » crossed into it,
+  the kind of the foreign words ruled on 27 November (« Foreign words
+  misformed in the print »). Clean, enlarged six times. Ruled corrected:
+  `\VUcorrige{governement}{government}`.
