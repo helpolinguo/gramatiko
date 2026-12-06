@@ -55,12 +55,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,504 bytes
-    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,045 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
-    python3 tools/witnesses.py        # 269 witnesses, exits non-zero if one is lost
+    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
+    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,055 bytes
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
+    python3 tools/witnesses.py        # 315 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-FOUR TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-FIVE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -512,6 +512,30 @@ address moves, the page giving paragraphs none; `temi/` and `afixi/`
 unchanged; two lines of one PDF page. See the journal, « Exemple : π,
 one paragraph ».
 
+**THE THIRTY-FIFTH TIME, a second list of typos, item by item.** On 6
+December 2026 the commissioner brought fifty-one items another AI had
+drawn from the PDF, and ruled on each against the photographed spreads,
+the book, and where it could the sources the book quotes -- Meillet 1908
+for « p. 293-299 », *Progreso* VII, 484 for a quotation mark that closed
+nothing. 30 ruled corrected, and two foreign words found on the way, set
+by 38 `\VUcorrige` -- « Voronej », « sufixi », « helpolinguo », « ta
+litero » twice, « prepozicioni » twice, « although, though », « amasteis,
+habéis », « ausser wenn », « exceptuando si »…; 5 kept -- « nomizat »,
+« plenaghulo », Jespersen's « ultree », « savigas da me », the back
+cover's prices; 6 settled before. **And twelve readings were OURS**, the
+print right: five plain misreadings (« komprenebla », « sufikas »,
+« sufias », « konvena- / nanta », « ayez ») and seven where the
+photograph hid the letter -- the blur at the gutter (« saligebla »),
+stains (« d'uzo », « elu »), a smear (« E, »), a lost hairline
+(« scrait », and folio 156's « scndar » and « Icannes », ruled typos on
+27 November, whose two `\VUcorrige` are gone). A letter that lacks a
+stroke on the photograph is not a typo until the book has been seen.
+495,504 → 495,517 bytes in `gramatiko.md`, 179,045 → 179,055 in `temi/`,
+`temi/index.md`'s unnumbered blocks 247,486 → 247,493 characters, 133,595
+→ 133,596 in `afixi/`; anchors, paragraphs, notes and blocks unchanged;
+soft hyphens 908 unchanged; witnesses 269 → 315; one or two lines of each
+of 37 PDF pages. See the journal, « The second typo list ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -568,7 +592,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 140 paragraphs carry a
-number; 736 blocks and 247,486 characters carry none (the figure moves with
+number; 736 blocks and 247,493 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 26 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

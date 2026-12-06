@@ -8730,3 +8730,44 @@ the doubtful letters enlarged five times.
   change that gives Spanish. Ruled corrected, both:
   `\VUcorrige{ausserwenn}{ausser wenn}`,
   `\VUcorrige{exceptuado}{exceptuando}`, italic as printed.
+
+### What moved
+
+**TWELVE OF THE READINGS PUT IN DOUBT WERE OURS, AND SEVEN OF THEM THE
+PHOTOGRAPH'S DAMAGE.** Of the fifty-one items, 30 ruled corrected, 5 kept,
+10 misreadings of the transcription, 6 settled before; found on the way,
+folio 90's « ausserwenn » and « exceptuado si », ruled corrected, and
+folio 156's « scndar » and « Icannes », typos ruled on 27 November from
+the photographs, which the book prints whole. Every letter the photograph
+showed without a stroke -- the e's bar in « scrait » and « scndar », the
+o's right side in « Icannes » -- the book prints whole; a stain
+(« d'uzo », « elu »), a smear (« E, ») and the blur at the gutter
+(« saligebla ») hid four more. A letter that lacks a stroke on the
+photograph is not a typo until the book has been seen. And one judgment of
+« the book's way » made from the page alone, folio 67's « (anke). » »,
+fell when the commissioner read its source (*Progreso* VII, 484): the
+quotations of folios 49, 57, 145, 153-154 and 217 were judged the same
+way, and their sources have not been read.
+
+From `main` (585e2ca) to the end of the list:
+
+* `gramatiko.md` 495,504 → 495,517 bytes; `temi/` 179,045 → 179,055
+  (« infinitivo », « kondicionalo », « participo », « pasivo »);
+  `temi/index.md`'s unnumbered blocks 247,486 → 247,493 characters;
+  `afixi/` 133,595 → 133,596 (« -al- », « -ig- », « -iz- »); 21 files of
+  `chapitri/`.
+* Anchors 868, paragraphs 1230, notes 412, blocks 1730: unchanged. Soft
+  hyphens 908: unchanged.
+* `\VUcorrige` in the text, comments aside, 216 → 252: 38 set, two of 27
+  November's taken out. Witnesses 269 → 315, none deleted.
+* The PDF: 37 pages differ from `main`'s, one or two lines each -- 10, 16,
+  29, 32, 33, 34, 39, 45, 56, 58, 60, 68, 69, 75, 76, 83, 88, 92, 93, 105,
+  108, 109, 112, 115, 123, 141, 159, 165, 189, 201, 207, 208, 211, 218,
+  221, 223 and 227 -- each the page of an item, and no other. The same
+  overfull boxes. veraPDF 1a PASS; checks 1 to 7 as on `main`, 8 to 12
+  raise without the scan.
+* Two commit messages of this list say what is not so. c60a43c's « one
+  line each of seven PDF pages » was six: 32, 33, 34, 88, 115 and 159.
+  f0d7c1e's « tools/hbox.txt: line numbers only »: `tools/hbox.txt` did
+  not change in that commit. A commit message cannot be corrected where it
+  is written; it is corrected here.
