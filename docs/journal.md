@@ -8235,7 +8235,9 @@ the thirty-second time there.
 
 **« π », ruled the same day.** The commissioner: « Put the pi symbol
 before ». Set by `\VUcorrige{}{π} = 3,14159...`, the line opening on
-nothing when the macro gives `#1`, as in 1925; the character is the
+nothing when the macro gives `#1`, as in 1925 [not as in 1925, which
+leaves a white there: `\VUcorrige{\hphantom{π}}{π}` since « Exemple : π,
+one paragraph »]; the character is the
 transcription's, and `\VUpi` in the preamble draws it
 (`\DeclareUnicodeCharacter{03C0}`). XCharter has no Greek. Its design
 is Bitstream Charter's, and so is mathdesign's Charter math: its UPRIGHT
@@ -8309,3 +8311,52 @@ What moved: `temi/pasivo.md` 41 -> 63 blocks, 22,614 -> 29,648 bytes;
 eight topics, the index's unnumbered figure (247,486 characters),
 `gramatiko.md`, `chapitri/`, `afixi/`, `index.html` and the PDF
 unchanged. README's table, 41 -> 63. One witness, the term, 267 -> 268.
+
+## Exemple : π, one paragraph
+
+6 December 2026. **FOLIO 96'S « exemple : » DOES NOT END ITS PARAGRAPH.**
+The commissioner: « "exemple:" and the pi symbol are in the same
+paragraph, and both should be justified ». The transcription read two
+paragraphs, « …o senfina, exemple : » the last line of one, « = 3,14159...
+: *tri, komo…* » the first of the next, and the volume set them so: the
+first line ragged, the second indented. « Ol konvenas precipue por la
+decimala nombri longa o senfina, exemple : π = 3,14159... » is one
+sentence.
+
+Measured on the photographed spread (spread 51, left half, 700 px for
+the page), ink at a threshold of 110 then 140, each line's extent:
+
+* « cipue … exemple : » ends at column 665, every full line of the page
+  at 665-666: it reaches the margin. Its word spaces are 12-14 px, the
+  full line above's 9-11: stretched, as a justified line is and a
+  paragraph's last line is not.
+* « = 3,14159... » begins at 143, its « = » (145 at the darker
+  threshold, the « = » pale at its ends), the full lines at 124-125, the indented « La sama
+  procedo » and « 3ª. On povos » at 147: 19 px in, against 22-23 for a
+  paragraph. Not a paragraph's indent.
+
+At the photograph's scale, 542 px for the volume's 91.69 mm measure, π
+and a word space (7.21 + 2.84 pt, 3.53 mm) are 21 px: within 2 px of the
+white before « = », as near as the photograph tells -- the room of a
+character the print does not show. Not more is claimed for it.
+
+**A misreading, corrected in the transcription:** « exemple : » ends on
+`\nl`, and the blank line and its « no white » comment before the « = »
+line go: one paragraph, both lines justified. The ruling's first
+argument, empty, becomes `\hphantom{π}`: giving `#1`, the line keeps
+1925's white before « = », where empty it would have opened flush. The
+leaf's note records it; the preamble's comment at `\VUpi` and the two
+places that quoted `\VUcorrige{}{π}` (« The book's numbers », CLAUDE.md's
+thirty-second time) are bracketed where written.
+
+What moved: two lines of PDF page 98 against `main`, « exemple : »
+justified to the margin and « π = 3,14159... » flush left, re-spaced;
+the text layer the second line's indent. `tools/tags.py` 1312 -> 1311
+P. `index.html` and its count, « 1231 alinei » -> « 1230 »;
+`gramatiko.md` 495,505 -> 495,504 bytes, two newlines a space; 1731 ->
+1730 blocks, `chapitri/nombri.md` 55 -> 54; `temi.py` searches 1668
+blocks, and `temi/` and `afixi/` do not move. No address moves: the page
+gives a paragraph no id. Witnesses 268 -> 269, the π ruling's repointed
+to its new first argument, and the misreading's own. `tools/hbox.txt`:
+the same boxes, two further down for the leaf's note. veraPDF 1a PASS;
+the checks: 1 to 7 as on `main`; 8 to 12 raise without the scan.

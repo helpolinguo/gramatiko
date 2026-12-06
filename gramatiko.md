@@ -1898,9 +1898,7 @@ Remarki : 1a. Super la mili, on sequos la kustumo enuncar la nombri dil mili, 
 
 2a. Por enuncar granda nombri e diktar li, suficos enuncar la sucedanta cifri, quo esas nur simpligo di la normala enuncado. Vice dicar : *triacent e quaradek e kinamil, sisacent* *e sepadek e non*, on dicos : supresante le mil, cent, dek : *tri,* *quar, kin, sis, sep, non*. Ico esas la maxim klara, simpla e kurta procedo, qua konsistas en diktar la sucedanta cifri vice la nombro (quale se on espelus nomo). On povos ankore enuncar tale la nombri di tri cifri, enuncante nur mil, milion, bilion. Ex. : *tri-quar-kin-mil, sis-sep-non*. (So v. Pfaundler, IV, 345.)
 
-La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia sucedanta cifri. Ol konvenas precipue por la decimala nombri longa o senfina, exemple :
-
-π = 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
+La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia sucedanta cifri. Ol konvenas precipue por la decimala nombri longa o senfina, exemple : π = 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
 
 3a. On povos sempre, quale nun, substantivigar la nombro-nomi, tam en pluralo kam en singularo : *dekeduo, dekedui; duadeko, duadeki* (1).
 

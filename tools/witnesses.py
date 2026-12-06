@@ -416,7 +416,11 @@ T = [
   "r'\\bpasiv|\\bam[ai]ta\\b|\\bfin[ai]ta\\b'", 1),
  # Folio 96: « = 3,14159... » opened its line on nothing; ruled « π ».
  ('ruling: folio 96, « π = 3,14159... »', 'content/10-part1.tex',
-  '\\VUcorrige{}{π} = 3,14159...', 1),
+  '\\VUcorrige{\\hphantom{π}}{π} = 3,14159...', 1),
+ # Folio 96: « exemple : » is a justified line of its paragraph, not
+ # the paragraph's last (docs/journal.md, « Exemple : π, one paragraph »).
+ ('misreading: folio 96, « exemple : » runs on into « π = »', 'content/10-part1.tex',
+  'o senfina, exemple :\\nl\n\\VUcorrige{\\hphantom{π}}{π}', 1),
  ("preamble: « π » drawn from mathdesign's Charter italic", 'preamble.tex',
   '\\DeclareUnicodeCharacter{03C0}{\\VUpi}', 1),
  ("PDF/A-1: π's metric, its width the Type 1 program's", 'fonts/vupi.pl',

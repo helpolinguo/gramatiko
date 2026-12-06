@@ -54,13 +54,13 @@ fingro », a false alarm: the note sets « sen fingro » against
 Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
-    python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1731 blocks, 495,505 bytes
-    python3 tools/temi.py             # 9 topics over 1669 blocks, 179,045 bytes
+    python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
+    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,504 bytes
+    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,045 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
-    python3 tools/witnesses.py        # 268 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 269 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-THREE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-FOUR TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -466,7 +466,8 @@ and two of its numbers are not, both on folio 98, both ruled: « duacent
 a quaradek e sis » for 246, `\VUcorrige{a}{e}`, and « micentope (dek e
 kinope) », where *mi-* halves the hundred,
 `\VUcorrige{dek e kinope}{kinadekope}`. And folio 96's line « = 3,14159... »,
-which opens on nothing, now opens on « π », ruled: `\VUcorrige{}{π}`,
+which opens on nothing, now opens on « π », ruled: `\VUcorrige{}{π}`
+[`\VUcorrige{\hphantom{π}}{π}` since the thirty-fourth time],
 drawn by `\VUpi` from mathdesign's Charter italic -- whose metric gives
 π a width its Type 1 program does not, 709.3 units against 707, which
 PDF/A-1 refuses: `fonts/vupi.pl` is that metric for π alone, its width
@@ -491,6 +492,23 @@ added: `\bpasiv|\bam[ai]ta\b|\bfin[ai]ta\b` -- no « | » inside a term,
 the file printing its terms split on it. 41 → 63 blocks, all 22 quoting
 a passive form; 172,011 → 179,045 bytes in `temi/`; nothing else moves.
 See the journal, « The passive's own forms ».
+
+**THE THIRTY-FOURTH TIME, one paragraph where there were two.** Folio
+96: « …Ol konvenas precipue por la decimala nombri longa o senfina,
+exemple : / π = 3,14159... : *tri, komo…* », one sentence, which the
+transcription ended at « exemple : » and opened again at « = ». The
+commissioner saw it; the photographed spread confirms it -- « exemple : »
+reaches the right margin like every full line (ink to column 665), its
+word spaces stretched to 12-14 px against 9-11 in the full line above,
+and the « = » after it stands 19 px in, where the page's paragraph
+indents are 22-23. A misreading, corrected in the transcription:
+« exemple : » ends on `\nl`, both lines justified; giving `#1`,
+`\hphantom{π}` leaves 1925's white before « = ». 1231 → 1230
+paragraphs, 1731 → 1730 blocks (`temi.py` searches 1668), 495,505 →
+495,504 bytes in `gramatiko.md`, a space where two newlines were; no
+address moves, the page giving paragraphs none; `temi/` and `afixi/`
+unchanged; two lines of one PDF page. See the journal, « Exemple : π,
+one paragraph ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename

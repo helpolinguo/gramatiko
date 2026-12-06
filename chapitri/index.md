@@ -32,7 +32,7 @@ Singla chapitro esas apartra dosiero. La grandeso esas indikata por ke on povez 
 | 20 | [PREPOZICIONI](prepozicioni.md) | 161 | 47 Ko |
 | 21 | [KONJUNCIONI](konjuncioni.md) | 62 | 10 Ko |
 | 22 | [INTERJECIONI](interjecioni.md) | 19 | 3 Ko |
-| 23 | [NOMBRI](nombri.md) | 55 | 15 Ko |
+| 23 | [NOMBRI](nombri.md) | 54 | 15 Ko |
 | 24 | [SINTAXO](sintaxo.md) | 50 | 13 Ko |
 | 25 | [TEMPI E MODI](tempi-e-modi.md) | 56 | 18 Ko |
 | 26 | [ELEMENTI DI VORTO](elementi-di-vorto.md) | 8 | 1 Ko |
