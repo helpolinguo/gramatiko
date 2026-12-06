@@ -87,7 +87,13 @@ TOPICS = [
     ('komplemento', 'Komplemento', r'komplemento'),
     ('participo', 'Participo', r'particip'),
     ('infinitivo', 'Infinitivo', r'infinitiv'),
-    ('pasivo', 'Pasivo', r'\bpasiv'),
+    # « pasiv- » alone missed the passive itself: folio 50 sets it out
+    # tense by tense, « *Indikativo prezenta* : **me esas amata** » down
+    # to « (to) **esez finita** », and not one of those paragraphs names
+    # it. The forms of the book's own model verbs, amar and finar, ruled
+    # in by the commissioner on 6 December 2026. No « | » inside a term:
+    # the file prints the terms by splitting the pattern on it.
+    ('pasivo', 'Pasivo', r'\bpasiv|\bam[ai]ta\b|\bfin[ai]ta\b'),
     ('kondicionalo', 'Kondicionalo', r'kondicional'),
     ('imperativo', 'Imperativo', r'imperativ'),
     ('negado', 'Negado', r'\bnego\b|negativ|adverbo \*\*ne\*\*'),
