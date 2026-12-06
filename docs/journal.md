@@ -8448,3 +8448,8 @@ the doubtful letters enlarged five times.
   folio 83 forbids (« nultempe on bezonas adverbigar ultre »), but in
   Jespersen's words, reported from *Progreso*, II, 583: the quoted
   source's, as « lektesar) ». **Kept as printed.**
+* **Folio 209, « la verbi, en ica linguo, pre- / zentas os »** -- a fifth
+  « prezent- » for « prizentar », missed by the ruling of four (« Tante
+  male; prizentar ») because the word is broken across the line. Ruled
+  corrected like the four: `\VUcorrige{pre}{pri}` on the first half, the
+  break kept.

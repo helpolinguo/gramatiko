@@ -453,6 +453,8 @@ T = [
   '\\VUcorrige{judicas}{judikas}', 1),
  ('ruling: folio 121, « partikulo nevariebla »', 'content/20-part2.tex',
   '\\VUcorrige{nevarieba}{nevariebla}', 1),
+ ('ruling: folio 209, « pri- / zentas os », the fifth prizent-', 'content/20-part2.tex',
+  '\\VUcorrige{pre}{pri}\\cc\nzentas', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

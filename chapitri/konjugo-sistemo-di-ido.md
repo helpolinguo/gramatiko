@@ -77,7 +77,7 @@ Yes, certe; nam la finalo *mus* dil verbo Latina divenis *mos* en la Hispana, ye
 
 On forsan alegos objecione, ke ta finalo, en la Hispana, pluse markas substantivo plurala.
 
-Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prezentas *os* kom final sono plu ofte kam la substantivi.
+Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prizentas *os* kom final sono plu ofte kam la substantivi.
 
 Ma on questionas : pro quo la vokalo **o** kom karakterizivo dil futuro?
 
