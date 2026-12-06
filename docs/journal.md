@@ -8076,8 +8076,9 @@ SINTAXO », « APENDICI ».
 **One rule, in one place**: `tabelo_case()` in `tools/html.py`. It changes
 the capitals and nothing else: where the TABELO words a chapter otherwise
 -- « Adjektivo qualifikanta e lua plaso », « Demonstativ adjektivi-pronomi »
-(its own misprint), « La pluralo per *-i* », « La Konjugo-sistemo di Ido »,
-« Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
+(its own misprint) [ruled 6 December 2026 a typo, « Demonstrativ »
+by `\VUcorrige`: see « The second typo list »], « La pluralo per
+*-i* », « La Konjugo-sistemo di Ido », « Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
 the title's words, « Adjektivo qualifikanta », « Demonstrativ
 adjektivi-pronomi », « La pluralo en Ido ». Eight chapters are named so;
 the TABELO has no entry at all for « Reguli di derivado * », « Derivado
@@ -8459,3 +8460,8 @@ the doubtful letters enlarged five times.
 * **Folio 219, « Bi-punto (:) … ol dikas, ke »** -- a k for a c; no «
   dikar » in Ido, the forms of « dicar » 382 times. Ruled corrected:
   `\VUcorrige{dikas}{dicas}`.
+* **Folio 225, the TABELO's « Demonstativ adjektivi-pronomi »** -- an r
+  lost; the chapter's title on folio 36 reads « DEMONSTRATIV », and the
+  book writes « demonstrativ- » eight times more. The journal had called
+  it « its own misprint » (« The tables of contents, capitalised as the
+  TABELO »). Ruled corrected: `\VUcorrige{Demonstativ}{Demonstrativ}`.

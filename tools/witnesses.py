@@ -459,6 +459,8 @@ T = [
   '\\VUcorrige{relanta}{relatanta}', 1),
  ('ruling: folio 219, « ol dicas, ke la sequanta frazo »', 'content/20-part2.tex',
   '\\VUcorrige{dikas}{dicas}', 1),
+ ('ruling: folio 225, TABELO « Demonstrativ adjektivi-pronomi »', 'content/20-part2.tex',
+  '\\VUcorrige{Demonstativ}{Demonstrativ}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
