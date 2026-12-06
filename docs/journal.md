@@ -8387,9 +8387,10 @@ the doubtful letters enlarged five times.
   (« ayez »), and very probably 163 « sali- / zebla » (« saligebla »),
   where the photograph is out of focus at the gutter: the first letter
   of the line shows no ink below the baseline, where the g of « saligar »
-  on the line above descends 5 px. To be seen on the book. [Seven: folio
-  54's « l'uzo », read « d'uzo » through a stain, the commissioner seeing
-  it printed « l'uzo » -- see its ruling below.]
+  on the line above descends 5 px. To be seen on the book. [Eight: folio
+  54's « l'uzo » and folio 56's « olu », read « d'uzo » and « elu »
+  through stains, the commissioner seeing them printed -- see their
+  rulings below.]
 * **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
   folio 67, so no number can move); « V. p. 217 » and the TABELO's
   « absoluta participo 112 », the book's way of naming the page where a
@@ -8488,3 +8489,11 @@ the doubtful letters enlarged five times.
   MISREADING, then, the seventh of the list: corrected in the
   transcription. A pale bowl is what a stain looks like; a letter whose
   parts are not equally dark is to be put as doubtful, not read.
+* **Folio 56, note (1), « li recevas elu (v. § 52) »** -- « elu », her,
+  standing for the « dezinenco » of the line the call hangs on (« Le
+  *simpla* … ne bezonas dezinenco : *tre, tro, plu*… »), which Ido calls
+  « olu ». Enlarged eight times, the first letter showed the crossbar of
+  an e, pale; after folio 54 I put it as doubtful and asked for the book. The
+  commissioner: printed « olu », with some kind of stain on the letter. A
+  MISREADING, the eighth of the list, the second through a stain:
+  corrected in the transcription.

@@ -1009,7 +1009,7 @@ Existas en Ido triopla kategorio de adverbi : le *simpla*, le *derivita*, le *
 
 Le *simpla*, esante adverbi nature e signifike, ne bezonas dezinenco : *tre, tro, plu, olim, nun, nur*, e. c.(1).
 
-> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas elu (v. § 52).
+> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas olu (v. § 52).
 
 Le *derivita* e le *kompozita*, ne esante adverbi nature, havas omni la dezinenco **-e**, qua igas li adverba. On adjuntas ica dezinenco al vorti sendezinenca, ed on substitucas lu al dezinenco di la ceteri : **Lore, pluse** (de *lor, plus*), **vere** (de *vera*), **nokte** (de *nokto*), **koncerne** (de *koncernar*), **superpoze** (de *super-pozar*).
 
