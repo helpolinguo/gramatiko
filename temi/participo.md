@@ -170,7 +170,7 @@ Konseque, esas *netransitiva* en Ido nur la verbi qui logike, nature, quale **na
 
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 7 (sen numero en la libro)
 
-*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
+*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relatanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
 
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 8 (sen numero en la libro)
 

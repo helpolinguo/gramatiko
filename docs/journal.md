@@ -8453,3 +8453,6 @@ the doubtful letters enlarged five times.
   male; prizentar ») because the word is broken across the line. Ruled
   corrected like the four: `\VUcorrige{pre}{pri}` on the first half, the
   break kept.
+* **Folio 216, « nur da adverbo relanta la verbo »** -- the syllable -at-
+  dropped; no « relar » in Ido, « relatanta » 11 times. Ruled corrected:
+  `\VUcorrige{relanta}{relatanta}`.
