@@ -8067,8 +8067,9 @@ from the table of contents ».
 
 **What moved.** The PDF's outline: 47 chapters and the two parts,
 renamed; its 236 pages identical to `main`'s at 100 dpi, its text layer
-identical. veraPDF 1a PASS. `index.html`: the table of contents, 50
-labels and the two parts. The Markdown, `chapitri/`, `temi/` and `afixi/`
+identical. veraPDF 1a PASS. `index.html`: the table of contents, 48
+labels -- the 47 chapters and « KONSTATO. », now « Konstato » -- and the
+two parts. The Markdown, `chapitri/`, `temi/` and `afixi/`
 unchanged -- the chapters' titles in the text are the book's, set as
 printed. Witnesses 252 -> 255. The checks: 1 to 7 as on `main`; 8 to 12
 raise without the scan.
