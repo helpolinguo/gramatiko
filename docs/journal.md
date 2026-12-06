@@ -8615,3 +8615,18 @@ the doubtful letters enlarged five times.
   can check; and a fault, if it is one, that cannot be placed -- the words
   swapped or the figures, with « plus afranko » standing by the bound copy
   alone. **Kept as printed**, a leaf note recording the inversion.
+* **Folio 37, note (1), « istu, estu, ostu, osto (inspirita da *iste, ista
+  istud* Latina) e simetra kun *ilu, elu, olu*). »** -- two faults of the
+  print, clear on the spread: the comma missing between « ista » and
+  « istud », which « hic, haec, hoc » on the line above has, and one « ) »
+  too many. Either bracket could be the stray one; the commissioner ruled
+  out the one after « Latina », so that the bracket runs « (inspirita da …
+  Latina e simetra kun … olu). », describing its forms as the bracket
+  before it does (« (inspirita da *hic, haec, hoc* sen *h*) »), and
+  « olu). » keeps its stop as printed. Ruled corrected: `\VUcorrige{}{,}` in
+  the italic, `\VUcorrige{)}{}`. **And a misreading found on the way**:
+  « *ilu, elu, olu* » was read italic whole; enlarged eight times, the
+  italic is the first vowel alone -- « *i*lu, *e*lu, *o*lu », the « l »
+  and « u » upright with their serifs, like the « l » of « Latina » -- the
+  gender vowel set apart as « **icu, ecu, ocu** » are. Corrected in the
+  transcription.

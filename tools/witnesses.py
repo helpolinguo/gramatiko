@@ -497,6 +497,8 @@ T = [
   '\\VUcorrige{amesteis}{amasteis}, \\VUcorrige{habais}{habéis}', 1),
  ('ruling: folio 205, note (1), Meillet « p. 293-299 »', 'content/20-part2.tex',
   'p. 293-\\VUcorrige{599}{299}.', 1),
+ ('ruling: folio 37, note (1), « iste, ista, istud Latina e simetra kun ilu, elu, olu) »', 'content/10-part1.tex',
+  'da \\textit{iste, ista\\VUcorrige{}{,} istud} Latina\\VUcorrige{)}{} e simetra kun \\textit{i}lu, \\textit{e}lu, \\textit{o}lu).', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

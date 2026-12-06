@@ -27,7 +27,7 @@ Kande on bezonas distingar la genro, on prefixigas al formi plu kurta (**ca, ta*
 
 Fine, ta du pronomi havas *neutra formo nedeterminita* : **co** od **ico**, **to** od **ito**. Ex. : **me havas du hundi; ica esas** **malada, e co jenas me; ma ita esas nefatigebla, e to esas** **tre utila ad me por chasar en (i)ca lando** (1).
 
-> (1) La demonstrativi propozesis en ta formi : **icu, ecu, ocu, oco** (inspirita da *hic, haec, hoc* sen *h*); **istu, estu, ostu, osto** (inspirita da *iste, ista istud* Latina) e simetra kun *ilu, elu, olu*). Kom adjektivi li esis : **ica, ista** (*ca, sta*).
+> (1) La demonstrativi propozesis en ta formi : **icu, ecu, ocu, oco** (inspirita da *hic, haec, hoc* sen *h*); **istu, estu, ostu, osto** (inspirita da *iste, ista, istud* Latina e simetra kun *i*lu, *e*lu, *o*lu). Kom adjektivi li esis : **ica, ista** (*ca, sta*).
 >
 > La Franca substantivo « os » esis « oso » e la pluralo dil pronomi : *ici, eci, oci; isti, esti, osti*. Ma, judikante, ke ta sistemo esas komplikita e ne sate dicernebla (*ica, ista*), la permananta Komisitaro quan elektabis la Komitato dil *Delegitaro*, preferis nur : **(i)ca, (i)ta** per la sequanta decido (20 di febr. 1908) :
 >
