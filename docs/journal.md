@@ -8473,3 +8473,7 @@ the doubtful letters enlarged five times.
   after the second, « la sol verbal litero ». The French « lettre », which
   is both. Ruled corrected, one ruling for the two:
   `\VUcorrige{letro}{litero}`.
+* **Folio 54, « pro que vi interdisputas ed interkombatas? »** -- in a
+  bold example of the verbs in *inter-*; Ido has no « que », and « pro quo
+  » stands in the book 21 times, « pro que » here alone. Ruled corrected:
+  `\VUcorrige{que}{quo}`.

@@ -959,7 +959,7 @@ On anke uzas la adverbo **reciproke** (sen **su**) : **li helpez e** **sustene
 
 Kande la verbo esas *netransitiva* e lua komplemento bezonas prepoziciono, on pozas ica inter **una** ed **altra** : **li iras** **una kun altra; li falis una sur altra; li kuris una kontre** **altra; la du peci fricionas una sur altra.**
 
-Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro que vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
+Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro quo vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
 
 > (1) « On ne obliviez d'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
 
