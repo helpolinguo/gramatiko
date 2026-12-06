@@ -56,11 +56,11 @@ transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
-    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,055 bytes
+    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 315 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 322 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-FIVE TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -535,6 +535,25 @@ stroke on the photograph is not a typo until the book has been seen.
 → 133,596 in `afixi/`; anchors, paragraphs, notes and blocks unchanged;
 soft hyphens 908 unchanged; witnesses 269 → 315; one or two lines of each
 of 37 PDF pages. See the journal, « The second typo list ».
+
+**THE THIRTY-SIXTH TIME, a chapter named without its note call.** The
+page's table of contents read « Averto (1) », folio 5's title taken with
+the call it makes, and folio 118's « REGULI DI DERIVADO *. » kept its
+star in the contents and in the PDF's bookmarks: the commissioner ruled
+that a table of contents names the chapter, not its note. `title_label()`
+in `tools/html.py` leaves out `\VUtitreAppel` and a star standing alone
+at a title's end; `chapter_name()` in `tools/machine_readable.py` names
+the chapters of `chapitri/index.md` so, and `tools/temi.py` names them as
+that index does -- its two tables, its list of unnumbered chapters, three
+citations of REGULI DI DERIVADO. The headings keep their calls, which are
+the book's, and no address moves: `averto-1.md`, `#averto-1`. On the way,
+the right-aligned lines and the asterisms got their folio in the margin,
+like every other block. 179,055 → 179,037 bytes in `temi/`, 18 fewer;
+`gramatiko.md`, `afixi/` and `temi/index.md`'s unnumbered count
+unchanged; anchors, paragraphs, notes and blocks unchanged; witnesses 315
+→ 322; the PDF renders identical page for page, one bookmark changed. See
+the journal, « The contents without the note call; the folios of the
+right-aligned lines ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename

@@ -62,7 +62,7 @@ Ni videz quale altra Indogermana lingui, quin ni devas konsiderar pri ca questio
 
 Infinitivo, o participo havanta komplemento, konstitucas propoziciono : **me vidis li lavar su** o : **me vidis li lavanta** **su** = **me vidis li qui lavis su.**
 
-## [REGULI DI DERIVADO *](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
+## [REGULI DI DERIVADO](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
 
 Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevariebla, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
 

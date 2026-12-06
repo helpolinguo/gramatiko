@@ -303,6 +303,13 @@ class BlockCollector(HTMLParser):
                     h = re.sub(r'<span class="edit">.*?</span>', '', h,
                                flags=re.S)
                     self.current['text'] = as_markdown(h)
+                    if self.current['kind'] == 'tit':
+                        # The title as it NAMES the chapter, in the tables:
+                        # without the note call it carries (« Averto (1) »,
+                        # « REGULI DI DERIVADO * »). See chapter_title().
+                        self.current['label'] = as_markdown(re.sub(
+                            r'<a class="apelo"[^>]*>.*?</a>', '', h,
+                            flags=re.S))
                 if self.current['text']:
                     self.blocks.append(self.current)
                 self.current = None
@@ -351,6 +358,21 @@ def chapter_title(t: str) -> str:
     return t.rstrip('.').strip() or t
 
 
+def chapter_name(b: dict) -> str:
+    """A chapter's title as it NAMES the chapter: in chapitri/index.md, and
+    through it in temi/index.md and every citation of temi/.
+
+    Two titles call a note -- folio 5's « Averto (1) » and folio 118's
+    « REGULI DI DERIVADO *. » -- and the call is the book's: it stays on
+    the heading, in the chapter's file and in gramatiko.md, where the note
+    follows. But it is not the chapter's name, and the tables read
+    « Averto », « REGULI DI DERIVADO », as the PDF's bookmarks and the
+    reading page's contents do: the commissioner's request of 6 December
+    2026. The file keeps its name, averto-1.md -- an address.
+    """
+    return chapter_title(b.get('label') or b['text'])
+
+
 def main() -> None:
     s = (ROOT / 'index.html').read_text(encoding='utf-8')
     blocks = blocks_of(s)
@@ -368,6 +390,7 @@ def main() -> None:
     for b in blocks:
         if b['kind'] == 'tit':
             current = {'id': b['id'], 'title': chapter_title(b['text']),
+                       'name': chapter_name(b),
                        'subtitles': [], 'blocks': []}
             chapters.append(current)
         elif current is None:
@@ -408,7 +431,7 @@ def main() -> None:
             f'Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, '
             f'L. de Beaufront, 1925.\n{SOURCE_LINE}\n---\n\n{body}\n',
             encoding='utf-8')
-        table.append((c['id'], c['title'], path.stat().st_size,
+        table.append((c['id'], c['name'], path.stat().st_size,
                        len(c['blocks'])))
 
     # The table, with the sizes: choose before downloading.

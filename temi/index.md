@@ -32,7 +32,7 @@ Ca temi havas propra chapitro, e la chapitro esas lia adreso.
 | chapitro | dosiero |
 | --- | --- |
 | KONSTATO | [../chapitri/konstato.md](../chapitri/konstato.md) |
-| Averto (1) | [../chapitri/averto-1.md](../chapitri/averto-1.md) |
+| Averto | [../chapitri/averto-1.md](../chapitri/averto-1.md) |
 | ALFABETO | [../chapitri/alfabeto.md](../chapitri/alfabeto.md) |
 | PRONUNCO DIL VOKALI | [../chapitri/pronunco-dil-vokali.md](../chapitri/pronunco-dil-vokali.md) |
 | PRONUNCO DIL KONSONANTI E DIGRAMI | [../chapitri/pronunco-dil-konsonanti-e-digrami.md](../chapitri/pronunco-dil-konsonanti-e-digrami.md) |
@@ -58,7 +58,7 @@ Ca temi havas propra chapitro, e la chapitro esas lia adreso.
 | TEMPI E MODI | [../chapitri/tempi-e-modi.md](../chapitri/tempi-e-modi.md) |
 | ELEMENTI DI VORTO | [../chapitri/elementi-di-vorto.md](../chapitri/elementi-di-vorto.md) |
 | PROCEDI DI VORTIFADO | [../chapitri/procedi-di-vortifado.md](../chapitri/procedi-di-vortifado.md) |
-| REGULI DI DERIVADO * | [../chapitri/reguli-di-derivado.md](../chapitri/reguli-di-derivado.md) |
+| REGULI DI DERIVADO | [../chapitri/reguli-di-derivado.md](../chapitri/reguli-di-derivado.md) |
 | DERIVADO PER AFIXI | [../chapitri/derivado-per-afixi.md](../chapitri/derivado-per-afixi.md) |
 | AFIXI | [../chapitri/afixi.md](../chapitri/afixi.md) |
 | PREFIXI | [../chapitri/prefixi.md](../chapitri/prefixi.md) |
@@ -85,7 +85,7 @@ Ca temi havas propra chapitro, e la chapitro esas lia adreso.
 
 La libro numerizas 140 paragrafi, de § 1 a § 140, ma **ol ne numerizas omno** : 736 bloki, 247,493 signi, ne portas numero, e 26 chapitri havas nula numero. Pro to la citaji hike uzas la numero kande ol existas, e la chapitro kun la rango dil bloko kande ol ne existas.
 
-Chapitri sen numero : AFIXI, Averto (1), CA, TA e QUA, DERIVADO PER AFIXI, ELEMENTI DI VORTO, FORMULI DI POLITESO EN LETRI, GENRO E MASKULISMO, KOMPOZADO, KOMPOZADO PER PREPOZICIONI, KONJUGO-SISTEMO DI IDO, KONSTATO, L'ACENTIZO EN IDO, LA KOMPOZAJI E LA SUFIXI, LA PLURALO EN IDO, NOMI. ADRESI, PREFIXI, PREFIXI TEKNIKALA, PREPOZICIONI PREFIXA, PROCEDI DI VORTIFADO, PUNTIZADO, REGULI DI DERIVADO *, REGULO DI ANALIZO O DESKOMPOZO, REMARKO PRI LA AFIXI, SUBSTANTIVIGO DIL ADJEKTIVO, SUFIXI, VORTORDINO.
+Chapitri sen numero : AFIXI, Averto, CA, TA e QUA, DERIVADO PER AFIXI, ELEMENTI DI VORTO, FORMULI DI POLITESO EN LETRI, GENRO E MASKULISMO, KOMPOZADO, KOMPOZADO PER PREPOZICIONI, KONJUGO-SISTEMO DI IDO, KONSTATO, L'ACENTIZO EN IDO, LA KOMPOZAJI E LA SUFIXI, LA PLURALO EN IDO, NOMI. ADRESI, PREFIXI, PREFIXI TEKNIKALA, PREPOZICIONI PREFIXA, PROCEDI DI VORTIFADO, PUNTIZADO, REGULI DI DERIVADO, REGULO DI ANALIZO O DESKOMPOZO, REMARKO PRI LA AFIXI, SUBSTANTIVIGO DIL ADJEKTIVO, SUFIXI, VORTORDINO.
 
 
 Un kozo savenda ante citar per numero :
