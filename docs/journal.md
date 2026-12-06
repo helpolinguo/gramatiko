@@ -4768,7 +4768,9 @@ correct Spanish without an accent — the subjunctive in -ra; only the
 future would take one (*amarás*, *amaréis*), and nothing in the passage
 says which tense is meant. *habais* and *amesteis* (209) are not Spanish
 forms at all — *habéis*, *amasteis* — and that is a wrong vowel, not a
-missing accent: outside what was decided.
+missing accent: outside what was decided. [Ruled corrected 6 December
+2026, `\VUcorrige{amesteis}{amasteis}`, `\VUcorrige{habais}{habéis}`: see
+« The second typo list ».]
 
 **What moved.** The PDF, against `main`: 232 of 236 pages pixel-identical
 at 100 dpi; pages 14, 160, 210 and 211 differ by 10 to 55 pixels each, in
@@ -8576,3 +8578,14 @@ the doubtful letters enlarged five times.
   o open on the right, a damaged sort -- may be the same thing: a letter
   the photograph does not show whole. Put to the commissioner, to be seen
   on the book.
+* **Folio 209, « *amabais, amesteis, habais, habíais* »** -- in
+  Beaufront's list of Spanish second persons plural ending in -is, two
+  forms Spanish does not have: « amesteis » for « amasteis », the
+  preterite of amar (« temis- / teis », the same tense of temer, at the
+  end of the line), and « habais » for « habéis », the present of haber, beside its
+  imperfect « habíais » (« hayáis », the subjunctive, is further from the
+  print). The Spanish-accents entry left them aside as a wrong vowel, not
+  a missing accent. Both clear on the spread, enlarged four times. Ruled
+  corrected, italic as printed: `\VUcorrige{amesteis}{amasteis}`,
+  `\VUcorrige{habais}{habéis}`; « -is » ends both either way, and the
+  argument does not move.

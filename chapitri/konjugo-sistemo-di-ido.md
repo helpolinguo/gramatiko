@@ -53,7 +53,7 @@ Tamen, kad la Latina ne posedas, en l'unesma konjugo : *am-as*, stranje simila
 
 Do **-as**, agnoskez lo, esas vere final sono verbal *naturala*.
 
-E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amesteis, habais, habíais, amarais, temíais, temisteis, partíais, partís*.
+E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amasteis, habéis, habíais, amarais, temíais, temisteis, partíais, partís*.
 
 > (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
 >

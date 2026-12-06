@@ -493,6 +493,8 @@ T = [
   'E. \\textit{\\VUcorrige{as though, as if}{although, though}}', 1),
  ("misreading: folio 110, « qu'elle serait ici demain »", 'content/10-part1.tex',
   "qu'\\textit{elle serait ici demain}", 1),
+ ('ruling: folio 209, « amasteis, habéis »', 'content/20-part2.tex',
+  '\\VUcorrige{amesteis}{amasteis}, \\VUcorrige{habais}{habéis}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
