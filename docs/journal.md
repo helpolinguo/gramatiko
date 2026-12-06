@@ -8026,3 +8026,49 @@ figure moves, a digit for a digit. veraPDF 1a PASS. One witness,
 boxes, the three that follow leaf 50 in the first part thirteen lines
 further down, the note being thirteen lines long. The checks: 1 to 7 as
 on `main`; 8 to 12 raise without the scan.
+
+## The tables of contents, capitalised as the TABELO
+
+6 December 2026. **THE PDF'S BOOKMARKS AND THE READING PAGE'S TABLE OF
+CONTENTS NOW NAME THE CHAPTERS AS THE TABELO DOES**, at the commissioner's
+request: « Pronunco dil konsonanti e digrami », where both gave the title
+as it is set, « PRONUNCO DIL KONSONANTI E DIGRAMI » (the page with its
+closing full stop). The TABELO (folios 225-232) writes an entry with a
+capital at its head and at the head of each sentence, « Nomi. Adresi »,
+keeps Ido's own, sets the rest in lower case and ends on no full stop;
+it heads the parts in capitals, « UNESMA PARTO » over « MORFOLOGIO E
+SINTAXO », « APENDICI ».
+
+**One rule, in one place**: `tabelo_case()` in `tools/html.py`. It changes
+the capitals and nothing else: where the TABELO words a chapter otherwise
+-- « Adjektivo qualifikanta e lua plaso », « Demonstativ adjektivi-pronomi »
+(its own misprint), « La pluralo per *-i* », « La Konjugo-sistemo di Ido »,
+« Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
+the title's words, « Adjektivo qualifikanta », « Demonstrativ
+adjektivi-pronomi », « La pluralo en Ido ». Eight chapters are named so;
+the TABELO has no entry at all for « Reguli di derivado * », « Derivado
+per afixi » and « Remarko pri la afixi ». The parts follow the TABELO
+into capitals, « UNESMA PARTO -- MORFOLOGIO E SINTAXO »: on the page no
+different to the eye, `nav .parto` having set them in capitals already,
+but the text is what a copy, a search or a screen reader takes.
+« Introdukto », « Portreto dil autoro », « Averto (1) » and the PDF's
+« Kovrilo », « Titulo » are the volume's own and stay as they were.
+
+**Held to the book at every build.** `check_contents()` reads the TABELO
+from the transcription -- the reading page stops at leaf 228, before it
+-- and every chapter the TABELO names in the same words, 39 of the 47,
+must read exactly as the TABELO writes it, or the page is not written.
+And the bookmarks: `content/90-marks.tex` is written by hand, pdfTeX's
+`\pdfoutline` in ASCII, a second list of the same 47 chapters; it is read
+back and held to the page's, chapter for chapter, the chevrons as
+straight quotation marks. Tried before it was written into the file: the
+old capitals stop the page, « BOOKMARKS (content/90-marks.tex) differ
+from the table of contents ».
+
+**What moved.** The PDF's outline: 47 chapters and the two parts,
+renamed; its 236 pages identical to `main`'s at 100 dpi, its text layer
+identical. veraPDF 1a PASS. `index.html`: the table of contents, 50
+labels and the two parts. The Markdown, `chapitri/`, `temi/` and `afixi/`
+unchanged -- the chapters' titles in the text are the book's, set as
+printed. Witnesses 252 -> 255. The checks: 1 to 7 as on `main`; 8 to 12
+raise without the scan.
