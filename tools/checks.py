@@ -19,7 +19,7 @@ To be run after EVERY batch of changes:
 The transcription is the content of content/*.tex: the line breaks there
 are all explicit, so the source file IS the survey of the facsimile.
 """
-import os, re, sys, json, subprocess, glob
+import os, re, sys, json, subprocess, glob, functools
 
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(P, 'content')
@@ -917,7 +917,7 @@ def check_12(pages, r):
                  % (pg['folio'] or ('f%s' % pg.get('leaf')),
                     margin - xs[0]))
             continue
-        indented = sum(1 for b in bands if b['x0'] - margin >= MIN_INDENT)
+        indented = sum(1 for b in bands if _core_x0(leaf, b) - margin >= MIN_INDENT)
         # Paragraphs of the source. The transcription carries no "paragraph"
         # flag, but it notes the END of a paragraph: break == 'pf'. A note line
         # following an end of paragraph therefore opens a new one, and the
@@ -1354,12 +1354,20 @@ _FOLD_MAX_WIDTH = 7        # px: beyond this, it is a letter
 _FOLD_MIN_GAP = 22         # px: a word space is worth 19
 
 
+# ONE LEAF PREPARED ONCE. _fold and _core_x0 read the same leaf band after
+# band, and PG.prepared_img normalises and deskews the whole page at each
+# call: the last two leaves are kept.
+@functools.lru_cache(maxsize=2)
+def _prepared(leaf):
+    import page as PG
+    return PG.prepared_img(leaf)
+
+
 def _fold(leaf, line):
     """Is the left edge of this line the trace of a fold?"""
     try:
         import numpy as np, cv2
-        import page as PG
-        norm, gm, _ = PG.prepared_img(leaf)
+        norm, gm, _ = _prepared(leaf)
     except Exception:
         return False
     band = (norm[line['y0']:line['y1'] + 1,
@@ -1389,6 +1397,131 @@ def _fold(leaf, line):
         skip = True
         end_pos = i
     return False
+
+
+# A BAND IS NOT A LINE: IT CAN HOLD THE DESCENDER OF THE LINE ABOVE. At
+# folio 35 « On darfas dicar » and at folio 48 « Memorez bone » are indented
+# like their neighbours -- on the scan, +35 px -- and the cache measured both
+# at the margin (+1, +2 px): the « p » of « propoziciono » and of
+# « praktikesas », at the margin of the line above, lets its descender fall
+# into the top row of the next band, and the band's x0 is that descender's.
+# Check 12 then counted five indents for six paragraphs on both pages. The
+# left edge of a line is therefore measured on its CORE, the rows that carry
+# at least 40 % of the band's heaviest row -- the x-height, which a stray
+# descender never reaches. Without the image, the cache's x0 stands.
+def _core_x0(leaf, line):
+    """Left edge of a line on the rows of its own letters."""
+    try:
+        import numpy as np
+        norm, gm, _ = _prepared(leaf)
+    except Exception:
+        return line['x0']
+    seg = norm[line['y0']:line['y1'] + 1, line['x0']:line['x1'] + 1] < 185
+    if not seg.size:
+        return line['x0']
+    rows = seg.sum(axis=1)
+    core = rows >= 0.4 * rows.max()
+    cols = np.nonzero(seg[core].any(axis=0))[0]
+    return line['x0'] + int(cols[0]) if cols.size else line['x0']
+
+
+# A LINE LAID AT AN ABSOLUTE ORDINATE IS NOT AT ITS RANK. The KONSTATO (leaf
+# 8) writes its four signatures and its date BEFORE the text, and sets them
+# below it; check 10 paired the page's lines with the transcription's by
+# rank, so the signatures (+568 to +634 px) were judged as the text lines
+# written at their rank, and the date's 6.77 mm (+82 px) as a stray space:
+# five failures on a page set as measured. Check 2 already looks for such a
+# line where the composed page has it (ABSOLUTE, \x05). Check 10 now puts
+# each one at the composed band nearest its ordinate -- the first argument
+# of its macro, the top of the line from the edge of the paper -- and the
+# other lines, in their order, in the bands that remain. If the counts do
+# not agree, nothing is moved and the page is read as before.
+_ABSOLUTE_MACRO = re.compile(
+    r'\\(VUcentreA|VUcentreDA|VUcaseA|VUsignature)(?![A-Za-z])\s*\{([\d.]+)mm\}')
+
+
+def _absolute_ordinates(pg):
+    """Ordinates, in mm from the edge of the paper, of the lines of this page
+    laid at an absolute ordinate, in the order of the source."""
+    try:
+        src = open(os.path.join(CONTENT, pg['fichier']), encoding='utf-8').read()
+    except OSError:
+        return []
+    for m in re.finditer(
+            r'\\begin\{VUpage\}(?:\[([^\]]*)\])?\{([^}]*)\}(.*?)\\end\{VUpage\}',
+            src, re.S):
+        if ((m.group(1) or '').strip(), m.group(2).strip()) != \
+           (pg['leaf'], pg['folio']):
+            continue
+        body, out = m.group(3), []
+        for a in _ABSOLUTE_MACRO.finditer(body):
+            if a.group(1) == 'VUsignature':
+                # only a signature that carries a letter is a line of its
+                # own (_dated_signature); a gathering's digit is not
+                rest = body[a.end():].lstrip()
+                if rest.startswith('{'):
+                    arg, _ = _skip_group(rest, 0)
+                    if not re.search(r'[A-Za-z]', plain_text(arg)):
+                        continue
+            out.append(float(a.group(2)))
+        return out
+    return []
+
+
+def _page_order(pg, lg, bands):
+    """The transcription's lines in the order of the composed page's bands."""
+    absl = [k for k, l in enumerate(lg) if l.get('absolute')]
+    if not absl or len(lg) != len(bands):
+        return lg
+    ords = _absolute_ordinates(pg)
+    if len(ords) != len(absl):
+        return lg
+    slots = [None] * len(bands)
+    for k, o in zip(absl, ords):
+        px = o / 25.4 * 300.0
+        free = [j for j in range(len(bands)) if slots[j] is None]
+        j = min(free, key=lambda j: abs(bands[j][0] - px))
+        slots[j] = lg[k]
+    rest = iter([l for l in lg if not l.get('absolute')])
+    return [s if s is not None else next(rest) for s in slots]
+
+
+# A LINE SET FLUSH RIGHT. \VUauFer lays the two signatures of folio 8,
+# « L. de Beaufront. » and « L. B. », at a recess from the RIGHT margin
+# (3.47 and 3.64 mm, measured): their left edge is wherever their width puts
+# it, +706 and +956 px. Check 10 knew the margin, the indents and the
+# centre; it took them for stray spaces. A \VUauFer line whose right edge
+# stands at its recess from the right margin is set as measured.
+_AU_FER = re.compile(r'\\VUauFer\{([\d.]+)mm\}')
+
+
+# TWO SLIPS THAT CANCEL. Check 11 pairs the facsimile's lines with the
+# composed page's by rank, once the counts agree. At folio 195 they agree by
+# accident: the scan's detection misses « tikala. » and the composed page's
+# welds « vorto … (qualifikanta) » with « pri ta punto … », 37 lines for
+# 37, so that lines 5 to 9 are paired one apart -- the title with
+# « tikala. », the subtitle with the title -- and the check reported a drift
+# of 76 px (6.43 mm) on a page that is right to within 8 px from
+# « pioniro » on, and on the photographed spread everywhere. A slip shows in
+# the widths: two consecutive pairs that disagree by more than 30 % of the
+# measure, and agree once shifted by one line. Over the 152 pages measured,
+# folio 195 is the only one; the page is then said not measurable rather
+# than accused.
+def _slipped(fl, cl):
+    """Index of the first pair of a slipped pairing, or None."""
+    w = lambda l: l['x1'] - l['x0']
+    tol = 0.30 * max(w(l) for l in fl)
+    n = len(fl)
+    for k in range(n - 1):
+        if abs(w(fl[k]) - w(cl[k])) <= tol or abs(w(fl[k + 1]) - w(cl[k + 1])) <= tol:
+            continue
+        for s in (1, -1):
+            if 0 <= k + s and k + 1 + s < n and \
+               abs(w(fl[k]) - w(cl[k + s])) <= tol and \
+               abs(w(fl[k + 1]) - w(cl[k + 1 + s])) <= tol:
+                return k
+    return None
+
 
 def check_10(pages, r, tol_px=12):
     """In a composed page, the beginning of a line can occupy only three
@@ -1426,18 +1559,22 @@ def check_10(pages, r, tol_px=12):
         # line. At folio 50 the check accused a table row of a "stray space" of
         # 120 px which was in reality its transcribed indent -- the exemption of
         # rows did not fall on the right line.
+        # A LEAF WITHOUT A FOLIO HAS NO FOLIO TO REMOVE. Short and centred, the
+        # KONSTATO's title (leaf 8) passed for one and went: 12 bands for 13
+        # lines, every line after it compared one rank out.
         _p = max(y - x for x, y in start_pos)
-        if start_pos:
+        if start_pos and pg['folio']:
             _x0, _x1 = start_pos[0]
             _m = min(a for a, _ in start_pos); _d = max(b for _, b in start_pos)
             if (_x1 - _x0) < 0.30 * _p and \
                abs((_x0 + _x1) / 2 - (_m + _d) / 2) < 0.12 * _p:
                 start_pos = start_pos[1:]
+                bands = bands[1:]
         if not start_pos:
             continue
         margin = min(x for x, _ in start_pos)
         right = max(y for _, y in start_pos)
-        lg = [l for l in pg['lines'] if l['text']]
+        lg = _page_order(pg, [l for l in pg['lines'] if l['text']], bands)
         # FIRST LINE OF THE BODY: flush left or indented?
         # The check on openings accepts both, since both are legitimate elsewhere
         # in the page. But for the first line the facsimile decides, and twice I
@@ -1492,6 +1629,9 @@ def check_10(pages, r, tol_px=12):
             centree = abs((x0 + x1) / 2 - (margin + right) / 2) < 3 * tol_px
             if centree:
                 continue                      # folio, title, apparatus line
+            au_fer = _AU_FER.search(lg[k]['brut']) if k < len(lg) else None
+            if au_fer and abs((right - x1) - float(au_fer.group(1)) / 25.4 * 300.0) <= tol_px:
+                continue                      # flush right, at its recess
             gap = x0 - margin
             if gap <= tol_px:
                 continue                      # flush left
@@ -1541,7 +1681,7 @@ def check_10(pages, r, tol_px=12):
             if short and centre:
                 start_text = start_text[1:]
         start_pos = start_text
-        lgv = [l for l in pg['lines'] if l['text']]
+        lgv = lg                       # in the page's order (_page_order)
         if len(lgv) != len(start_pos):
             r.warn('folio %s: %d composed lines for %d transcribed — '
                  'line endings not verified'
@@ -1627,6 +1767,13 @@ def check_11(pages, r, tol_px=14):
             r.warn('folio %s: %d composed lines for %d surveyed in the '
                  'facsimile — vertical drift not measured'
                  % (pg['folio'] or ('f%s' % leaf), len(cl), len(fl)))
+            continue
+        k = _slipped(fl, cl)
+        if k is not None:
+            r.warn('folio %s: lines %d and %d pair with the next line once '
+                 'shifted by one — a line lost on one side and two welded on '
+                 'the other, the counts agree by accident — vertical drift '
+                 'not measured' % (pg['folio'] or ('f%s' % leaf), k, k + 1))
             continue
         examined += 1
         d = np.array([c['y0'] - a['y0'] for a, c in zip(fl, cl)], float)

@@ -54,20 +54,29 @@ and the twelve checks run against it:
 Two of them are expected to speak, and a third figure that moves without
 a reason is a defect, not a detail:
 
-* **check 11 (carding)** fails on **7** pages, all under 3.8 mm;
+* **check 11 (carding)** fails on **5** pages, all under 3.8 mm --
+  folios 22, 131, 147, 176 and 183, the worst 3.77 mm;
 * **check 10** flags folio **136**, a false alarm: measured on the
   photographed spread on 5 December 2026, its first line is flush, as
   composed, and the detector misses the pale « = » that opens it.
 
 **Checks 8 to 12 compare the PDF with the scan, and without it they raise
-at once.** No container has had the scan since the journal's « Folios 82
-and 98: two notes chained again »: the two figures above are as those
-checks last gave them, not seen since, and a run without the scan
-compares checks 1 to 7 only -- say « 1 to 7; 8 to 12 raise without the
-scan », never « the checks », which the journal wrote 29 times for that
-and has bracketed. And check 4 speaks once, at folio 174's « sen /
-fingro », a false alarm: the note sets « sen fingro » against
-« senfingro » (README.md, under the checks).
+at once.** The two figures above were first written when the checks still
+opened `main.pdf`, a file the build never made, and were not seen again
+until 6 December 2026, when the commissioner ran checks 8 to 12 on the
+whole scan, on their Mac: check 11 then said 7 pages, two of them over
+3.8 mm, check 10 spoke on seven more lines and check 12 on two pages. One
+was the volume's -- folio 130's notes stood 4.7 mm high, corrected -- and
+the rest the detectors', corrected in `tools/checks.py`: see the journal,
+« Checks 8 to 12 against the scan, 6 December 2026 ». A run without the
+scan compares checks 1 to 7 only -- say « 1 to 7; 8 to 12 raise without
+the scan », never « the checks », which the journal wrote 29 times for
+that and has bracketed. With `scan/cache` and not the pages, checks 9 to
+12 run, but 10 and 12 cannot look for a fold or a speck in the margin on
+the page's image: they accuse folios 29, 79, 161 and 171, and their
+figures are not the ones above -- `verify` says NOT CHECKED. And check 4
+speaks once, at folio 174's « sen / fingro », a false alarm: the note
+sets « sen fingro » against « senfingro » (README.md, under the checks).
 
 Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
@@ -76,7 +85,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 331 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 338 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
