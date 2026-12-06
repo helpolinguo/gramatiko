@@ -8420,3 +8420,7 @@ the doubtful letters enlarged five times.
 * **Folio 56, « la helpolingo »** -- the u of « linguo » dropped; «
   helpolinguo » 18 times elsewhere. Ruled corrected:
   `\VUcorrige{helpolingo}{helpolinguo}`.
+* **Folio 102, « esas nomizat inversigo »** -- an elided participle, rare
+  in the book (« subit acidento », folio 93, the only other; folio 113
+  writes « la aranjo nomizata absoluta participo » in full), but the
+  elision is the book's own rule (folio 29): **kept as printed**.
