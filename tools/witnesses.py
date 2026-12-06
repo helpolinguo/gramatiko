@@ -449,6 +449,8 @@ T = [
   '\\VUcorrige{helpolingo}{helpolinguo}', 1),
  ('ruling: folio 103, « Pilatus a Iesu-Kristo »', 'content/10-part1.tex',
   '\\VUcorrige{à}{a} Iesu-Kristo', 1),
+ ('ruling: folio 106, « Me judikas lu kom benigna »', 'content/10-part1.tex',
+  '\\VUcorrige{judicas}{judikas}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

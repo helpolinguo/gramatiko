@@ -8428,3 +8428,7 @@ the doubtful letters enlarged five times.
   French « à » for Ido's « a »; the book's six other « à » are French (« à
   peu près », « deux à deux »…) or a pronunciation (« à 'tush »). Ruled
   corrected: `\VUcorrige{à}{a}`.
+* **Folio 106, note (1), « Me judicas lu kom benigna »** -- the answer to
+  « Quala vu judikas lu » on the same line; judik- 31 times, and no verb «
+  judicar » (« judiciar » gives « judicias »). Ruled corrected:
+  `\VUcorrige{judicas}{judikas}`, bold as printed.

@@ -99,7 +99,7 @@ La **-n** esas anke neutila en kazi analoga al sequanti : **me** **judikis bon
 
 **Quala vu judikas** (esar) **ta repasto** (1). **Me judikas lu** **kom ecelanta. La mediko judikis mea juniora fratulo kom** **tre danjeroze malada** (2).
 
-> (1) Questionante pri la qualeso o stando di ulu od ulo, on devas uzar *quala* (ne : *quale*). **Quala vu judikas lu** (esar)? **Me judicas** **lu kom benigna ma karaktere febla.** Se on uzus *quale* (vu judikas) la senco esus : kad vu judikas? bone o male, yuste o neyuste, e. c.
+> (1) Questionante pri la qualeso o stando di ulu od ulo, on devas uzar *quala* (ne : *quale*). **Quala vu judikas lu** (esar)? **Me judikas** **lu kom benigna ma karaktere febla.** Se on uzus *quale* (vu judikas) la senco esus : kad vu judikas? bone o male, yuste o neyuste, e. c.
 
 > (2) La mediko *judikis*, ne trovis, nam lu ne serchis.
 
