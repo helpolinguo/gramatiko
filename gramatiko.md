@@ -54,7 +54,7 @@ Nun ni finos, durante la traduko quan ni interruptis :
 
 > (1) Ica vorti di nia unesma averto divenas partikulare vera pri la *Kompleta Gramatiko detaloza,* en qua la multa pruntaji ek *Progreso* e citaji di Sro Couturat posibligos ta profunda studiado. Danke oli, ni darfas dicar : mortinta, il parolas ankore, la granda kalumniato.
 
-Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu.
+Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu. »
 
 L. de Beaufront.
 

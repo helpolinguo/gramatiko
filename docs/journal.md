@@ -8637,3 +8637,15 @@ the doubtful letters enlarged five times.
   comma replaced too: two glosses separated by a comma, « per » and a noun
   and then the adverb, as in « **Itere** (de *iterar*) = per itero,
   iterante. » a few lines up. Ruled corrected: `\VUcorrige{)}{}`.
+* **Folios 7-8, the AVERTO, « Cetere, ica *Kompleta Gramatiko* destinesas
+  precipue al personi … »** -- the quotation with which Beaufront resumes
+  the translation of the preface of 1908 (« Nun ni finos, durante la
+  traduko quan ni interruptis : ») opens on folio 7 and runs over folio 8
+  to « …aquirar olu ed uzar olu. » and the signature, and nothing closes
+  it: on the spread (007), folio 8's only guillemets are those of
+  « naturala ». The fault of the 27 unclosed quotations ruled on 5 December,
+  and closed as they were, where the quotation ends -- here before the
+  signature, where the translation of 1908 stops. Ruled corrected:
+  `olu.\VUcorrige{}{ »}`. The second paragraph, « Nam li kustumigas… »,
+  keeps its head as printed, with no « : the rulings have closed
+  quotations, never reopened them at a paragraph.
