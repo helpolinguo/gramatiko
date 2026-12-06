@@ -8432,3 +8432,6 @@ the doubtful letters enlarged five times.
   « Quala vu judikas lu » on the same line; judik- 31 times, and no verb «
   judicar » (« judiciar » gives « judicias »). Ruled corrected:
   `\VUcorrige{judicas}{judikas}`, bold as printed.
+* **Folio 121, « de partikulo nevarieba »** -- the l of -ebl- dropped; «
+  nevariebla » 7 times, « variebla » 3. Ruled corrected:
+  `\VUcorrige{nevarieba}{nevariebla}`.
