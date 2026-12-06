@@ -8387,7 +8387,8 @@ the doubtful letters enlarged five times.
   (« ayez »), and very probably 163 « sali- / zebla » (« saligebla »),
   where the photograph is out of focus at the gutter: the first letter
   of the line shows no ink below the baseline, where the g of « saligar »
-  on the line above descends 5 px. To be seen on the book. [Eight: folio
+  on the line above descends 5 px. To be seen on the book. [Seen: printed
+  « salizebla », the commissioner, 6 December 2026.] [Eight: folio
   54's « l'uzo » and folio 56's « olu », read « d'uzo » and « elu »
   through stains, the commissioner seeing them printed -- see their
   rulings below.]
@@ -8418,6 +8419,7 @@ the doubtful letters enlarged five times.
   113 « konve- / nanta » (« konvena- / nanta », a syllable doubled
   across the line), 157 the italic « agez por ke ni enirez » (« ayez »,
   its g taken for a y; enlarged five times). Folio 163 waits on the book.
+  [Seen on it since: « sali- / zebla », corrected -- below.]
 * **Folio 43, note (2), « nederminita »** -- a syllable dropped; the book
   writes « nedeterminita » 21 times. Ruled corrected:
   `\VUcorrige{nederminita}{nedeterminita}`.
@@ -8524,3 +8526,11 @@ the doubtful letters enlarged five times.
   da Petrus », « me vidigis mea domo da Ioannes » (folio 156) -- the news
   made known *by* me. **Kept as printed**; « a me », the commissioner
   adds, would be an error.
+* **Folio 163, « Karno esas sali- / gebla ma ne saligebla »** -- the
+  misreading the photograph could not settle, the line's start out of
+  focus at the gutter: no ink below the baseline under its first letter,
+  where an italic g descends 5 px. The commissioner, on the book: printed
+  « sali- / zebla », meat can be salted and not salified, as the sentence
+  before (« Ne konfundez *saligar* … a *salizar* ») wants. Corrected in
+  the transcription; the eighth misreading of the list is this one
+  confirmed, the count unchanged.

@@ -2968,7 +2968,7 @@ La substantivi **armizo, alkoholizo, elektrizo** havas aktiva senco. Se on volas
 
 Kom radiko uzez : **provizar, garnisar, impregnar**, e. c., segun la senci expresenda, ma nultempe *izar* od *izeso*.
 
-Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *saligebla* ma ne *saligebla* (F. salifiable).
+Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *salizebla* ma ne *saligebla* (F. salifiable).
 
 **-oz-.** — Latina ed internaciona (en la *os, ous, eux* (*euse*), e. c.) ta sufixo quik adoptesis. On soldas lu a nomala radiki kun la senco : *qua havas*... Ex. : **kurajoza** = *qua havas* *kurajo*; **kalkoza** (tereno, aquo) = *qua havas kalko*; **poroza** = *qua havas pori*; **glorioza**, **danjeroza** (konduto) = *qua havas* *glorio, danjero*; **vigoroza** = *qua havas vigoro* (1).
 

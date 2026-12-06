@@ -479,6 +479,8 @@ T = [
   'preferez la \\VUcorrige{propozicioni}{prepozicioni} primitiva', 1),
  ('ruling: folio 81, « kontigueso o kontakto »', 'content/10-part1.tex',
   'kontigueso o \\VUcorrige{kontrakto}{kontakto}', 1),
+ ('misreading: folio 163, « Karno esas sali- / zebla »', 'content/20-part2.tex',
+  '\\textit{zebla} ma ne \\textit{saligebla}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
