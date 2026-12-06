@@ -428,7 +428,7 @@ def main() -> None:
         path = CHAPTERS / f'{c["id"]}.md'
         path.write_text(
             f'{HEADER}\n# {c["title"]}\n\n{head_of(c)}'
-            f'Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, '
+            f'Ek *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, '
             f'L. de Beaufront, 1925.\n{SOURCE_LINE}\n---\n\n{body}\n',
             encoding='utf-8')
         table.append((c['id'], c['name'], path.stat().st_size,
@@ -436,8 +436,8 @@ def main() -> None:
 
     # The table, with the sizes: choose before downloading.
     lines = [HEADER, '# Kompleta Gramatiko — chapitri\n',
-           'L. de Beaufront, *Kompleta Gramatiko Detaloza di la Linguo '
-           'Internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.\n', SOURCE_LINE,
+           'L. de Beaufront, *Kompleta Gramatiko detaloza di la linguo '
+           'internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.\n', SOURCE_LINE,
            'Singla chapitro esas apartra dosiero. La grandeso esas indikata '
            'por ke on povez selektar ANTE deskargar.\n',
            '| chapitro | titolo | alinei | grandeso |',
@@ -447,7 +447,7 @@ def main() -> None:
     (CHAPTERS / 'index.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
     # The whole book.
-    whole = [HEADER, '# Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido\n',
+    whole = [HEADER, '# Kompleta Gramatiko detaloza di la linguo internaciona Ido\n',
             'L. de Beaufront · Esch-Alzette, Meier-Heucke, 1925 · '
             f'{len(chapters)} chapitri\n', SOURCE_LINE, '---\n']
     for c in chapters:

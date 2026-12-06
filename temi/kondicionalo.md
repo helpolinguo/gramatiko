@@ -2,7 +2,7 @@
 
 # Kondicionalo
 
-La bloki dil *Kompleta Gramatiko Detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
+La bloki dil *Kompleta Gramatiko detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
 
 Termini serchata : `kondicional` — 22 bloki.
 

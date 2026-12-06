@@ -176,7 +176,7 @@ def main() -> None:
             continue
         shown = ', '.join('`%s`' % t for t in pattern.split('|'))
         L = [HEADER, '', '# ' + title, '',
-             'La bloki dil *Kompleta Gramatiko Detaloza* (L. de Beaufront, '
+             'La bloki dil *Kompleta Gramatiko detaloza* (L. de Beaufront, '
              '1925) qui traktas ica temo, quale li esas imprimita. La texto '
              'esas dil libro; la selekto dil termini serchata esas laboro dil '
              'sito.', '',
@@ -193,8 +193,8 @@ def main() -> None:
         (OUT / (name + '.md')).write_text('\n'.join(L), encoding='utf-8')
         written.append((name, title, len(hit)))
 
-    L = [HEADER, '', '# Temi — Kompleta Gramatiko Detaloza', '',
-         'Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, '
+    L = [HEADER, '', '# Temi — Kompleta Gramatiko detaloza', '',
+         'Ek *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, '
          'L. de Beaufront, 1925.', 'Transskribita de ' + SITE, '',
          'Ica indexo donas adreso a la temi gramatikal. La citaji uzas la '
          'numeri dil paragrafi quin la libro ipsa imprimas.', '', '---', '',

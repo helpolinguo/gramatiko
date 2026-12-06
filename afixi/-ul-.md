@@ -2,7 +2,7 @@
 
 # -ul-
 
-Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925 — chapitro [SUFIXI](https://ido.help/gramatiko/chapitri/sufixi.md).
+Ek *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, L. de Beaufront, 1925 — chapitro [SUFIXI](https://ido.help/gramatiko/chapitri/sufixi.md).
 Transskribita de https://ido.help/gramatiko/
 
 Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli esas skribita hike.

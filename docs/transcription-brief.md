@@ -1,7 +1,7 @@
 # Brief for the transcription of a folio
 
 You are recording **one** folio of the facsimile of the *Kompleta
-Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront,
+Gramatiko detaloza di la linguo internaciona Ido*, L. de Beaufront,
 Meier-Heucke, 1925 — a public-domain work, scanned by the maintainer,
 who asks for a diplomatic transcription.
 
