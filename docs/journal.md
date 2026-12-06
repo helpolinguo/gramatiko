@@ -8395,7 +8395,8 @@ the doubtful letters enlarged five times.
   through stains, the commissioner seeing them printed -- see their
   rulings below.] [Nine: folio 110's « serait », read « scrait » on a
   photograph that shows the e without its bar -- the commissioner, on
-  the book.]
+  the book.] [Ten: folio 73's « nam E. dicas », a stop read as a comma
+  through a smear -- the commissioner, on the book.]
 * **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
   folio 67, so no number can move); « V. p. 217 » and the TABELO's
   « absoluta participo 112 », the book's way of naming the page where a
@@ -8671,3 +8672,12 @@ the doubtful letters enlarged five times.
   text: left alone.) The lesson: a mark that counts as the book's way by
   its pattern is still to be checked against the source, where the source
   can be had.
+* **Folio 73, note (2), « nam E, dicas *by*, ne *through* »** -- « E »,
+  the book's abbreviation for English, written « E. » some sixty times; a
+  comma makes it the conjunction, which every other « E, » of the book is.
+  On the spread, enlarged seven times, the mark dropped below the line
+  like the comma after « *by* », and I put it as a typo. The commissioner,
+  on the book: a full stop, printed, smeared. A misreading, corrected in
+  the transcription; the tenth of the list. A smear that lengthens a stop
+  into a comma is the stain of folios 54 and 56 again: the photograph
+  shows the ink and the dirt as one.
