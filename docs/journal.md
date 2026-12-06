@@ -8511,3 +8511,9 @@ the doubtful letters enlarged five times.
   cleanly, enlarged five times; « propozicion- » 42 times besides, always
   of a clause, « prepozicion- » about 120. Ruled corrected, one ruling for
   the two: `\VUcorrige{propozicioni}{prepozicioni}`.
+* **Folio 81, « kontigueso o kontrakto »** -- under *proxim*, sending the
+  reader to *an*, which § 59 (folio 68) gives as « relato di kontigueso o
+  di apogo, tale ke la kozo kontaktas o preske »: a contract for a
+  contact, an r added; « kontrakto » here alone, « kontakt- » three times,
+  of things touching. The r clean, enlarged four times. Ruled corrected:
+  `\VUcorrige{kontrakto}{kontakto}`.

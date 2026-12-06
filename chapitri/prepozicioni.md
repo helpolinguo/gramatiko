@@ -235,7 +235,7 @@ Se on atencos, ke ta prepoziciono fakte konocigas *de quo* venas la efekto produ
 
 89. — **Proxim** = ye mikra disto de la punto indikata, ne for olu. Ex. : **Me plantacigis kelka florarbusti proxim** **la domo. Kande il sentis su proxim la morto.**
 
-Ta prepoziciono esas la kontreajo di **for**. Kun olu la vicineso restas min granda kam kun **apud**. (Videz ica e **an**, qua indikas ne nur vicineso, ma kontigueso o kontrakto.)
+Ta prepoziciono esas la kontreajo di **for**. Kun olu la vicineso restas min granda kam kun **apud**. (Videz ica e **an**, qua indikas ne nur vicineso, ma kontigueso o kontakto.)
 
 90. — **Segun** = sen eskartar de..., konforme a... Ex. : **ni vivez segun la nova precepto : « amez l'una l'altra, quale** **me amis vi » e ne segun l'anciena : « okulo po okulo e** **dento po dento ». — Il agis segun sua opiniono. To ne esas** **permisata segun la lego. Arkitekturo segun la gusto di Renesanco. Pikturo (kopiuro) segun Rafael.** Nultempe uzez **segun vice per. Do dicez : el esis la perfekta portreto di sua** **patrulo per** (e ne : *segun*) **sua boneso e honesteso** (1).
 

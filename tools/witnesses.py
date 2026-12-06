@@ -477,6 +477,8 @@ T = [
   'altra \\VUcorrige{propozicioni}{prepozicioni}, kazo-limiti', 1),
  ('ruling: folio 86, « preferez la prepozicioni primitiva »', 'content/10-part1.tex',
   'preferez la \\VUcorrige{propozicioni}{prepozicioni} primitiva', 1),
+ ('ruling: folio 81, « kontigueso o kontakto »', 'content/10-part1.tex',
+  'kontigueso o \\VUcorrige{kontrakto}{kontakto}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
