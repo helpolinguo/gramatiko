@@ -8444,3 +8444,7 @@ the doubtful letters enlarged five times.
   of the book's « gh » had the answer in it, « ghi » and « kushighi »
   being that same spelling, and I read it as a list of exceptions instead.
   **Kept as printed.**
+* **Folio 180, « ed ultree, omna speci de nesistemo »** -- the adverb
+  folio 83 forbids (« nultempe on bezonas adverbigar ultre »), but in
+  Jespersen's words, reported from *Progreso*, II, 583: the quoted
+  source's, as « lektesar) ». **Kept as printed.**
