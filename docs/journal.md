@@ -8417,3 +8417,6 @@ the doubtful letters enlarged five times.
 * **Folio 43, note (2), « nederminita »** -- a syllable dropped; the book
   writes « nedeterminita » 21 times. Ruled corrected:
   `\VUcorrige{nederminita}{nedeterminita}`.
+* **Folio 56, « la helpolingo »** -- the u of « linguo » dropped; «
+  helpolinguo » 18 times elsewhere. Ruled corrected:
+  `\VUcorrige{helpolingo}{helpolinguo}`.

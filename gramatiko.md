@@ -997,7 +997,7 @@ Vere, kad on povas trovar konjugo-sistemo plu koheranta, plu reguloza, plu simpl
 
 On reprochis ad *-as, -is, -os, -us*, e. c., diferar inter su nur per vokalo. Ma kad en la Angla, la Germana, la Franca, e. c., ula verbal formi diferas per altro? Ka nun ankore la diversa populi dil mondo ne perceptas e bone dicernas en la Latina : *legis, legas, leges; amabas, amabis; bibo, bibi;* *lego, legi; amant, ament; amantur, amentur; amabat, amabit;* *amabant, amabunt; erant, erunt; sunt, sint,* e. c.? Pri ca linguo Latina, ankore nun tante uzata en la medii katolika, ed olim la maxim uzata e parolata de la lingui, kad on ultempe dicis, ke ta difero di formi verbala per un sol vokalo jenas o jenis la kompreno? Kad on reprochis lo al naturala lingui che qui ta fakto existas?
 
-Pro quo supozar, ke en la helpolingo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?
+Pro quo supozar, ke en la helpolinguo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?
 
 ## ADVERBI
 
