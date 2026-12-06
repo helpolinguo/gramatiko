@@ -15,7 +15,7 @@ Existas en Ido triopla kategorio de adverbi : le *simpla*, le *derivita*, le *
 
 Le *simpla*, esante adverbi nature e signifike, ne bezonas dezinenco : *tre, tro, plu, olim, nun, nur*, e. c.(1).
 
-> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas elu (v. § 52).
+> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas olu (v. § 52).
 
 Le *derivita* e le *kompozita*, ne esante adverbi nature, havas omni la dezinenco **-e**, qua igas li adverba. On adjuntas ica dezinenco al vorti sendezinenca, ed on substitucas lu al dezinenco di la ceteri : **Lore, pluse** (de *lor, plus*), **vere** (de *vera*), **nokte** (de *nokto*), **koncerne** (de *koncernar*), **superpoze** (de *super-pozar*).
 
@@ -53,7 +53,7 @@ Por indikar, ke la grado konstante kreskas o diminutas, on uzas l'expresuro : 
 
 **Pluse, minuse** indikas, quale la signi +, —, adjunto o sustraciono : **pozez 1 manjilaro pluse, 1 manjilaro minuse** **sur la tablo, nam ni havos un repastano pluse, minuse.**
 
-**Maxime, minime** = en la maxim, minim granda quanteso a grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
+**Maxime, minime** = en la maxim, minim granda quanteso o grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
 
 > (1) *Posible*, en ta expresuri, equivalas « segun posibleso ».
 
@@ -303,7 +303,7 @@ Ultre ta primitiv adverbi di maniero, Ido havas mult altri derivita o kompozita,
 
 **Afrankite** = (de *afrankar, afrankita*) : **la sendo kustos** **de vu tri franki** (kun la afranko) **afrankite.**
 
-**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance) : **Marchar retroe esas kontrenatura e nefacila** (2).
+**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance : **Marchar retroe esas kontrenatura e nefacila** (2).
 
 > (2) **Retroe** (komp. *troe*) trovesas en « Dictionnaire Français-Ido », p. 463 : *reculons* (à), **retroe**, e 2 linei plu supre on devas lektar anke *retroe* por « en reculant », vice *retro* qua esas imprimeroro.
 
@@ -323,7 +323,7 @@ Anke la participi kun -e esas fakte adverbi di maniero : *manjante, kantante; 
 
 > (1) Remarkez la granda difero inter « **tote ne vera** » e « **ne tote** **vera** ». Altr exemplo : **ta libro esas tote ne interesanta** (nule interesanta); **ol esas mem ne tote korekta** (ol ne esas tote korekta).
 >
-> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* » La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
+> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
 
 **Forsan** = E. *perhaps*; D. *vielleicht*; F. *peut-être*; I. *forse*; S. *puede ser, quizá*.
 

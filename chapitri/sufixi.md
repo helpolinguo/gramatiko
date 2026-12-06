@@ -381,7 +381,7 @@ Quale on vidis en la supera exempli, la sufixo **ig** uzesas kom radiko dil verb
 
 On anke vidis, ke la verbo **igar** darfas havar propoziciono kom objekto : **me igas mea kavalo manjar aveno.** Quale on vidas, importas (por la justa expreso e kompreno) sequar la « normal ordino » en ta propozicioni infinitivala : **Il igis** **Petrus ocidar Alexander** = *il igis Alexander ocidesar da* *Petrus.*
 
-Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *ayez por ke ni enirez.*
+Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *agez por ke ni enirez.*
 
 La uzo di **lasar** en la senco di **igar** esas Germanajo.
 
@@ -477,7 +477,7 @@ La substantivi **armizo, alkoholizo, elektrizo** havas aktiva senco. Se on volas
 
 Kom radiko uzez : **provizar, garnisar, impregnar**, e. c., segun la senci expresenda, ma nultempe *izar* od *izeso*.
 
-Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *saligebla* ma ne *saligebla* (F. salifiable).
+Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *salizebla* ma ne *saligebla* (F. salifiable).
 
 **-oz-.** — Latina ed internaciona (en la *os, ous, eux* (*euse*), e. c.) ta sufixo quik adoptesis. On soldas lu a nomala radiki kun la senco : *qua havas*... Ex. : **kurajoza** = *qua havas* *kurajo*; **kalkoza** (tereno, aquo) = *qua havas kalko*; **poroza** = *qua havas pori*; **glorioza**, **danjeroza** (konduto) = *qua havas* *glorio, danjero*; **vigoroza** = *qua havas vigoro* (1).
 

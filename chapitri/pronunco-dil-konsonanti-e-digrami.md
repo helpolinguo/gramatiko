@@ -37,7 +37,7 @@ Transskribita de https://ido.help/gramatiko/
 
 **p** = *p* en l'Italiana, la Franca, la Hispana e. c. Ol devas esar tre klare dicernebla de **b**.
 
-**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta letro, qua sonas *k* (1).
+**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta litero, qua sonas *k* (1).
 
 > (1) Videz la prelasta alineo koncernanta **u**, p. 12.— La adopto di la litero **q** liberigas de multa **k** e lasas al vorti la formo internaciona : *equilibro, equinoxo, equatoro, equaciono* ec. certe plu bona kam : *ekvilibro, ekvinoxo, ekvatoro, ekvacio.*
 

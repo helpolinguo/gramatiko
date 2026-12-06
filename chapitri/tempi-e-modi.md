@@ -31,7 +31,7 @@ Partikulare, l'imperativo (o plu juste *volitivo*) indikas sempre intenco o dezi
 
 132. — On povas determinar l'intima naturo dil *volitivo* (-ez) dicante, ke ol esas la modo di la *skopo vizata* : **por** **ke ni vinkez ta desfacilaji, por ke ni sucesez komplete, esas** **necesa, ke ni perseverez malgre omno ed omni.**
 
-Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo),ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
+Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo), ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
 
 Remarkez, en la lasta exemplo, ke se tradukas la Franca konjunciono *que* di : *il serait plus aimable* **que** *vous écriviez* *vous-même*, e. c., de quo rezultas ke la kondicionalo esas substitucata en Ido al subjuntivo di la Franca. Vu facus kulpo, se vu tradukus o : **esus plu afabla ke vu skribas,** o : **esus plu afabla ke vu skribus** o **skribez.** Memorez bone ta exemplo ed imitez lu omnafoye, kande *que* povos chanjesar a *se*.
 
@@ -55,7 +55,7 @@ Same, pro quo la formo questionala o negala dil frazo dispensus ni uzar l'indika
 
 Konkluze : sive la frazo esos afirma, nega o questiona, sive trovesos, o ne, avan la verbo la konjunciono *quankam*, od altra postulanta, en irga linguo, altra modo kam l'indikativo, Ido sequos la logiko ed uzos konstante l'indikativo, se la fakto o l'ideo prizentesos kom certa.
 
-134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle scrait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
+134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle serait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
 
 > (2) Exemple : *si j'étais* F., *se io fossi* I. = **se me esus**.
 
@@ -103,7 +103,7 @@ Ni do uzez la tri tempi (*a*, *i*, *o*) dil modi Idala, kande l'okaziono postula
 
 Ma en : **la viro vidis cigno natanta sur la lago;** nur la formo adjektivala devas uzesar, pro ke la koncernato (cigno) ne esas subjekto. Se, en ica exemplo, ni dicus : **natante** (sur la lago), la senco esus tote altra, nam lore la frazo equivalus : *la viro vidis cigno, dum ke il* (la viro) *natis sur la* *lago*. Por ica lasta senco esus plu bona dicar : **natanta o** **natante sur la lago, la viro vidis cigno.**
 
-Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenananta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
+Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenanta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
 
 On darfas uzar la aranjo nomizata *absoluta participo*, to esas propoziciono incidenta, di qua la verbo esas participo (adverba) e di qua la subjekto ne esas parto di la chefa propoziciono. Ex. : **la enemiki fuginte, ni transiris la ponto.** Ma on devas ne tro uzar ta frazoformo, quankam ol esas utila e mem necesa en ula kazi, nome en la stilo matematikala e judiciala : **donite un rekto ed un punto; audite la** **testi.**
 

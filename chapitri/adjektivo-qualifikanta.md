@@ -59,4 +59,4 @@ On apene povas donar la konsili sequanta :
 
 4e Se l'adjektivo esas tam longa kam la substantivo, o preske, konsultez l'eufonio, e nome evitez la hiati, se to esas posibla : **aquo pura, alno alta, alta querko, inteligenta** **pueri, argumenti konvinkiva,** plu plezas al orelo kam **pura** **aquo, alta alno, querko alta, pueri inteligenta, konvinkiva** **argumenti.**
 
-Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma komprenebla, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
+Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma kompreneble, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.

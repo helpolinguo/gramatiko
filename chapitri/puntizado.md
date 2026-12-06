@@ -41,7 +41,7 @@ En matematiko, en la nombri decimala, la *integri* separesas de la *decimali* pe
 
 *Punto-komo* (;) uzesas por separar propozicioni o frazi gramatikale nedependanta, ma ligita per la senco.
 
-*Bi-punto* (:) uzesas por anuncar expliko : ol dikas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
+*Bi-punto* (:) uzesas por anuncar expliko : ol dicas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
 
 *Puntaro* (...) indikas interrupto di la frazo, sive da altra parolanto, sive da la parolanto ipsa, qua haltas por retenar o chanjar l'expreso di sua penso. La Germani uzas vice to la *Gedankenstrich* (vortope : *penso-streko*) ma to esas mala uzado, nam la *streko* havas altra senco e necesa uzado. (Vid. p. 221).
 
@@ -67,7 +67,7 @@ La *pinto* devas turnesar ad l'unika lineo, e la *branchi* (la konkaveso) ad la 
 
 *Noto-referi*. Por indikar la noti (ped-noti), nula moyeno esas tam simpla e komoda kam la *numeri* : nam li esas la maxim bona e klara signo, e li esas en senlimita provizuro. Se on uzas steleti (*) o kruci (†), quale ula populi, e se on havas multa noti en un sama pagino, on ne plus savas quale helpar su : la procedo, iterar la steleti o la kruci, esas vere « sovaja », t. e. apartenas a la primitiva stando di civilizeso, en qua on ne posedis la cifri e reprezentis la nombri per streki; od on esas obligata rekursar anke ad altra signi, qui havas altra senci od uzi (ex. §, qua signifikas paragrafo). Pluse, on bezonas ofte la steleto e la kruco por altra signifiki : la steleto indikas en linguistiko formo konjektita, ne atestita; en Ido, formo ne oficala, o teknikala; la kruco indikas generale mortinto, o dato di morto, ed en filologio, arkaika formo. To omna pruvas, ke ol esas nur remediacho, e ke nur la *numeri* esas uzenda por la noto-referi.
 
-*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas od ulu, on ne klamas : « Sioro! »
+*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas ad ulu, on ne klamas : « Sioro! »
 
 *Question-punto* (?) uzesas pos frazo *direte* questionanta, ne pos subordinala propoziciono questionanta. Ex. : « Qua venas? », ma : « Me questionas, qua venas. »
 

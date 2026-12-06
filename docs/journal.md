@@ -4768,7 +4768,9 @@ correct Spanish without an accent — the subjunctive in -ra; only the
 future would take one (*amarás*, *amaréis*), and nothing in the passage
 says which tense is meant. *habais* and *amesteis* (209) are not Spanish
 forms at all — *habéis*, *amasteis* — and that is a wrong vowel, not a
-missing accent: outside what was decided.
+missing accent: outside what was decided. [Ruled corrected 6 December
+2026, `\VUcorrige{amesteis}{amasteis}`, `\VUcorrige{habais}{habéis}`: see
+« The second typo list ».]
 
 **What moved.** The PDF, against `main`: 232 of 236 pages pixel-identical
 at 100 dpi; pages 14, 160, 210 and 211 differ by 10 to 55 pixels each, in
@@ -8076,8 +8078,9 @@ SINTAXO », « APENDICI ».
 **One rule, in one place**: `tabelo_case()` in `tools/html.py`. It changes
 the capitals and nothing else: where the TABELO words a chapter otherwise
 -- « Adjektivo qualifikanta e lua plaso », « Demonstativ adjektivi-pronomi »
-(its own misprint), « La pluralo per *-i* », « La Konjugo-sistemo di Ido »,
-« Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
+(its own misprint) [ruled 6 December 2026 a typo, « Demonstrativ »
+by `\VUcorrige`: see « The second typo list »], « La pluralo per
+*-i* », « La Konjugo-sistemo di Ido », « Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
 the title's words, « Adjektivo qualifikanta », « Demonstrativ
 adjektivi-pronomi », « La pluralo en Ido ». Eight chapters are named so;
 the TABELO has no entry at all for « Reguli di derivado * », « Derivado
@@ -8360,3 +8363,326 @@ gives a paragraph no id. Witnesses 268 -> 269, the π ruling's repointed
 to its new first argument, and the misreading's own. `tools/hbox.txt`:
 the same boxes, two further down for the leaf's note. veraPDF 1a PASS;
 the checks: 1 to 7 as on `main`; 8 to 12 raise without the scan.
+
+## The second typo list
+
+**ANOTHER READER'S LIST OF « FIFTY-ODD TYPOS », PUT TO THE COMMISSIONER
+ITEM BY ITEM, AND IT FOUND OUR MISREADINGS AS WELL AS THE PRINTER'S.** On
+6 December 2026 the commissioner brought a list another AI had drawn from
+the PDF -- Ido slips, words of Ido wrong in their context, foreign
+examples misformed, numbering and references, punctuation -- and asked to
+go through it one by one, having already found that some are typos and
+some are good Ido.
+
+**How each item was checked before it was put.** Each was found in the
+transcription, its earlier rulings and the journal searched, and its line
+cropped from the photographed spread (spreads 008-118 here; 007 and 120
+fetched from the commissioner's Drive for the AVERTO and the back cover),
+the doubtful letters enlarged five times.
+
+* **Every item is on the page as quoted**, the PDF being the 1925 print
+  wherever no ruling has touched it.
+* **Six are the transcription's, not the printer's**: the print is right
+  and we read it wrong -- folio 30 « kompreneble » (read « komprenebla »),
+  32 « suficas » (« sufikas »), 86 « suficas » (« sufias »), 113
+  « konve- / nanta » (« konvena- / nanta »), 157 the italic « agez »
+  (« ayez »), and very probably 163 « sali- / zebla » (« saligebla »),
+  where the photograph is out of focus at the gutter: the first letter
+  of the line shows no ink below the baseline, where the g of « saligar »
+  on the line above descends 5 px. To be seen on the book. [Seen: printed
+  « salizebla », the commissioner, 6 December 2026.] [Eight: folio
+  54's « l'uzo » and folio 56's « olu », read « d'uzo » and « elu »
+  through stains, the commissioner seeing them printed -- see their
+  rulings below.] [Nine: folio 110's « serait », read « scrait » on a
+  photograph that shows the e without its bar -- the commissioner, on
+  the book.] [Ten: folio 73's « nam E. dicas », a stop read as a comma
+  through a smear -- the commissioner, on the book.]
+* **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
+  folio 67, so no number can move); « V. p. 217 » and the TABELO's
+  « absoluta participo 112 », the book's way of naming the page where a
+  section opens (« The TABELO's page numbers »); the « ) » after
+  « lektesar », ruled kept as the quoted source's; the quotations of
+  folios 145 and 217, one mark serving two (« Unclosed quotations checked
+  against the page »).
+* **One follows from an earlier ruling**: folio 209's « pre- / zentas os »
+  is a fifth « prezent- », which the ruling of « Tante male; prizentar »
+  missed, the word broken across the line.
+
+### Rulings
+
+* **Folio 27, « Voronef »** -- Воронеж, which the list's French
+  transliteration (« Kharkov », « Dniepr », « Khabarovsk ») writes
+  « Voronej »; no spelling « Voronef » is known to me. Ruled corrected:
+  `\VUcorrige{Voronef}{Voronej}`.
+* **Folio 31, « La sufixe -er ed -est »** -- in an Englishman's remark the
+  book gives in Ido; « -e » makes an adverb, and the same remark says « ta
+  sufixi » two lines on. Ruled corrected: `\VUcorrige{sufixe}{sufixi}`.
+* **The five certain misreadings, corrected in the transcription**, each
+  leaf with its note: folio 30 « Ma kompreneble » (the adverb, read
+  « komprenebla » as at folios 17 and 95 before it), 32 « suficas
+  komplete » (« sufikas »), 86 « suficas por sugestar lu » (« sufias »),
+  113 « konve- / nanta » (« konvena- / nanta », a syllable doubled
+  across the line), 157 the italic « agez por ke ni enirez » (« ayez »,
+  its g taken for a y; enlarged five times). Folio 163 waits on the book.
+  [Seen on it since: « sali- / zebla », corrected -- below.]
+* **Folio 43, note (2), « nederminita »** -- a syllable dropped; the book
+  writes « nedeterminita » 21 times. Ruled corrected:
+  `\VUcorrige{nederminita}{nedeterminita}`.
+* **Folio 56, « la helpolingo »** -- the u of « linguo » dropped;
+  « helpolinguo » 18 times elsewhere. Ruled corrected:
+  `\VUcorrige{helpolingo}{helpolinguo}`.
+* **Folio 102, « esas nomizat inversigo »** -- an elided participle, rare
+  in the book (« subit acidento », folio 93, the only other; folio 113
+  writes « la aranjo nomizata absoluta participo » in full), but the
+  elision is the book's own rule (folio 29): **kept as printed**.
+* **Folio 103, note (4), « questiono di Pilatus à Iesu-Kristo »** -- the
+  French « à » for Ido's « a »; the book's six other « à » are French (« à
+  peu près », « deux à deux »…) or a pronunciation (« à 'tush »). Ruled
+  corrected: `\VUcorrige{à}{a}`.
+* **Folio 106, note (1), « Me judicas lu kom benigna »** -- the answer to
+  « Quala vu judikas lu » on the same line; judik- 31 times, and no verb
+  « judicar » (« judiciar » gives « judicias »). Ruled corrected:
+  `\VUcorrige{judicas}{judikas}`, bold as printed.
+* **Folio 121, « de partikulo nevarieba »** -- the l of -ebl- dropped;
+  « nevariebla » 7 times, « variebla » 3. Ruled corrected:
+  `\VUcorrige{nevarieba}{nevariebla}`.
+* **Folio 145, note (1), « e quo esus : plenaghulo? »** -- I put it as an
+  Ido « plenagulo », a needleful, beside folio 144's « aguledo ». The
+  commissioner: it is ESPERANTO, « plenaĝulo », an adult, in the
+  substitute spelling « gh » for « ĝ » the book uses for Esperanto (« chi »,
+  « ghi », folio 191) -- the note's point is what a « plen- » compound
+  ends up meaning, against « plenboko » / « bokedo » before it. My count
+  of the book's « gh » had the answer in it, « ghi » and « kushighi »
+  being that same spelling, and I read it as a list of exceptions instead.
+  **Kept as printed.**
+* **Folio 180, « ed ultree, omna speci de nesistemo »** -- the adverb
+  folio 83 forbids (« nultempe on bezonas adverbigar ultre »), but in
+  Jespersen's words, reported from *Progreso*, II, 583: the quoted
+  source's, as « lektesar) ». **Kept as printed.**
+* **Folio 209, « la verbi, en ica linguo, pre- / zentas os »** -- a fifth
+  « prezent- » for « prizentar », missed by the ruling of four (« Tante
+  male; prizentar ») because the word is broken across the line. Ruled
+  corrected like the four: `\VUcorrige{pre}{pri}` on the first half, the
+  break kept.
+* **Folio 216, « nur da adverbo relanta la verbo »** -- the syllable -at-
+  dropped; no « relar » in Ido, « relatanta » 11 times. Ruled corrected:
+  `\VUcorrige{relanta}{relatanta}`.
+* **Folio 219, « Bi-punto (:) … ol dikas, ke »** -- a k for a c; no
+  « dikar » in Ido, the forms of « dicar » 382 times. Ruled corrected:
+  `\VUcorrige{dikas}{dicas}`.
+* **Folio 225, the TABELO's « Demonstativ adjektivi-pronomi »** -- an r
+  lost; the chapter's title on folio 36 reads « DEMONSTRATIV », and the
+  book writes « demonstrativ- » eight times more. The journal had called
+  it « its own misprint » (« The tables of contents, capitalised as the
+  TABELO »). Ruled corrected: `\VUcorrige{Demonstativ}{Demonstrativ}`.
+* **Folios 14 and 206, « ta letro » for a letter of the alphabet** -- « la
+  lingui uzanta ta letro, qua sonas *k* », « li generale prenis ta letro
+  por la pluralo »; Ido's « letro » is a missive, and the book says so 26
+  times out of 28, while « litero, literi », 27 times, is always of the
+  alphabet -- three lines after the first, « pronuncante ta litero »; six
+  after the second, « la sol verbal litero ». The French « lettre », which
+  is both. Ruled corrected, one ruling for the two:
+  `\VUcorrige{letro}{litero}`.
+* **Folio 54, « pro que vi interdisputas ed interkombatas? »** -- in a
+  bold example of the verbs in *inter-*; Ido has no « que », and « pro quo »
+  stands in the book 21 times, « pro que » here alone. Ruled corrected:
+  `\VUcorrige{que}{quo}`.
+* **Folio 54, note (1), « On ne obliviez d'uzo tre komoda »** (*Progreso*,
+  IV, 147) -- I put it as a typo of the print, an elision of « de » Ido
+  does not have, « obliviar » taking a direct object everywhere else;
+  enlarged ten times, the letter before the apostrophe showed a bowl left
+  of its stem, paler than the stem, and I read a d. The commissioner: the
+  print reads « l'uzo », and there is some sort of stain on the letter. A
+  MISREADING, then, the seventh of the list: corrected in the
+  transcription. A pale bowl is what a stain looks like; a letter whose
+  parts are not equally dark is to be put as doubtful, not read.
+* **Folio 56, note (1), « li recevas elu (v. § 52) »** -- « elu », her,
+  standing for the « dezinenco » of the line the call hangs on (« Le
+  *simpla* … ne bezonas dezinenco : *tre, tro, plu*… »), which Ido calls
+  « olu ». Enlarged eight times, the first letter showed the crossbar of
+  an e, pale; after folio 54 I put it as doubtful and asked for the book. The
+  commissioner: printed « olu », with some kind of stain on the letter. A
+  MISREADING, the eighth of the list, the second through a stain:
+  corrected in the transcription.
+* **Folio 58, « en la maxim, minim granda quanteso / a grado »** -- « a »,
+  to, between the two words the book joins by « o » everywhere else: « en
+  kelka grado o quanteso », « en tanta grado o quanteso » (folio 44),
+  « granda quanteso o alta grado » on this page. The letter clean, enlarged
+  six times. Ruled corrected: `\VUcorrige{a}{o}`.
+* **Folios 74 and 86, « propozicioni » for prepositions** -- in the
+  quotation of *Progreso* (II, 33), « Quankam la tri (prepozicioni *da,
+  de, di*) esas necesa, existas por li, quale por mult altra propozicioni,
+  kazo-limiti », the right word on the line above; and « Ma preferez la
+  propozicioni primitiva a l'adverbi prepoziciona », which goes on to name
+  them, « pri, segun, inter ». Clauses for prepositions, both printed so,
+  cleanly, enlarged five times; « propozicion- » 42 times besides, always
+  of a clause, « prepozicion- » about 120. Ruled corrected, one ruling for
+  the two: `\VUcorrige{propozicioni}{prepozicioni}`.
+* **Folio 81, « kontigueso o kontrakto »** -- under *proxim*, sending the
+  reader to *an*, which § 59 (folio 68) gives as « relato di kontigueso o
+  di apogo, tale ke la kozo kontaktas o preske »: a contract for a
+  contact, an r added; « kontrakto » here alone, « kontakt- » three times,
+  of things touching. The r clean, enlarged four times. Ruled corrected:
+  `\VUcorrige{kontrakto}{kontakto}`.
+* **Folio 145, « la tristiganta novajo quan vu savigas da me »** -- the
+  list read « da » as a slip for « a me ». It is the book's own rule for
+  *-ig-* with a transitive root, ten pages on: « vidigar ulo da ulu =
+  *igar, ke ulo videsez da ulu* » (folio 155), « me sendigos a vu ta libro
+  da Petrus », « me vidigis mea domo da Ioannes » (folio 156) -- the news
+  made known *by* me. **Kept as printed**; « a me », the commissioner
+  adds, would be an error.
+* **Folio 163, « Karno esas sali- / gebla ma ne saligebla »** -- the
+  misreading the photograph could not settle, the line's start out of
+  focus at the gutter: no ink below the baseline under its first letter,
+  where an italic g descends 5 px. The commissioner, on the book: printed
+  « sali- / zebla », meat can be salted and not salified, as the sentence
+  before (« Ne konfundez *saligar* … a *salizar* ») wants. Corrected in
+  the transcription; the eighth misreading of the list is this one
+  confirmed, the count unchanged.
+* **Folio 187, « la koncio dil skopo vizita »** -- I glossed it « visited »,
+  from *vizitar*; the commissioner corrected me: « vizita » is the past
+  passive participle of *vizar*, viz-it-a, the aim that was aimed at,
+  where the book, of an aim pursued, says the present, « skopo vizata »
+  (folio 107), « kozi vizata » (108), « vizata o persequata » (110), and
+  « Ido, qua ne vizas neutil eruditeso » four lines up. The letter clean,
+  enlarged five times. Ruled corrected: `\VUcorrige{vizita}{vizata}`.
+* **Folio 221, « nam kande on parolas od ulu, on ne klamas : « Sioro! » »**
+  -- « od », or, for « ad », to: one speaks to someone; the book's own
+  « voko od interpelo » two lines up is the « od » it means. A clean round
+  o, enlarged six times. Ruled corrected: `\VUcorrige{od}{ad}`.
+* **Folio 73, note (2), « The governement of the people by the people »**
+  -- Lincoln's English with the French « gouvernement » crossed into it,
+  the kind of the foreign words ruled on 27 November (« Foreign words
+  misformed in the print »). Clean, enlarged six times. Ruled corrected:
+  `\VUcorrige{governement}{government}`.
+* **Folio 90, « Ke = D. *das*; E. *that* »** -- the German article or
+  relative pronoun for the conjunction, which the book writes « dass » on
+  the pages either side, « *sei es* (dass) » (folio 89), « *trotzdem* dass »
+  (folio 91). The German of 1925 wrote « daß »; the book sets no ß, and
+  the correction follows the book. Ruled corrected:
+  `\VUcorrige{das}{dass}`.
+* **Folio 91, « Quankam = … E. *as though, as if* »** -- « although »,
+  glossed by the English of « Quale se », the entry before it on the last
+  line of folio 90; the German, French, Italian and Spanish (*obgleich*,
+  *quoique*, *quantunque*, *aunque*) all say « although ». The compositor
+  setting again the line he had just set. Ruled corrected, the gloss
+  whole: `\VUcorrige{as though, as if}{although, though}`.
+* **Folio 110, « Elle nous a écrit / qu'*elle scrait ici demain* »** --
+  the French conditional that Ido sets in the future, « el skribis a ni ke
+  *el esos* hike ». On the photographed spread, enlarged six times, the
+  letter after the s has no bar, and it was put as a typo, kin to folio
+  156's « scndar ». The commissioner, on the book: an e, printed
+  « serait ». A misreading, corrected in the transcription; the ninth of
+  the list.
+  **Folio 156's « scndar » and « Icannes »**, ruled typos on 27 November
+  from the photographs -- the survey supposing an e without its bar and an
+  o open on the right, a damaged sort -- may be the same thing: a letter
+  the photograph does not show whole. Put to the commissioner, to be seen
+  on the book.
+* **Folio 209, « *amabais, amesteis, habais, habíais* »** -- in
+  Beaufront's list of Spanish second persons plural ending in -is, two
+  forms Spanish does not have: « amesteis » for « amasteis », the
+  preterite of amar (« temis- / teis », the same tense of temer, at the
+  end of the line), and « habais » for « habéis », the present of haber, beside its
+  imperfect « habíais » (« hayáis », the subjunctive, is further from the
+  print). The Spanish-accents entry left them aside as a wrong vowel, not
+  a missing accent. Both clear on the spread, enlarged four times. Ruled
+  corrected, italic as printed: `\VUcorrige{amesteis}{amasteis}`,
+  `\VUcorrige{habais}{habéis}`; « -is » ends both either way, and the
+  argument does not move.
+* **Folio 205, note (1), « A. Meillet, *Introduction à l'étude comparative
+  des langues indo-européennes*, p. 293-599 »** -- the figures clear on
+  the spread, and a page the book never had: xxvi + 496 pages in the
+  edition of 1915, 516 in a printing of 1953. The commissioner's scans of
+  the edition of 1908, pages 292 to 301: « B. Démonstratifs, indéfinis,
+  interrogatifs, etc. » opens on p. 292; the sentence Beaufront
+  translates, « Le sens précis de \*k₁- est bien défini par le fait que
+  c'est le démonstratif qui, uni au mot « jour », donne le sens de
+  « aujourd'hui » », is on p. 293; the far object's \*w, \*n, \*l on
+  p. 294; the interrogative stems in \*kʷ on p. 295 -- which is what
+  folio 206's note (2) cites at « p. 295 », so the pagination is
+  Beaufront's; « b. Flexion » from p. 296; « C. Pronoms personnels » in
+  the middle of p. 300. « 299 », a 2 for the printed 5, is the one
+  reading of one figure changed that falls in the section, at the last
+  full page of its flexion; « 293-294 », what Beaufront paraphrases,
+  would change two. The likeliest end, not one the scans prove. Ruled
+  corrected: `293-\VUcorrige{599}{299}`.
+* **The back cover, « *Vollständiges Wurzelwörterbuch Ido-Deutsch* …
+  bindita fr. Suisa 4.50 plus afranko; broshita fr. Suisa 5.50 »** -- the
+  bound copy cheaper than the paperback, where the *Taschenwörterbuch* on
+  the next line has them the usual way round (« brosh. fr. S. 2.50; bind.
+  fr. S. 3.00 »). As printed on the photographed back cover (spread 120).
+  A bookseller's price, not Beaufront's text, which nothing in the book
+  can check; and a fault, if it is one, that cannot be placed -- the words
+  swapped or the figures, with « plus afranko » standing by the bound copy
+  alone. **Kept as printed**, a leaf note recording the inversion.
+* **Folio 37, note (1), « istu, estu, ostu, osto (inspirita da *iste, ista
+  istud* Latina) e simetra kun *ilu, elu, olu*). »** -- two faults of the
+  print, clear on the spread: the comma missing between « ista » and
+  « istud », which « hic, haec, hoc » on the line above has, and one « ) »
+  too many. Either bracket could be the stray one; the commissioner ruled
+  out the one after « Latina », so that the bracket runs « (inspirita da …
+  Latina e simetra kun … olu). », describing its forms as the bracket
+  before it does (« (inspirita da *hic, haec, hoc* sen *h*) »), and
+  « olu). » keeps its stop as printed. Ruled corrected: `\VUcorrige{}{,}` in
+  the italic, `\VUcorrige{)}{}`. **And a misreading found on the way**:
+  « *ilu, elu, olu* » was read italic whole; enlarged eight times, the
+  italic is the first vowel alone -- « *i*lu, *e*lu, *o*lu », the « l »
+  and « u » upright with their serifs, like the « l » of « Latina » -- the
+  gender vowel set apart as « **icu, ecu, ocu** » are. Corrected in the
+  transcription.
+* **Folio 66, « Retroe (de la prefixo *retro*) = per iro inversa del
+  avanco, / desavance) : »** -- a « ) » that closes nothing, clear on the
+  spread: the one bracket of the two lines is closed after « *retro* ».
+  Taken out rather than a bracket opened, which would have wanted the
+  comma replaced too: two glosses separated by a comma, « per » and a noun
+  and then the adverb, as in « **Itere** (de *iterar*) = per itero,
+  iterante. » a few lines up. Ruled corrected: `\VUcorrige{)}{}`.
+* **Folios 7-8, the AVERTO, « Cetere, ica *Kompleta Gramatiko* destinesas
+  precipue al personi … »** -- the quotation with which Beaufront resumes
+  the translation of the preface of 1908 (« Nun ni finos, durante la
+  traduko quan ni interruptis : ») opens on folio 7 and runs over folio 8
+  to « …aquirar olu ed uzar olu. » and the signature, and nothing closes
+  it: on the spread (007), folio 8's only guillemets are those of
+  « naturala ». The fault of the 27 unclosed quotations ruled on 5 December,
+  and closed as they were, where the quotation ends -- here before the
+  signature, where the translation of 1908 stops. Ruled corrected:
+  `olu.\VUcorrige{}{ »}`. The second paragraph, « Nam li kustumigas… »,
+  keeps its head as printed, with no « : the rulings have closed
+  quotations, never reopened them at a paragraph.
+* **Folio 67, note (1), « En Progreso : « Ne » freque renkontresas en
+  l'expresuro *ne nur… ma (anke).* » La du parti … Ex. : « *Ne nur me
+  hungras* … *ma anke vino.* » (VII, 484.) »** -- two « and three », the »
+  after « (anke). » without a « of its own. I put it first as the book's
+  way, one « opening two quotations at once, the *Progreso* sentence and
+  the word « Ne », as one » closes two at folios 49, 57, 145, 153-154 and
+  217. Wrong: the commissioner looked the page up, and photographed it.
+  *Progreso* VII, 484, « Vortordino », the Respondo to Dro Hermann: the
+  lead-in is not there -- it is Beaufront's own; « La du parti di ta
+  expresuro devas pozesar singla nemediate *avan* la parti di frazo … e
+  qui esas quaza alternativi » paraphrases « Rezume, same kam *ne* e *nur*
+  singla aparte, *ne nur* (e *ma anke*) devas pozesar nemediate avan la
+  parti di frazo quan li relatas, e qui konstitucas quaza alternativi »;
+  and only the examples are quoted, between *Progreso*'s own guillemets,
+  its footnote 1 brought into them as « (Remarkez ke, kande la verbo …) ».
+  So « *Ne* » is the word quoted and closes itself, and the » after
+  « (anke). » closes nothing. Ruled corrected: `\VUcorrige{ »}{}`.
+  (Beaufront's first example is not *Progreso*'s either -- « ma **anke**
+  mea kamaradi durstas » for « ma mea kamaradi durstas » -- and is his
+  text: left alone.) The lesson: a mark that counts as the book's way by
+  its pattern is still to be checked against the source, where the source
+  can be had.
+* **Folio 73, note (2), « nam E, dicas *by*, ne *through* »** -- « E »,
+  the book's abbreviation for English, written « E. » some sixty times; a
+  comma makes it the conjunction, which every other « E, » of the book is.
+  On the spread, enlarged seven times, the mark dropped below the line
+  like the comma after « *by* », and I put it as a typo. The commissioner,
+  on the book: a full stop, printed, smeared. A misreading, corrected in
+  the transcription; the tenth of the list. A smear that lengthens a stop
+  into a comma is the stain of folios 54 and 56 again: the photograph
+  shows the ink and the dirt as one.
+* **Folio 107, « (quale en l'indikativo),ma kom plu o min dubebla »** --
+  no space after the comma, in a full justified line: a space the
+  compositor left out. Scanned for, a comma followed straight by a letter
+  is this one alone in the transcription. Ruled corrected:
+  `),\VUcorrige{}{ }ma`, as folio 16's « en -ar » was given its space.

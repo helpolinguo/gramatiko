@@ -203,9 +203,9 @@ On anke uzas la adverbo **reciproke** (sen **su**) : **li helpez e** **sustene
 
 Kande la verbo esas *netransitiva* e lua komplemento bezonas prepoziciono, on pozas ica inter **una** ed **altra** : **li iras** **una kun altra; li falis una sur altra; li kuris una kontre** **altra; la du peci fricionas una sur altra.**
 
-Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro que vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
+Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro quo vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
 
-> (1) « On ne obliviez d'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
+> (1) « On ne obliviez l'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
 
 49. — La *falsa reflektivi*, to esas la verbi reflektiva per la formo, ma *pasiva per la senco* quin on uzas ofte en nia lingui, kontrelogike, devas tradukesar per la pasivo (kunjuntala prefere) (2) : **to trovesas hike; to videsas ofte; ta** **libro lektesas facile; to manjesas plezure; la vazo ruptesis** **dal shoko; ta vorto uzesas tre rare; la fenestro apertesis dal** **vento; la aernavo elevesas desfacile.**
 
@@ -241,4 +241,4 @@ Vere, kad on povas trovar konjugo-sistemo plu koheranta, plu reguloza, plu simpl
 
 On reprochis ad *-as, -is, -os, -us*, e. c., diferar inter su nur per vokalo. Ma kad en la Angla, la Germana, la Franca, e. c., ula verbal formi diferas per altro? Ka nun ankore la diversa populi dil mondo ne perceptas e bone dicernas en la Latina : *legis, legas, leges; amabas, amabis; bibo, bibi;* *lego, legi; amant, ament; amantur, amentur; amabat, amabit;* *amabant, amabunt; erant, erunt; sunt, sint,* e. c.? Pri ca linguo Latina, ankore nun tante uzata en la medii katolika, ed olim la maxim uzata e parolata de la lingui, kad on ultempe dicis, ke ta difero di formi verbala per un sol vokalo jenas o jenis la kompreno? Kad on reprochis lo al naturala lingui che qui ta fakto existas?
 
-Pro quo supozar, ke en la helpolingo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?
+Pro quo supozar, ke en la helpolinguo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?

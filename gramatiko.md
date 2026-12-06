@@ -54,7 +54,7 @@ Nun ni finos, durante la traduko quan ni interruptis :
 
 > (1) Ica vorti di nia unesma averto divenas partikulare vera pri la *Kompleta Gramatiko detaloza,* en qua la multa pruntaji ek *Progreso* e citaji di Sro Couturat posibligos ta profunda studiado. Danke oli, ni darfas dicar : mortinta, il parolas ankore, la granda kalumniato.
 
-Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu.
+Nam li kustumigas la spirito analizar la penso e liberigar ol del vesto plu o min trompiva, per qua nia lingui vestizachas olu. Ma, vice quik impozar a lu nova travestio, la L. I. tendencas furnisar a lu l'expresuro maxim direta, maxim logikala e maxim klara. E, malgre l'opozata dici, logiko ya vere igas la L. I. supera a nia lingui « naturala ». Logiko ya sekurigas ad olu la palmo en lua aplikeso a la cienci; logiko donas ad olu l'astonanta facileso, kun qua omna populi ed omna klasi sociala povas komprenar olu, aquirar olu ed uzar olu. »
 
 L. de Beaufront.
 
@@ -132,7 +132,7 @@ Du sama vokali sucedanta (*ii, ee, oo*) devas ne ligesar kunfuze, ma pronuncesar
 
 **p** = *p* en l'Italiana, la Franca, la Hispana e. c. Ol devas esar tre klare dicernebla de **b**.
 
-**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta letro, qua sonas *k* (1).
+**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta litero, qua sonas *k* (1).
 
 > (1) Videz la prelasta alineo koncernanta **u**, p. 12.— La adopto di la litero **q** liberigas de multa **k** e lasas al vorti la formo internaciona : *equilibro, equinoxo, equatoro, equaciono* ec. certe plu bona kam : *ekvilibro, ekvinoxo, ekvatoro, ekvacio.*
 
@@ -380,7 +380,7 @@ Segun la principo generala, la nomi di la habitanti esas formacata per la sufixo
 
 > (1) Omna adjektivi di rasi o di populi sempre komencas en Ido per mayuskulo. Tale on evitas omna eroro o hezito inter du reguli, quale en la Franca, ube on skribas : *le peuple anglais*, la Angla populo; *l'anglais* (la linguo), la Angla; *l'Anglais*, la Anglo.
 
-23. — La nomi geografiala di urbi, riveri, monti, provinci, distrikti, e. c. esas propra nomi; li do sequas logike la regulo qua koncernas ici (§ 17) : **Paris, London, Roma,** **Firenze, Lisboa, Torino, Napoli, Madrid, München, New-York, Cambridge, Genève, Boulogne, Kharkov, Voronef,** **Dniepr, Kiakhta, Khabarovsk; Shang-haï, Kiao-Cheu, Che-Fu, Tsu-shima, Hoang-ho**, e. c.
+23. — La nomi geografiala di urbi, riveri, monti, provinci, distrikti, e. c. esas propra nomi; li do sequas logike la regulo qua koncernas ici (§ 17) : **Paris, London, Roma,** **Firenze, Lisboa, Torino, Napoli, Madrid, München, New-York, Cambridge, Genève, Boulogne, Kharkov, Voronej,** **Dniepr, Kiakhta, Khabarovsk; Shang-haï, Kiao-Cheu, Che-Fu, Tsu-shima, Hoang-ho**, e. c.
 
 Nur la nomi di kelka monti, mari o fluvii internaciona (quin nia lingui ne skribas same) recevas l'Idal ortografio, por evitar pri oli divergi jenanta di skribo e di pronunco : **Alpi, Blanka Monto, Blanka Maro, Reda Maro, Nigra Maro,** **Kaspia Maro, Kaspio; Maro Mediteranea, Mediteraneo; Atlantiko; Pacifika Oceano, Pacifiko; Glacial Maro, Oceano;** **Rheno, Danubio.**
 
@@ -444,7 +444,7 @@ On apene povas donar la konsili sequanta :
 
 4e Se l'adjektivo esas tam longa kam la substantivo, o preske, konsultez l'eufonio, e nome evitez la hiati, se to esas posibla : **aquo pura, alno alta, alta querko, inteligenta** **pueri, argumenti konvinkiva,** plu plezas al orelo kam **pura** **aquo, alta alno, querko alta, pueri inteligenta, konvinkiva** **argumenti.**
 
-Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma komprenebla, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
+Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma kompreneble, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
 
 ## GRADI KOMPARALA
 
@@ -467,11 +467,11 @@ La Franca vorto *encore*, avan komparativo, tradukesas per *mem*. Ex. : **Petr
 >
 > « 1. La formaco di komparado per partikuli esas plu klara e plu konforma a la tendenco di l'evoluciono di omna lingui. — 2. La lingui D. E. konocas la formaco per partikuli (*more, mehr; most,* *meist*), ma la cetera lingui ne konocas la formaco per sufixi (ecepte *-issim* e kelka arkaika formi). 3. — La sufixo **-er** esas ja okupata kun altra senco tre internaciona e tre utila. — 4. *Maxim* (di nia superlativo relatanta) esas bone konocata e tote internaciona per *maximum* (same : *minim* per *minimum*). — 5. On ne propozas supresar *plu*, *maxim* por la verbi (plu amar, maxim amar), do l'uzo di la partikuli kun l'adjektivi esas plu simpla e plu reguloza ».
 >
-> Anglo igis remarkar, ke « La sufixe -*er* ed -*est* por komparo en l'Angla rare uzesas kun vorti di la Latina, qui komparesas quale en Ido. La plumulto dil vorti en Ido venas de la Latina. Do la uzi di ta sufixi esus tre nefamiliara por Angli ».
+> Anglo igis remarkar, ke « La sufixi -*er* ed -*est* por komparo en l'Angla rare uzesas kun vorti di la Latina, qui komparesas quale en Ido. La plumulto dil vorti en Ido venas de la Latina. Do la uzi di ta sufixi esus tre nefamiliara por Angli ».
 >
 > Se, vice **-er** por la komparativo, on uzus **-ior** (renkontrata en *injenioro, juniora, inferioro* e. c.) e **est** por la superlativo, ni havus hibridajo shokanta e qua produktus : *glorioziora, ciencoziora, ocieriora, laboreriora, mentieriora* kom komparativi di supereso qui, emulesus kun la superlativi di supereso : *grosieresta, prudentesta,* *modestesta, pacientesta* e. c.; ed en adverbo : *grosieriore, glorioziore,* *ciencoziore, ocieriore; prudenteste, modesteste, diligenteste* e. c. Ne pen-valorus havar *du* sistemi di komparado por tala rezulto.
 >
-> Ultre co, *un* plusa sufixo esus necesa anke por la komparativo di *infreso, un* por la komparativo di *egaleso*, omna du tam meritanta e *tam frequa* kam la komparativo di supereso. Fine *un* sufixo por la superlativo di infreso (la nuna *minim*) tam meritanta e *tam* *frequa* kam la superlativo di supereso. Entote *kin* plusa sufixi (komparala) esus necesa en Ido por pagar ta luxo di *duesma* sistemo di komparado, kande ja 17 yari pruvas konvinkive, ke la nuna sufikas komplete.
+> Ultre co, *un* plusa sufixo esus necesa anke por la komparativo di *infreso, un* por la komparativo di *egaleso*, omna du tam meritanta e *tam frequa* kam la komparativo di supereso. Fine *un* sufixo por la superlativo di infreso (la nuna *minim*) tam meritanta e *tam* *frequa* kam la superlativo di supereso. Entote *kin* plusa sufixi (komparala) esus necesa en Ido por pagar ta luxo di *duesma* sistemo di komparado, kande ja 17 yari pruvas konvinkive, ke la nuna suficas komplete.
 
 ## PERSONAL PRONOMI
 
@@ -603,7 +603,7 @@ Kande on bezonas distingar la genro, on prefixigas al formi plu kurta (**ca, ta*
 
 Fine, ta du pronomi havas *neutra formo nedeterminita* : **co** od **ico**, **to** od **ito**. Ex. : **me havas du hundi; ica esas** **malada, e co jenas me; ma ita esas nefatigebla, e to esas** **tre utila ad me por chasar en (i)ca lando** (1).
 
-> (1) La demonstrativi propozesis en ta formi : **icu, ecu, ocu, oco** (inspirita da *hic, haec, hoc* sen *h*); **istu, estu, ostu, osto** (inspirita da *iste, ista istud* Latina) e simetra kun *ilu, elu, olu*). Kom adjektivi li esis : **ica, ista** (*ca, sta*).
+> (1) La demonstrativi propozesis en ta formi : **icu, ecu, ocu, oco** (inspirita da *hic, haec, hoc* sen *h*); **istu, estu, ostu, osto** (inspirita da *iste, ista, istud* Latina e simetra kun *i*lu, *e*lu, *o*lu). Kom adjektivi li esis : **ica, ista** (*ca, sta*).
 >
 > La Franca substantivo « os » esis « oso » e la pluralo dil pronomi : *ici, eci, oci; isti, esti, osti*. Ma, judikante, ke ta sistemo esas komplikita e ne sate dicernebla (*ica, ista*), la permananta Komisitaro quan elektabis la Komitato dil *Delegitaro*, preferis nur : **(i)ca, (i)ta** per la sequanta decido (20 di febr. 1908) :
 >
@@ -721,7 +721,7 @@ Kande to esas posibla, li produktas individual pronomi, quale sube, per la simpl
 
 > (2) Ni povas explikar mem **multo, poko, tanto, quanto** per: *multa* (abundanta) *kozo, poka kozo, tanta kozo, quanta kozo, la cetera* *kozo*. Kad ni ne dicas : **multa** (abundanta) **pano, poka pano, quanta** **pano, tanta pano, la cetera pano?**
 >
-> Pro ke **irgo, kelko** e. c. indikas, quale ni dicis, ulo tam ne definita o plu juste, ulo tam ne determinita (mem spece) kam on povas supozar, on uzas kun li la relativo **quo** (ne *qua*) same kam kun **to** e **co**. Ta omna vorti ya implikas nedefiniteso (nedetermineso) kompleta. Kande me dicas : **la homo quan me odias**, on savas, ke me odias homo, on konocas l'objekto di mea odio. Ma, se me dicas : **to quon me odias** o : **to omna quon me odias**, on ne konocas l'objekto di mea odio; ol restas tote nedefinita. Esas do logikala, ke nedefinita antecedento (*co, to, ulo, nulo, omno*, e. c.) postulas relativo nedefinita : **quo** e ne la relativo definita : **qua**. L'atencoza lektero vidas, ke en nia expliko, la vorti « nedefinita », « nederminita » koncernas, ne la stando gramatikala, ma la signifiko ipsa dil vorto.
+> Pro ke **irgo, kelko** e. c. indikas, quale ni dicis, ulo tam ne definita o plu juste, ulo tam ne determinita (mem spece) kam on povas supozar, on uzas kun li la relativo **quo** (ne *qua*) same kam kun **to** e **co**. Ta omna vorti ya implikas nedefiniteso (nedetermineso) kompleta. Kande me dicas : **la homo quan me odias**, on savas, ke me odias homo, on konocas l'objekto di mea odio. Ma, se me dicas : **to quon me odias** o : **to omna quon me odias**, on ne konocas l'objekto di mea odio; ol restas tote nedefinita. Esas do logikala, ke nedefinita antecedento (*co, to, ulo, nulo, omno*, e. c.) postulas relativo nedefinita : **quo** e ne la relativo definita : **qua**. L'atencoza lektero vidas, ke en nia expliko, la vorti « nedefinita », « nedeterminita » koncernas, ne la stando gramatikala, ma la signifiko ipsa dil vorto.
 >
 > On lektas en *Progreso*, IV, 651 : « *Quo* nule equivalas *olqua* : *ol-qua* koncernas objekto di speco determinata o konocata (ex. : *domo, libro, chapelo*, ...); *quo* koncernas objekto nedeterminita o di speco nedefinita. La formi *co, to, quo* **ne esas propre neutra, ma exter** **la tri genri**; li esas vera substantivi, ed expresas altra distingo kam la genri, plu importanta kam la distingo di la genri. Kande on dicas: « quon vu serchas? », on nule pensas : « *ol-quan*, t. e. qua libron, qua chapelon », ma : « qua kozon », tote generale. »
 
@@ -959,9 +959,9 @@ On anke uzas la adverbo **reciproke** (sen **su**) : **li helpez e** **sustene
 
 Kande la verbo esas *netransitiva* e lua komplemento bezonas prepoziciono, on pozas ica inter **una** ed **altra** : **li iras** **una kun altra; li falis una sur altra; li kuris una kontre** **altra; la du peci fricionas una sur altra.**
 
-Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro que vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
+Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro quo vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
 
-> (1) « On ne obliviez d'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
+> (1) « On ne obliviez l'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
 
 49. — La *falsa reflektivi*, to esas la verbi reflektiva per la formo, ma *pasiva per la senco* quin on uzas ofte en nia lingui, kontrelogike, devas tradukesar per la pasivo (kunjuntala prefere) (2) : **to trovesas hike; to videsas ofte; ta** **libro lektesas facile; to manjesas plezure; la vazo ruptesis** **dal shoko; ta vorto uzesas tre rare; la fenestro apertesis dal** **vento; la aernavo elevesas desfacile.**
 
@@ -997,7 +997,7 @@ Vere, kad on povas trovar konjugo-sistemo plu koheranta, plu reguloza, plu simpl
 
 On reprochis ad *-as, -is, -os, -us*, e. c., diferar inter su nur per vokalo. Ma kad en la Angla, la Germana, la Franca, e. c., ula verbal formi diferas per altro? Ka nun ankore la diversa populi dil mondo ne perceptas e bone dicernas en la Latina : *legis, legas, leges; amabas, amabis; bibo, bibi;* *lego, legi; amant, ament; amantur, amentur; amabat, amabit;* *amabant, amabunt; erant, erunt; sunt, sint,* e. c.? Pri ca linguo Latina, ankore nun tante uzata en la medii katolika, ed olim la maxim uzata e parolata de la lingui, kad on ultempe dicis, ke ta difero di formi verbala per un sol vokalo jenas o jenis la kompreno? Kad on reprochis lo al naturala lingui che qui ta fakto existas?
 
-Pro quo supozar, ke en la helpolingo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?
+Pro quo supozar, ke en la helpolinguo, stranjera ad omni, on esos min atencema pri bona pronunco, kam en altra linguo stranjera? Cetere, en qua linguo esas permisata pronuncar tante sensorge, ke l'audanto povas konfundar *as* ad *os, us* ad *as, is* ad *es, a* ad *e* o *e* ad *i*? En qua linguo on esas dispensata pronuncar klare, por esar bone komprenata?
 
 ## ADVERBI
 
@@ -1009,7 +1009,7 @@ Existas en Ido triopla kategorio de adverbi : le *simpla*, le *derivita*, le *
 
 Le *simpla*, esante adverbi nature e signifike, ne bezonas dezinenco : *tre, tro, plu, olim, nun, nur*, e. c.(1).
 
-> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas elu (v. § 52).
+> (1) Ma, se *tro, plu, min, maxim, minim* uzesas izolite, li recevas olu (v. § 52).
 
 Le *derivita* e le *kompozita*, ne esante adverbi nature, havas omni la dezinenco **-e**, qua igas li adverba. On adjuntas ica dezinenco al vorti sendezinenca, ed on substitucas lu al dezinenco di la ceteri : **Lore, pluse** (de *lor, plus*), **vere** (de *vera*), **nokte** (de *nokto*), **koncerne** (de *koncernar*), **superpoze** (de *super-pozar*).
 
@@ -1047,7 +1047,7 @@ Por indikar, ke la grado konstante kreskas o diminutas, on uzas l'expresuro : 
 
 **Pluse, minuse** indikas, quale la signi +, —, adjunto o sustraciono : **pozez 1 manjilaro pluse, 1 manjilaro minuse** **sur la tablo, nam ni havos un repastano pluse, minuse.**
 
-**Maxime, minime** = en la maxim, minim granda quanteso a grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
+**Maxime, minime** = en la maxim, minim granda quanteso o grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
 
 > (1) *Posible*, en ta expresuri, equivalas « segun posibleso ».
 
@@ -1297,7 +1297,7 @@ Ultre ta primitiv adverbi di maniero, Ido havas mult altri derivita o kompozita,
 
 **Afrankite** = (de *afrankar, afrankita*) : **la sendo kustos** **de vu tri franki** (kun la afranko) **afrankite.**
 
-**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance) : **Marchar retroe esas kontrenatura e nefacila** (2).
+**Retroe** (de la prefixo *retro*) = per iro inversa del avanco, desavance : **Marchar retroe esas kontrenatura e nefacila** (2).
 
 > (2) **Retroe** (komp. *troe*) trovesas en « Dictionnaire Français-Ido », p. 463 : *reculons* (à), **retroe**, e 2 linei plu supre on devas lektar anke *retroe* por « en reculant », vice *retro* qua esas imprimeroro.
 
@@ -1317,7 +1317,7 @@ Anke la participi kun -e esas fakte adverbi di maniero : *manjante, kantante; 
 
 > (1) Remarkez la granda difero inter « **tote ne vera** » e « **ne tote** **vera** ». Altr exemplo : **ta libro esas tote ne interesanta** (nule interesanta); **ol esas mem ne tote korekta** (ol ne esas tote korekta).
 >
-> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* » La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
+> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
 
 **Forsan** = E. *perhaps*; D. *vielleicht*; F. *peut-être*; I. *forse*; S. *puede ser, quizá*.
 
@@ -1431,11 +1431,11 @@ Remarkez, en l'exempli sequanta, quale **di** unionesas a **da** por distingar t
 
 > (2) Sen plajiar Ido, la linguo da Zamenhof (se ni dicus : *di* Zamenhof, ol esus la Polona) nultempe povus per sua unika **de** tradukar klare e naturale ta exempli ed altri, quin ni ja donis e povus donar ankore. Tria-dek-e-ok yari de existo e la tota evoluciono di lua lexikografi e skripteri ne ja donis ad olu ica posibleso! Ol esas ankore kondamnita, pri omna analoga kazi, ad aranji plu o min stranja ed obskura, qui sakrifikas la ideo expresenda. Quon signifikas : **la sklavo liberigita de sia mastro?** Kad : *la sklavo* *liberigita* **de** *sua mastro?* o : *la sklavo liberigita* **da** *sua mastro?* Nul vortal ordino povas destruktar l'ambigueso esperantala en ica kazo ed en multega altri analoga. Bela produkturo di blinda e hazardala evoluciono : 38 yari ne emendis la linguo mem pri ta punto grava e tote ne rara!
 >
-> Yen ica frazo : *The governement of the people by the people*. Espo necese tradukos : la regado de la popolo **per** *la popolo!* Ma hike **per** esas tote ne justa, nam E, dicas *by*, ne *through*. E la tota frazo tradukenda esas : « ...ke la guvernado *di* l'populo *da* l'populo e por la populo ne perisos sur la tero ». Se on turnos altre ta frazo, quo restos de l'ideo? Vere quon valoras linguo nekapabla tradukar idei tante simpla sen alterar oli?
+> Yen ica frazo : *The government of the people by the people*. Espo necese tradukos : la regado de la popolo **per** *la popolo!* Ma hike **per** esas tote ne justa, nam E. dicas *by*, ne *through*. E la tota frazo tradukenda esas : « ...ke la guvernado *di* l'populo *da* l'populo e por la populo ne perisos sur la tero ». Se on turnos altre ta frazo, quo restos de l'ideo? Vere quon valoras linguo nekapabla tradukar idei tante simpla sen alterar oli?
 
 Ido povas distingar tote certe l'autori, la modeli e la proprieteri di artal verko, di portreti, statui, e. c. Ex. : **la portreti da Rafaël** (il facis li); **la portreti de Napoléon** (il esis la modelo, oli reprezentas lu); **la portreti di siorulo X...** (il esas lia proprietero, il posedas li kom kolektero od altre).
 
-« Quankam la tri (prepozicioni *da, de, di*) esas necesa, existas por li, quale por mult altra propozicioni, kazo-limiti, en qui on povas tre juste hezitar inter du. Por levar ta dubi, ni povas donar la praktikal regulo sequanta.
+« Quankam la tri (prepozicioni *da, de, di*) esas necesa, existas por li, quale por mult altra prepozicioni, kazo-limiti, en qui on povas tre juste hezitar inter du. Por levar ta dubi, ni povas donar la praktikal regulo sequanta.
 
 « Se la senco postulas klare l'ideo di l'aganto od autoro, uzez *da*; — se ol postulas klare l'ideo di *de*veno, o di konteno o di quanto, uzez *de*; — en la cetera kazi (do en omna dubebla kazi) uzez audace *di*; nam olca esas la maxim *generala* de la tri, korespondanta a la genitivo; do, se vu hezitas inter la tri, vu povas uzar ol prefere; tale vu riskos minime erorar, e vu esos komprenata » (*Progreso*, II, 33).
 
@@ -1555,7 +1555,7 @@ Se on atencos, ke ta prepoziciono fakte konocigas *de quo* venas la efekto produ
 
 89. — **Proxim** = ye mikra disto de la punto indikata, ne for olu. Ex. : **Me plantacigis kelka florarbusti proxim** **la domo. Kande il sentis su proxim la morto.**
 
-Ta prepoziciono esas la kontreajo di **for**. Kun olu la vicineso restas min granda kam kun **apud**. (Videz ica e **an**, qua indikas ne nur vicineso, ma kontigueso o kontrakto.)
+Ta prepoziciono esas la kontreajo di **for**. Kun olu la vicineso restas min granda kam kun **apud**. (Videz ica e **an**, qua indikas ne nur vicineso, ma kontigueso o kontakto.)
 
 90. — **Segun** = sen eskartar de..., konforme a... Ex. : **ni vivez segun la nova precepto : « amez l'una l'altra, quale** **me amis vi » e ne segun l'anciena : « okulo po okulo e** **dento po dento ». — Il agis segun sua opiniono. To ne esas** **permisata segun la lego. Arkitekturo segun la gusto di Renesanco. Pikturo (kopiuro) segun Rafael.** Nultempe uzez **segun vice per. Do dicez : el esis la perfekta portreto di sua** **patrulo per** (e ne : *segun*) **sua boneso e honesteso** (1).
 
@@ -1643,7 +1643,7 @@ Existas adverbi derivita qui pleas la rolo di prepozicioni e konseque havas komp
 
 **Simile ad, konforme ad**, pro ke on dicas : *simila ad, konforma ad*. Do juste la prepoziciono preiranta la komplemento dil vorto fonta. Same pri : **diverse de** (o *kam*), **aparte de,** **dextre di, sinistre di, funde di, okazione di**, pro ke on dicas : *diversa de* (o *kam*), *aparta de, la dextro di, la sinistro di, la* *fundo di, l'okaziono di*, e. c.
 
-Ma preferez la propozicioni primitiva a l'adverbi prepoziciona, kande nula specal motivo konsilas ici. Exemple, **pri,** **segun, inter** esas preferinda kam, *koncerne, relate, konforme a, meze di*. Mem ica lasta darfas uzesar nur se la senco esas vere : *en la mezo di*, exemple : **meze di la chambro** = en la mezo di la chambro. Ma *meze di mea amiki* nule equivalas : *inter mea amiki*.
+Ma preferez la prepozicioni primitiva a l'adverbi prepoziciona, kande nula specal motivo konsilas ici. Exemple, **pri,** **segun, inter** esas preferinda kam, *koncerne, relate, konforme a, meze di*. Mem ica lasta darfas uzesar nur se la senco esas vere : *en la mezo di*, exemple : **meze di la chambro** = en la mezo di la chambro. Ma *meze di mea amiki* nule equivalas : *inter mea amiki*.
 
 Sempre dicez **pro** e ne *kauze di*, plu o min Franca idiotismo.
 
@@ -1655,7 +1655,7 @@ To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la
 
 > (1) *Me ne povos facar to, ne esante sustenata* inspirus la kompreno : *me ne povos... pro ke me ne esas sustenata*.
 
-Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto sufias por sugestar lu.
+Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto suficas por sugestar lu.
 
 105. — Vice l'expresuro « la fakto di » sequata da infinitivo, on darfas uzar nur l'artiklo kun ta infinitivo. Ex. : « *Ne la fakto (di) ebriigar su konstitucas l'alkoholismo, ma* *la fakto (di) drinkar kustume alkoholo* » povas e darfas esar expresata ne min klare e plu kurte per : **Ne la ebriigar su** **konstitucas l'alkoholismo, ma la drinkar kustume alkoholo;** ed altramaniere : **la alkoholismo konsistas ne en la ebriigar** **su, ma en la drinkar kustume alkoholo.** — Altr exemplo : « *Ne la fakto (di) timar nulo konstitucas kurajo, ma la fakto* (*di*) *afrontar danjeri malgre la pavoro, quan on sentas pro* *li* »; plu kurte per : **Ne la timar nulo konstitucas kurajo,** **ma la afrontar danjeri malgre la pavoro quan on sentas** **pro li.**
 
@@ -1735,7 +1735,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 108. — Yen la *subordinal* konjuncioni :
 
-**Ke** = D. *das*; E. *that*; F. *que*; I. *che*; S. *que.*
+**Ke** = D. *dass*; E. *that*; F. *que*; I. *che*; S. *que.*
 
 **Se** = D. *wenn, sofern, falls*; E. *if*; F. *si*; I. *se*; S. *si.*
 
@@ -1747,7 +1747,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **Quale se** = D. *als wenn, als ob*; E. *as though, as if;* F. *comme si*; I. *come se*; S. *como si.*
 
-**Quankam** = D. *obgleich, obschon, obwohl, trotzdem dass;* E. *as though, as if*; F. *quoique, bien que*; I. *quantunque,* *benchè, sebbene*; S. *aunque.*
+**Quankam** = D. *obgleich, obschon, obwohl, trotzdem dass;* E. *although, though*; F. *quoique, bien que*; I. *quantunque,* *benchè, sebbene*; S. *aunque.*
 
 Ni adjuntez la konjuncioni questional-relativa ja konocata da ni kom adverbi :
 
@@ -2040,7 +2040,7 @@ En ica frazo : **longa e desfacila esis ta konquesto**, la senco esas tre klar
 
 Ma en : 1e **Quo esos o divenos tala autoritato?** 2e **Quo** **divenas aquo per varmigo?** 3e **Quo divenis urbo Roma?** 4e **Quo esas la verajo** (o : *lo vera*)? (4) Kad la senco ne povas aparar duopla?
 
-> (4) *Quid sit veritas* (Latine) ? questiono di Pilatus à Iesu-Kristo.
+> (4) *Quid sit veritas* (Latine) ? questiono di Pilatus a Iesu-Kristo.
 
 L'unesma frazo dicas France : *qu'est-ce qui sera ou deviendra une telle autorité?* ed anke : *que sera ou deviendra* *une telle autorité?* — La duesma povas recevar du respondi : *vaporo, glacio*. — La triesma havas kom respondo posibla : *azilo di raptisti* o *la chefurbo di rejio Italia* (1). — La quaresma signifikas France : *qu'est-ce que la vérité* o : *qu'est-ce* *qui est la vérité?*
 
@@ -2078,7 +2078,7 @@ La **-n** esas anke neutila en kazi analoga al sequanti : **me** **judikis bon
 
 **Quala vu judikas** (esar) **ta repasto** (1). **Me judikas lu** **kom ecelanta. La mediko judikis mea juniora fratulo kom** **tre danjeroze malada** (2).
 
-> (1) Questionante pri la qualeso o stando di ulu od ulo, on devas uzar *quala* (ne : *quale*). **Quala vu judikas lu** (esar)? **Me judicas** **lu kom benigna ma karaktere febla.** Se on uzus *quale* (vu judikas) la senco esus : kad vu judikas? bone o male, yuste o neyuste, e. c.
+> (1) Questionante pri la qualeso o stando di ulu od ulo, on devas uzar *quala* (ne : *quale*). **Quala vu judikas lu** (esar)? **Me judikas** **lu kom benigna ma karaktere febla.** Se on uzus *quale* (vu judikas) la senco esus : kad vu judikas? bone o male, yuste o neyuste, e. c.
 
 > (2) La mediko *judikis*, ne trovis, nam lu ne serchis.
 
@@ -2116,7 +2116,7 @@ Partikulare, l'imperativo (o plu juste *volitivo*) indikas sempre intenco o dezi
 
 132. — On povas determinar l'intima naturo dil *volitivo* (-ez) dicante, ke ol esas la modo di la *skopo vizata* : **por** **ke ni vinkez ta desfacilaji, por ke ni sucesez komplete, esas** **necesa, ke ni perseverez malgre omno ed omni.**
 
-Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo),ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
+Pri la *kondicionalo* bone memorez, ke ol sempre supozas kondiciono explicita od implicita. En ta modo la fakti ne prizentesas kom certa (quale en l'indikativo), ma kom plu o min dubebla, eventuala, dependanta de kondiciono quan indikas ofte (ma ne sempre) la konjunciono *se*. Ex. : **li esus** **kontenta, se vu konsentus. Forsan ni povus sucesar** (*se*...). **Me tre volus aceptar ilu** (se me ne esus impedata) **ma me** **esas tro malada cadie. En ta kazo, me quik forirus. Me jurus,** **ke lu venabus sen ta obstaklo. Sen via helpo, ni perisabus** **infalible. Kad esus posibla, ke vua gepatri ne sokursus vu.** **Esus plu afabla, se vu skribus ipsa, ke vu aceptas lia invito.**
 
 Remarkez, en la lasta exemplo, ke se tradukas la Franca konjunciono *que* di : *il serait plus aimable* **que** *vous écriviez* *vous-même*, e. c., de quo rezultas ke la kondicionalo esas substitucata en Ido al subjuntivo di la Franca. Vu facus kulpo, se vu tradukus o : **esus plu afabla ke vu skribas,** o : **esus plu afabla ke vu skribus** o **skribez.** Memorez bone ta exemplo ed imitez lu omnafoye, kande *que* povos chanjesar a *se*.
 
@@ -2140,7 +2140,7 @@ Same, pro quo la formo questionala o negala dil frazo dispensus ni uzar l'indika
 
 Konkluze : sive la frazo esos afirma, nega o questiona, sive trovesos, o ne, avan la verbo la konjunciono *quankam*, od altra postulanta, en irga linguo, altra modo kam l'indikativo, Ido sequos la logiko ed uzos konstante l'indikativo, se la fakto o l'ideo prizentesos kom certa.
 
-134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle scrait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
+134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle serait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
 
 > (2) Exemple : *si j'étais* F., *se io fossi* I. = **se me esus**.
 
@@ -2188,7 +2188,7 @@ Ni do uzez la tri tempi (*a*, *i*, *o*) dil modi Idala, kande l'okaziono postula
 
 Ma en : **la viro vidis cigno natanta sur la lago;** nur la formo adjektivala devas uzesar, pro ke la koncernato (cigno) ne esas subjekto. Se, en ica exemplo, ni dicus : **natante** (sur la lago), la senco esus tote altra, nam lore la frazo equivalus : *la viro vidis cigno, dum ke il* (la viro) *natis sur la* *lago*. Por ica lasta senco esus plu bona dicar : **natanta o** **natante sur la lago, la viro vidis cigno.**
 
-Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenananta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
+Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenanta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
 
 On darfas uzar la aranjo nomizata *absoluta participo*, to esas propoziciono incidenta, di qua la verbo esas participo (adverba) e di qua la subjekto ne esas parto di la chefa propoziciono. Ex. : **la enemiki fuginte, ni transiris la ponto.** Ma on devas ne tro uzar ta frazoformo, quankam ol esas utila e mem necesa en ula kazi, nome en la stilo matematikala e judiciala : **donite un rekto ed un punto; audite la** **testi.**
 
@@ -2294,7 +2294,7 @@ Exemplo di vorto-familio : **parolar, parolo, parola** (qua esas parolo) : *
 
 Precipue, *verbo darfas derivesar nemediate de adjektivo* *nur se la radiko di ta adjektivo esas verbala*. Verbo quale **sanar** havus nula senco : *sano* = ento sana, homo sana, ma ne la *stando esar sana* o *saneso*; on do devas dicar : **sanesar** = esar sana, e **sanigar** = *igar sana.*
 
-Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevarieba, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
+Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevariebla, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
 
 ## DERIVADO PER AFIXI
 
@@ -2872,7 +2872,7 @@ Quale on vidis en la supera exempli, la sufixo **ig** uzesas kom radiko dil verb
 
 On anke vidis, ke la verbo **igar** darfas havar propoziciono kom objekto : **me igas mea kavalo manjar aveno.** Quale on vidas, importas (por la justa expreso e kompreno) sequar la « normal ordino » en ta propozicioni infinitivala : **Il igis** **Petrus ocidar Alexander** = *il igis Alexander ocidesar da* *Petrus.*
 
-Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *ayez por ke ni enirez.*
+Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *agez por ke ni enirez.*
 
 La uzo di **lasar** en la senco di **igar** esas Germanajo.
 
@@ -2968,7 +2968,7 @@ La substantivi **armizo, alkoholizo, elektrizo** havas aktiva senco. Se on volas
 
 Kom radiko uzez : **provizar, garnisar, impregnar**, e. c., segun la senci expresenda, ma nultempe *izar* od *izeso*.
 
-Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *saligebla* ma ne *saligebla* (F. salifiable).
+Ne konfundez *saligar*, *saligo* (kemio) a *salizar*, *salizo*. L'unesma esas F. *salifier* e la duesma *saler*. Karno esas *salizebla* ma ne *saligebla* (F. salifiable).
 
 **-oz-.** — Latina ed internaciona (en la *os, ous, eux* (*euse*), e. c.) ta sufixo quik adoptesis. On soldas lu a nomala radiki kun la senco : *qua havas*... Ex. : **kurajoza** = *qua havas* *kurajo*; **kalkoza** (tereno, aquo) = *qua havas kalko*; **poroza** = *qua havas pori*; **glorioza**, **danjeroza** (konduto) = *qua havas* *glorio, danjero*; **vigoroza** = *qua havas vigoro* (1).
 
@@ -3290,7 +3290,7 @@ Ka do ni exajeras dicante : la pluralo per **-i** esas preferinda por la lingu
 
 > (3) Zamenhof adoptis lu en sua reformo di 1894, e lore il dicis, ke ta pluralo esas plu harmonianta kun la fizionomio di Esperanto. Il chanjis a *a* sua infinitivo **-i**, e donis **-e** kom karakterizivo a l'adjektivo ed a l'adverbo.
 
-L'Italiana qua facis *uomini* de *homines*, *duca* de *dux* (ducis), *mano* de *manus*, e. c., inspiras ta reflekto : se ula sistemo di helpolinguo agas plu o min tale, la diletanti di naturaleso e di latineso plendas pro barbarismi, klozante la okuli pri olti quin li facas, ed energioze li rimemorigas la prototipo Latina. Ni do ne trublesez da lia kritiki e ni ne shamez pri tala chanji en Ido, qua ne vizas neutil eruditeso, ma praktikala simpleso. Kun ta exkuzo, ni forsan darfas uzar tanta libereso kam l'*evoluciono naturala* en vivanta linguo, e tante plu, ke ica tro ofte uzas blinde ta libereso, kontre ke L. I. bone konstitucita havas kom freno la simpleso e facileso necesa, e kom guidilo la koncio dil skopo vizita.
+L'Italiana qua facis *uomini* de *homines*, *duca* de *dux* (ducis), *mano* de *manus*, e. c., inspiras ta reflekto : se ula sistemo di helpolinguo agas plu o min tale, la diletanti di naturaleso e di latineso plendas pro barbarismi, klozante la okuli pri olti quin li facas, ed energioze li rimemorigas la prototipo Latina. Ni do ne trublesez da lia kritiki e ni ne shamez pri tala chanji en Ido, qua ne vizas neutil eruditeso, ma praktikala simpleso. Kun ta exkuzo, ni forsan darfas uzar tanta libereso kam l'*evoluciono naturala* en vivanta linguo, e tante plu, ke ica tro ofte uzas blinde ta libereso, kontre ke L. I. bone konstitucita havas kom freno la simpleso e facileso necesa, e kom guidilo la koncio dil skopo vizata.
 
 Ni lasez nia kontrediceri skandalesar en Ido pri kozi quin li admiras en vivanta lingui. Li unesme laboras por su, en la realeso, por havar *sua* linguo internaciona propre individuala e partikulara. Nur ica povas satisfacar lia sentimento e gusto linguala, quin li ne povas sakrifikar a l'interesto di la homaro. On asertas, ke ta marcho diverganta donos fine la konvergo e helpolinguo unika. Ni kontraste laboras por la maso homala, en la diciplino e obediado linguala; kompreneble la procedi ne povas esar identa e sama.
 
@@ -3558,7 +3558,7 @@ La artiklo (quan ni tre konsilas rilektar) finas per tre pruvanta frazi Germana 
 
 Esas eroro kredar, ke nia demonstrativi esas arbitrie selektita; sed (ma), pro ke en ta fako mankas internaciona formi, on devis serchar l'internacioneso en la primitiva (Indo-europana) formi. Or la Indo-europana demonstrativi havas la sequanta radiki : 1e **sa, ta**; 2e **k**, qua divenis *h* o *c*, ed indikas proxima objekto : « la preciza senco di *k* esas bone definita per la fakto, ke ol esas la demonstrativo qua, juntita kun la vorto *dio*, donas la senco di *cadie* »(1). 3e por la fora objekti, on havas tri radiki : **w**, **n**, **l**. La radiko **w** esas orientala; la radiko **n** trovesas precipue en la Slava lingui ed en D. *jene*; la radiko **l** trovesas en L. *ille*. Nu, ta tri lasta radiki ne povus uzesar, nam la sola qua esas sat internaciona, **l**, uzesas ja por l'artiklo e la pronomi (personala). La k ne povas uzesar sub ta formo, qua karakterizas la relativ-questionala pronomi, nek sub la formo h, desfacile pronuncebla e dicernebla; restas do la tri formi : *sa, ta, ca*. Ma, se on adoptas **s** por la posedala pronomo di 3a persono (qua esas pasable internaciona), restas nur la du radiki **c** e **t**, de qui **c** necese koncernas la proximeso (ex. : L. *hic* = *hi-ce*, Romanala lingui : *cil*, **cist**, nia *cis* (L.), e. c.) (*Progreso*, II, p. 25.)
 
-> (1) A. Meillet, *Introduction à l'étude comparative des langues* *indo-européennes*, p. 293-599.
+> (1) A. Meillet, *Introduction à l'étude comparative des langues* *indo-européennes*, p. 293-299.
 >
 > Cf. Brugmann, *Abrégé de grammaire comparée*, § 495.
 
@@ -3574,7 +3574,7 @@ Ni ja dicis, por justigar (justifikar) la quaze-digramo **qu**, ke ol explikesas
 
 *(Apendico 6ma.)*
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 Ni devas do montrar pro quo Ido havas **s** kom karakterizivo di sua modi personala :
 
@@ -3618,7 +3618,7 @@ Tamen, kad la Latina ne posedas, en l'unesma konjugo : *am-as*, stranje simila
 
 Do **-as**, agnoskez lo, esas vere final sono verbal *naturala*.
 
-E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amesteis, habais, habíais, amarais, temíais, temisteis, partíais, partís*.
+E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amasteis, habéis, habíais, amarais, temíais, temisteis, partíais, partís*.
 
 > (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
 >
@@ -3642,7 +3642,7 @@ Yes, certe; nam la finalo *mus* dil verbo Latina divenis *mos* en la Hispana, ye
 
 On forsan alegos objecione, ke ta finalo, en la Hispana, pluse markas substantivo plurala.
 
-Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prezentas *os* kom final sono plu ofte kam la substantivi.
+Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prizentas *os* kom final sono plu ofte kam la substantivi.
 
 Ma on questionas : pro quo la vokalo **o** kom karakterizivo dil futuro?
 
@@ -3728,7 +3728,7 @@ Omna rupto dil ordino normala nomizesas *inversigo*, sive pro ke la komplemento 
 
 *L'adverbo* preiras o sequas nemediate la vorto quan ol modifikas. *Ne, tre, nur* sempre avan olu. Ofte l'adverbo bone lokizesas inter la subjekto e la verbo : **Il sempre plendas** **pri omno.**
 
-*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
+*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relatanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
 
 *La participo* o *l'adjektivo* devas sempre *sequesar* da sua komplementi, direta o ne direta, e ne separesar de sua substantivo : **La homo estimata da omni,** e ne : *la da omni* *estimata homo,* o : *la homo da omni estimata.* — **La fervoyi** **formacas reto kovranta la mondo,** e ne : ... *reto la mondo* *kovranta,* e mem mine : *la mondo kovranta reto.*
 
@@ -3776,7 +3776,7 @@ En matematiko, en la nombri decimala, la *integri* separesas de la *decimali* pe
 
 *Punto-komo* (;) uzesas por separar propozicioni o frazi gramatikale nedependanta, ma ligita per la senco.
 
-*Bi-punto* (:) uzesas por anuncar expliko : ol dikas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
+*Bi-punto* (:) uzesas por anuncar expliko : ol dicas, ke la sequanta frazo explikas la preiranta. Ol anuncas anke citajo, ma lore sequesas da *cito-hoketi*.
 
 *Puntaro* (...) indikas interrupto di la frazo, sive da altra parolanto, sive da la parolanto ipsa, qua haltas por retenar o chanjar l'expreso di sua penso. La Germani uzas vice to la *Gedankenstrich* (vortope : *penso-streko*) ma to esas mala uzado, nam la *streko* havas altra senco e necesa uzado. (Vid. p. 221).
 
@@ -3802,7 +3802,7 @@ La *pinto* devas turnesar ad l'unika lineo, e la *branchi* (la konkaveso) ad la 
 
 *Noto-referi*. Por indikar la noti (ped-noti), nula moyeno esas tam simpla e komoda kam la *numeri* : nam li esas la maxim bona e klara signo, e li esas en senlimita provizuro. Se on uzas steleti (*) o kruci (†), quale ula populi, e se on havas multa noti en un sama pagino, on ne plus savas quale helpar su : la procedo, iterar la steleti o la kruci, esas vere « sovaja », t. e. apartenas a la primitiva stando di civilizeso, en qua on ne posedis la cifri e reprezentis la nombri per streki; od on esas obligata rekursar anke ad altra signi, qui havas altra senci od uzi (ex. §, qua signifikas paragrafo). Pluse, on bezonas ofte la steleto e la kruco por altra signifiki : la steleto indikas en linguistiko formo konjektita, ne atestita; en Ido, formo ne oficala, o teknikala; la kruco indikas generale mortinto, o dato di morto, ed en filologio, arkaika formo. To omna pruvas, ke ol esas nur remediacho, e ke nur la *numeri* esas uzenda por la noto-referi.
 
-*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas od ulu, on ne klamas : « Sioro! »
+*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas ad ulu, on ne klamas : « Sioro! »
 
 *Question-punto* (?) uzesas pos frazo *direte* questionanta, ne pos subordinala propoziciono questionanta. Ex. : « Qua venas? », ma : « Me questionas, qua venas. »
 
