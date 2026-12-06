@@ -20,17 +20,25 @@ This runs them all and COMPARES; it exits non-zero on any difference.
   4. PDF/A-1a by veraPDF (tools/verapdf.sh): not checked is a failure;
   5. the twelve checks, each held to what CLAUDE.md expects of it -- check
      4 speaks once, at folio 174's « sen / fingro »; with the scan, check
-     10 at folio 136 only and check 11 on 7 pages under 3.8 mm. Without
-     the scan checks 8 to 12 raise, as in every container since the
-     journal's « Folios 82 and 98 »: that is said, « 1 to 7; 8 to 12
-     raise without the scan », and is NOT counted a failure, nor a pass.
+     10 at the one folio and check 11 on the number of pages and under the
+     bound that CLAUDE.md's two lines give, read from there. Without the
+     scan checks 8 to 12 raise, as in every container since the journal's
+     « Folios 82 and 98 »: that is said, « 1 to 7; 8 to 12 raise without
+     the scan », and is NOT counted a failure, nor a pass. With scan/cache
+     and not the pages, 9 to 12 run and 8 raises: they are NOT held to the
+     figures either -- checks 10 and 12 look for a fold or a speck in the
+     margin on the page's image, and without it accuse what they would set
+     aside (folios 29, 79, 161 and 171).
 
 The interpreters: $PYTHON (python3) for the tools, $CHECKS_PYTHON for
 tools/checks.py, which needs OpenCV (cv2) even for checks 1 to 7 -- an
 interpreter without it is reported NOT RUN, a failure.
 
-The branch « with the scan » of step 5 has not been run: no container has
-had the scan since this file was written (6 December 2026).
+The branch « with the scan » of step 5 first ran on 6 December 2026, on
+the output of checks 8 to 12 from the commissioner's Mac, fed to it by
+hand: it read it right, and failed on checks 10, 11 and 12, whose figures
+in CLAUDE.md had been set when the checks still opened main.pdf -- see the
+journal, « Checks 8 to 12 against the scan, 6 December 2026 ».
 """
 import glob, hashlib, os, re, subprocess, sys
 
@@ -219,26 +227,47 @@ else:
     if not os.path.exists(SCAN):
         if raised == list(range(8, 13)):
             not_checked('1 to 7; 8 to 12 raise without the scan (scan/pages/ absent)')
+        elif raised == [8]:
+            not_checked('1 to 7; 8 raises without the scan\'s pages, 9 to 12 ran on '
+                        'scan/cache alone and are not held to the figures (%s)'
+                        % ', '.join('check %d: %d failure(s)' % (n, len(sections[n]))
+                                    for n in range(9, 13)))
         else:
             ko('without the scan checks 8 to 12 should raise; these did not: %s'
                % ', '.join(str(n) for n in range(8, 13) if n not in raised))
     else:
+        # The two expectations are read from CLAUDE.md, where they are
+        # written for the reader: a figure kept here as well would be a
+        # second place, and wrong there the day the first one moves.
+        m10 = re.search(r'\*\*check 10\*\* flags folio \*\*(\d+)\*\*', claude)
+        m11 = re.search(r'\*\*check 11 \(carding\)\*\* fails on \*\*(\d+)\*\* pages,'
+                        r'\s+all\s+under\s+([\d.]+)\s+mm', claude)
+        if not (m10 and m11):
+            ko('the expectations of checks 10 and 11 not found in CLAUDE.md')
         for n in (8, 9, 12):
             if sections[n]:
                 ko('check %d: %s' % (n, ' | '.join(sections[n])))
             else:
                 ok('check %d passes' % n)
-        if sections[10] and all(f.startswith('folio 136') for f in sections[10]):
-            ok('check 10 flags folio 136 alone, the false alarm')
-        else:
-            ko('check 10: expected folio 136 alone, has: %s' % (' | '.join(sections[10]) or 'nothing'))
-        drift = [float(x) for f in sections[11]
-                 for x in re.findall(r'vertical drift of \d+ px \(([\d.]+) mm\)', f)]
-        if len(sections[11]) == 7 and len(drift) == 7 and max(drift) < 3.8:
-            ok('check 11 fails on 7 pages, all under 3.8 mm (worst %.2f mm)' % max(drift))
-        else:
-            ko('check 11: expected 7 pages under 3.8 mm, has %d: %s'
-               % (len(sections[11]), ' | '.join(sections[11])))
+        if m10:
+            f10 = m10.group(1)
+            if sections[10] and all(f.startswith('folio %s:' % f10) or
+                                    f.startswith('folio %s ' % f10) for f in sections[10]):
+                ok('check 10 flags folio %s alone, the false alarm' % f10)
+            else:
+                ko('check 10: expected folio %s alone, has: %s'
+                   % (f10, ' | '.join(sections[10]) or 'nothing'))
+        if m11:
+            n11, mm11 = int(m11.group(1)), float(m11.group(2))
+            drift = [float(x) for f in sections[11]
+                     for x in re.findall(r'vertical drift of \d+ px \(([\d.]+) mm\)', f)]
+            if len(sections[11]) == n11 and len(drift) == n11 and \
+               (not drift or max(drift) < mm11):
+                ok('check 11 fails on %d pages, all under %s mm (worst %.2f mm)'
+                   % (n11, m11.group(2), max(drift) if drift else 0))
+            else:
+                ko('check 11: expected %d pages under %s mm, has %d: %s'
+                   % (n11, m11.group(2), len(sections[11]), ' | '.join(sections[11])))
 
 # ---------------------------------------------------------------------
 print()

@@ -617,6 +617,29 @@ T = [
   "not_checked('1 to 7; 8 to 12 raise without the scan", 1),
  ('verify: veraPDF not run is a failure', 'tools/verify.py',
   "ko('NOT CHECKED, which is not a pass: '", 1),
+ # Checks 8 to 12 against the scan (6 December 2026): the commissioner's
+ # Mac ran them on the whole scan, and its scan/cache ran 9 to 12 here.
+ # One fault of the volume -- folio 130's notes 4.7 mm high, set by an
+ # ordinate tools/rule.py had moved the wrong way -- and four of the
+ # detectors: a band taking the descender of the line above (check 12,
+ # folios 35, 48), two slips cancelling (check 11, folio 195), the
+ # KONSTATO's lines laid below the text they are written before and the
+ # leaf's title taken for a folio, and a line set flush right (check 10,
+ # leaf 8, folio 8). verify reads checks 10 and 11's figures from CLAUDE.md.
+ ('folio 130: the notes at their measured place', 'content/20-part2.tex',
+  '\\begin{VUpage}[134]{130}\n\\VUnotes{115.20mm}{%', 1),
+ ('check 12: a line\'s left edge on its own rows', 'tools/checks.py',
+  "_core_x0(leaf, b) - margin >= MIN_INDENT", 1),
+ ('check 11: a slipped pairing is not measured', 'tools/checks.py',
+  'k = _slipped(fl, cl)', 1),
+ ('check 10: absolute lines at their ordinate', 'tools/checks.py',
+  "lg = _page_order(pg, [l for l in pg['lines'] if l['text']], bands)", 1),
+ ('check 10: no folio removed from a leaf without one', 'tools/checks.py',
+  "if start_pos and pg['folio']:", 1),
+ ('check 10: a line flush right at its recess', 'tools/checks.py',
+  "_AU_FER = re.compile(r'\\\\VUauFer\\{([\\d.]+)mm\\}')", 1),
+ ('verify: checks 10 and 11 held to CLAUDE.md\'s lines', 'tools/verify.py',
+  "fails on \\*\\*(\\d+)\\*\\* pages,", 1),
  ('html.py: the template\'s JavaScript \\d escaped', 'tools/html.py',
   "/^\\\\d+$/", 1),
  ('title of folio 3 compressed', 'content/00-front-matter.tex',

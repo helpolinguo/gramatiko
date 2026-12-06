@@ -18,7 +18,7 @@ même folios, mêmes coupures, mêmes changements de corps.
 | Relevé de structure | fait (§ 3) |
 | Calibration | fait (§ 4), vérifiée sur le folio 11 |
 | Syllabateur ido (`outils/silabifo.py`) | fait (§ 6) |
-| Contrôles automatiques (`outils/controles.py`) | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] |
+| Contrôles automatiques (`outils/controles.py`) | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] [6 December 2026, on the whole scan: 7 pages, two of them over 3.8 mm -- folio 130's notes, corrected, and folio 195, a slip of the detector; now **5** pages, all under 3.8 mm. See « Checks 8 to 12 against the scan, 6 December 2026 ».] |
 | Transcription | feuillets 5–7 et 9 (relevés), 15 à **238** (227 pages sur 240) ; le corps du volume, les dix appendices, le TABELO et les annonces sont clos |
 | Reste | le liminaire (feuillets 1–4, 8, 9–14) et les gardes (239–240) |
 
@@ -8947,7 +8947,11 @@ difference:
    - With the scan: 8, 9 and 12 silent; check 10 at folio 136 alone; check
      11 on exactly 7 pages, all under 3.8 mm. **That branch has never run.**
      It is written from `checks.py`'s messages, and it will say so if they
-     do not match.
+     do not match. [It ran the same day, on the output of the commissioner's
+     Mac fed to it by hand: it read it right, and failed on checks 10, 11 and
+     12, whose figures were wrong. Check 11 is now 5 pages, and both figures
+     are read from CLAUDE.md. See « Checks 8 to 12 against the scan, 6
+     December 2026 ».]
 
 **Two interpreters.** `tools/checks.py` imports `cache`, which imports
 OpenCV at its head, so even checks 1 to 7 need cv2. In this container the
@@ -8989,3 +8993,170 @@ committed PDF is kept. `gramatiko.md` 495,517 bytes, `temi/` 179,037,
 Witnesses 324 -> 331: four repointed, seven added (the three targets,
 three of `verify`'s rules, the escaped `\d`). veraPDF 1a PASS; checks 1 to
 7 as on `main`, 8 to 12 raise without the scan.
+
+---
+
+## Checks 8 to 12 against the scan, 6 December 2026
+
+The commissioner ran checks 8 to 12 on the whole scan, on their Mac -- the
+first run of those checks against `gramatiko.pdf` -- and sent the output,
+then `scan/cache` (the 236 analyses, 956 KB) and five pages: leaves 8, 39,
+52, 134 and 199.
+
+**What CLAUDE.md expected, and what came.**
+- Check 8: 236 juxtapositions. Check 9: silent. As expected.
+- Check 10: folio 136, and seven lines more -- five on leaf 8, the
+  KONSTATO, and folio 8's two signatures.
+- Check 11: 7 pages, as written; but two over 3.8 mm, folio 130 at
+  4.91 mm and folio 195 at 6.43 mm.
+- Check 12, expected silent: folios 35 and 48, « 5 indented lines, 6
+  paragraphs ».
+
+`verify`'s with-scan branch, fed this output by hand, read it right and
+failed on checks 10, 11 and 12.
+
+**The figures had never been measured on this PDF.** Until e3eeb9d (25
+August) the checks opened `main.pdf`, a file the build never made, and
+CLAUDE.md's two figures come from those runs. No line of folios 130 and 195
+has moved since the build of 16 August: what changed is the file measured.
+
+**Run again here, on the cache: the same.** Checks 9 to 12 read only
+`scan/cache` and the composed page, so they run without the scan's pages.
+Check 11 came out identical line for line. Checks 10 and 12 accused four
+pages more, folios 29, 79, 161 and 171. Those pages carry a fold or a speck
+in the margin, which `_fold()` looks for on the page's image. Without the
+image it returns False and says nothing, and the guard that sets those
+pages aside is lost. A run on the cache alone is therefore not held to the
+figures: `verify` says NOT CHECKED, and why.
+
+### Folio 130: the volume's fault
+
+**THE NOTES STOOD 4.7 MM TOO HIGH.** Registered on the body's baselines,
+title and body agree to within 75-84 px of a constant 79 px. The fifteen
+note lines sat at 19-29 px: 56 px (4.74 mm) above their places.
+`tools/align_notes.py`, on the line tops, gives -55.9 px. The photographed
+spread had already shown it, 3.7 to 4.7 mm, before the cache came: the rule
+stood 0.7 mm under the descenders of « Pro analogeso », where 1925 leaves
+about 4 mm.
+
+**THE ORDINATE HAD BEEN MOVED THE WRONG WAY.** `tools/rule.py` measures the
+rule at y = 1272 on the scan and gives 114.05 mm. It also warns that the
+page opens on a title, and that the white before the title must be ADDED.
+The source had 110.47 mm, 3.58 mm less. Set at 110.47 + 4.73 = **115.20
+mm**. The notes now fall where the body does (79 px, 75-84, both), and
+`align_notes` gives -0.1 px. Rendered at 100 dpi, page 132 is the only page
+of the PDF that differs.
+
+**The rule is still 14 px low, and that is not this page's alone.** We set
+the rule `\VUsautFilet` above the first note: 52 px to that note's baseline,
+on every page. 1925 leaves 66 px at folio 130, 70 at folio 35 and 63 at
+folio 48. `align_notes` places the notes, so our rule comes 2 to 19 px from
+where 1925 draws it. Three pages are not enough to set a constant of the
+volume: recorded, not changed.
+
+### Four faults of the detectors
+
+**Folio 195: two slips that cancel.** The scan's detection misses
+« tikala. », its line 5 being already the title. The composed page's
+detection welds « vorto … (qualifikanta) » with « pri ta punto … » into one
+band, 815-896 px. That makes 37 lines for 37, and check 11 pairs by rank
+once the counts agree. Lines 5 to 9 were paired one apart -- the title with
+« tikala. », the subtitle with the title -- hence 76 px.
+
+From « pioniro » on, every line is within 8 px. On the photographed spread
+every landmark is within 0.85 mm.
+
+The slip shows in the widths: two consecutive pairs that disagree by more
+than 30 % of the measure, and agree once shifted by one line. Over the 152
+pages check 11 measures, folio 195 is the only one. `_slipped()` sets such a
+page aside, NOTE, « vertical drift not measured ». A first criterion, a
+run of consecutive pairs whose widths disagree, was set aside. 21 pages
+have one such pair. A run of two also took the TABELO's folios 227 and
+228, where check 11 finds nothing to say; a run of three would have been
+a threshold fitted to one page. The shift is what tells a slip.
+
+**Folios 35 and 48: a descender in the band.** On the scan « On darfas
+dicar » and « Memorez bone » are indented like their neighbours, about +35
+px. The cache measured them at +1 and +2 px. The « p » of « propoziciono »
+and of « praktikesas », at the margin of the line above, drops its
+descender into the top row of the next band, and the band's x0 is the
+descender's. `_core_x0()` measures a line's left edge on its core instead:
+the rows carrying at least 40 % of the band's heaviest row. Without the
+image, the cache's x0 stands.
+
+**Leaf 8: lines laid at their ordinate, and a title taken for a folio.**
+The KONSTATO writes its four signatures and its date BEFORE the text, and
+sets them below it. Check 10 pairs the page's lines with the
+transcription's by rank, so it judged the signatures (+568 to +634 px) as
+text lines, and the date's 6.77 mm (+82 px) as a stray space.
+
+`_page_order()` now puts each line flagged `absolute` at the composed band
+nearest its ordinate, read from its macro in the page's block, and the
+other lines in the bands that remain. If a count disagrees, nothing moves.
+The six pages with absolute lines (leaves 3, 4, 8, 13 and 119, folio 176)
+all give as many ordinates as lines.
+
+It still did not reorder leaf 8. The check drops a first band that is
+short and centred, taking it for the folio, and leaf 8 has no folio: its
+title went, 12 bands for 13 lines. A first band is now dropped only on a
+page that has a folio. Leaves 8, 9 and 15 thereby get their line endings
+checked for the first time. Leaf 9's line 28 is noted « end of paragraph
+running to the margin », a NOTE.
+
+**Folio 8: a line set flush right.** `\VUauFer` sets « L. de Beaufront. »
+and « L. B. » at a measured recess from the RIGHT margin (3.47 and 3.64
+mm). Check 10 knew the margin, the indents and the centre. A `\VUauFer`
+line whose right edge stands at its recess is now accepted.
+
+`_fold()` and `_core_x0()` share `_prepared()`, which keeps the last two
+leaves prepared: check 12 now reads each band's image, and
+`PG.prepared_img` normalises and deskews the whole page at each call.
+
+### After
+
+Run here on the cache, with five pages:
+- check 9 silent;
+- check 10 at folio 136, plus folio 79;
+- check 11 on **5 pages**, folios 22, 131, 147, 176 and 183, the worst
+  3.77 mm;
+- check 12 at folios 29, 161 and 171.
+
+Folios 79, 29, 161 and 171 are the four pages the missing images accuse;
+on the Mac they were « not judged ». Check 10's full output against
+`main`'s: the seven lines gone, nothing new failing.
+
+CLAUDE.md now writes check 11 at 5 pages, all under 3.8 mm. `verify` reads
+that line and check 10's folio from CLAUDE.md, rather than keeping its own
+7 and 136.
+
+**To confirm on the Mac, with the whole scan.** `_core_x0()` reads the
+page's image, and here only five leaves had one. `make -f build.mk verify`
+there is the with-scan branch's first run on real ground.
+
+**Not done, and why.**
+- **The other four pages over `align_notes`' 4 px threshold** (folios 199,
+  203, 214, 217: 0.41-0.99 mm) are left as they are. Check 11 does not see
+  them, and a run of `--write` belongs with the scan.
+- **The five pages check 11 still names** are as they were.
+- **`scan/cache` is not committed:** `scan/` is ignored, and the choice is
+  the commissioner's.
+
+**`verify`, both ways.** On this branch, in this container:
+- the produced files are identical;
+- the figures and witnesses hold;
+- veraPDF 1a: PASS;
+- checks 1 to 7 are as on `main`;
+- 8 raises, and 9 to 12, run on the cache alone, are NOT CHECKED.
+
+Its with-scan branch then ran for real on canned output, through a stand-in
+for `CHECKS_PYTHON` and a placeholder `scan/pages/f0001.jpg`, removed
+after:
+- on the Mac's output as it came, three failures, checks 10, 11 and 12;
+- on the same output less the lines fixed here, nothing differs: check 10
+  at folio 136 alone, check 11 on 5 pages, all under 3.8 mm (worst
+  3.77 mm).
+
+Witnesses 331 -> 338, seven added: folio 130's ordinate, the four
+detectors, the leaf without a folio, `verify` reading CLAUDE.md. The PDF
+differs on page 132 alone; `gramatiko.md`, `temi/`, `afixi/` and the page
+do not move.
