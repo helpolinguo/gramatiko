@@ -1047,7 +1047,7 @@ Por indikar, ke la grado konstante kreskas o diminutas, on uzas l'expresuro : 
 
 **Pluse, minuse** indikas, quale la signi +, —, adjunto o sustraciono : **pozez 1 manjilaro pluse, 1 manjilaro minuse** **sur la tablo, nam ni havos un repastano pluse, minuse.**
 
-**Maxime, minime** = en la maxim, minim granda quanteso a grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
+**Maxime, minime** = en la maxim, minim granda quanteso o grado : **vu laboris, produktis maxime, minime** (de omni). **Maxim posible, minim posible** (1) (*sen artiklo*, se ne esas substantivo expresata o tacata) : **venez maxim balde posible;** **la maxim granda nombro posible; la maxim bel infanto** **posible; la maxim laborera** (viro) **posible; bruisez minime** **posible; en omno selektez lo maxim bona posible.** — **Il** **kuris tam rapide kam posible. Yen diversa klovi; prenez** **le maxim longa posible.**
 
 > (1) *Posible*, en ta expresuri, equivalas « segun posibleso ».
 

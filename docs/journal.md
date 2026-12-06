@@ -8497,3 +8497,8 @@ the doubtful letters enlarged five times.
   commissioner: printed « olu », with some kind of stain on the letter. A
   MISREADING, the eighth of the list, the second through a stain:
   corrected in the transcription.
+* **Folio 58, « en la maxim, minim granda quanteso / a grado »** -- « a »,
+  to, between the two words the book joins by « o » everywhere else: « en
+  kelka grado o quanteso », « en tanta grado o quanteso » (folio 44), «
+  granda quanteso o alta grado » on this page. The letter clean, enlarged
+  six times. Ruled corrected: `\VUcorrige{a}{o}`.
