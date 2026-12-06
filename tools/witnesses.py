@@ -513,6 +513,10 @@ T = [
   'ma nur \\textit{\\VUcorrige{a-}{-a}}\\VUcorrige{}{.} Ex. :', 1),
  ('ruling: folio 199, « la finalo -u »', 'content/20-part2.tex',
   'finalo\\VUcorrige{-}{} \\VUgras{\\VUcorrige{}{-}u} nule indikas', 1),
+ ('ruling: folio 90, « D. ausser wenn »', 'content/10-part1.tex',
+  'D. \\textit{\\VUcorrige{ausserwenn}{ausser wenn}}; E.', 1),
+ ('ruling: folio 90, « S. exceptuando si »', 'content/10-part1.tex',
+  'S. \\textit{\\VUcorrige{exceptuado}{exceptuando} si.}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

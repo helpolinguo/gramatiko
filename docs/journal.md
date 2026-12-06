@@ -8707,3 +8707,16 @@ the doubtful letters enlarged five times.
   `finalo\VUcorrige{-}{} \VUgras{\VUcorrige{}{-}u}`, the hyphen bold with
   its ending, as on the rest of the page. The quotation (*Progreso*, II,
   602) was not checked against its source.
+* **Folio 90, the gloss of « Ecepte se »: « D. *ausserwenn* … S.
+  *exceptuado si* »** -- found while checking « Ke = D. *das* » two lines
+  above, and missed by the 27 November pass over the foreign words, which
+  ruled « come si » on this page and kept its Italian graves. Both are as
+  the transcription has them, clear on the spread enlarged seven times.
+  German has no « ausserwenn »: « außer wenn » is two words, in 1925 as
+  now, and the book never sets ß. Spanish « exceptuado » is a participle,
+  « excepted », which cannot open a clause: « excepto si » or
+  « exceptuando si ». Either the press dropped an n, or Beaufront made a
+  calque of the French « excepté si » just before it; ruled the smaller
+  change that gives Spanish. Ruled corrected, both:
+  `\VUcorrige{ausserwenn}{ausser wenn}`,
+  `\VUcorrige{exceptuado}{exceptuando}`, italic as printed.

@@ -71,7 +71,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **Se nur, nur se** = D. *wenn... nur*; E. *if only*; F. *pourvu que;* I. *purchè, a condizione che*; S. *con tal que, siempre que.*
 
-**Ecepte se** = D. *ausserwenn*; E. *except if*; F. *à moins que,* *excepté si*; I. *eccetto che, salvo che*; S. *exceptuado si.*
+**Ecepte se** = D. *ausser wenn*; E. *except if*; F. *à moins que,* *excepté si*; I. *eccetto che, salvo che*; S. *exceptuando si.*
 
 **Quale se** = D. *als wenn, als ob*; E. *as though, as if;* F. *comme si*; I. *come se*; S. *como si.*
 
