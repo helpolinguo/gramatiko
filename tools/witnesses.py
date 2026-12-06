@@ -473,6 +473,10 @@ T = [
   'olu (v. § 52).%', 1),
  ('ruling: folio 58, « granda quanteso o grado »', 'content/10-part1.tex',
   '\\VUcorrige{a}{o} grado : \\VUgras{vu laboris', 1),
+ ('ruling: folio 74, « mult altra prepozicioni, kazo-limiti »', 'content/10-part1.tex',
+  'altra \\VUcorrige{propozicioni}{prepozicioni}, kazo-limiti', 1),
+ ('ruling: folio 86, « preferez la prepozicioni primitiva »', 'content/10-part1.tex',
+  'preferez la \\VUcorrige{propozicioni}{prepozicioni} primitiva', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

@@ -1435,7 +1435,7 @@ Remarkez, en l'exempli sequanta, quale **di** unionesas a **da** por distingar t
 
 Ido povas distingar tote certe l'autori, la modeli e la proprieteri di artal verko, di portreti, statui, e. c. Ex. : **la portreti da Rafaël** (il facis li); **la portreti de Napoléon** (il esis la modelo, oli reprezentas lu); **la portreti di siorulo X...** (il esas lia proprietero, il posedas li kom kolektero od altre).
 
-« Quankam la tri (prepozicioni *da, de, di*) esas necesa, existas por li, quale por mult altra propozicioni, kazo-limiti, en qui on povas tre juste hezitar inter du. Por levar ta dubi, ni povas donar la praktikal regulo sequanta.
+« Quankam la tri (prepozicioni *da, de, di*) esas necesa, existas por li, quale por mult altra prepozicioni, kazo-limiti, en qui on povas tre juste hezitar inter du. Por levar ta dubi, ni povas donar la praktikal regulo sequanta.
 
 « Se la senco postulas klare l'ideo di l'aganto od autoro, uzez *da*; — se ol postulas klare l'ideo di *de*veno, o di konteno o di quanto, uzez *de*; — en la cetera kazi (do en omna dubebla kazi) uzez audace *di*; nam olca esas la maxim *generala* de la tri, korespondanta a la genitivo; do, se vu hezitas inter la tri, vu povas uzar ol prefere; tale vu riskos minime erorar, e vu esos komprenata » (*Progreso*, II, 33).
 
@@ -1643,7 +1643,7 @@ Existas adverbi derivita qui pleas la rolo di prepozicioni e konseque havas komp
 
 **Simile ad, konforme ad**, pro ke on dicas : *simila ad, konforma ad*. Do juste la prepoziciono preiranta la komplemento dil vorto fonta. Same pri : **diverse de** (o *kam*), **aparte de,** **dextre di, sinistre di, funde di, okazione di**, pro ke on dicas : *diversa de* (o *kam*), *aparta de, la dextro di, la sinistro di, la* *fundo di, l'okaziono di*, e. c.
 
-Ma preferez la propozicioni primitiva a l'adverbi prepoziciona, kande nula specal motivo konsilas ici. Exemple, **pri,** **segun, inter** esas preferinda kam, *koncerne, relate, konforme a, meze di*. Mem ica lasta darfas uzesar nur se la senco esas vere : *en la mezo di*, exemple : **meze di la chambro** = en la mezo di la chambro. Ma *meze di mea amiki* nule equivalas : *inter mea amiki*.
+Ma preferez la prepozicioni primitiva a l'adverbi prepoziciona, kande nula specal motivo konsilas ici. Exemple, **pri,** **segun, inter** esas preferinda kam, *koncerne, relate, konforme a, meze di*. Mem ica lasta darfas uzesar nur se la senco esas vere : *en la mezo di*, exemple : **meze di la chambro** = en la mezo di la chambro. Ma *meze di mea amiki* nule equivalas : *inter mea amiki*.
 
 Sempre dicez **pro** e ne *kauze di*, plu o min Franca idiotismo.
 

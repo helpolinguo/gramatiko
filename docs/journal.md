@@ -8502,3 +8502,12 @@ the doubtful letters enlarged five times.
   kelka grado o quanteso », « en tanta grado o quanteso » (folio 44), «
   granda quanteso o alta grado » on this page. The letter clean, enlarged
   six times. Ruled corrected: `\VUcorrige{a}{o}`.
+* **Folios 74 and 86, « propozicioni » for prepositions** -- in the
+  quotation of *Progreso* (II, 33), « Quankam la tri (prepozicioni *da,
+  de, di*) esas necesa, existas por li, quale por mult altra propozicioni,
+  kazo-limiti », the right word on the line above; and « Ma preferez la
+  propozicioni primitiva a l'adverbi prepoziciona », which goes on to name
+  them, « pri, segun, inter ». Clauses for prepositions, both printed so,
+  cleanly, enlarged five times; « propozicion- » 42 times besides, always
+  of a clause, « prepozicion- » about 120. Ruled corrected, one ruling for
+  the two: `\VUcorrige{propozicioni}{prepozicioni}`.
