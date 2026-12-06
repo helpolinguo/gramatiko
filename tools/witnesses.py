@@ -481,6 +481,8 @@ T = [
   'kontigueso o \\VUcorrige{kontrakto}{kontakto}', 1),
  ('misreading: folio 163, « Karno esas sali- / zebla »', 'content/20-part2.tex',
   '\\textit{zebla} ma ne \\textit{saligebla}', 1),
+ ('ruling: folio 187, « la koncio dil skopo vizata »', 'content/20-part2.tex',
+  'skopo \\VUcorrige{vizita}{vizata}.', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

@@ -8534,3 +8534,10 @@ the doubtful letters enlarged five times.
   before (« Ne konfundez *saligar* … a *salizar* ») wants. Corrected in
   the transcription; the eighth misreading of the list is this one
   confirmed, the count unchanged.
+* **Folio 187, « la koncio dil skopo vizita »** -- I glossed it « visited
+  », from *vizitar*; the commissioner corrected me: « vizita » is the past
+  passive participle of *vizar*, viz-it-a, the aim that was aimed at,
+  where the book, of an aim pursued, says the present, « skopo vizata »
+  (folio 107), « kozi vizata » (108), « vizata o persequata » (110), and «
+  Ido, qua ne vizas neutil eruditeso » four lines up. The letter clean,
+  enlarged five times. Ruled corrected: `\VUcorrige{vizita}{vizata}`.
