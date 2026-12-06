@@ -961,7 +961,7 @@ Kande la verbo esas *netransitiva* e lua komplemento bezonas prepoziciono, on po
 
 Fine on darfas uzar en ula kazi verbo kompozita kun **inter-** kom prefixo, kande nul dubo povas existar, ke la subjekti facas inter su la ago : **li interparolas; ni interkonsentis;** **pro quo vi interdisputas ed interkombatas?** **La homi devus** **ne internocar ed interodiar, ma interhelpar e mem interamar** (1).
 
-> (1) « On ne obliviez d'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
+> (1) « On ne obliviez l'uzo tre komoda di la prefixo *inter* por formacar la verbi reciproka. » (*Progreso*, IV, 147 : Remarki, 1a). — Ta verbi reciproka nature genitas substantivi reciproka : *interkonsento, internoco, interhelpo, interodio, interamo* e. c.
 
 49. — La *falsa reflektivi*, to esas la verbi reflektiva per la formo, ma *pasiva per la senco* quin on uzas ofte en nia lingui, kontrelogike, devas tradukesar per la pasivo (kunjuntala prefere) (2) : **to trovesas hike; to videsas ofte; ta** **libro lektesas facile; to manjesas plezure; la vazo ruptesis** **dal shoko; ta vorto uzesas tre rare; la fenestro apertesis dal** **vento; la aernavo elevesas desfacile.**
 

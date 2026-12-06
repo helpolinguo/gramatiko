@@ -8387,7 +8387,9 @@ the doubtful letters enlarged five times.
   (« ayez »), and very probably 163 « sali- / zebla » (« saligebla »),
   where the photograph is out of focus at the gutter: the first letter
   of the line shows no ink below the baseline, where the g of « saligar »
-  on the line above descends 5 px. To be seen on the book.
+  on the line above descends 5 px. To be seen on the book. [Seven: folio
+  54's « l'uzo », read « d'uzo » through a stain, the commissioner seeing
+  it printed « l'uzo » -- see its ruling below.]
 * **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
   folio 67, so no number can move); « V. p. 217 » and the TABELO's
   « absoluta participo 112 », the book's way of naming the page where a
@@ -8477,3 +8479,12 @@ the doubtful letters enlarged five times.
   bold example of the verbs in *inter-*; Ido has no « que », and « pro quo
   » stands in the book 21 times, « pro que » here alone. Ruled corrected:
   `\VUcorrige{que}{quo}`.
+* **Folio 54, note (1), « On ne obliviez d'uzo tre komoda »** (*Progreso*,
+  IV, 147) -- I put it as a typo of the print, an elision of « de » Ido
+  does not have, « obliviar » taking a direct object everywhere else;
+  enlarged ten times, the letter before the apostrophe showed a bowl left
+  of its stem, paler than the stem, and I read a d. The commissioner: the
+  print reads « l'uzo », and there is some sort of stain on the letter. A
+  MISREADING, then, the seventh of the list: corrected in the
+  transcription. A pale bowl is what a stain looks like; a letter whose
+  parts are not equally dark is to be put as doubtful, not read.
