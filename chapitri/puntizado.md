@@ -67,7 +67,7 @@ La *pinto* devas turnesar ad l'unika lineo, e la *branchi* (la konkaveso) ad la 
 
 *Noto-referi*. Por indikar la noti (ped-noti), nula moyeno esas tam simpla e komoda kam la *numeri* : nam li esas la maxim bona e klara signo, e li esas en senlimita provizuro. Se on uzas steleti (*) o kruci (†), quale ula populi, e se on havas multa noti en un sama pagino, on ne plus savas quale helpar su : la procedo, iterar la steleti o la kruci, esas vere « sovaja », t. e. apartenas a la primitiva stando di civilizeso, en qua on ne posedis la cifri e reprezentis la nombri per streki; od on esas obligata rekursar anke ad altra signi, qui havas altra senci od uzi (ex. §, qua signifikas paragrafo). Pluse, on bezonas ofte la steleto e la kruco por altra signifiki : la steleto indikas en linguistiko formo konjektita, ne atestita; en Ido, formo ne oficala, o teknikala; la kruco indikas generale mortinto, o dato di morto, ed en filologio, arkaika formo. To omna pruvas, ke ol esas nur remediacho, e ke nur la *numeri* esas uzenda por la noto-referi.
 
-*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas od ulu, on ne klamas : « Sioro! »
+*Klamo-punto* (!) uzesas pos klamo o frazo klamanta o klamata. Kelka populi uzas ol pos omna voko od interpelo, mem pos *Sioro* en komenco di letri, unvorte, pos omna vokativo. Ico esas forsan exajero, nam kande on parolas ad ulu, on ne klamas : « Sioro! »
 
 *Question-punto* (?) uzesas pos frazo *direte* questionanta, ne pos subordinala propoziciono questionanta. Ex. : « Qua venas? », ma : « Me questionas, qua venas. »
 

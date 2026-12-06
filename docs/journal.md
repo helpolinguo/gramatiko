@@ -8541,3 +8541,7 @@ the doubtful letters enlarged five times.
   (folio 107), « kozi vizata » (108), « vizata o persequata » (110), and «
   Ido, qua ne vizas neutil eruditeso » four lines up. The letter clean,
   enlarged five times. Ruled corrected: `\VUcorrige{vizita}{vizata}`.
+* **Folio 221, « nam kande on parolas od ulu, on ne klamas : « Sioro! »
+  »** -- « od », or, for « ad », to: one speaks to someone; the book's own
+  « voko od interpelo » two lines up is the « od » it means. A clean round
+  o, enlarged six times. Ruled corrected: `\VUcorrige{od}{ad}`.
