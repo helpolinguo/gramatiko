@@ -398,6 +398,12 @@ T = [
   '\\VUgras{dek-}\\nl\n\\VUgras{e-un, dek-e-du', 1),
  ('misreading: folio 96, note (1), the first motive « 1. »', 'content/10-part1.tex',
   '1. Ica aranjo konservas', 1),
+ # Folio 98: two numbers of the print ruled corrected (docs/journal.md,
+ # « The book's numbers »).
+ ('typo: folio 98, 246 read « duacent e quaradek e sis »', 'content/10-part1.tex',
+  'per duacent \\VUcorrige{a}{e} quaradek e sis}', 1),
+ ('typo: folio 98, « micentope (kinadekope) », fifty', 'content/10-part1.tex',
+  '(\\VUcorrige{dek e kinope}{kinadekope})', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
