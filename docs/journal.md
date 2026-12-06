@@ -8695,3 +8695,15 @@ the doubtful letters enlarged five times.
   …to. Ex. : », « …e. c. Ex. : », « …o). Ex. : »). Ruled corrected, « ma
   nur *-a*. Ex. : »: `\textit{\VUcorrige{a-}{-a}}\VUcorrige{}{.}`, the
   ending italic as printed, the stop roman.
+* **Folio 199, Couturat quoted: « ke la finalo- **u** nule indikas la
+  personi »** -- the hyphen set against the noun and a full word space
+  before the bold ending, clear on the spread enlarged seven times; the
+  transcription had it right. The same page writes « la finalo **-u** »
+  three times more (« ke la finalo **-u** esis institucata », « Uzez la
+  finalo **-u** », « La finalo **-u** indikas personi »), and the book
+  writes the phrase two ways, « la finalo **-a** », « **-e** », « (finalo
+  **-i**) », the hyphen on the ending, and « la finalo **o** », « **a** »,
+  with none; never « finalo- ». Ruled corrected, « la finalo **-u** »:
+  `finalo\VUcorrige{-}{} \VUgras{\VUcorrige{}{-}u}`, the hyphen bold with
+  its ending, as on the rest of the page. The quotation (*Progreso*, II,
+  602) was not checked against its source.
