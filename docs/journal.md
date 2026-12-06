@@ -8860,3 +8860,42 @@ PDF renders identical to d6e23ee's page for page, its outline differing in
 one entry, « Reguli di derivado * » → « Reguli di derivado ». veraPDF 1a
 PASS; checks 1 to 7 as on `main`, 8 to 12 raise without the scan; the same
 overfull boxes. CLAUDE.md's thirty-sixth time.
+
+## The title as the KONSTATO writes it
+
+**THE PAGE NAMED THE BOOK IN A CASE THE BOOK NEVER USES.** The
+commissioner, 6 December 2026: the KONSTATO gives the title as « Kompleta
+Gramatiko detaloza di la linguo internaciona Ido », and the website should
+too. The page's <title> and <h1>, its description and its JSON-LD name,
+the PDF's /Title (and so its XMP dc:title), the citation line « Ek *…* »
+heading every file of `chapitri/`, `afixi/` and `temi/`, `gramatiko.md`'s
+title, the README and the brief all read « Kompleta Gramatiko Detaloza di
+la Linguo Internaciona Ido », every word capitalised but « di la ». The
+preamble said where that case came from: « in the case the README cites
+them in ».
+
+**What the book writes.** The cover, the half-title and the title page set
+the title in capitals (« KOMPLETA GRAMATIKO DETALOZA », « di la »,
+« LINGUO INTERNACIONA IDO »), which say nothing of case. In its own text
+the book writes it three times, and always with a small d: the KONSTATO,
+folio 4, « ica **Kompleta Gramatiko detaloza di la linguo internaciona
+Ido** », whole; the AVERTO's notes, folios 6 and 7, « la « *Kompleta
+Gramatiko detaloza* » » and « la *Kompleta Gramatiko detaloza,* ». So the
+title is now written as the KONSTATO writes it, everywhere the project
+names the book; the short form, as the AVERTO writes it (`temi/`'s
+description of its blocks, `temi/index.md`'s heading, the README's).
+
+**What keeps its capitals:** the cover, half-title and title page in the
+transcription, which are the book; the comments of `tools/checks.py` and
+`tools/tags.py` that quote the title page; this journal's earlier entries,
+the record of what was. The PDF's file name, « Kompleta Gramatiko.pdf »,
+has no third word to change.
+
+**Nothing measured moves**: a capital and its small letter are one byte
+each. `gramatiko.md` 495,517 bytes, `temi/` 179,037, `afixi/` 133,596;
+anchors, paragraphs, notes and blocks unchanged; 138 files differ, each by
+its case. The PDF renders identical page for page; its /Title and dc:title
+read the KONSTATO's form. Witnesses 322 -> 324: the /Title one repointed,
+not deleted, and two added, the page's <h1> and the Markdown's citation.
+veraPDF 1a PASS; checks 1 to 7 as on `main`, 8 to 12 raise without the
+scan; the same overfull boxes.

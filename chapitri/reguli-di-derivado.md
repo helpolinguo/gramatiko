@@ -6,7 +6,7 @@
 
 *(Nemediata derivado.)*
 
-Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925.
+Ek *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, L. de Beaufront, 1925.
 Transskribita de https://ido.help/gramatiko/
 
 ---

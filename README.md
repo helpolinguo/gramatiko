@@ -1,7 +1,7 @@
-# Kompleta Gramatiko Detaloza
+# Kompleta Gramatiko detaloza
 
-A diplomatic transcription of **_Kompleta Gramatiko Detaloza di la Linguo
-Internaciona Ido_**, L. de Beaufront, Editerio Meier-Heucke, Esch-Alzette
+A diplomatic transcription of **_Kompleta Gramatiko detaloza di la linguo
+internaciona Ido_**, L. de Beaufront, Editerio Meier-Heucke, Esch-Alzette
 (Luxembourg), 1925 — typeset in LaTeX and published as a searchable reading
 page at [**ido.help/gramatiko**](https://ido.help/gramatiko/).
 
@@ -198,7 +198,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **322** witnesses.
+It exits non-zero if any fix has gone missing. It checks **324** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

@@ -179,7 +179,7 @@ def main():
             page = '\n'.join([
                 HEADER, '',
                 f'# {affix}', '',
-                f'Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona '
+                f'Ek *Kompleta Gramatiko detaloza di la linguo internaciona '
                 f'Ido*, L. de Beaufront, 1925 — chapitro '
                 f'[{stem.upper().replace("-", " ")}]({SITE}chapitri/'
                 f'{stem}.md).',
@@ -204,8 +204,8 @@ def main():
 
     table = [HEADER, '',
              '# Afixi', '',
-             'L. de Beaufront, *Kompleta Gramatiko Detaloza di la Linguo '
-             'Internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.', '',
+             'L. de Beaufront, *Kompleta Gramatiko detaloza di la linguo '
+             'internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.', '',
              f'Transskribita de {SITE}', '',
              f'La {len(rows)} afixi dil linguo, singla en sua propra dosiero, '
              'kun la texto dil libro ipsa pri ol. La Dicionario donas nur la '

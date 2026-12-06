@@ -2,7 +2,7 @@
 
 # Afixi
 
-L. de Beaufront, *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.
+L. de Beaufront, *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, Esch-Alzette, Meier-Heucke, 1925.
 
 Transskribita de https://ido.help/gramatiko/
 

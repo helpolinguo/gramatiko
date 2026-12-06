@@ -1950,8 +1950,16 @@ CAPTION = ('Markezo L. <span class="pk">de Beaufront</span>, precipua '
 # ------------------------------------------------------------------
 # 7. OUTPUT
 # ------------------------------------------------------------------
+# THE BOOK'S TITLE, AS THE BOOK WRITES IT IN ITS OWN TEXT: the KONSTATO,
+# folio 4, « ica Kompleta Gramatiko detaloza di la linguo internaciona
+# Ido », and the AVERTO twice, « Kompleta Gramatiko detaloza ». The cover
+# and the title pages set it in capitals, which say nothing of case. Until
+# 6 December 2026 the page capitalised every word but « di la », a case
+# the book never uses. The <title>, the description, the JSON-LD name and
+# the <h1> below; the PDF's /Title in preamble.tex; the Markdown's lines
+# « Ek *…* » in machine_readable.py, temi.py and afixi.py.
 TEMPLATE = u"""<!DOCTYPE html><html lang="io"><meta charset="utf-8">
-<title>Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido</title>
+<title>Kompleta Gramatiko detaloza di la linguo internaciona Ido</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <!-- ===================================================================
@@ -1972,14 +1980,14 @@ TEMPLATE = u"""<!DOCTYPE html><html lang="io"><meta charset="utf-8">
      The overall map is in /llms.txt, at the root, which speaks for all
      four pages at once.
      =================================================================== -->
-<meta name="description" content="Transskribo integra dil Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido (L. de Beaufront, Esch-Alzette, Meier-Heucke, 1925) : 49 chapitri, __KONTO__. Serchebla, ed ofrata anke po chapitro en formo lektebla da mashini (Markdown).">
+<meta name="description" content="Transskribo integra dil Kompleta Gramatiko detaloza di la linguo internaciona Ido (L. de Beaufront, Esch-Alzette, Meier-Heucke, 1925) : 49 chapitri, __KONTO__. Serchebla, ed ofrata anke po chapitro en formo lektebla da mashini (Markdown).">
 <link rel="canonical" href="https://ido.help/gramatiko/">
 <link rel="alternate" type="text/markdown" href="gramatiko.md" title="Texto pura, por lekto da mashini">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "Book",
- "name": "Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido",
+ "name": "Kompleta Gramatiko detaloza di la linguo internaciona Ido",
  "author": {
   "@type": "Person",
   "name": "L. de Beaufront"
@@ -2402,7 +2410,7 @@ mark{background:rgba(214,154,106,.34);color:inherit;border-radius:2px}
 </style>
 <header>
 <div class="tito">
-<h1>Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido</h1>
+<h1>Kompleta Gramatiko detaloza di la linguo internaciona Ido</h1>
 <a class="dl" href="__PDF__" download="__PDF_NAME__" title="Deskargar la gramatiko (PDF)">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg><span>Deskargar</span></a>
 </div>

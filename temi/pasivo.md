@@ -2,7 +2,7 @@
 
 # Pasivo
 
-La bloki dil *Kompleta Gramatiko Detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
+La bloki dil *Kompleta Gramatiko detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
 
 Termini serchata : `\bpasiv`, `\bam[ai]ta\b`, `\bfin[ai]ta\b` — 63 bloki.
 

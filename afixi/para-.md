@@ -2,7 +2,7 @@
 
 # para-
 
-Ek *Kompleta Gramatiko Detaloza di la Linguo Internaciona Ido*, L. de Beaufront, 1925 — chapitro [PREFIXI](https://ido.help/gramatiko/chapitri/prefixi.md).
+Ek *Kompleta Gramatiko detaloza di la linguo internaciona Ido*, L. de Beaufront, 1925 — chapitro [PREFIXI](https://ido.help/gramatiko/chapitri/prefixi.md).
 Transskribita de https://ido.help/gramatiko/
 
 Ico esas la texto dil libro ipsa, sen chanjo. Nula reguli esas skribita hike.
