@@ -58,6 +58,6 @@ n\T1/XCharter-TLF/m/n/10.2 (-20) -o), la kauzo esas ev-i-dente, ke on donas a \
  20. Overfull \hbox (11.09404pt too wide) in paragraph at lines 5918--5927
 []\T1/XCharter-TLF/m/n/10.2 (-20) Pri la duesma propozo di S$[]$ \T1/XCharter-T
 LF/m/sc/10.2 (-20) de Janko\T1/XCharter-TLF/m/n/10.2 (-20) . (Vid. p. 199.) S$[
- 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6735--6746
+ 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6748--6759
 \T1/XCharter-TLF/m/n/10.2 (-20) la verbo \T1/XCharter-TLF/m/it/10.2 (-20) havar
  \T1/XCharter-TLF/m/n/10.2 (-20) kom hel-panto kon-ju-gala en la kom-pozita tem

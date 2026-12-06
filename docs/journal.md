@@ -8589,3 +8589,20 @@ the doubtful letters enlarged five times.
   corrected, italic as printed: `\VUcorrige{amesteis}{amasteis}`,
   `\VUcorrige{habais}{habéis}`; « -is » ends both either way, and the
   argument does not move.
+* **Folio 205, note (1), « A. Meillet, *Introduction à l'étude comparative
+  des langues indo-européennes*, p. 293-599 »** -- the figures clear on
+  the spread, and a page the book never had: xxvi + 496 pages in the
+  edition of 1915, 516 in a printing of 1953. The commissioner's scans of
+  the edition of 1908, pages 292 to 301: « B. Démonstratifs, indéfinis,
+  interrogatifs, etc. » opens on p. 292; the sentence Beaufront
+  translates, « Le sens précis de \*k₁- est bien défini par le fait que
+  c'est le démonstratif qui, uni au mot « jour », donne le sens de
+  « aujourd'hui » », is on p. 293; the far object's \*w, \*n, \*l on
+  p. 294; the interrogative stems in \*kʷ on p. 295 -- which is what
+  folio 206's note (2) cites at « p. 295 », so the pagination is
+  Beaufront's; « b. Flexion » from p. 296; « C. Pronoms personnels » in
+  the middle of p. 300. « 299 », a 2 for the printed 5, is the one
+  reading of one figure changed that falls in the section, at the last
+  full page of its flexion; « 293-294 », what Beaufront paraphrases,
+  would change two. The likeliest end, not one the scans prove. Ruled
+  corrected: `293-\VUcorrige{599}{299}`.
