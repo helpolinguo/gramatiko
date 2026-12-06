@@ -63,7 +63,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 108. — Yen la *subordinal* konjuncioni :
 
-**Ke** = D. *das*; E. *that*; F. *que*; I. *che*; S. *que.*
+**Ke** = D. *dass*; E. *that*; F. *que*; I. *che*; S. *que.*
 
 **Se** = D. *wenn, sofern, falls*; E. *if*; F. *si*; I. *se*; S. *si.*
 

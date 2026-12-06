@@ -8550,3 +8550,9 @@ the doubtful letters enlarged five times.
   the kind of the foreign words ruled on 27 November (« Foreign words
   misformed in the print »). Clean, enlarged six times. Ruled corrected:
   `\VUcorrige{governement}{government}`.
+* **Folio 90, « Ke = D. *das*; E. *that* »** -- the German article or
+  relative pronoun for the conjunction, which the book writes « dass » on
+  the pages either side, « *sei es* (dass) » (folio 89), « *trotzdem* dass
+  » (folio 91). The German of 1925 wrote « daß »; the book sets no ß, and
+  the correction follows the book. Ruled corrected:
+  `\VUcorrige{das}{dass}`.

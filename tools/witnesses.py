@@ -487,6 +487,8 @@ T = [
   'parolas \\VUcorrige{od}{ad} ulu', 1),
  ('ruling: folio 73, note (2), « The government of the people »', 'content/10-part1.tex',
   'The \\VUcorrige{governement}{government} of the people', 1),
+ ('ruling: folio 90, « Ke = D. dass »', 'content/10-part1.tex',
+  'D. \\textit{\\VUcorrige{das}{dass}}; E. \\textit{that}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
