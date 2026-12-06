@@ -8069,9 +8069,9 @@ And one line noted, not a fault for certain: folio 96's « exemple : / =
 3,14159... » opens on « = » with nothing before it, as printed; what
 equals 3,14159 is left to the reader. Put to the commissioner.
 
-**The rest of the book.** Every number written both in words and in
-digits (eight pairs outside the note calls) agrees. Arithmetic in digits
-outside the chapter: none. Twenty-odd passages that announce a count and
+**The rest of the book.** A number written both in words and in digits,
+searched through the whole book: the eight pairs it has are all in the
+chapter, and agree. Arithmetic in digits outside the chapter: none. Twenty-odd passages that announce a count and
 then give it, the kind that found « merkûrdio » (« Merkûrdio »): all
 right -- « 26 literi : kin vokali, duadek-e-un konsonanti », the five and
 the twenty-one listed; « la tri tempi », « la quar speci », « la tri
