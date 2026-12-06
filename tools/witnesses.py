@@ -652,6 +652,11 @@ T = [
   'line_of = {j: (k, lg_band[k]) for k, j in enumerate(text_bands)}', 1),
  ('check 9: a line long enough on both pages', 'tools/checks.py',
   "(larg_c > 0.45 * max(l['x1'] - l['x0'] for l in raw))", 1),
+ # The scan's analysis in the repository (journal, « The scan's cache in the
+ # repository »): unignored, and present -- folio 130's leaf for one.
+ ('scan/cache: not ignored', '.gitignore', '!scan/cache/', 1),
+ ('scan/cache: a leaf measured on the scan', 'scan/cache/f0134.json',
+  '"leaf": 134, "skew": -0.1, "H": 2064, "W": 1400', 1),
  ('html.py: the template\'s JavaScript \\d escaped', 'tools/html.py',
   "/^\\\\d+$/", 1),
  ('title of folio 3 compressed', 'content/00-front-matter.tex',

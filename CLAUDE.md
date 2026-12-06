@@ -74,7 +74,10 @@ the scan », never « the checks », which the journal wrote 29 times for
 that and has bracketed. With `scan/cache` and not the pages, checks 9 to
 12 run, but 10 and 12 cannot look for a fold or a speck in the margin on
 the page's image: they accuse folios 29, 79, 161 and 171, and their
-figures are not the ones above -- `verify` says NOT CHECKED. And check 4
+figures are not the ones above -- `verify` says NOT CHECKED. [`scan/cache`
+is in the repository since 6 December 2026, so a container has it: there,
+say « 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
+figures », as `verify` does.] And check 4
 speaks once, at folio 174's « sen / fingro », a false alarm: the note
 sets « sen fingro » against « senfingro » (README.md, under the checks).
 
@@ -85,7 +88,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 343 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 345 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -603,7 +606,11 @@ in the transcription.
 Several of these want the scan, which is **not in the repository**
 (167 MB, `scan/pages/f0001.jpg` … `f0240.jpg`), and `pdflatex`,
 `pdftotext` and `pdfinfo`. Where those are missing, say so rather than
-reporting a check as passed.
+reporting a check as passed. [What the checks measure on the scan IS in
+the repository, since 6 December 2026: `scan/cache/`, one file per leaf,
+read and never measured again -- when the detection in `tools/page.py`
+changes, delete it, run the checks where the pages are, and commit what
+they write. See the journal, « The scan's cache in the repository ».]
 
 ## Four rules that are not negotiable
 
