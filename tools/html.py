@@ -248,7 +248,8 @@ def tabelo_case(title):
     stay the title's: where the TABELO words a chapter otherwise -- « Adjektivo
     qualifikanta e lua plaso », « La pluralo per -i » -- the table of contents
     still names it as its title does. A title already in lower case
-    (« Averto (1) », « Portreto dil autoro ») is left as it is.
+    (« Averto », « Portreto dil autoro ») is left as it is; it is given
+    here without its note call (title_label()).
 
     The commissioner's request of 6 December 2026: the page's table of
     contents and the PDF's bookmarks capitalised as the TABELO (folio
@@ -293,7 +294,7 @@ def check_contents(rel, parties):
                 for ch in p['chapters']]
     same = 0
     for ch in chapters:
-        label = ' '.join(tabelo_case(ch['title']).replace('\u202f', ' ')
+        label = ' '.join(tabelo_case(ch['label']).replace('\u202f', ' ')
                          .replace('\xa0', ' ').split())
         printed = entries.get(label.lower())
         if printed is None:
@@ -305,7 +306,7 @@ def check_contents(rel, parties):
     marks = re.findall(r'(?m)^  \\pdfoutline goto page \d+ \{/Fit\} count 0 \{(.*)\}$',
                        open(os.path.join(CONTENT, '90-marks.tex'),
                             encoding='utf-8').read())
-    ascii_ = [re.sub(r'\s+', ' ', tabelo_case(ch['title']).replace('\u00ab', '"')
+    ascii_ = [re.sub(r'\s+', ' ', tabelo_case(ch['label']).replace('\u00ab', '"')
                      .replace('\u00bb', '"').replace('\u202f', ' ')
                      .replace('\xa0', ' ')) for ch in chapters]
     if marks != ascii_:
@@ -549,6 +550,20 @@ def french_spacing(t):
 def plain_text(h):
     """The text alone of an HTML fragment (for titles and headwords)."""
     return unescape(re.sub(r'<[^>]+>', '', h)).strip()
+
+
+def title_label(tex):
+    """A chapter's title as it NAMES the chapter -- in the table of contents
+    and on the chain button's label: its words, without the note call the
+    title carries. « Averto (1) » calls the note of folio 5 from its title,
+    \\VUtitreAppel in the transcription; the call is the book's and stays
+    on the heading, but « (1) » is not the chapter's name, and the
+    contents read « Averto » -- as the PDF's bookmarks always have
+    (content/90-marks.tex). The commissioner's request of 6 December
+    2026. The address does not move: the chapter's id is made from its
+    title, call included, and stays #averto-1."""
+    tex = re.sub(r'\\VUtitreAppel(?:\[[^\]]*\])?\{[^{}]*\}', '', tex)
+    return plain_text(french_spacing(inline(tex).strip()))
 
 
 # ------------------------------------------------------------------
@@ -855,7 +870,7 @@ INDEX = {'VUindex': 3, 'VUindexNu': 3, 'VUindexLarge': 3}
 
 class Block(object):
     __slots__ = ('kind', 'frags', 'chap', 'head', 'html', 'notes_here', 'x',
-                 'ident', 'kept', 'notice', 'rows')
+                 'ident', 'kept', 'notice', 'rows', 'label')
 
     def __init__(self, kind, frags=None, html=None, x=0.0):
         self.kind = kind        # tit sub p cen fer rango tab
@@ -869,6 +884,7 @@ class Block(object):
         self.notice = None          # editor's notice laid under the block
         self.x = x
         self.rows = None            # a table's rows, its leader dots folded
+        self.label = None           # a title's words, without its note call
 
 
 class Transcription(object):
@@ -1159,7 +1175,9 @@ class Transcription(object):
             b = Block(kind, [(self.leaf, self.folio, h)])
             self.blocks.append(b)
             if kind == 'tit':
+                b.label = title_label(args[2])
                 self.chapters.append({'title': plain_text(h), 'block': b,
+                                       'label': b.label,
                                        'leaf': self.leaf,
                                        'folio': self.folio})
             return True, i
@@ -1185,8 +1203,10 @@ class Transcription(object):
                     # pages this is the title of the piece (KONSTATO.), and it
                     # opens a chapter as a \VUtitre does.
                     b = Block('tit', [(self.leaf, self.folio, h)])
+                    b.label = plain_text(h)
                     self.blocks.append(b)
                     self.chapters.append({'title': plain_text(h), 'block': b,
+                                           'label': b.label,
                                            'leaf': self.leaf,
                                            'folio': self.folio})
             return True, i
@@ -2084,7 +2104,8 @@ aside a{font-size:12.5px;color:var(--sub)}
  position:relative}
 .cen{text-align:center;margin:.9em 0;position:relative}
 .fer{text-align:right;margin:.9em 0;position:relative}
-.orn{text-align:center;color:var(--sub);margin:1.4em 0;letter-spacing:.3em}
+.orn{text-align:center;color:var(--sub);margin:1.4em 0;letter-spacing:.3em;
+ position:relative}
 .rango{margin:.1em 0;text-indent:0}
 .rangi{margin:.8em 0;position:relative}
 /* --- THE BRACE. A font's { glyph does not stretch; this path does:
@@ -2296,14 +2317,21 @@ b{font-weight:700}
 /* --- The folio. It shows in the margin when it begins the paragraph, and
    in the text itself when the page changes mid-paragraph: the place of the
    page break is itself a piece of information from the facsimile. It leads
-   to the right page of the PDF (page = folio + 2). --- */
+   to the right page of the PDF (page = folio + 2). EVERY KIND OF BLOCK THAT
+   OPENS ON ONE: the right-aligned lines (.fer, « L. de Beaufront. » of
+   folio 8) and the asterisms (.orn) were missing from the list, and their
+   folio stood against the text, at the right or in the centre, where the
+   eye reading the margin does not look -- the commissioner, 6 December
+   2026. --- */
 .fol{font:600 11px/1 system-ui,sans-serif;color:var(--sub);text-decoration:none;
  border-bottom:1px dotted var(--lin);padding:1px 3px;border-radius:3px}
 .fol:hover{color:var(--flag);border-color:var(--flag)}
 .p>.fol:first-child,.tit>.fol:first-child,.cen>.fol:first-child,
 .rangi>.fol:first-child,.sub2>.fol:first-child,.avizo>.fol:first-child,
-.fig>.fol:first-child{position:absolute;left:-3.6em;top:.25em;
+.fig>.fol:first-child,.fer>.fol:first-child,
+.orn>.fol:first-child{position:absolute;left:-3.6em;top:.25em;
  border:0;text-indent:0}
+.orn>.fol{letter-spacing:0}
 .p>.fol:first-child+*,.p>.fol:first-child{text-indent:0}
 
 /* --- The notes are folded. The call stays in the text, clickable; the
@@ -2351,7 +2379,8 @@ mark{background:rgba(214,154,106,.34);color:inherit;border-radius:2px}
   scroll-margin-top:calc(var(--kapo,215px) + 12px)}
  .p>.fol:first-child,.tit>.fol:first-child,.cen>.fol:first-child,
  .rangi>.fol:first-child,.sub2>.fol:first-child,.avizo>.fol:first-child,
- .fig>.fol:first-child{position:static;border-bottom:1px dotted var(--lin);
+ .fig>.fol:first-child,.fer>.fol:first-child,
+ .orn>.fol:first-child{position:static;border-bottom:1px dotted var(--lin);
   margin-right:.4em}
  .karto{width:min(280px,72%)}
  /* On a phone no right margin is left: the chain link comes back into
@@ -2725,7 +2754,11 @@ def block_html(b, chap_index, notes):
     # headword it addresses. It appears only where there is an anchor --
     # elsewhere it would have nothing to copy.
     if b.kind == 'tit':
-        body += anchor_link(b.ident, plain_text(body))
+        # THE TITLE'S WORDS, AND NOTHING ELSE. The label was read off the
+        # block's HTML, which opens on the folio's link and carries the
+        # note call: 49 screen readers' names read « Kopiar la ligilo di
+        # 11ALFABETO », and « di 5Averto (1) ». The label the contents use.
+        body += anchor_link(b.ident, tabelo_case(b.label or plain_text(body)))
     elif b.kind == 'fig':
         body += anchor_link(b.ident, PORTRAIT_TITLE)
     elif b.head:
@@ -3025,7 +3058,7 @@ def write_page(rel, parties, stats):
         nav.append('<div class="parto">%s</div>' % escape(p['label']))
         for ch in p['chapters']:
             nav.append('<a href="#%s" data-ch="%s">%s</a>'
-                       % (ch['id'], ch['id'], escape(tabelo_case(ch['title']))))
+                       % (ch['id'], ch['id'], escape(tabelo_case(ch['label']))))
     print('contents as the TABELO: %d of %d chapters named in its own words, '
           'the bookmarks alike' % check_contents(rel, parties))
     import json
@@ -3104,7 +3137,7 @@ def main():
                         '<div class="legendo">%s</div>'
                         % (plain_text(CAPTION), CAPTION))])
     rel.blocks.insert(0, fig)
-    rel.chapters.insert(0, {'title': PORTRAIT_TITLE, 'block': fig,
+    rel.chapters.insert(0, {'title': PORTRAIT_TITLE, 'label': PORTRAIT_TITLE, 'block': fig,
                              'leaf': FIRST_LEAF,
                              'folio': rel.folios[FIRST_LEAF]})
 

@@ -8360,3 +8360,44 @@ gives a paragraph no id. Witnesses 268 -> 269, the π ruling's repointed
 to its new first argument, and the misreading's own. `tools/hbox.txt`:
 the same boxes, two further down for the leaf's note. veraPDF 1a PASS;
 the checks: 1 to 7 as on `main`; 8 to 12 raise without the scan.
+
+## The contents without the note call; the folios of the right-aligned lines
+
+**« AVERTO (1) » IN THE PAGE'S TABLE OF CONTENTS NAMED THE CHAPTER WITH A
+NOTE CALL.** The commissioner, 6 December 2026: the « (1) » is a footnote
+call, and a table of contents should not carry it. The title of folio 5
+calls its note from the title itself (`\VUtitreAppel`), and the page took
+the chapter's name from the heading's text, call included. The PDF's
+bookmarks, written by hand in `content/90-marks.tex`, have always read
+« Averto ».
+
+* `title_label()` in `tools/html.py`: a title as it NAMES its chapter, read
+  from the transcription with its `\VUtitreAppel` left out. The table of
+  contents uses it, and so does `check_contents()`. The heading keeps its
+  call, which is the book's, and the address does not move: the chapter's
+  id is still made from the whole title, `#averto-1`.
+* **On the way, the chain button's name.** The copy-link button beside
+  each chapter title took its accessible name, `aria-label`, from the
+  heading's HTML, which opens on the folio's link. So 49 screen readers'
+  names read « Kopiar la ligilo di 11ALFABETO », and « … di 5Averto (1) ».
+  It now uses the same label as the contents, capitalised as the TABELO:
+  « Kopiar la ligilo di Alfabeto ».
+
+**THE FOLIO OF A RIGHT-ALIGNED LINE STOOD AGAINST THE LINE.** Also the
+commissioner, the same day: on folio 8, the signature « L. de Beaufront. »
+carried its folio at the right, beside the name, and not in the margin
+where every paragraph's and every centred line's folio stands. The rule
+that puts the opening folio in the margin listed the paragraphs, titles,
+centred lines, tables, subheadings, the notice and the portrait. It did
+not list the right-aligned lines (`.fer`, two in the book) or the
+asterisms (`.orn`, three). The asterism's folio stood in the centre, and
+inherited the asterism's letter-spacing besides: « 1 8 6 ». Both are added
+to the rule, desktop and phone. On a phone every folio comes back into the
+flow, as before; the asterism's is no longer letter-spaced.
+
+Checked by rendering the page before and after (Chromium, 1200 and 390 px
+wide). Only `index.html` changes: `gramatiko.md`, `chapitri/`, `temi/`,
+`afixi/` and the PDF do not move, the PDF rebuilt and rendering identical
+page for page. Anchors 868, paragraphs 1230, notes 412, blocks 1730.
+Witnesses 269 -> 272. veraPDF 1a PASS; the checks: 1 to 7 as on `main`; 8
+to 12 raise without the scan.
