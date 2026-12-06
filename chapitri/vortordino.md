@@ -21,7 +21,7 @@ Omna rupto dil ordino normala nomizesas *inversigo*, sive pro ke la komplemento 
 
 *L'adverbo* preiras o sequas nemediate la vorto quan ol modifikas. *Ne, tre, nur* sempre avan olu. Ofte l'adverbo bone lokizesas inter la subjekto e la verbo : **Il sempre plendas** **pri omno.**
 
-*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
+*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relatanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
 
 *La participo* o *l'adjektivo* devas sempre *sequesar* da sua komplementi, direta o ne direta, e ne separesar de sua substantivo : **La homo estimata da omni,** e ne : *la da omni* *estimata homo,* o : *la homo da omni estimata.* — **La fervoyi** **formacas reto kovranta la mondo,** e ne : ... *reto la mondo* *kovranta,* e mem mine : *la mondo kovranta reto.*
 

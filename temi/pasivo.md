@@ -16,7 +16,7 @@ Kontraste, nul detrimento en ke prepoziciono-prefixa igas transitiva netransitiv
 
 ## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 1 (sen numero en la libro)
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 ## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 46 (sen numero en la libro)
 
@@ -66,7 +66,7 @@ Precize pro ke **per** indikas instrumento, moyeno, lu ne darfas uzesar avan la 
 
 ## [REGULI DI DERIVADO](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
 
-Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevarieba, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
+Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevariebla, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
 
 ## § 125 — [SINTAXO](../chapitri/sintaxo.md)
 
@@ -228,7 +228,7 @@ Konseque, esas *netransitiva* en Ido nur la verbi qui logike, nature, quale **na
 
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 7 (sen numero en la libro)
 
-*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
+*La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relatanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
 
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 9 (sen numero en la libro)
 

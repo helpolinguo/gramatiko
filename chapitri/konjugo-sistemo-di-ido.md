@@ -9,7 +9,7 @@ Transskribita de https://ido.help/gramatiko/
 
 ---
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 Ni devas do montrar pro quo Ido havas **s** kom karakterizivo di sua modi personala :
 
@@ -53,7 +53,7 @@ Tamen, kad la Latina ne posedas, en l'unesma konjugo : *am-as*, stranje simila
 
 Do **-as**, agnoskez lo, esas vere final sono verbal *naturala*.
 
-E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amesteis, habais, habíais, amarais, temíais, temisteis, partíais, partís*.
+E pri **-is**, ka ne existas en la Latina, ye la duesma persono singulara; *audis* (1), *capis*, *amabis*, e. c., ed en la Hispana, ye la duesma plurala persono, kad on ne trovas : *amáis*, *amabais, amasteis, habéis, habíais, amarais, temíais, temisteis, partíais, partís*.
 
 > (1) Kad **audis** L. ne esas identa a *audis* di Ido? Ma on respondas : « *audis* L. esas prezento, e vu facas barbarismo, uzante lu por indikar pasinto ». Ne koaktez me, kara kritikeri, respondar a vi per cito di barbarismi multe plu grosa, quin vi facas en konjugo asertita kom Latina, kom natural e ciencala. Ma kad me ne precizigis, ke me parolas nur pri la *formo*. Nu, kad *audis, dormis, venis, sentis* ne esas, en Ido, *forme* simila ad *audis, dormis, venis, sentis* di la Latina?
 >
@@ -77,7 +77,7 @@ Yes, certe; nam la finalo *mus* dil verbo Latina divenis *mos* en la Hispana, ye
 
 On forsan alegos objecione, ke ta finalo, en la Hispana, pluse markas substantivo plurala.
 
-Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prezentas *os* kom final sono plu ofte kam la substantivi.
+Ma kad ol agas lo en Ido? E juste pro ke *os* en la Hispana renkontresas 19 foyi kom final sono en la verbi, esas eroro selektar **s** kom plural signo di substantivi, citante la Hispana kom susteno. Nam fakte la verbi, en ica linguo, prizentas *os* kom final sono plu ofte kam la substantivi.
 
 Ma on questionas : pro quo la vokalo **o** kom karakterizivo dil futuro?
 
