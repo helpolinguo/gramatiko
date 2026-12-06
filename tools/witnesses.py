@@ -503,6 +503,8 @@ T = [
   'desavance\\VUcorrige{)}{} : \\VUgras{Marchar retroe', 1),
  ("ruling: folio 8, the AVERTO's quotation closed, « ed uzar olu. »", 'content/00-front-matter.tex',
   'olu ed uzar olu.\\VUcorrige{}{ »}', 1),
+ ('ruling: folio 67, note (1), the » after « ne nur... ma (anke). » taken out', 'content/10-part1.tex',
+  '\\textit{ma (anke).}\\VUcorrige{ »}{} La du parti', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

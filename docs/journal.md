@@ -8649,3 +8649,25 @@ the doubtful letters enlarged five times.
   `olu.\VUcorrige{}{ »}`. The second paragraph, « Nam li kustumigas… »,
   keeps its head as printed, with no « : the rulings have closed
   quotations, never reopened them at a paragraph.
+* **Folio 67, note (1), « En Progreso : « Ne » freque renkontresas en
+  l'expresuro *ne nur… ma (anke).* » La du parti … Ex. : « *Ne nur me
+  hungras* … *ma anke vino.* » (VII, 484.) »** -- two « and three », the »
+  after « (anke). » without a « of its own. I put it first as the book's
+  way, one « opening two quotations at once, the *Progreso* sentence and
+  the word « Ne », as one » closes two at folios 49, 57, 145, 153-154 and
+  217. Wrong: the commissioner looked the page up, and photographed it.
+  *Progreso* VII, 484, « Vortordino », the Respondo to Dro Hermann: the
+  lead-in is not there -- it is Beaufront's own; « La du parti di ta
+  expresuro devas pozesar singla nemediate *avan* la parti di frazo … e
+  qui esas quaza alternativi » paraphrases « Rezume, same kam *ne* e *nur*
+  singla aparte, *ne nur* (e *ma anke*) devas pozesar nemediate avan la
+  parti di frazo quan li relatas, e qui konstitucas quaza alternativi »;
+  and only the examples are quoted, between *Progreso*'s own guillemets,
+  its footnote 1 brought into them as « (Remarkez ke, kande la verbo …) ».
+  So « *Ne* » is the word quoted and closes itself, and the » after
+  « (anke). » closes nothing. Ruled corrected: `\VUcorrige{ »}{}`.
+  (Beaufront's first example is not *Progreso*'s either -- « ma **anke**
+  mea kamaradi durstas » for « ma mea kamaradi durstas » -- and is his
+  text: left alone.) The lesson: a mark that counts as the book's way by
+  its pattern is still to be checked against the source, where the source
+  can be had.

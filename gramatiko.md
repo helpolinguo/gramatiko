@@ -1317,7 +1317,7 @@ Anke la participi kun -e esas fakte adverbi di maniero : *manjante, kantante; 
 
 > (1) Remarkez la granda difero inter « **tote ne vera** » e « **ne tote** **vera** ». Altr exemplo : **ta libro esas tote ne interesanta** (nule interesanta); **ol esas mem ne tote korekta** (ol ne esas tote korekta).
 >
-> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* » La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
+> En Progreso : « Ne » freque renkontresas en l'expresuro *ne nur...* *ma (anke).* La du parti di ta expresuro devas pozesar singla nemediate *avan* la parti di frazo quan li relatas, e qui esas quaza alternativi. Ex. : « *Ne nur me hungras, ma anke mea kamaradi durstas.* (Remarkez ke, kande la verbo esas komuna a la du parti, ol pozesas ye la fino. Do la komenco (en l'unesma exemplo) : *Ne nur me* *hungras...* igas previdar en la duesma parto altra verbo kam *hungrar*). — *Me ne nur hungras, ma anke durstas*. — *Me deziras ne* *nur manjar, ma anke drinkar*. — *Me deziras drinkar ne nur aquo,* *ma anke vino.* » (VII, 484.)
 
 **Forsan** = E. *perhaps*; D. *vielleicht*; F. *peut-être*; I. *forse*; S. *puede ser, quizá*.
 
