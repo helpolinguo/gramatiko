@@ -27,7 +27,25 @@ piece of work starts again from `main`, and it is a new pull request.
 
 ## What we check before pushing
 
-The volume compiles, always, and the twelve checks run against it:
+All of it is two commands:
+
+    make -f build.mk all      # the volume, then the page and its machine-readable forms
+    make -f build.mk verify   # everything below, held to the figures below
+
+`tools/verify.py` takes what it expects from THIS FILE -- the five
+« python3 tools/… » lines below, and the counts under « THE BOOK NUMBERS
+LESS THAN HALF OF ITSELF » -- and from README.md's witness count, and
+exits non-zero on any difference: a figure that moves is written here in
+the same commit, or verify says so. It regenerates the produced files and
+fails if one changed, being stale or edited by hand. It fails if veraPDF
+could not run, and it says « 1 to 7; 8 to 12 raise without the scan,
+NOT CHECKED » without counting that a pass. `tools/checks.py` needs
+OpenCV (cv2), even for checks 1 to 7; where the `python3` that has pypdf
+lacks it, name another interpreter:
+`make -f build.mk verify CHECKS_PYTHON=/usr/bin/python3.12`.
+
+What it runs, each of which runs alone too. The volume compiles, always,
+and the twelve checks run against it:
 
     make -f build.mk          # gramatiko.pdf, its word spaces, its tags, PDF/A-1a (pypdf)
     make -f build.mk validate # PDF/A-1a, by veraPDF
@@ -58,7 +76,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 324 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 331 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

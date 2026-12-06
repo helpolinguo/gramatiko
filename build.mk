@@ -1,5 +1,15 @@
 # Compiling the volume: « make -f build.mk ».
-# « make -f build.mk checks » reruns the twelve verifications (§ 8).
+# Everything produced -- the volume, then the page and its machine-readable
+# forms: « make -f build.mk all ». And before a push, everything CLAUDE.md
+# asks, held to the figures it writes down: « make -f build.mk verify »
+# (tools/verify.py). « make -f build.mk checks » reruns the twelve
+# verifications alone (§ 8), « validate » veraPDF alone.
+# PYTHON is the interpreter of the tools; CHECKS_PYTHON that of
+# tools/checks.py, which needs OpenCV (cv2) even for checks 1 to 7 and may
+# be another: « make -f build.mk verify CHECKS_PYTHON=/usr/bin/python3.12 ».
+PYTHON ?= python3
+CHECKS_PYTHON ?= $(PYTHON)
+
 # The PDF carries the name it is published under, and not that of its
 # source: « -jobname » is enough, so there is neither a copy to keep up
 # to date nor two files of 1.7 MB in the repository. The name matters:
@@ -29,10 +39,10 @@
 # being older than no file make knew of.
 gramatiko.pdf: main.tex preamble.tex content/*.tex vupi.tfm tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py $(wildcard ornaments/*.pdf ornaments/*.png)
 	pdflatex -interaction=nonstopmode -jobname=gramatiko main.tex
-	python3 tools/word_spaces.py gramatiko.pdf
-	python3 tools/tags.py gramatiko.pdf
-	python3 tools/pdfa.py gramatiko.pdf
-	python3 tools/compact.py gramatiko.pdf
+	$(PYTHON) tools/word_spaces.py gramatiko.pdf
+	$(PYTHON) tools/tags.py gramatiko.pdf
+	$(PYTHON) tools/pdfa.py gramatiko.pdf
+	$(PYTHON) tools/compact.py gramatiko.pdf
 
 # The metric of folio 96's « π », the commissioner's ruling: mathdesign's
 # Charter math italic for that one character, its width the Type 1
@@ -41,11 +51,28 @@ gramatiko.pdf: main.tex preamble.tex content/*.tex vupi.tfm tools/word_spaces.py
 vupi.tfm: fonts/vupi.pl
 	pltotf fonts/vupi.pl vupi.tfm
 
+# The page and its machine-readable forms come from the transcription and
+# from nothing else, and in this order: index.html from content/*.tex,
+# gramatiko.md and chapitri/ from index.html, temi/ and afixi/ from
+# chapitri/. Each tool takes about a second and reads more than make could
+# be told of (temi/ is emptied at every run): always rerun, never judged
+# « up to date ».
+all: gramatiko.pdf outputs
+
+outputs:
+	$(PYTHON) tools/html.py
+	$(PYTHON) tools/machine_readable.py
+	$(PYTHON) tools/temi.py
+	$(PYTHON) tools/afixi.py
+
+verify: gramatiko.pdf
+	PYTHON=$(PYTHON) CHECKS_PYTHON=$(CHECKS_PYTHON) $(PYTHON) tools/verify.py
+
 checks: gramatiko.pdf
-	python3 tools/checks.py
+	$(CHECKS_PYTHON) tools/checks.py
 
 # PDF/A-1a, checked by veraPDF (Java, fetched by Maven into .verapdf/).
 validate: gramatiko.pdf
 	sh tools/verapdf.sh gramatiko.pdf
 
-.PHONY: checks validate
+.PHONY: all outputs verify checks validate

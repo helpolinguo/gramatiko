@@ -8899,3 +8899,93 @@ read the KONSTATO's form. Witnesses 322 -> 324: the /Title one repointed,
 not deleted, and two added, the page's <h1> and the Markdown's citation.
 veraPDF 1a PASS; checks 1 to 7 as on `main`, 8 to 12 raise without the
 scan; the same overfull boxes.
+
+## Two make targets: all and verify
+
+**THE CHECKS BEFORE A PUSH WERE NINE COMMANDS TYPED BY HAND, READ BY EYE
+AGAINST FIGURES WRITTEN IN CLAUDE.md, AND NOTHING COMPARED THEM.** Every
+entry above that ends « witnesses N; veraPDF 1a PASS; checks 1 to 7 as on
+`main` » was a reading of nine outputs against six lines of CLAUDE.md, the
+README's witness count and the rule « THE BOOK NUMBERS LESS THAN HALF OF
+ITSELF ». CLAUDE.md, under § 32: a number written by hand in a second
+place is a number that will be wrong there. Now one command reads them and
+compares, at the commissioner's request of 6 December 2026, the first
+step of the refactor recommended that day.
+
+**`make -f build.mk all`**: the volume, then `outputs` -- `html.py`,
+`machine_readable.py`, `temi.py`, `afixi.py`, in that order, each from the
+one before. `outputs` is always rerun, never judged up to date: the four
+take about a second and a half together, and they read more than make
+could be told of (`temi/` is emptied at every run).
+
+**`make -f build.mk verify`**, `tools/verify.py`, after the volume is up
+to date (make rebuilds it first if it is not). It exits non-zero on any
+difference:
+
+1. **The produced files**, `index.html`, `gramatiko.md`, `chapitri/`,
+   `temi/`, `afixi/` (128 files): hashed, regenerated, hashed again. Any file
+   changed, added or removed was stale or edited by hand. It is left
+   regenerated, for `git diff`. `verify` does not depend on `outputs`, which
+   would have regenerated a stale file before anyone could see it.
+2. **The figures.** The generators' output is held to CLAUDE.md's five
+   « python3 tools/… » lines, READ FROM CLAUDE.md, not copied into the
+   tool. `temi/index.md`'s numbered and unnumbered counts (140 paragraphs;
+   736 blocks, 247,493 characters; 26 of 49 chapters) are held to CLAUDE.md's
+   « THE BOOK NUMBERS LESS THAN HALF OF ITSELF », whose sentence wraps where it will.
+   The witness count is held to CLAUDE.md and the README. A figure that
+   moves must be written in the same commit, or `verify` says which.
+3. **The witnesses.**
+4. **PDF/A-1a by veraPDF.** NOT CHECKED, exit 2 of `tools/verapdf.sh` (no
+   Java, no Maven), is a failure: it is not a pass.
+5. **The twelve checks, each held to what CLAUDE.md expects of it.**
+   - Checks 1, 2, 3, 5, 6 and 7 must be silent.
+   - Check 4 must fail once, at folio 174's « sen / fingro », and only there.
+   - Without the scan (`scan/pages/f0001.jpg`), checks 8 to 12 must raise.
+     `verify` reports « 1 to 7; 8 to 12 raise without the scan », NOT
+     CHECKED, and does not count it a failure: no container has had the scan
+     since « Folios 82 and 98 ».
+   - With the scan: 8, 9 and 12 silent; check 10 at folio 136 alone; check
+     11 on exactly 7 pages, all under 3.8 mm. **That branch has never run.**
+     It is written from `checks.py`'s messages, and it will say so if they
+     do not match.
+
+**Two interpreters.** `tools/checks.py` imports `cache`, which imports
+OpenCV at its head, so even checks 1 to 7 need cv2. In this container the
+`python3` that has pypdf and pikepdf (3.13) has no cv2, and
+`/usr/bin/python3.12` has cv2 and no pypdf. `build.mk` takes `PYTHON` for
+the tools and `CHECKS_PYTHON` for the checks, the second defaulting to the
+first:
+
+    make -f build.mk verify CHECKS_PYTHON=/usr/bin/python3.12
+
+An interpreter without cv2 is reported NOT RUN, a failure, with its
+traceback. `checks` runs under `CHECKS_PYTHON` too.
+
+**Tried, and it caught what it should.** The clean run: everything OK,
+NOT CHECKED for 8 to 12, exit 0, 42 s, 36 of them the checks. Then four
+faults planted at once: « 867 anchors » in CLAUDE.md, « 247,494
+characters » in CLAUDE.md, a line appended to `gramatiko.md` by hand, and
+the checks under the `python3` without cv2. Four failures, each named, exit
+non-zero, `gramatiko.md` regenerated identical to the committed file.
+The first clean run had failed too, on `verify`'s own fault: the CLAUDE.md
+sentence wraps at « carry a / number », and the pattern wanted a space.
+
+**On the way:**
+- `tools/html.py`'s template held three `\d` in its JavaScript, invalid
+  escapes in a Python string. Python 3.12 warns of them, and a later Python
+  will refuse them. Now `\\d`: the string is the same, `index.html`
+  byte-identical.
+- The build's four `python3 tools/…` became `$(PYTHON) tools/…`, and the
+  four witnesses that named them are repointed, not deleted.
+- `.gitignore` said `checks/` was rebuilt by `make -f build.mk controles`,
+  a target dfab5b7 renamed `checks`. Corrected where written.
+
+**Nothing measured moves.** `make all` rebuilt the PDF, `tools/html.py`
+being one of its prerequisites. 3,855 of its 3,857 objects are
+byte-identical to the committed build. The other two are the document
+information and the XMP, their dates, besides the trailer's /ID. The
+committed PDF is kept. `gramatiko.md` 495,517 bytes, `temi/` 179,037,
+`afixi/` 133,596; anchors, paragraphs, notes and blocks unchanged.
+Witnesses 324 -> 331: four repointed, seven added (the three targets,
+three of `verify`'s rules, the escaped `\d`). veraPDF 1a PASS; checks 1 to
+7 as on `main`, 8 to 12 raise without the scan.
