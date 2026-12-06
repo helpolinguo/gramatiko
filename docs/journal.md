@@ -8027,6 +8027,84 @@ boxes, the three that follow leaf 50 in the first part thirteen lines
 further down, the note being thirteen lines long. The checks: 1 to 7 as
 on `main`; 8 to 12 raise without the scan.
 
+## The bracket before the call
+
+6 December 2026. Folio 120 opens a bracket in its body, « (ma on darfas
+dicar : **gardenpordo** o **pordo gardenala** (3). », and never closes
+it. The commissioner ruled it closed on 27 November, and it was set
+after the call: « gardenala (3)). ». The commissioner found the « (3)) »
+unusual, and the book agrees. Counted in the transcription, comment
+lines and our own corrections left out, the print sets a closing bracket
+and then a call 39 times and the other way round never: twice on this
+very page, « *en maniero* (tala) (4) » and « (**noktale vestizita** =
+*per vesti di nokto*) (5). », and at « (Videz la lexiko) (3). » (folio
+25), « (un del du genitanti) (1); » (folio 22) and 35 more. Folio 94's
+bracket, ruled the same day, was set before its call already: « per un
+milion) (3). ». The bracket of folio 120 now closes before the call,
+« **pordo gardenala**) (3). », by the same `\VUcorrige{}{)}` moved past
+the call; the leaf's note says so where the ruling is written.
+
+« (3)) » was the only place in the volume where a call met a bracket
+that way.
+
+**What moved.** One line of PDF page 122 at 100 dpi against `main`'s
+build, 180 px at the end of the line, the bracket and the call changing
+places; the text layer that line alone. The same exchange in
+`gramatiko.md`, `chapitri/reguli-di-derivado.md`, `temi/komplemento.md`
+(the passage is quoted there) and `index.html`; no figure moves:
+495,503 bytes and 172,011. veraPDF 1a PASS. One witness, 252 -> 253, in
+CLAUDE.md and README.md. `tools/hbox.txt`: the same boxes, the twelve
+that follow leaf 124 in the second part five lines further down, the
+note being five lines longer. The checks: 1 to 7 as on `main`; 8 to 12
+raise without the scan.
+
+## The tables of contents, capitalised as the TABELO
+
+6 December 2026. **THE PDF'S BOOKMARKS AND THE READING PAGE'S TABLE OF
+CONTENTS NOW NAME THE CHAPTERS AS THE TABELO DOES**, at the commissioner's
+request: « Pronunco dil konsonanti e digrami », where both gave the title
+as it is set, « PRONUNCO DIL KONSONANTI E DIGRAMI » (the page with its
+closing full stop). The TABELO (folios 225-232) writes an entry with a
+capital at its head and at the head of each sentence, « Nomi. Adresi »,
+keeps Ido's own, sets the rest in lower case and ends on no full stop;
+it heads the parts in capitals, « UNESMA PARTO » over « MORFOLOGIO E
+SINTAXO », « APENDICI ».
+
+**One rule, in one place**: `tabelo_case()` in `tools/html.py`. It changes
+the capitals and nothing else: where the TABELO words a chapter otherwise
+-- « Adjektivo qualifikanta e lua plaso », « Demonstativ adjektivi-pronomi »
+(its own misprint), « La pluralo per *-i* », « La Konjugo-sistemo di Ido »,
+« Prefixi teknikala (equi-, ko-, mono-) » -- the table of contents keeps
+the title's words, « Adjektivo qualifikanta », « Demonstrativ
+adjektivi-pronomi », « La pluralo en Ido ». Eight chapters are named so;
+the TABELO has no entry at all for « Reguli di derivado * », « Derivado
+per afixi » and « Remarko pri la afixi ». The parts follow the TABELO
+into capitals, « UNESMA PARTO -- MORFOLOGIO E SINTAXO »: on the page no
+different to the eye, `nav .parto` having set them in capitals already,
+but the text is what a copy, a search or a screen reader takes.
+« Introdukto », « Portreto dil autoro », « Averto (1) » and the PDF's
+« Kovrilo », « Titulo » are the volume's own and stay as they were.
+
+**Held to the book at every build.** `check_contents()` reads the TABELO
+from the transcription -- the reading page stops at leaf 228, before it
+-- and every chapter the TABELO names in the same words, 39 of the 47,
+must read exactly as the TABELO writes it, or the page is not written.
+And the bookmarks: `content/90-marks.tex` is written by hand, pdfTeX's
+`\pdfoutline` in ASCII, a second list of the same 47 chapters; it is read
+back and held to the page's, chapter for chapter, the chevrons as
+straight quotation marks. Tried before it was written into the file: the
+old capitals stop the page, « BOOKMARKS (content/90-marks.tex) differ
+from the table of contents ».
+
+**What moved.** The PDF's outline: 47 chapters and the two parts,
+renamed; its 236 pages identical to `main`'s at 100 dpi, its text layer
+identical. veraPDF 1a PASS. `index.html`: the table of contents, 48
+labels -- the 47 chapters and « KONSTATO. », now « Konstato » -- and the
+two parts. The Markdown, `chapitri/`, `temi/` and `afixi/`
+unchanged -- the chapters' titles in the text are the book's, set as
+printed. Witnesses 253 -> 256, `main` having 253 when merged in. The checks: 1 to 7 as on `main`; 8 to 12
+raise without the scan.
+
 ## The book's numbers
 
 6 December 2026. **THE BOOK'S ARITHMETIC IS RIGHT, AND TWO OF ITS NUMBERS
@@ -8051,7 +8129,8 @@ reader of Ido numbers written for the purpose (words to value: « duacent
 e sepadek e tri » 273) agreed with each digit the book gives. **All
 right but two, both on folio 98**, both printed so -- each enlarged
 seven times on the photographed spread -- and put to the commissioner,
-NOT set:
+NOT set [ruled the same day, both proposals adopted, and set: see the
+end of this entry]:
 
 * « **okadek e tri per duacent a quaradek e sis**=83×246 »: 246 is
   « duacent e quaradek e sis »; § 113 joins a sum by *e* and marks a
@@ -8127,3 +8206,24 @@ corrections and the new case of `compound_break()`, whose old witness is
 repointed to its new signature. `tools/hbox.txt`: the same boxes, those
 after the four leaves' notes further down. The checks: 1 to 7 as on
 `main`; 8 to 12 raise without the scan.
+
+**Ruled, the same day.** The commissioner adopted both proposals, the
+second rather than keeping the author's slip: « duacent **e** quaradek e
+sis », and « **micentope** (kinadekope) ». Set by `\VUcorrige{a}{e}`
+inside the bold run and `\VUcorrige{dek e kinope}{kinadekope}`, the 1925
+readings in the first argument, and recorded in leaf 102's note. Folio
+96's « = 3,14159... » stays as printed, still before the commissioner.
+Two more lines of PDF page 100 against `main`, both re-spaced -- at
+100 dpi the first differs from column 56 to 381 of its 49 to 409, its
+« =83×246. » alone in place; the text layer those two. `gramatiko.md` 495,504 -> 495,502 bytes,
+« kinadekope » two fewer than « dek e kinope » -- against `main`, whose
+bracket of folio 120 moved without lengthening it, 495,503 -> 495,502;
+`chapitri/nombri.md` and `index.html` the two lines; `temi/` and `afixi/`
+do not quote them; anchors, paragraphs, notes and blocks unchanged.
+Witnesses 257 -> 259, the two settings, and 263 with `main`'s 256 merged
+in. `tools/hbox.txt`: the same boxes. veraPDF 1a PASS; the checks: 1 to
+7 as on `main`; 8 to 12 raise without the scan. And CLAUDE.md's figure
+for `machine_readable.py` was left at 495,503 by this entry's first
+commit while the file read 495,504: a number written in a second place,
+and not moved with the first. It reads 495,502 now, and the move is
+the thirty-second time there.

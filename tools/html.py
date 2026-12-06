@@ -105,10 +105,19 @@ ADDENDUM_NOTICE = (
 # APART: the facsimile runs them on after the second part, but they are ten
 # self-contained studies, listed as such at folio 232, and not the tail of
 # the chapter on composition.
+# THE PARTS AS THE TABELO HEADS THEM, in capitals: « UNESMA PARTO » over
+# « MORFOLOGIO E SINTAXO » (folio 225), « DUESMA PARTO » over « VORTIFADO »,
+# « APENDICI » (folio 232). They read « Unesma parto -- MORFOLOGIO E
+# SINTAXO » until the commissioner asked, on 6 December 2026, for the
+# page's table of contents to be capitalised as the TABELO is -- on the
+# screen no different, `nav .parto` setting them in capitals already, but
+# the text itself is what a copy, a search or a screen reader takes, and
+# what the PDF's bookmarks say. Introdukto is the page's own, and the
+# TABELO has nothing to say of it.
 PARTS = [
     (8,   'Introdukto'),
-    (13,  'Unesma parto \u2014 MORFOLOGIO E SINTAXO'),
-    (119, 'Duesma parto \u2014 VORTIFADO'),
+    (13,  'UNESMA PARTO \u2014 MORFOLOGIO E SINTAXO'),
+    (119, 'DUESMA PARTO \u2014 VORTIFADO'),
     (183, 'APENDICI'),
 ]
 FIRST_LEAF = 8      # before: cover, half-title, title
@@ -228,6 +237,83 @@ unhandled = OrderedDict()   # macro -> number of untreated encounters
 
 def escape(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def tabelo_case(title):
+    """A chapter's title as the TABELO writes it: « Pronunco dil konsonanti
+    e digrami », where the title is set « PRONUNCO DIL KONSONANTI E
+    DIGRAMI. ». A capital opens the entry and each sentence of it (« Nomi.
+    Adresi »), Ido keeps its own, the rest is lower case, and the title's
+    closing full stop goes, as no entry of the TABELO has one. The words
+    stay the title's: where the TABELO words a chapter otherwise -- « Adjektivo
+    qualifikanta e lua plaso », « La pluralo per -i » -- the table of contents
+    still names it as its title does. A title already in lower case
+    (« Averto (1) », « Portreto dil autoro ») is left as it is.
+
+    The commissioner's request of 6 December 2026: the page's table of
+    contents and the PDF's bookmarks capitalised as the TABELO (folio
+    225). check_contents() holds both to it."""
+    t = re.sub(r'\.\s*$', '', title.strip())
+    if sum(c.isupper() for c in t) <= sum(c.islower() for c in t):
+        return t
+    t = t.lower()
+    t = re.sub(r'(^|\.\s+)(\W*)(\w)',
+               lambda m: m.group(1) + m.group(2) + m.group(3).upper(), t)
+    return re.sub(r'\bido\b', 'Ido', t)
+
+
+def check_contents(rel, parties):
+    """The table of contents, against the TABELO and against the bookmarks.
+
+    1. Every chapter the TABELO names in the same words must read exactly
+       as the TABELO writes it, capitals included: tabelo_case() is a rule,
+       and this is where the rule meets the book.
+    2. The PDF's bookmarks, content/90-marks.tex, are written by hand -- a
+       pdfTeX primitive, in ASCII -- and name the same chapters: a second
+       list written by hand is a list that will be wrong there, so it is
+       read back and held to the page's, chapter for chapter."""
+    def plain(entry):
+        s = re.sub(r'<[^>]+>', '', inline(entry))
+        s = s.replace('&amp;', '&').replace('\u202f', ' ').replace('\xa0', ' ')
+        s = re.sub(r'^\d+\.\s+', '', s.strip())
+        return re.sub(r'\s*:$', '', ' '.join(s.split()))
+    # The TABELO is read here from the transcription itself: the reading
+    # page stops at LAST_LEAF, and rel.index_entries is filled only when
+    # tools/tags.py reads every leaf. An entry at the margin (no indent)
+    # names a chapter or a rubric; an indented one, a section of it.
+    s = strip_comments(open(os.path.join(CONTENT, '20-part2.tex'),
+                            encoding='utf-8').read())
+    entries = {}
+    start = s.index('\\begin{VUpage}[%d]' % (LAST_LEAF + 1))
+    for m in re.finditer(r'\\VUindex(Nu)?(?![A-Za-z])', s[start:]):
+        indent, args, _ = read_args(s, start + m.end(), 2, opt=True)
+        if not indent and args[0].strip():
+            entries.setdefault(plain(args[0]).lower(), plain(args[0]))
+    chapters = [ch for p in parties if p['label'] != 'Introdukto'
+                for ch in p['chapters']]
+    same = 0
+    for ch in chapters:
+        label = ' '.join(tabelo_case(ch['title']).replace('\u202f', ' ')
+                         .replace('\xa0', ' ').split())
+        printed = entries.get(label.lower())
+        if printed is None:
+            continue
+        if printed != label:
+            raise SystemExit('CONTENTS: « %s » where the TABELO writes « %s »'
+                             % (label, printed))
+        same += 1
+    marks = re.findall(r'(?m)^  \\pdfoutline goto page \d+ \{/Fit\} count 0 \{(.*)\}$',
+                       open(os.path.join(CONTENT, '90-marks.tex'),
+                            encoding='utf-8').read())
+    ascii_ = [re.sub(r'\s+', ' ', tabelo_case(ch['title']).replace('\u00ab', '"')
+                     .replace('\u00bb', '"').replace('\u202f', ' ')
+                     .replace('\xa0', ' ')) for ch in chapters]
+    if marks != ascii_:
+        diff = [(a, b) for a, b in zip(marks, ascii_) if a != b]
+        raise SystemExit('BOOKMARKS (content/90-marks.tex) differ from the '
+                         'table of contents: %d against %d, first %s'
+                         % (len(marks), len(ascii_), diff[:3]))
+    return same, len(chapters)
 
 
 # The standard library's html module is shadowed by THIS file: the
@@ -2939,7 +3025,9 @@ def write_page(rel, parties, stats):
         nav.append('<div class="parto">%s</div>' % escape(p['label']))
         for ch in p['chapters']:
             nav.append('<a href="#%s" data-ch="%s">%s</a>'
-                       % (ch['id'], ch['id'], escape(ch['title'])))
+                       % (ch['id'], ch['id'], escape(tabelo_case(ch['title']))))
+    print('contents as the TABELO: %d of %d chapters named in its own words, '
+          'the bookmarks alike' % check_contents(rel, parties))
     import json
     sub = '%d chapitri &middot; %d alinei &middot; %d noti' % (
         stats['chapters'], stats['paragraphs'], stats['notes'])

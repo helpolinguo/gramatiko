@@ -1948,11 +1948,11 @@ Por enuncar fraciono komplikita, on obtenas plu granda klareso uzante la prepozi
 
 120. — La *nombro dil foyi* indikesas per la radiko **foy** generale sequata dal adverbal dezinenco **e** : **dufoye**; o, se konvenas, dal dezinenco **a** : **trifoya voko** = *voko repetita* *3 foyi.*
 
-Notez bone, ke la Franca vorto « fois » ne tradukesas per *foy* ma per *opl* en la senco multiplikanta : **triople quar** **esas dekedu** (*3 fois 4 font 12*). On darfas anke uzar la prepoziciono **per**, precipue kande la nombri esas kelke komplikita: **okadek e tri per duacent a quaradek e sis**=83×246. Plu simpla enunco : *ok, tri per du, quar, sis*.
+Notez bone, ke la Franca vorto « fois » ne tradukesas per *foy* ma per *opl* en la senco multiplikanta : **triople quar** **esas dekedu** (*3 fois 4 font 12*). On darfas anke uzar la prepoziciono **per**, precipue kande la nombri esas kelke komplikita: **okadek e tri per duacent e quaradek e sis**=83×246. Plu simpla enunco : *ok, tri per du, quar, sis*.
 
 121. — L'expresuri **distributiva** obtenesas per la sufixo **op**, sequata dal dezinenco konvenanta : **duope** = per rangi o serii de *du*; **triope** = per rangi o serii de *tri*, e. c. **Unope,** un separite, aparte, **single. La soldati marchas quarope.** — **Se li formacos rangi duopa e ne quaropa, lia defilo duros** **duople plu longe.** — **Marchez unope.**
 
-La questional adverbo korespondanta esas **quantope :** **quantope vu vendas la nuci** (quantanombre per un foyo?) **centope** o **micentope** (dek e kinope). On darfas anke dicar : **pokope, multope** = *ye mikra quanti, ye granda quanti* (2).
+La questional adverbo korespondanta esas **quantope :** **quantope vu vendas la nuci** (quantanombre per un foyo?) **centope** o **micentope** (kinadekope). On darfas anke dicar : **pokope, multope** = *ye mikra quanti, ye granda quanti* (2).
 
 > (2) Evitez sorge uzar la sufixo distributiva **op** en senco kolektala por qua ol esas neutila, la kardinal adverbo suficante. Dicar : **Ta du** **amiki promenas sempre duope** esus tam kontrelogika kam dicar France ...*se promènent toujours deux à deux*. Quale li povus facar ico, nam *li esas nur du?*
 
@@ -2278,7 +2278,7 @@ On notez lo sequanta :
 
 > (2) La kuntexto o la cirkonstanci impedas miskompreno. Cetere on sempre darfas tote precizigar per l'expresuro kompleta. (Videz l'apendico « Substantivigo dil adjektivo ».)
 
-Kontree, on ne darfas uzar adjektivo nemediate derivita vice genitivo (kazo dil komplemento posedala, t. e. vice la prepoziciono **di**) : se **gardena urbo** ya signifikas *gardenourbo*, **gardena pordo** ne povas signifikar *pordo di gardeno* (ma on darfas dicar : **gardenpordo** o **pordo gardenala** (3)).
+Kontree, on ne darfas uzar adjektivo nemediate derivita vice genitivo (kazo dil komplemento posedala, t. e. vice la prepoziciono **di**) : se **gardena urbo** ya signifikas *gardenourbo*, **gardena pordo** ne povas signifikar *pordo di gardeno* (ma on darfas dicar : **gardenpordo** o **pordo gardenala**) (3).
 
 > (3) Videz la sufixo *-al*.
 

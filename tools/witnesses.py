@@ -388,6 +388,12 @@ T = [
  # to itself »).
  ('typo: folio 46 sends the verbal s to the sixth appendix', 'content/10-part1.tex',
   'videz la \\VUcorrige{7}{6}-ma apendico', 1),
+ # Folio 120: the bracket ruled on 27 November closed after the call,
+ # « gardenala (3)). »; moved before it, as the print sets a bracket and
+ # a call 39 times out of 39 (docs/journal.md, « The bracket before the
+ # call »).
+ ('brackets: folio 120, « pordo gardenala) (3). »', 'content/20-part2.tex',
+  '\\VUgras{pordo gardenala}\\VUcorrige{}{)} (3).', 1),
  # Folios 17, 95, 96: MISREADINGS found checking the book's numbers
  # (docs/journal.md, « The book's numbers »), each on its spread.
  ('misreading: folio 17, « Kompreneble en », the adverb', 'content/10-part1.tex',
@@ -542,6 +548,14 @@ T = [
   'count -10 {APENDICI}', 1),
  ('bookmarks: Tabelo page 227', 'content/90-marks.tex',
   'goto page 227 {/Fit} count 0 {TABELO', 1),
+ # The tables of contents capitalised as the TABELO (docs/journal.md,
+ # « The tables of contents, capitalised as the TABELO »).
+ ('bookmarks: a chapter as the TABELO writes it', 'content/90-marks.tex',
+  '{Pronunco dil konsonanti e digrami}', 1),
+ ('contents: the page names a chapter as the TABELO writes it', 'tools/html.py',
+  'def tabelo_case(title):', 1),
+ ('contents: held to the TABELO and to the bookmarks at every build', 'tools/html.py',
+  'def check_contents(rel, parties):', 1),
  ('page: Introdukto', 'tools/html.py', 'Introdukto', 1),
  ('page: header height measured', 'tools/html.py', 'observerBand', 4),
  ('page: chefa vorti', 'tools/html.py', 'Chefa vorti', 1),

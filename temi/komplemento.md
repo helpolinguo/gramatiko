@@ -108,7 +108,7 @@ To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la
 
 ## [REGULI DI DERIVADO *](../chapitri/reguli-di-derivado.md) — bloko 13 (sen numero en la libro)
 
-Kontree, on ne darfas uzar adjektivo nemediate derivita vice genitivo (kazo dil komplemento posedala, t. e. vice la prepoziciono **di**) : se **gardena urbo** ya signifikas *gardenourbo*, **gardena pordo** ne povas signifikar *pordo di gardeno* (ma on darfas dicar : **gardenpordo** o **pordo gardenala** (3)).
+Kontree, on ne darfas uzar adjektivo nemediate derivita vice genitivo (kazo dil komplemento posedala, t. e. vice la prepoziciono **di**) : se **gardena urbo** ya signifikas *gardenourbo*, **gardena pordo** ne povas signifikar *pordo di gardeno* (ma on darfas dicar : **gardenpordo** o **pordo gardenala**) (3).
 
 ## § 35 — [RELATIVA E QUESTIONALA ADJEKTIVI-PRONOMI](../chapitri/relativa-e-questionala-adjektivi-pronomi.md)
 
