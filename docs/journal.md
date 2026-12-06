@@ -8465,3 +8465,11 @@ the doubtful letters enlarged five times.
   book writes « demonstrativ- » eight times more. The journal had called
   it « its own misprint » (« The tables of contents, capitalised as the
   TABELO »). Ruled corrected: `\VUcorrige{Demonstativ}{Demonstrativ}`.
+* **Folios 14 and 206, « ta letro » for a letter of the alphabet** -- « la
+  lingui uzanta ta letro, qua sonas *k* », « li generale prenis ta letro
+  por la pluralo »; Ido's « letro » is a missive, and the book says so 26
+  times out of 28, while « litero, literi », 27 times, is always of the
+  alphabet -- three lines after the first, « pronuncante ta litero »; six
+  after the second, « la sol verbal litero ». The French « lettre », which
+  is both. Ruled corrected, one ruling for the two:
+  `\VUcorrige{letro}{litero}`.

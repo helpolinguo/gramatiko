@@ -9,7 +9,7 @@ Transskribita de https://ido.help/gramatiko/
 
 ---
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 Ni devas do montrar pro quo Ido havas **s** kom karakterizivo di sua modi personala :
 

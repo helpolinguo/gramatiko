@@ -16,7 +16,7 @@ Kontraste, nul detrimento en ke prepoziciono-prefixa igas transitiva netransitiv
 
 ## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 1 (sen numero en la libro)
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 ## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 46 (sen numero en la libro)
 

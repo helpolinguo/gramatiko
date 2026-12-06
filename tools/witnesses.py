@@ -461,6 +461,10 @@ T = [
   '\\VUcorrige{dikas}{dicas}', 1),
  ('ruling: folio 225, TABELO « Demonstrativ adjektivi-pronomi »', 'content/20-part2.tex',
   '\\VUcorrige{Demonstativ}{Demonstrativ}', 1),
+ ('ruling: folio 14, « uzanta ta litero, qua sonas k »', 'content/10-part1.tex',
+  'ta \\VUcorrige{letro}{litero}, qua sonas', 1),
+ ('ruling: folio 206, « prenis ta litero por la pluralo »', 'content/20-part2.tex',
+  'ta \\VUcorrige{letro}{litero} por la pluralo', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

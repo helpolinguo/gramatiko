@@ -132,7 +132,7 @@ Du sama vokali sucedanta (*ii, ee, oo*) devas ne ligesar kunfuze, ma pronuncesar
 
 **p** = *p* en l'Italiana, la Franca, la Hispana e. c. Ol devas esar tre klare dicernebla de **b**.
 
-**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta letro, qua sonas *k* (1).
+**q** sempre sequesas da **u**, quale en la Latina ed en la lingui uzanta ta litero, qua sonas *k* (1).
 
 > (1) Videz la prelasta alineo koncernanta **u**, p. 12.— La adopto di la litero **q** liberigas de multa **k** e lasas al vorti la formo internaciona : *equilibro, equinoxo, equatoro, equaciono* ec. certe plu bona kam : *ekvilibro, ekvinoxo, ekvatoro, ekvacio.*
 
@@ -3574,7 +3574,7 @@ Ni ja dicis, por justigar (justifikar) la quaze-digramo **qu**, ke ol explikesas
 
 *(Apendico 6ma.)*
 
-Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta letro por la pluralo.
+Pri **-r** por l'infinitivo, **-nt** por la participo aktiva, e **-t** por la participo pasiva, nula kontesto esas posibla, ye la nomo dil linguistiko. Altraparte, ne pri oli kontestas nia adversi, ma pri **s** di nia modi personala, pro ke li generale prenis ta litero por la pluralo.
 
 Ni devas do montrar pro quo Ido havas **s** kom karakterizivo di sua modi personala :
 

@@ -1,28 +1,28 @@
-  1. Overfull \hbox (2.03967pt too wide) in paragraph at lines 513--518
+  1. Overfull \hbox (2.03967pt too wide) in paragraph at lines 522--527
 []\T1/XCharter-TLF/m/n/10.2 (-20) Ma, pro ke la nomi di la sep dii se-m-anala n
 e esas kom-pozaji
-  2. Overfull \hbox (0.678pt too wide) in paragraph at lines 640--640
+  2. Overfull \hbox (0.678pt too wide) in paragraph at lines 649--649
 \T1/XCharter-TLF/m/n/7.85/78ls (-20) koincidas necese kun la facileso por ap-li
 ko. Mem even-tas, ke l'unesma
-  3. Overfull \hbox (2.31773pt too wide) in paragraph at lines 834--834
+  3. Overfull \hbox (2.31773pt too wide) in paragraph at lines 843--843
 \T1/XCharter-TLF/m/n/7.85/78ls (-20) en l'Italiana ed en Slava lin-gui ? Se on 
 opin-ionas nel-ogikala la pro-cedo
-  4. Overfull \hbox (4.37204pt too wide) in paragraph at lines 1125--1133
+  4. Overfull \hbox (4.37204pt too wide) in paragraph at lines 1134--1142
 \T1/XCharter-TLF/m/n/10.2 (-20) sennombra. Cetere quale se-lek-tar in-ter \T1/X
 Charter-TLF/m/it/10.2 (-20) Gio-vanni, Jean, Jo-hann,
-  5. Overfull \hbox (3.00705pt too wide) in paragraph at lines 1281--1288
+  5. Overfull \hbox (3.00705pt too wide) in paragraph at lines 1290--1297
 \T1/ntxtlf/b/n/9.99594 Kaspia Maro, Kas-pio; Maro Medit-er-anea, Medit-er-a-neo
 ; Atlan\T1/XCharter-TLF/m/n/10.2 (-20) -
-  6. Overfull \hbox (1.67561pt too wide) in paragraph at lines 1437--1437
+  6. Overfull \hbox (1.67561pt too wide) in paragraph at lines 1446--1446
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) L'adjektivo elizione-sas en nia lin-guo,
  e ne la sub-stan-tivo (kon-traste
-  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3811--3812
+  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3820--3821
 []\T1/XCharter-TLF/m/n/10.2 (-20) Esas ad-jun-tenda la se-quanta ad-verbi kom-p
 ozita o de-rivita :
-  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6556--6556
+  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6565--6565
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) 2. Ol impedas omna (mem sem-blanta) duse
 ncesi quin on ob-je-cio-nis
-  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6938--6944
+  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6947--6953
 \T1/XCharter-TLF/m/n/10.2 (-20) voco --- sem-pre devas se-quar la verbo hel-pan
 ta, e se-p-a-re-sar de
  10. Overfull \hbox (1.35205pt too wide) in paragraph at lines 360--370
@@ -58,6 +58,6 @@ n\T1/XCharter-TLF/m/n/10.2 (-20) -o), la kauzo esas ev-i-dente, ke on donas a \
  20. Overfull \hbox (11.09404pt too wide) in paragraph at lines 5894--5903
 []\T1/XCharter-TLF/m/n/10.2 (-20) Pri la duesma propozo di S$[]$ \T1/XCharter-T
 LF/m/sc/10.2 (-20) de Janko\T1/XCharter-TLF/m/n/10.2 (-20) . (Vid. p. 199.) S$[
- 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6695--6706
+ 21. Overfull \hbox (1.14993pt too wide) in paragraph at lines 6702--6713
 \T1/XCharter-TLF/m/n/10.2 (-20) la verbo \T1/XCharter-TLF/m/it/10.2 (-20) havar
  \T1/XCharter-TLF/m/n/10.2 (-20) kom hel-panto kon-ju-gala en la kom-pozita tem
