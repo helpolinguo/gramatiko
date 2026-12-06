@@ -386,6 +386,12 @@ T = [
  # to itself »).
  ('typo: folio 46 sends the verbal s to the sixth appendix', 'content/10-part1.tex',
   'videz la \\VUcorrige{7}{6}-ma apendico', 1),
+ # Folio 120: the bracket ruled on 27 November closed after the call,
+ # « gardenala (3)). »; moved before it, as the print sets a bracket and
+ # a call 39 times out of 39 (docs/journal.md, « The bracket before the
+ # call »).
+ ('brackets: folio 120, « pordo gardenala) (3). »', 'content/20-part2.tex',
+  '\\VUgras{pordo gardenala}\\VUcorrige{}{)} (3).', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

@@ -8027,6 +8027,37 @@ boxes, the three that follow leaf 50 in the first part thirteen lines
 further down, the note being thirteen lines long. The checks: 1 to 7 as
 on `main`; 8 to 12 raise without the scan.
 
+## The bracket before the call
+
+6 December 2026. Folio 120 opens a bracket in its body, « (ma on darfas
+dicar : **gardenpordo** o **pordo gardenala** (3). », and never closes
+it. The commissioner ruled it closed on 27 November, and it was set
+after the call: « gardenala (3)). ». The commissioner found the « (3)) »
+unusual, and the book agrees. Counted in the transcription, comment
+lines and our own corrections left out, the print sets a closing bracket
+and then a call 39 times and the other way round never: twice on this
+very page, « *en maniero* (tala) (4) » and « (**noktale vestizita** =
+*per vesti di nokto*) (5). », and at « (Videz la lexiko) (3). » (folio
+25), « (un del du genitanti) (1); » (folio 22) and 35 more. Folio 94's
+bracket, ruled the same day, was set before its call already: « per un
+milion) (3). ». The bracket of folio 120 now closes before the call,
+« **pordo gardenala**) (3). », by the same `\VUcorrige{}{)}` moved past
+the call; the leaf's note says so where the ruling is written.
+
+« (3)) » was the only place in the volume where a call met a bracket
+that way.
+
+**What moved.** One line of PDF page 122 at 100 dpi against `main`'s
+build, 180 px at the end of the line, the bracket and the call changing
+places; the text layer that line alone. The same exchange in
+`gramatiko.md`, `chapitri/reguli-di-derivado.md`, `temi/komplemento.md`
+(the passage is quoted there) and `index.html`; no figure moves:
+495,503 bytes and 172,011. veraPDF 1a PASS. One witness, 252 -> 253, in
+CLAUDE.md and README.md. `tools/hbox.txt`: the same boxes, the twelve
+that follow leaf 124 in the second part five lines further down, the
+note being five lines longer. The checks: 1 to 7 as on `main`; 8 to 12
+raise without the scan.
+
 ## The tables of contents, capitalised as the TABELO
 
 6 December 2026. **THE PDF'S BOOKMARKS AND THE READING PAGE'S TABLE OF
@@ -8071,5 +8102,5 @@ identical. veraPDF 1a PASS. `index.html`: the table of contents, 48
 labels -- the 47 chapters and « KONSTATO. », now « Konstato » -- and the
 two parts. The Markdown, `chapitri/`, `temi/` and `afixi/`
 unchanged -- the chapters' titles in the text are the book's, set as
-printed. Witnesses 252 -> 255. The checks: 1 to 7 as on `main`; 8 to 12
+printed. Witnesses 253 -> 256, `main` having 253 when merged in. The checks: 1 to 7 as on `main`; 8 to 12
 raise without the scan.
