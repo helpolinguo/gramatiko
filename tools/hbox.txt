@@ -16,13 +16,13 @@ Charter-TLF/m/it/10.2 (-20) Gio-vanni, Jean, Jo-hann,
   6. Overfull \hbox (1.67561pt too wide) in paragraph at lines 1427--1427
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) L'adjektivo elizione-sas en nia lin-guo,
  e ne la sub-stan-tivo (kon-traste
-  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3764--3765
+  7. Overfull \hbox (0.99419pt too wide) in paragraph at lines 3777--3778
 []\T1/XCharter-TLF/m/n/10.2 (-20) Esas ad-jun-tenda la se-quanta ad-verbi kom-p
 ozita o de-rivita :
-  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6464--6464
+  8. Overfull \hbox (1.14929pt too wide) in paragraph at lines 6477--6477
 []\T1/XCharter-TLF/m/n/7.85/78ls (-20) 2. Ol impedas omna (mem sem-blanta) duse
 ncesi quin on ob-je-cio-nis
-  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6830--6836
+  9. Overfull \hbox (1.56581pt too wide) in paragraph at lines 6843--6849
 \T1/XCharter-TLF/m/n/10.2 (-20) voco --- sem-pre devas se-quar la verbo hel-pan
 ta, e se-p-a-re-sar de
  10. Overfull \hbox (1.35205pt too wide) in paragraph at lines 350--360

@@ -381,6 +381,11 @@ T = [
  # TABELO's page numbers, against the book »).
  ('typo: the TABELO sends « Pronunco dil konsonanti e digrami » to folio 12', 'content/20-part2.tex',
   '{\\VUgras{Pronunco dil konsonanti e digrami}}{\\VUcorrige{13}{12}}', 1),
+ # Folio 46, note (4): « la 7-ma apendico » for the verbal s, argued in
+ # the sixth, ruled « 6-ma » (docs/journal.md, « The book's references
+ # to itself »).
+ ('typo: folio 46 sends the verbal s to the sixth appendix', 'content/10-part1.tex',
+  'videz la \\VUcorrige{7}{6}-ma apendico', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
