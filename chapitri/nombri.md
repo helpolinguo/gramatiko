@@ -32,9 +32,9 @@ e. c. On vidas, ke en l'unesma kolumno existas nula koincido inter la *nombro* i
 
 Omna altra nombri, quin on nomizas kompozita, esas expresata per la moyeno di la simpla nombri, segun la maniero sequanta :
 
-1e Se li konstitucas adiciono, on indikas olu per *e* : **deke-un, dek-e-du, dek-e-tri, dek-e-quar**, e. c., o **dek e un, dek** **e du, dek e tri**, e. c. (1).
+1e Se li konstitucas adiciono, on indikas olu per *e* : **dek-e-un, dek-e-du, dek-e-tri, dek-e-quar**, e. c., o **dek e un, dek** **e du, dek e tri**, e. c. (1).
 
-> (1) Komprenebla la acento tonika esas nek sur *e*, nek sur *a*, ma sur la nombral silabo (*un, du, tri, dek* e. c.) dil unesma elemento.
+> (1) Kompreneble la acento tonika esas nek sur *e*, nek sur *a*, ma sur la nombral silabo (*un, du, tri, dek* e. c.) dil unesma elemento.
 
 2e Se li konstitucas multipliko on indikas olu per *a* ye la fino dil unesma nombro : **dua-dek** (20); **tria-dek** (30); **quara-dek** (40); **kina-dek** (50), e. c., o **duadek, triadek,** **quaradek**, e. c.
 
@@ -60,7 +60,7 @@ La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia
 >
 > Cetere sur la 38 pagino dil sama numero trovesas la *motivi* qui inspiris la sistemo propozita al Akademio ed aceptita da olu :
 >
-> I. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.
+> 1. Ica aranjo konservas la perfekta regulozeso di nia nombrosistemo, e la kurteso di la simpla nombri, qui restas unsilaba. Ma ol augmentas multe l'eufonio e konseque la klareso, sen longigar remarkeble la enunco (komparez *okdekquar* a *okadek* e *quar*); ol igas la nombri plu facile pronuncebla, audebla e komprenebla.
 >
 > 2. Ol impedas omna (mem semblanta) dusencesi quin on objecionis a la nuna sistemo : mem ti qui esus tentata intermixar *tri dek* e *dektri* ne povos miskomprenar *triadek* e *dek e tri*.
 >

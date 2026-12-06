@@ -8026,3 +8026,104 @@ figure moves, a digit for a digit. veraPDF 1a PASS. One witness,
 boxes, the three that follow leaf 50 in the first part thirteen lines
 further down, the note being thirteen lines long. The checks: 1 to 7 as
 on `main`; 8 to 12 raise without the scan.
+
+## The book's numbers
+
+6 December 2026. **THE BOOK'S ARITHMETIC IS RIGHT, AND TWO OF ITS NUMBERS
+ARE NOT; FOUR MISREADINGS CAME UP ON THE WAY.** No check had ever been run
+on what the book says about numbers, though it can be checked against
+itself as the cross-references were (« The book's references to
+itself »): a number written in words and in digits, a sum, a fraction,
+a count announced and then given.
+
+**The chapter NOMBRI** (§§ 113-124, folios 94 to 100), every statement:
+the cardinals; the table of folio 94-95, Miliono to Quadriliono in both
+systems, and « l'exponento = *n* + *1* »; « decilion » 1,000¹¹ against
+1,000²⁰; « dua-dek (20) » to « kina-dek (50) », « Duadek-e-ok (28) »,
+« sepadek-e-du (72) », « mil e okacent e nonadek e ok (1898) »;
+345,000, and 345,679 read digit by digit; « 3,14159... : tri, komo, un,
+quar, un, kin, non »; « cent ok dek tri » as 108, 13 / 100, 83 / 183;
+243ma; 1/100, 1/2; « du triimi de sis esas quar »; 15/273; 10/300
+against 13/100; « 12 esas triople granda kam 4 »; « triople quar esas
+dekedu »; 83×246 read « ok, tri per du, quar, sis »; sixty pages at
+fifteen a day in four days; « du hori » as 120 minutes; 2³, ∛2. A
+reader of Ido numbers written for the purpose (words to value: « duacent
+e sepadek e tri » 273) agreed with each digit the book gives. **All
+right but two, both on folio 98**, both printed so -- each enlarged
+seven times on the photographed spread -- and put to the commissioner,
+NOT set:
+
+* « **okadek e tri per duacent a quaradek e sis**=83×246 »: 246 is
+  « duacent e quaradek e sis »; § 113 joins a sum by *e* and marks a
+  product by *-a-*, and « duacent a quaradek » is no number. The « a »
+  stands beside the line's own « e » and is not one. Proposal: « duacent
+  e quaradek e sis ».
+* « **centope** o **micentope** (dek e kinope) »: *mi-* halves (folio 131,
+  « mi-axo, mi-cirklo »), so *micento* is fifty, and the gloss gives
+  fifteen -- « dek e kin » for « kinadek », the inversion that note (1) of
+  folio 96 says the new numbers make impossible (« ne povos miskomprenar
+  *triadek* e *dek e tri* »). Proposal: « (kinadekope) », or kept as the
+  author's slip.
+
+And one line noted, not a fault for certain: folio 96's « exemple : / =
+3,14159... » opens on « = » with nothing before it, as printed; what
+equals 3,14159 is left to the reader. Put to the commissioner.
+
+**The rest of the book.** Every number written both in words and in
+digits (eight pairs outside the note calls) agrees. Arithmetic in digits
+outside the chapter: none. Twenty-odd passages that announce a count and
+then give it, the kind that found « merkûrdio » (« Merkûrdio »): all
+right -- « 26 literi : kin vokali, duadek-e-un konsonanti », the five and
+the twenty-one listed; « la tri tempi », « la quar speci », « la tri
+prefixi : hemi-, semi- e demi- », « la 5 sensi », « tri radiki : w, n,
+l », « la sis participi », « sis klasi » (1a to 6a), « tri kazi » (1a to
+3a), « du motivi » (1e, 2e) and the rest. Not checked: the issue and page
+numbers of *Progreso* and the dates of the Academy's decisions, which
+want the review itself.
+
+**Four misreadings**, each found reading a number's passage and confirmed
+on its spread, corrected in the transcription where they were made:
+
+* folio 17, « --- Kompreneble en dek-e-un », and folio 95's note (1),
+  « Kompreneble la acento tonika »: the adverb, as the book has it
+  everywhere else, transcribed « Komprenebla », the adjective, twice.
+  The book's only two.
+* folio 95, « **dek-** / **e-un** »: transcribed with a hyphen of
+  division, `\cc`, which welded it into « deke-un » on the page, a form
+  neither the book's hyphenated « dek-e-un » nor a welded « dekeun ». The
+  hyphen is the word's own -- « dek-e-du, dek-e-tri, dek-e-quar » follow
+  it on the line, and note (2) gives « dek-e-un » -- and becomes `-\nl`,
+  as the nine of « Nine hyphens that are the words' own ». It is bold now
+  with its word: `\cc` had set it roman, outside `\VUgras{dek}`.
+* folio 96, note (1): the Academy's three motives are numbered « 1. »,
+  « 2. », « 3. »; the first was transcribed « I. ». Enlarged eight times,
+  it is the « 1 » of the note's own « (1) », its head flagged down to the
+  left, where the « I » of « Ica » beside it has a flat serif both sides.
+
+**And `compound_break()` learned one case.** « dek- » is the whole bold
+run of its line, which is what a cited affix looks like to the
+transcription (`\VUgras{des-}\nl o \VUgras{ne-}`), and the page would have
+read « dek- e-un ». What tells them apart is the next line: a word broken
+at its hyphen runs on in the same emphasis, and each of the book's six
+cited affixes at a line's end is followed by a line that opens outside
+it. `compound_break(h, rest)` now looks.
+
+**Two other scans, nothing found.** Note calls against notes, page by
+page: every note has its call -- folio 90 sends to note (2) by « (Videz
+infre la noto 2.) » rather than a call, and folio 124's two calls (1),
+« desbona (1) », « desamar (1) », share the one note that names both
+*bona* and *amar*. And the paragraph numbers: `tools/temi.py` already
+checks their sequence, and finds none missing, § 55 twice.
+
+**What moved.** Four lines of the PDF at 100 dpi against `main`'s build,
+each re-spaced: page 19 (« Kompreneble »), page 97 twice (« dek- », its
+hyphen bold; « Kompreneble »), page 98 (« 1. »); the text layer those four
+lines, « dek- » a hyphen where it was a soft hyphen, 909 -> 908.
+`gramatiko.md` 495,503 -> 495,504 bytes, « dek-e-un » one hyphen longer
+than « deke-un »; `chapitri/acento-tonika.md`, `chapitri/nombri.md`,
+`index.html`; `temi/` and `afixi/` unchanged; anchors, paragraphs, notes
+and blocks unchanged. veraPDF 1a PASS. Witnesses 252 -> 257: the four
+corrections and the new case of `compound_break()`, whose old witness is
+repointed to its new signature. `tools/hbox.txt`: the same boxes, those
+after the four leaves' notes further down. The checks: 1 to 7 as on
+`main`; 8 to 12 raise without the scan.

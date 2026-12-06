@@ -294,7 +294,9 @@ T = [
  ("ruling: nine \\cc the words' own hyphens, part 2", 'content/20-part2.tex',
   'la substituco dil Ido-\\nl', 1),
  ('page: a compound broken at its hyphen is one word, an affix is not', 'tools/html.py',
-  'def compound_break(h):', 1),
+  "def compound_break(h, rest=''):", 1),
+ ('page: a bold compound alone on its line runs on in the same emphasis', 'tools/html.py',
+  "return rest.lstrip().startswith(same.get(m.group(2), ()))", 1),
  ('preamble: the word space of a title line, widened by measure', 'preamble.tex',
   '\\newcommand{\\VUespaceMots}[2]', 1),
  ('title page: the title, a narrow face, open-spaced', 'content/00-front-matter.tex',
@@ -386,6 +388,16 @@ T = [
  # to itself »).
  ('typo: folio 46 sends the verbal s to the sixth appendix', 'content/10-part1.tex',
   'videz la \\VUcorrige{7}{6}-ma apendico', 1),
+ # Folios 17, 95, 96: MISREADINGS found checking the book's numbers
+ # (docs/journal.md, « The book's numbers »), each on its spread.
+ ('misreading: folio 17, « Kompreneble en », the adverb', 'content/10-part1.tex',
+  'e. c. --- Kompreneble en\\nl', 1),
+ ('misreading: folio 95, note (1), « Kompreneble la acento »', 'content/10-part1.tex',
+  '(1) Kompreneble la acento tonika', 1),
+ ("misreading: folio 95, « dek-e-un », the hyphen the word's own", 'content/10-part1.tex',
+  '\\VUgras{dek-}\\nl\n\\VUgras{e-un, dek-e-du', 1),
+ ('misreading: folio 96, note (1), the first motive « 1. »', 'content/10-part1.tex',
+  '1. Ica aranjo konservas', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
