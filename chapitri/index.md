@@ -11,7 +11,7 @@ Singla chapitro esas apartra dosiero. La grandeso esas indikata por ke on povez 
 | chapitro | titolo | alinei | grandeso |
 | --- | --- | ---: | ---: |
 | 1 | [KONSTATO](konstato.md) | 6 | 1 Ko |
-| 2 | [Averto (1)](averto-1.md) | 21 | 8 Ko |
+| 2 | [Averto](averto-1.md) | 21 | 8 Ko |
 | 3 | [ALFABETO](alfabeto.md) | 2 | 1 Ko |
 | 4 | [PRONUNCO DIL VOKALI](pronunco-dil-vokali.md) | 10 | 2 Ko |
 | 5 | [PRONUNCO DIL KONSONANTI E DIGRAMI](pronunco-dil-konsonanti-e-digrami.md) | 30 | 7 Ko |
@@ -37,7 +37,7 @@ Singla chapitro esas apartra dosiero. La grandeso esas indikata por ke on povez 
 | 25 | [TEMPI E MODI](tempi-e-modi.md) | 56 | 18 Ko |
 | 26 | [ELEMENTI DI VORTO](elementi-di-vorto.md) | 8 | 1 Ko |
 | 27 | [PROCEDI DI VORTIFADO](procedi-di-vortifado.md) | 6 | 1 Ko |
-| 28 | [REGULI DI DERIVADO *](reguli-di-derivado.md) | 22 | 7 Ko |
+| 28 | [REGULI DI DERIVADO](reguli-di-derivado.md) | 22 | 7 Ko |
 | 29 | [DERIVADO PER AFIXI](derivado-per-afixi.md) | 3 | 1 Ko |
 | 30 | [AFIXI](afixi.md) | 5 | 1 Ko |
 | 31 | [PREFIXI](prefixi.md) | 65 | 17 Ko |

@@ -64,7 +64,7 @@ Precize pro ke **per** indikas instrumento, moyeno, lu ne darfas uzesar avan la 
 
 (Altra avantajo di la verbi transitiva esas, ke on povas uzar li en pasivo, Ex. : se on dicas : **regnar lando, homi**, on povas dicar : **lando regnata** (da ta suvereno) e parolar pri **regnati.** Se on dicas : **plura autori laboris ica libro**, on povas dicar : **ica libro laboresis da plura autori.**)
 
-## [REGULI DI DERIVADO *](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
+## [REGULI DI DERIVADO](../chapitri/reguli-di-derivado.md) — bloko 22 (sen numero en la libro)
 
 Pro plu forta motivo, nula verbo darfas venar nemediate de adverbo primitiva o de partikulo nevarieba, nam evidente la radiko ne esas verbala. Verbi quale **fruar, baldar, perar, cirkumar, transar, proximar** havus nula senco. Inverse adjektivo nemediate formacita de verbo ne povas havar la senco di participo aktiva o pasiva (altre la sufixi **ant, at**, e. c., nule utilesus e ne havus senco). Exemple, **instrukta** ne povas remplasar **instruktanta**, o **instruktiva** (nek mem **instruktala**); **obedia** ne povas, konseque ne darfas remplasar **obedianta, obediema,** **obediera**, e. c.
 

@@ -106,7 +106,7 @@ Existas adverbi derivita qui pleas la rolo di prepozicioni e konseque havas komp
 
 To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la Angla ed en la Germana, exemple, la prepozicioni qui *sequas* lia komplemento, o mem *preiras* e *sequas* ta komplemento.
 
-## [REGULI DI DERIVADO *](../chapitri/reguli-di-derivado.md) — bloko 13 (sen numero en la libro)
+## [REGULI DI DERIVADO](../chapitri/reguli-di-derivado.md) — bloko 13 (sen numero en la libro)
 
 Kontree, on ne darfas uzar adjektivo nemediate derivita vice genitivo (kazo dil komplemento posedala, t. e. vice la prepoziciono **di**) : se **gardena urbo** ya signifikas *gardenourbo*, **gardena pordo** ne povas signifikar *pordo di gardeno* (ma on darfas dicar : **gardenpordo** o **pordo gardenala**) (3).
 

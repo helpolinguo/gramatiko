@@ -115,12 +115,19 @@ def blocks():
     unnumbered block citable at all.
     """
     out = []
+    # A chapter is NAMED as chapitri/index.md names it, not by its file's
+    # heading: two headings carry the call of a note -- « Averto (1) »,
+    # « REGULI DI DERIVADO * » -- which is not the chapter's name
+    # (machine_readable.py, chapter_name()). Until 6 December 2026 the
+    # citations of temi/ read « REGULI DI DERIVADO * », and the list of
+    # unnumbered chapters « Averto (1) ».
+    names = {h: t for t, h in chapters()}
     for f in sorted(CHAPTERS.glob('*.md')):
         if f.name == 'index.md':
             continue
         t = f.read_text(encoding='utf-8')
         title = re.search(r'^# (.+)$', t, re.M)
-        title = title.group(1) if title else f.stem
+        title = names.get(f.name, title.group(1) if title else f.stem)
         body = t.split('\n---\n', 1)[1] if '\n---\n' in t else t
         current, rank = None, 0
         for b in body.split('\n\n'):
