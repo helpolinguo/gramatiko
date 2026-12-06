@@ -124,7 +124,9 @@ and five more, folios 12, 158, 208 and 209 — are now set with them, by `\VUcor
 **THE SIXTH TIME, the typos ruled on one by one.** On 27 November 2026 the
 commissioner went through every typo and irregularity the survey had
 recorded, and six typos it had missed. 84 rulings to correct, set by 94
-`\VUcorrige`; 28 recorded « typos » that are not typos — « ciencal », « direte »,
+`\VUcorrige` [two of them misreadings, folio 156's « sendar » and
+« Ioannes », seen whole on the book on 6 December 2026: the
+thirty-fifth time]; 28 recorded « typos » that are not typos — « ciencal », « direte »,
 « lon », « solvor », « esor », « specala », « Ofical »… are Ido, or the
 book's own usage — their notes corrected; 41 kept as printed. And on the
 way, **17 misreadings of the transcription**, corrected in it: « specal »

@@ -4917,6 +4917,11 @@ and the photographed spreads in the commissioner's Drive
 | ruled: keep as printed | 11 | 30 | nothing; the note stands |
 | misreading of the transcription | 8 | 9 | corrected in the transcription itself |
 
+[Two of the 61 typos ruled corrected were misreadings: folio 156's
+« scndar » and « Icannes », printed « sendar » and « Ioannes », the
+commissioner seeing them whole on the book on 6 December 2026 (« The
+second typo list »). Their `\VUcorrige` are gone; nothing set changed.]
+
 Each touched note keeps what the survey said, its « kept » turned into
 « as surveyed », and gains a paragraph « RULED 27 November 2026 by the
 commissioner » saying what was set, kept, or found not to be an error.
@@ -8396,7 +8401,10 @@ the doubtful letters enlarged five times.
   rulings below.] [Nine: folio 110's « serait », read « scrait » on a
   photograph that shows the e without its bar -- the commissioner, on
   the book.] [Ten: folio 73's « nam E. dicas », a stop read as a comma
-  through a smear -- the commissioner, on the book.]
+  through a smear -- the commissioner, on the book.] [Eleven and twelve:
+  folio 156's « sendar » and « Ioannes », ruled typos on 27 November as
+  « scndar » and « Icannes » -- the commissioner, on the book: printed
+  whole.]
 * **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
   folio 67, so no number can move); « V. p. 217 » and the TABELO's
   « absoluta participo 112 », the book's way of naming the page where a
@@ -8578,7 +8586,9 @@ the doubtful letters enlarged five times.
   from the photographs -- the survey supposing an e without its bar and an
   o open on the right, a damaged sort -- may be the same thing: a letter
   the photograph does not show whole. Put to the commissioner, to be seen
-  on the book.
+  on the book. [Seen: both printed whole, « sendar » and « Ioannes », the
+  commissioner, 6 December 2026 -- misreadings, corrected in the
+  transcription, their two `\VUcorrige` gone.]
 * **Folio 209, « *amabais, amesteis, habais, habíais* »** -- in
   Beaufront's list of Spanish second persons plural ending in -is, two
   forms Spanish does not have: « amesteis » for « amasteis », the

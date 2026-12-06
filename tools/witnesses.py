@@ -517,6 +517,10 @@ T = [
   'D. \\textit{\\VUcorrige{ausserwenn}{ausser wenn}}; E.', 1),
  ('ruling: folio 90, « S. exceptuando si »', 'content/10-part1.tex',
   'S. \\textit{\\VUcorrige{exceptuado}{exceptuando} si.}', 1),
+ ('misreading: folio 156, « vidar, sendar »', 'content/20-part2.tex',
+  'sitiva (\\textit{vidar, sendar}). Lore', 1),
+ ('misreading: folio 156, « vidigis mea domo da Ioannes »', 'content/20-part2.tex',
+  '\\VUgras{mo da Ioannes} = \\textit{me igis vidata}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
