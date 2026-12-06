@@ -9227,4 +9227,156 @@ line, the text quoted and the group it is judged in can be another
 line's.
 
 Check 9 only notes, and it is held to no figure; nothing above moves.
-Not corrected on this branch.
+Not corrected on this branch. [Corrected on the next: see « Check 9 pairs
+its lines as they stand ».]
+
+## Check 9 pairs its lines as they stand, 6 December 2026
+
+Check 9 compares the ink of each line, facsimile against composed page.
+On 10 of the 147 pages whose lines pair cleanly by rank, it set each line
+against a neighbour (see « Confirmed on the Mac »). It had three faults,
+one in `tools/pair_up.py` and two in check 9 itself.
+
+Check 9 runs on `scan/cache` and needs no page image. Run here on `main`,
+it gave the Mac's check 9 line for line, so all of this was measured and
+judged in this container.
+
+### The fit started one pitch off
+
+`pair_up` fits y_composed = a · y_facsimile + b, then pairs the lines by
+dynamic programming within 16 px of the fit. The fit started from the
+first and last bands, and the first band is the folio, which stands
+apart from the body: at folio 130, 136 px from its facsimile band against
+71-89 px for every line under it. So the start scale was 0.971, a whole
+pitch over 1700 px. The iteration, which pairs each line with its nearest
+neighbour, kept the pitch it started in.
+
+`MAX_GAP`'s comment said that at 16 px « such a slip is forbidden ». It is
+forbidden line by line under a given fit, and a fit one pitch off moves
+every line together. Corrected where written.
+
+Tried, on the 147 pages, counting those paired as by rank (137 before):
+
+| starts | matching weighs | paired as by rank |
+|---|---|---:|
+| one pitch apart, -3 to +3, around the old start | heights | 138 |
+| the same, at a scale of 1 only | heights | 117 |
+| the same, at both scales | heights | 145; folio 219 still off, folio 187 (right before) gone wrong |
+| the median offset of line j to line j+k, k from -4 to 4, both scales | heights | 146; folio 29 gone wrong |
+| the old start | heights and widths | 138 |
+| the median offsets, both scales | heights and widths (weight 20 or 40) | **147** |
+
+Folio 29 shows why heights are not enough. Its 48 lines are so evenly
+spaced that pairing them TWO lines off, with the scale moved 1.7 %, costs
+222.9 against 255.4 for the true pairing. The four lines that leaves
+alone (88) are paid back by smaller residuals on a page that is not quite
+affine (-7 to +9 px by rank). Every paragraph ends on a short line on both
+pages, and the widths tell those lines apart.
+
+So both changes were kept:
+- **eighteen starts** (`START_SHIFTS`), the cheapest matching kept;
+- **a pair also pays its difference of width** (`WIDTH_COST`, 40), each
+  width a fraction of its page's widest line.
+
+The weight is set from the 5721 pairs of the 147 pages, the folio aside.
+Their widths differ by 0.5 % of the measure at the median, 1.8 % at the
+90th percentile and 6.3 % at the 99th. 27 differ by more than 30 %,
+where the detection took in a mark or a speck. At 40:
+- a right pair pays 0.2 to 2.5 px;
+- a short line against a full one pays 12 to 24;
+- the rare right pair at 80 % still pairs: 32, against 44 for leaving both
+  lines alone.
+
+80 also gives 147, but refuses those pairs.
+
+Over the whole book, the pairs whose widths differ by more than 10 % fall
+from 271 to 133. Counting only pairs of two full lines, they fall from 118
+to 70, and the pages with three or more from 13 to 6.
+
+### Each pair was named after the line under it
+
+Pair k took the text and the type size of the transcription's line k. The
+composed page's first band is its folio, which the transcription does not
+count as a line. So on every page with a folio, each pair was quoted and
+grouped as the line under it, and further off past each line left
+unmatched.
+
+Now a pair is named after its composed band. The bands are set against
+the transcription's lines as check 10 sets them:
+- the folio band dropped, by `_folio_band()`, check 10's test, now shared
+  (check 10's output is identical, line for line);
+- the lines placed absolutely put where they stand (`_page_order`);
+- and only where the counts then agree.
+
+Where they do not, the page is said not compared rather than compared
+under another line's size. That is 12 pages: the eleven where check 10
+does not verify endings (f3, f4, 31, 147, 157, 195, 220, f229, 232, f237,
+f238), and leaf f7, with 2 composed lines for 9 transcribed, which check 10
+skips at under six bands. Check 9 had given 74 notes on them.
+
+### A short line was judged by the facsimile alone
+
+Check 9 leaves short lines out, their ratio being noise. It measured
+length on the facsimile, whose band can run the whole measure where the
+line does not:
+- at folio 130, « III, 2.) » stands in a band 1083 px wide, something
+  faint beside it;
+- at folio 49, the scan's band where « tita. » stands is a full line's
+  (1082 px, 6742 of ink). The line under it was lost by the detection, 44
+  lines surveyed for 45. The photographed spread reads « konstruk- /
+  tita. » and then « « Por savar », as transcribed and composed; check 9
+  found +1822 %.
+
+A line now counts as long enough when it is so on both pages. That
+removes 19 notes, each on a line short on the composed page, and adds
+none.
+
+### After
+
+| check 9 | before | after |
+|---|---:|---:|
+| notes | 911 | 619 |
+| weight, running text | 501 | 238 |
+| weight, notes | 265 | 240 |
+| weight, apparatus lines | 4 | 0 |
+| lines left unmatched | 138 | 128 |
+| matching too uncertain | 2 | 0 |
+| which band is which line not known | -- | 12 |
+| ratios over +100 % | 68 | 3 |
+
+No change of weight explains a ratio over +100 %: 68 of them were pairing
+faults. The three left are:
+- two headings of folio 230's contents, +161 % and +209 %, rightly paired;
+- leaf f15's line 30, +136 %, where the scan has merged two lines into one
+  band 65 px tall.
+
+Folio 130 keeps no weight note and folio 51 one; they had 13 and 10.
+
+**What remains, and why:**
+- **Folio 16.** By the ruling « satûr- / dio (3). », the volume has one
+  line more than 1925 and its notes stand one leading lower. No single
+  fit pairs both the body and the notes, and its notes are still paired
+  one line off. The widths show that composed line k+1 is facsimile line
+  k there (644/650, 597/582). A matching that let the offset jump once, at
+  the notes' rule, would pair it; not attempted.
+- **Leaf f15.** The merged band above.
+- **Folio 49.** Its widths disagree on 7 pairs. Where looked at on the
+  photograph, the pairs are right and the bands are wrong: a speck beside
+  the last line, « konvinkita » (segun *Progreso*, III, 396.) », makes its
+  band full width. A guard that refused a page on its width disagreements
+  would refuse this right one, so none was added.
+
+`verify` on the branch:
+- the produced files are identical;
+- veraPDF 1a: PASS;
+- checks 1 to 7 are as on `main`;
+- 8 raises, and 9 to 12 run on the cache alone, NOT CHECKED: 0, 2, 5 and
+  3 failures, as on `main`.
+
+Check 9 raises no failure, only notes, so the Mac's figures for checks 10
+to 12 do not move. Checks 9 and 10 together take 33.4 s, against 31.7 s.
+
+Witnesses 338 -> 343: five added, for the starts, the width cost, the
+widths given, the naming by band and the length on both pages. Check 10's
+« no folio removed from a leaf without one » is repointed into
+`_folio_band()`.

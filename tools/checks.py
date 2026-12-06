@@ -1262,38 +1262,62 @@ def check_9(pages, r, threshold=0.12):
         comp = cache.compose(pdf, len(pages))
         if i not in comp:
             continue
-        cl = [(l['y0'], l['y1'], l['encre']) for l in comp[i]['lines']]
+        raw = comp[i]['lines']
+        cl = [(l['y0'], l['y1'], l['encre']) for l in raw]
         fl = cache.leaf(leaf)['lines']
         if len(fl) < 6:
             continue
-        # Matching by POSITION, not by rank: see tools/pair_up.py.
+        # EACH PAIR WAS NAMED AFTER THE WRONG LINE. The pairs were numbered
+        # in their own order, and pair k took the text and the type size of
+        # the transcription's line k (txt[k], lg[k]). But the composed
+        # page's first band is its folio, which the transcription does not
+        # count as a line: on every page with a folio, then, each pair was
+        # quoted and grouped as the line under it -- and further off past
+        # each line left unmatched. A pair is now named after ITS COMPOSED
+        # BAND, the bands set against the transcription's lines as check 10
+        # sets them: the folio band dropped (_folio_band), the lines placed
+        # absolutely put where they stand (_page_order), and only where the
+        # counts then agree. Where they do not, which band is which line
+        # cannot be told, and the page is said not compared rather than
+        # compared under another line's size.
+        name = pg['folio'] or ('f%s' % leaf)
+        lg_all = [l for l in pg['lines'] if l['text']]
+        text_bands = list(range(_folio_band(pg, raw), len(raw)))
+        if len(text_bands) != len(lg_all):
+            r.warn('folio %s: %d composed lines for %d transcribed — which '
+                   'band is which line is not known, weight not compared'
+                   % (name, len(text_bands), len(lg_all)))
+            continue
+        lg_band = _page_order(pg, lg_all, [(raw[j]['y0'], raw[j]['y1'])
+                                           for j in text_bands])
+        line_of = {j: (k, lg_band[k]) for k, j in enumerate(text_bands)}
+        # Matching by POSITION, not by rank: see tools/pair_up.py -- and by
+        # width besides, since 6 December 2026.
         pairs_of, sf, sc = pair_up.matched(
-            [(l['y0'], l['y1']) for l in fl], [(a, b) for a, b, _ in cl])
+            [(l['y0'], l['y1']) for l in fl], [(a, b) for a, b, _ in cl],
+            [l['x1'] - l['x0'] for l in fl], [l['x1'] - l['x0'] for l in raw])
         if len(pairs_of) < 0.6 * min(len(fl), len(cl)):
             r.warn('folio %s: line matching too uncertain '
                  '(%d pairs for %d/%d lines) — weight not compared'
-                 % (pg['folio'] or ('f%s' % leaf), len(pairs_of),
-                    len(fl), len(cl)))
+                 % (name, len(pairs_of), len(fl), len(cl)))
             continue
         if sf or sc:
             r.warn('folio %s: %d line(s) of the facsimile and %d of the composed page '
                  'unmatched — the rest of the page is compared all the same'
-                 % (pg['folio'] or ('f%s' % leaf), len(sf), len(sc)))
-        txt = [l['text'] for l in pg['lines'] if l['text']]
-        fl = [fl[i] for i, _ in pairs_of]
+                 % (name, len(sf), len(sc)))
+        # The folio's pair, which is no line of the text, is left out.
+        pairs_of = [(a, j) for a, j in pairs_of if j in line_of]
+        rank = [line_of[j][0] for _, j in pairs_of]
+        lines = [line_of[j][1] for _, j in pairs_of]
+        fl = [fl[a] for a, _ in pairs_of]
         cl = [cl[j] for _, j in pairs_of]
         ratio_of = np.array([l['encre'] / max(c[2], 1) for l, c in zip(fl, cl)])
         # Groups of type size: we take them from the TRANSCRIPTION, which
         # knows them exactly (running text, note, apparatus line). Deducing
         # them from the measured line height went wrong on the last lines of
         # notes, whose tops and bottoms overhang.
-        lg = [l for l in pg['lines'] if l['text']]
-        cat = []
-        for k in range(len(fl)):
-            l = lg[k] if k < len(lg) else {}
-            cat.append('apparat' if l.get('apparat') else
-                       ('note' if l.get('note') else 'courant'))
-        cat = np.array(cat)
+        cat = np.array(['apparat' if l.get('apparat') else
+                        ('note' if l.get('note') else 'courant') for l in lines])
         groupes = {c: (cat == c) for c in ('courant', 'note', 'apparat')}
         # Short lines give a noisy ratio (little ink, and the division into
         # lines is less sure there): we exclude them from the test.
@@ -1308,8 +1332,20 @@ def check_9(pages, r, threshold=0.12):
             r.warn('folio %s: blank page in the composed volume — weight not judged'
                  % (pg['folio'] or ('f%s' % pg.get('leaf'))))
             continue
-        enough = larg > 0.45 * larg.max()
-        for name, sel in groupes.items():
+        # [A SHORT LINE WAS JUDGED BY THE FACSIMILE ALONE. The facsimile's
+        # band can run the whole measure where the line does not: at folio
+        # 130 « III, 2.) » stands in a band 1083 px wide, something faint
+        # beside it, and once rightly paired was judged at +41 %; at folio
+        # 49 the scan's band where « tita. » stands is a full line's (1082
+        # px, 6742 of ink, the line under it lost by the detection, 44
+        # lines surveyed for 45), and check 9 found +1822 % on a word of
+        # five letters. The composed
+        # page is clean, and its width says what the line is: a line is
+        # long enough when it is so on BOTH pages.]
+        larg_c = np.array([raw[j]['x1'] - raw[j]['x0'] for _, j in pairs_of], float)
+        enough = (larg > 0.45 * larg.max()) & \
+                 (larg_c > 0.45 * max(l['x1'] - l['x0'] for l in raw))
+        for group, sel in groupes.items():
             if sel.sum() < 4:
                 continue          # group too small to have a median
             m = float(np.median(ratio_of[sel]))
@@ -1326,8 +1362,8 @@ def check_9(pages, r, threshold=0.12):
                             "probably in excess")
                     r.warn('folio %s line %d (%+.0f %%, size « %s ») — %s\n'
                          '        %s'
-                         % (pg['folio'] or ('f%s' % leaf), k + 1, e * 100,
-                            name, what, (txt[k][:64] if k < len(txt) else '')))
+                         % (pg['folio'] or ('f%s' % leaf), rank[k] + 1, e * 100,
+                            group, what, lines[k]['text'][:64]))
     if not reported:
         r.ok('weight conforms on the %d lines compared' % compared)
 
@@ -1468,6 +1504,20 @@ def _absolute_ordinates(pg):
     return []
 
 
+def _folio_band(pg, raw):
+    """1 if the composed page's first band is its folio, else 0: narrow
+    and centred, on a page that has a folio. Check 10's test, shared with
+    check 9, which needs to know which band is which line."""
+    if not raw or not pg['folio']:
+        return 0
+    start_pos = [(l['x0'], l['x1']) for l in raw]
+    _p = max(y - x for x, y in start_pos)
+    _x0, _x1 = start_pos[0]
+    _m = min(a for a, _ in start_pos); _d = max(b for _, b in start_pos)
+    return int((_x1 - _x0) < 0.30 * _p and
+               abs((_x0 + _x1) / 2 - (_m + _d) / 2) < 0.12 * _p)
+
+
 def _page_order(pg, lg, bands):
     """The transcription's lines in the order of the composed page's bands."""
     absl = [k for k, l in enumerate(lg) if l.get('absolute')]
@@ -1562,14 +1612,9 @@ def check_10(pages, r, tol_px=12):
         # A LEAF WITHOUT A FOLIO HAS NO FOLIO TO REMOVE. Short and centred, the
         # KONSTATO's title (leaf 8) passed for one and went: 12 bands for 13
         # lines, every line after it compared one rank out.
-        _p = max(y - x for x, y in start_pos)
-        if start_pos and pg['folio']:
-            _x0, _x1 = start_pos[0]
-            _m = min(a for a, _ in start_pos); _d = max(b for _, b in start_pos)
-            if (_x1 - _x0) < 0.30 * _p and \
-               abs((_x0 + _x1) / 2 - (_m + _d) / 2) < 0.12 * _p:
-                start_pos = start_pos[1:]
-                bands = bands[1:]
+        if _folio_band(pg, raw):
+            start_pos = start_pos[1:]
+            bands = bands[1:]
         if not start_pos:
             continue
         margin = min(x for x, _ in start_pos)
