@@ -55,7 +55,7 @@ Same, pro quo la formo questionala o negala dil frazo dispensus ni uzar l'indika
 
 Konkluze : sive la frazo esos afirma, nega o questiona, sive trovesos, o ne, avan la verbo la konjunciono *quankam*, od altra postulanta, en irga linguo, altra modo kam l'indikativo, Ido sequos la logiko ed uzos konstante l'indikativo, se la fakto o l'ideo prizentesos kom certa.
 
-134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle scrait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
+134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle serait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
 
 > (2) Exemple : *si j'étais* F., *se io fossi* I. = **se me esus**.
 

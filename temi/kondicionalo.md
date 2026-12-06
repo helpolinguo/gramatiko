@@ -52,7 +52,7 @@ Tale ordinante la vorti dil exemplo : **se vu skribus ipsa,** **ke vu aceptas 
 
 ## § 134 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 
-134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle scrait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
+134. — Analoge Ido ne imitas la lingui qui uzas altra modo kam la kondicionalo pro la konjunciono *se* (2). Ido sempre uzos la kondicionalo : **li esus kontenta, se vu konsentus; li esabus kontenta, se vu konsentabus.** Ma, kompreneble, se irga linguo, la Franca exemple, kontrelogike uzas la kondicionalo vice l'indikativo futura, Ido uzas l'indikativo. Ex. : Il espérait qu'*il trouverait*, **il esperis, ke** *il* *trovos* (*me trovos*, il dicis a su espere). Elle nous a écrit qu'*elle serait ici demain*, **el skribis a ni ke** *el esos* **hike,** morge (*morge me esos hike*, el skribis a ni).
 
 ## § 135 — [TEMPI E MODI](../chapitri/tempi-e-modi.md)
 

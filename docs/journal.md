@@ -8391,7 +8391,9 @@ the doubtful letters enlarged five times.
   « salizebla », the commissioner, 6 December 2026.] [Eight: folio
   54's « l'uzo » and folio 56's « olu », read « d'uzo » and « elu »
   through stains, the commissioner seeing them printed -- see their
-  rulings below.]
+  rulings below.] [Nine: folio 110's « serait », read « scrait » on a
+  photograph that shows the e without its bar -- the commissioner, on
+  the book.]
 * **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
   folio 67, so no number can move); « V. p. 217 » and the TABELO's
   « absoluta participo 112 », the book's way of naming the page where a
@@ -8423,8 +8425,8 @@ the doubtful letters enlarged five times.
 * **Folio 43, note (2), « nederminita »** -- a syllable dropped; the book
   writes « nedeterminita » 21 times. Ruled corrected:
   `\VUcorrige{nederminita}{nedeterminita}`.
-* **Folio 56, « la helpolingo »** -- the u of « linguo » dropped; «
-  helpolinguo » 18 times elsewhere. Ruled corrected:
+* **Folio 56, « la helpolingo »** -- the u of « linguo » dropped;
+  « helpolinguo » 18 times elsewhere. Ruled corrected:
   `\VUcorrige{helpolingo}{helpolinguo}`.
 * **Folio 102, « esas nomizat inversigo »** -- an elided participle, rare
   in the book (« subit acidento », folio 93, the only other; folio 113
@@ -8435,17 +8437,17 @@ the doubtful letters enlarged five times.
   peu près », « deux à deux »…) or a pronunciation (« à 'tush »). Ruled
   corrected: `\VUcorrige{à}{a}`.
 * **Folio 106, note (1), « Me judicas lu kom benigna »** -- the answer to
-  « Quala vu judikas lu » on the same line; judik- 31 times, and no verb «
-  judicar » (« judiciar » gives « judicias »). Ruled corrected:
+  « Quala vu judikas lu » on the same line; judik- 31 times, and no verb
+  « judicar » (« judiciar » gives « judicias »). Ruled corrected:
   `\VUcorrige{judicas}{judikas}`, bold as printed.
-* **Folio 121, « de partikulo nevarieba »** -- the l of -ebl- dropped; «
-  nevariebla » 7 times, « variebla » 3. Ruled corrected:
+* **Folio 121, « de partikulo nevarieba »** -- the l of -ebl- dropped;
+  « nevariebla » 7 times, « variebla » 3. Ruled corrected:
   `\VUcorrige{nevarieba}{nevariebla}`.
 * **Folio 145, note (1), « e quo esus : plenaghulo? »** -- I put it as an
   Ido « plenagulo », a needleful, beside folio 144's « aguledo ». The
   commissioner: it is ESPERANTO, « plenaĝulo », an adult, in the
-  substitute spelling « gh » for « ĝ » the book uses for Esperanto (« chi
-  », « ghi », folio 191) -- the note's point is what a « plen- » compound
+  substitute spelling « gh » for « ĝ » the book uses for Esperanto (« chi »,
+  « ghi », folio 191) -- the note's point is what a « plen- » compound
   ends up meaning, against « plenboko » / « bokedo » before it. My count
   of the book's « gh » had the answer in it, « ghi » and « kushighi »
   being that same spelling, and I read it as a list of exceptions instead.
@@ -8462,8 +8464,8 @@ the doubtful letters enlarged five times.
 * **Folio 216, « nur da adverbo relanta la verbo »** -- the syllable -at-
   dropped; no « relar » in Ido, « relatanta » 11 times. Ruled corrected:
   `\VUcorrige{relanta}{relatanta}`.
-* **Folio 219, « Bi-punto (:) … ol dikas, ke »** -- a k for a c; no «
-  dikar » in Ido, the forms of « dicar » 382 times. Ruled corrected:
+* **Folio 219, « Bi-punto (:) … ol dikas, ke »** -- a k for a c; no
+  « dikar » in Ido, the forms of « dicar » 382 times. Ruled corrected:
   `\VUcorrige{dikas}{dicas}`.
 * **Folio 225, the TABELO's « Demonstativ adjektivi-pronomi »** -- an r
   lost; the chapter's title on folio 36 reads « DEMONSTRATIV », and the
@@ -8479,8 +8481,8 @@ the doubtful letters enlarged five times.
   is both. Ruled corrected, one ruling for the two:
   `\VUcorrige{letro}{litero}`.
 * **Folio 54, « pro que vi interdisputas ed interkombatas? »** -- in a
-  bold example of the verbs in *inter-*; Ido has no « que », and « pro quo
-  » stands in the book 21 times, « pro que » here alone. Ruled corrected:
+  bold example of the verbs in *inter-*; Ido has no « que », and « pro quo »
+  stands in the book 21 times, « pro que » here alone. Ruled corrected:
   `\VUcorrige{que}{quo}`.
 * **Folio 54, note (1), « On ne obliviez d'uzo tre komoda »** (*Progreso*,
   IV, 147) -- I put it as a typo of the print, an elision of « de » Ido
@@ -8501,8 +8503,8 @@ the doubtful letters enlarged five times.
   corrected in the transcription.
 * **Folio 58, « en la maxim, minim granda quanteso / a grado »** -- « a »,
   to, between the two words the book joins by « o » everywhere else: « en
-  kelka grado o quanteso », « en tanta grado o quanteso » (folio 44), «
-  granda quanteso o alta grado » on this page. The letter clean, enlarged
+  kelka grado o quanteso », « en tanta grado o quanteso » (folio 44),
+  « granda quanteso o alta grado » on this page. The letter clean, enlarged
   six times. Ruled corrected: `\VUcorrige{a}{o}`.
 * **Folios 74 and 86, « propozicioni » for prepositions** -- in the
   quotation of *Progreso* (II, 33), « Quankam la tri (prepozicioni *da,
@@ -8534,15 +8536,15 @@ the doubtful letters enlarged five times.
   before (« Ne konfundez *saligar* … a *salizar* ») wants. Corrected in
   the transcription; the eighth misreading of the list is this one
   confirmed, the count unchanged.
-* **Folio 187, « la koncio dil skopo vizita »** -- I glossed it « visited
-  », from *vizitar*; the commissioner corrected me: « vizita » is the past
+* **Folio 187, « la koncio dil skopo vizita »** -- I glossed it « visited »,
+  from *vizitar*; the commissioner corrected me: « vizita » is the past
   passive participle of *vizar*, viz-it-a, the aim that was aimed at,
   where the book, of an aim pursued, says the present, « skopo vizata »
-  (folio 107), « kozi vizata » (108), « vizata o persequata » (110), and «
-  Ido, qua ne vizas neutil eruditeso » four lines up. The letter clean,
+  (folio 107), « kozi vizata » (108), « vizata o persequata » (110), and
+  « Ido, qua ne vizas neutil eruditeso » four lines up. The letter clean,
   enlarged five times. Ruled corrected: `\VUcorrige{vizita}{vizata}`.
-* **Folio 221, « nam kande on parolas od ulu, on ne klamas : « Sioro! »
-  »** -- « od », or, for « ad », to: one speaks to someone; the book's own
+* **Folio 221, « nam kande on parolas od ulu, on ne klamas : « Sioro! » »**
+  -- « od », or, for « ad », to: one speaks to someone; the book's own
   « voko od interpelo » two lines up is the « od » it means. A clean round
   o, enlarged six times. Ruled corrected: `\VUcorrige{od}{ad}`.
 * **Folio 73, note (2), « The governement of the people by the people »**
@@ -8552,8 +8554,8 @@ the doubtful letters enlarged five times.
   `\VUcorrige{governement}{government}`.
 * **Folio 90, « Ke = D. *das*; E. *that* »** -- the German article or
   relative pronoun for the conjunction, which the book writes « dass » on
-  the pages either side, « *sei es* (dass) » (folio 89), « *trotzdem* dass
-  » (folio 91). The German of 1925 wrote « daß »; the book sets no ß, and
+  the pages either side, « *sei es* (dass) » (folio 89), « *trotzdem* dass »
+  (folio 91). The German of 1925 wrote « daß »; the book sets no ß, and
   the correction follows the book. Ruled corrected:
   `\VUcorrige{das}{dass}`.
 * **Folio 91, « Quankam = … E. *as though, as if* »** -- « although »,
@@ -8562,3 +8564,15 @@ the doubtful letters enlarged five times.
   *quoique*, *quantunque*, *aunque*) all say « although ». The compositor
   setting again the line he had just set. Ruled corrected, the gloss
   whole: `\VUcorrige{as though, as if}{although, though}`.
+* **Folio 110, « Elle nous a écrit / qu'*elle scrait ici demain* »** --
+  the French conditional that Ido sets in the future, « el skribis a ni ke
+  *el esos* hike ». On the photographed spread, enlarged six times, the
+  letter after the s has no bar, and it was put as a typo, kin to folio
+  156's « scndar ». The commissioner, on the book: an e, printed
+  « serait ». A misreading, corrected in the transcription; the ninth of
+  the list.
+  **Folio 156's « scndar » and « Icannes »**, ruled typos on 27 November
+  from the photographs -- the survey supposing an e without its bar and an
+  o open on the right, a damaged sort -- may be the same thing: a letter
+  the photograph does not show whole. Put to the commissioner, to be seen
+  on the book.
