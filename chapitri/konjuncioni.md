@@ -75,7 +75,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **Quale se** = D. *als wenn, als ob*; E. *as though, as if;* F. *comme si*; I. *come se*; S. *como si.*
 
-**Quankam** = D. *obgleich, obschon, obwohl, trotzdem dass;* E. *as though, as if*; F. *quoique, bien que*; I. *quantunque,* *benchè, sebbene*; S. *aunque.*
+**Quankam** = D. *obgleich, obschon, obwohl, trotzdem dass;* E. *although, though*; F. *quoique, bien que*; I. *quantunque,* *benchè, sebbene*; S. *aunque.*
 
 Ni adjuntez la konjuncioni questional-relativa ja konocata da ni kom adverbi :
 

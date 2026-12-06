@@ -8556,3 +8556,9 @@ the doubtful letters enlarged five times.
   » (folio 91). The German of 1925 wrote « daß »; the book sets no ß, and
   the correction follows the book. Ruled corrected:
   `\VUcorrige{das}{dass}`.
+* **Folio 91, « Quankam = … E. *as though, as if* »** -- « although »,
+  glossed by the English of « Quale se », the entry before it on the last
+  line of folio 90; the German, French, Italian and Spanish (*obgleich*,
+  *quoique*, *quantunque*, *aunque*) all say « although ». The compositor
+  setting again the line he had just set. Ruled corrected, the gloss
+  whole: `\VUcorrige{as though, as if}{although, though}`.
