@@ -8360,3 +8360,47 @@ gives a paragraph no id. Witnesses 268 -> 269, the π ruling's repointed
 to its new first argument, and the misreading's own. `tools/hbox.txt`:
 the same boxes, two further down for the leaf's note. veraPDF 1a PASS;
 the checks: 1 to 7 as on `main`; 8 to 12 raise without the scan.
+
+## The second typo list
+
+**ANOTHER READER'S LIST OF « FIFTY-ODD TYPOS », PUT TO THE COMMISSIONER
+ITEM BY ITEM, AND IT FOUND OUR MISREADINGS AS WELL AS THE PRINTER'S.** On
+6 December 2026 the commissioner brought a list another AI had drawn from
+the PDF -- Ido slips, words of Ido wrong in their context, foreign
+examples misformed, numbering and references, punctuation -- and asked to
+go through it one by one, having already found that some are typos and
+some are good Ido.
+
+**How each item was checked before it was put.** Each was found in the
+transcription, its earlier rulings and the journal searched, and its line
+cropped from the photographed spread (spreads 008-118 here; 007 and 120
+fetched from the commissioner's Drive for the AVERTO and the back cover),
+the doubtful letters enlarged five times.
+
+* **Every item is on the page as quoted**, the PDF being the 1925 print
+  wherever no ruling has touched it.
+* **Six are the transcription's, not the printer's**: the print is right
+  and we read it wrong -- folio 30 « kompreneble » (read « komprenebla »),
+  32 « suficas » (« sufikas »), 86 « suficas » (« sufias »), 113
+  « konve- / nanta » (« konvena- / nanta »), 157 the italic « agez »
+  (« ayez »), and very probably 163 « sali- / zebla » (« saligebla »),
+  where the photograph is out of focus at the gutter: the first letter
+  of the line shows no ink below the baseline, where the g of « saligar »
+  on the line above descends 5 px. To be seen on the book.
+* **Six were settled before**: § 55 used twice (§ 9 above; 56 follows on
+  folio 67, so no number can move); « V. p. 217 » and the TABELO's
+  « absoluta participo 112 », the book's way of naming the page where a
+  section opens (« The TABELO's page numbers »); the « ) » after
+  « lektesar », ruled kept as the quoted source's; the quotations of
+  folios 145 and 217, one mark serving two (« Unclosed quotations checked
+  against the page »).
+* **One follows from an earlier ruling**: folio 209's « pre- / zentas os »
+  is a fifth « prezent- », which the ruling of « Tante male; prizentar »
+  missed, the word broken across the line.
+
+### Rulings
+
+* **Folio 27, « Voronef »** -- Воронеж, which the list's French
+  transliteration (« Kharkov », « Dniepr », « Khabarovsk ») writes
+  « Voronej »; no spelling « Voronef » is known to me. Ruled corrected:
+  `\VUcorrige{Voronef}{Voronej}`.

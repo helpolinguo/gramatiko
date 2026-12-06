@@ -380,7 +380,7 @@ Segun la principo generala, la nomi di la habitanti esas formacata per la sufixo
 
 > (1) Omna adjektivi di rasi o di populi sempre komencas en Ido per mayuskulo. Tale on evitas omna eroro o hezito inter du reguli, quale en la Franca, ube on skribas : *le peuple anglais*, la Angla populo; *l'anglais* (la linguo), la Angla; *l'Anglais*, la Anglo.
 
-23. — La nomi geografiala di urbi, riveri, monti, provinci, distrikti, e. c. esas propra nomi; li do sequas logike la regulo qua koncernas ici (§ 17) : **Paris, London, Roma,** **Firenze, Lisboa, Torino, Napoli, Madrid, München, New-York, Cambridge, Genève, Boulogne, Kharkov, Voronef,** **Dniepr, Kiakhta, Khabarovsk; Shang-haï, Kiao-Cheu, Che-Fu, Tsu-shima, Hoang-ho**, e. c.
+23. — La nomi geografiala di urbi, riveri, monti, provinci, distrikti, e. c. esas propra nomi; li do sequas logike la regulo qua koncernas ici (§ 17) : **Paris, London, Roma,** **Firenze, Lisboa, Torino, Napoli, Madrid, München, New-York, Cambridge, Genève, Boulogne, Kharkov, Voronej,** **Dniepr, Kiakhta, Khabarovsk; Shang-haï, Kiao-Cheu, Che-Fu, Tsu-shima, Hoang-ho**, e. c.
 
 Nur la nomi di kelka monti, mari o fluvii internaciona (quin nia lingui ne skribas same) recevas l'Idal ortografio, por evitar pri oli divergi jenanta di skribo e di pronunco : **Alpi, Blanka Monto, Blanka Maro, Reda Maro, Nigra Maro,** **Kaspia Maro, Kaspio; Maro Mediteranea, Mediteraneo; Atlantiko; Pacifika Oceano, Pacifiko; Glacial Maro, Oceano;** **Rheno, Danubio.**
 

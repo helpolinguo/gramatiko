@@ -427,6 +427,10 @@ T = [
   '(CHARWD R 0.707)', 1),
  ("PDF/A-1: π's metric, made at every build", 'build.mk',
   'pltotf fonts/vupi.pl vupi.tfm', 1),
+ # THE SECOND TYPO LIST, put to the commissioner item by item
+ # (docs/journal.md, « The second typo list »).
+ ('ruling: folio 27, « Voronej »', 'content/10-part1.tex',
+  '\\VUcorrige{Voronef}{Voronej}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
