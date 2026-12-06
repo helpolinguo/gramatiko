@@ -8435,3 +8435,12 @@ the doubtful letters enlarged five times.
 * **Folio 121, « de partikulo nevarieba »** -- the l of -ebl- dropped; «
   nevariebla » 7 times, « variebla » 3. Ruled corrected:
   `\VUcorrige{nevarieba}{nevariebla}`.
+* **Folio 145, note (1), « e quo esus : plenaghulo? »** -- I put it as an
+  Ido « plenagulo », a needleful, beside folio 144's « aguledo ». The
+  commissioner: it is ESPERANTO, « plenaĝulo », an adult, in the
+  substitute spelling « gh » for « ĝ » the book uses for Esperanto (« chi
+  », « ghi », folio 191) -- the note's point is what a « plen- » compound
+  ends up meaning, against « plenboko » / « bokedo » before it. My count
+  of the book's « gh » had the answer in it, « ghi » and « kushighi »
+  being that same spelling, and I read it as a list of exceptions instead.
+  **Kept as printed.**
