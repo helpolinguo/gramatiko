@@ -561,9 +561,15 @@ def title_label(tex):
     contents read « Averto » -- as the PDF's bookmarks always have
     (content/90-marks.tex). The commissioner's request of 6 December
     2026. The address does not move: the chapter's id is made from its
-    title, call included, and stays #averto-1."""
+    title, call included, and stays #averto-1.
+    AND « REGULI DI DERIVADO *. » IS THE OTHER: folio 118 calls its note
+    « * » from the title, set in the title's own text rather than by
+    \\VUtitreAppel, and the contents read « Reguli di derivado * » until
+    the same day. A star standing alone at the end of a title is that
+    call: no title of the book ends on one otherwise."""
     tex = re.sub(r'\\VUtitreAppel(?:\[[^\]]*\])?\{[^{}]*\}', '', tex)
-    return plain_text(french_spacing(inline(tex).strip()))
+    label = plain_text(french_spacing(inline(tex).strip()))
+    return re.sub(r'\s+\*+(?=\.?$)', '', label)
 
 
 # ------------------------------------------------------------------

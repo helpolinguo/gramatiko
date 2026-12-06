@@ -8400,4 +8400,41 @@ wide). Only `index.html` changes: `gramatiko.md`, `chapitri/`, `temi/`,
 `afixi/` and the PDF do not move, the PDF rebuilt and rendering identical
 page for page. Anchors 868, paragraphs 1230, notes 412, blocks 1730.
 Witnesses 269 -> 272. veraPDF 1a PASS; the checks: 1 to 7 as on `main`; 8
-to 12 raise without the scan.
+to 12 raise without the scan. [Not so since the commissioner's
+second word, below: `chapitri/`, `temi/` and the PDF's bookmarks move
+too.]
+
+**AND THE MARKDOWN'S TABLES, AND A SECOND TITLE WITH A CALL.** Asked
+whether the Markdown's indexes should drop the call as well, the
+commissioner said yes, the same day. Looking for every place a chapter is
+named, a second title turned up that calls a note: folio 118's « REGULI DI
+DERIVADO *. », whose « * » calls the note at the foot of the page. It is
+set in the title's own text, not by `\VUtitreAppel`, so `title_label()`
+had let it through: the page's contents read « Reguli di derivado * », and
+so did the PDF's bookmark, written by hand. « Averto » was the only one
+the bookmarks had right.
+
+* `title_label()` also takes off a star standing alone at the end of a
+  title. No title of the book ends on one otherwise.
+* `content/90-marks.tex`: « Reguli di derivado ».
+* `tools/machine_readable.py`, `chapter_name()`: a chapter's name in
+  `chapitri/index.md` is its heading with the call's link taken out of the
+  page's HTML: « Averto », « REGULI DI DERIVADO ».
+* `tools/temi.py` names a chapter as `chapitri/index.md` does, not by its
+  file's heading. So `temi/index.md`'s two tables and its list of
+  unnumbered chapters drop the call, and so do the three citations of
+  REGULI DI DERIVADO in `komplemento.md`, `participo.md` and `pasivo.md`.
+  A citation is a chapter's name too.
+* **What keeps the call:** the headings. `# Averto (1)` in
+  `chapitri/averto-1.md` and `## REGULI DI DERIVADO *` in `gramatiko.md`
+  are the book's titles, and the note they call follows them. **The file
+  names do not move:** `averto-1.md` is an address.
+
+`temi/` 179,045 -> 179,027 bytes, 18 fewer: « (1) » with its space is
+four bytes, twice, and « * » with its space two, five times.
+`chapitri/index.md` loses six bytes. `gramatiko.md`, the chapter files,
+`afixi/` and `temi/index.md`'s count of unnumbered characters do not move.
+The PDF renders identical page for page; its outline changes by one
+entry. Anchors, paragraphs, notes and blocks unchanged. Witnesses 272 ->
+276. veraPDF 1a PASS; the checks: 1 to 7 as on `main`; 8 to 12 raise
+without the scan.
