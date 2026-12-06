@@ -9565,3 +9565,38 @@ reads either form.
 Witnesses 343 -> 349: six added, for the guard, the four pages and
 `verify`'s « passes ». The witness of `verify`'s check 11 regex is
 repointed, the regex being split over two lines.
+
+### `tools/note_white.py`: the white under the rule, for the Mac
+
+At folio 130, the journal found 1925's note rule 66 px above the first
+note's baseline, 70 at folio 35 and 63 at folio 48, where `\VUnotes` sets
+52 on every page. Three pages are not enough to set a constant of the
+volume.
+
+`tools/note_white.py` measures that white on every leaf the scan has,
+on the scan and on the composed page, both on the baselines. It takes
+the rule at the centre of its dark rows, not its first row, which moves
+with the threshold on a pale stroke.
+
+Tried here on the four leaves with notes whose pages this container has:
+
+| leaf | folio | scan | composed |
+|---|---|---|---|
+| 39 | 35 | 71.1 px | 53.0 px |
+| 52 | 48 | 63.0 px | 53.0 px |
+| 134 | 130 | 66.9 px | 53.0 px |
+| 199 | 195 | rule not found | 53.0 px |
+
+`tools/rule.py` does not find leaf 199's rule.
+
+With `--confirm`, it measures on the scan's pages what this branch set
+from the cache and the photographs: folio 131's pitch, folio 183's four
+whites, folio 176's « FINO. », and the note blocks of folios 13, 21, 22
+and 23. The composed side of folio 183 already reads, from the baseline
+of « 16 reguli »:
+- the rule at 45.4 px;
+- the title's baseline at 142.2;
+- the subtitle's at 188.9;
+- the text's at 282.9.
+
+The spread gave 45.4, 140.0, 188.0 and 283.0.
