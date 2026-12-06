@@ -61,7 +61,7 @@ En ica frazo : **longa e desfacila esis ta konquesto**, la senco esas tre klar
 
 Ma en : 1e **Quo esos o divenos tala autoritato?** 2e **Quo** **divenas aquo per varmigo?** 3e **Quo divenis urbo Roma?** 4e **Quo esas la verajo** (o : *lo vera*)? (4) Kad la senco ne povas aparar duopla?
 
-> (4) *Quid sit veritas* (Latine) ? questiono di Pilatus à Iesu-Kristo.
+> (4) *Quid sit veritas* (Latine) ? questiono di Pilatus a Iesu-Kristo.
 
 L'unesma frazo dicas France : *qu'est-ce qui sera ou deviendra une telle autorité?* ed anke : *que sera ou deviendra* *une telle autorité?* — La duesma povas recevar du respondi : *vaporo, glacio*. — La triesma havas kom respondo posibla : *azilo di raptisti* o *la chefurbo di rejio Italia* (1). — La quaresma signifikas France : *qu'est-ce que la vérité* o : *qu'est-ce* *qui est la vérité?*
 

@@ -8424,3 +8424,7 @@ the doubtful letters enlarged five times.
   in the book (« subit acidento », folio 93, the only other; folio 113
   writes « la aranjo nomizata absoluta participo » in full), but the
   elision is the book's own rule (folio 29): **kept as printed**.
+* **Folio 103, note (4), « questiono di Pilatus à Iesu-Kristo »** -- the
+  French « à » for Ido's « a »; the book's six other « à » are French (« à
+  peu près », « deux à deux »…) or a pronunciation (« à 'tush »). Ruled
+  corrected: `\VUcorrige{à}{a}`.
