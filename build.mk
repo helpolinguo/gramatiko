@@ -27,12 +27,19 @@
 # The plates and ornaments are prerequisites too: the portrait restored a
 # second time left the volume « up to date » with the first, the PDF
 # being older than no file make knew of.
-gramatiko.pdf: main.tex preamble.tex content/*.tex tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py $(wildcard ornaments/*.pdf ornaments/*.png)
+gramatiko.pdf: main.tex preamble.tex content/*.tex vupi.tfm tools/word_spaces.py tools/tags.py tools/html.py tools/pdfa.py tools/compact.py $(wildcard ornaments/*.pdf ornaments/*.png)
 	pdflatex -interaction=nonstopmode -jobname=gramatiko main.tex
 	python3 tools/word_spaces.py gramatiko.pdf
 	python3 tools/tags.py gramatiko.pdf
 	python3 tools/pdfa.py gramatiko.pdf
 	python3 tools/compact.py gramatiko.pdf
+
+# The metric of folio 96's « π », the commissioner's ruling: mathdesign's
+# Charter math italic for that one character, its width the Type 1
+# program's, or the volume is not PDF/A-1 (fonts/vupi.pl, and the
+# preamble at \VUpi). pdflatex finds it in the directory it runs in.
+vupi.tfm: fonts/vupi.pl
+	pltotf fonts/vupi.pl vupi.tfm
 
 checks: gramatiko.pdf
 	python3 tools/checks.py

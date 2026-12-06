@@ -55,10 +55,10 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1231 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1731 blocks, 495,502 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1731 blocks, 495,505 bytes
     python3 tools/temi.py             # 9 topics over 1669 blocks, 172,011 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,595 bytes
-    python3 tools/witnesses.py        # 263 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 267 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-TWO TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
@@ -465,15 +465,21 @@ every count announced and then given -- the book's arithmetic is right,
 and two of its numbers are not, both on folio 98, both ruled: « duacent
 a quaradek e sis » for 246, `\VUcorrige{a}{e}`, and « micentope (dek e
 kinope) », where *mi-* halves the hundred,
-`\VUcorrige{dek e kinope}{kinadekope}`. On the way, four misreadings
+`\VUcorrige{dek e kinope}{kinadekope}`. And folio 96's line « = 3,14159... »,
+which opens on nothing, now opens on « π », ruled: `\VUcorrige{}{π}`,
+drawn by `\VUpi` from mathdesign's Charter italic -- whose metric gives
+π a width its Type 1 program does not, 709.3 units against 707, which
+PDF/A-1 refuses: `fonts/vupi.pl` is that metric for π alone, its width
+the program's, made `vupi.tfm` by `pltotf` at every build. On the way, four misreadings
 corrected in the transcription: « Komprenebla » twice for the adverb
 (folios 17, 95), folio 96's « I. » for « 1. », and folio 95's « dek- /
 e-un », transcribed `\cc` and welded « deke-un » -- the word's own
 hyphen, `-\nl`, which `compound_break()` now tells from a cited affix by
-the next line. 495,503 → 495,502 bytes in `gramatiko.md`, the hyphen one
-more and « kinadekope » two fewer than « dek e kinope »; `temi/`,
-`temi/index.md` and `afixi/` unchanged; anchors, paragraphs, notes and
-blocks unchanged; soft hyphens 909 → 908; six lines of four PDF pages.
+the next line. 495,503 → 495,505 bytes in `gramatiko.md`, the hyphen one
+more, « kinadekope » two fewer than « dek e kinope », « π » and its space
+three more; `temi/`, `temi/index.md` and `afixi/` unchanged; anchors,
+paragraphs, notes and blocks unchanged; soft hyphens 909 → 908; seven
+lines of four PDF pages.
 See the journal, « The book's numbers ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad

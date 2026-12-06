@@ -410,6 +410,15 @@ T = [
   'per duacent \\VUcorrige{a}{e} quaradek e sis}', 1),
  ('typo: folio 98, « micentope (kinadekope) », fifty', 'content/10-part1.tex',
   '(\\VUcorrige{dek e kinope}{kinadekope})', 1),
+ # Folio 96: « = 3,14159... » opened its line on nothing; ruled « π ».
+ ('ruling: folio 96, « π = 3,14159... »', 'content/10-part1.tex',
+  '\\VUcorrige{}{π} = 3,14159...', 1),
+ ("preamble: « π » drawn from mathdesign's Charter italic", 'preamble.tex',
+  '\\DeclareUnicodeCharacter{03C0}{\\VUpi}', 1),
+ ("PDF/A-1: π's metric, its width the Type 1 program's", 'fonts/vupi.pl',
+  '(CHARWD R 0.707)', 1),
+ ("PDF/A-1: π's metric, made at every build", 'build.mk',
+  'pltotf fonts/vupi.pl vupi.tfm', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

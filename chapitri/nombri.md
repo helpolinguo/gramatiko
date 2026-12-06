@@ -52,7 +52,7 @@ Remarki : 1a. Super la mili, on sequos la kustumo enuncar la nombri dil mili, 
 
 La sama procedo uzesos por enuncar o diktar la decimala nombri, enuncate nur lia sucedanta cifri. Ol konvenas precipue por la decimala nombri longa o senfina, exemple :
 
-= 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
+π = 3,14159... : *tri, komo, un, quar, un, kin, non*... Kompreneble, on ne omisos enuncar insiste la komo, ed anke la zero.
 
 3a. On povos sempre, quale nun, substantivigar la nombro-nomi, tam en pluralo kam en singularo : *dekeduo, dekedui; duadeko, duadeki* (1).
 

@@ -9,6 +9,10 @@ __pycache__/
 *.out
 *.toc
 
+# The metric of folio 96's « π », made by pltotf from fonts/vupi.pl at
+# every build (build.mk).
+vupi.tfm
+
 # The scan: 167 MB of page images, and the caches drawn from them. Both are
 # rebuilt from the two source PDFs; neither belongs in the repository.
 scan/

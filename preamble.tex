@@ -442,6 +442,33 @@
       \expandafter\BeginAccSupp\expandafter{\VU@actual}\copy\tw@\EndAccSupp{}}%
     \BeginAccSupp{method=hex,unicode,ActualText=}\box\z@\EndAccSupp{}}}
 \makeatother
+% PI: « π », the transcription's own character, set by \VUpi. The volume
+% has one, and 1925 has none: folio 96 opens a line on « = 3,14159... »
+% with nothing before it, and the commissioner ruled « π » set there on
+% 6 December 2026, \VUcorrige{}{π}. XCharter has no Greek. Its design is
+% Bitstream Charter's, and mathdesign's Charter math fonts are that
+% design: their ITALIC π (md-chri7m, OML slot "19), as the book sets its
+% algebra italic -- « l'exponento = *n* + *1* », folio 95.
+% NEITHER OF MATHDESIGN'S π IS PDF/A-1 AS IT COMES. Their metrics give π
+% a width their Type 1 programs do not: 744.8 units against 742 upright
+% (md-chr7m, set first), 709.3 against 707 italic, and veraPDF fails the
+% volume on ISO 19005-1, 6.3.6, the font's Widths consistent with its
+% program to one unit. Computer Modern's π passes, and is light beside
+% the text; newtx's is Times; Euler's and Adobe Symbol's upright ones,
+% calligraphic and Times. So the program stays and its metric is brought
+% to it: fonts/vupi.pl, md-chri7m's metric for π alone, its width 0.707,
+% made vupi.tfm by pltotf in build.mk and mapped here to md-chri7m.pfb.
+% Nothing else of the font is used.
+% At 1.0 against XCharter: mathdesign's own .fd scales by 0.96 its math
+% and its text Charter alike. The glyph is named « pi », and pdfTeX's
+% glyph-to-Unicode table gives the text layer « π » with no ActualText.
+\pdfmapline{=vupi MathDesign-CH-Regular-Italic-MathItalic-10 <md-chri7m.pfb}
+\DeclareFontFamily{OML}{VUpi}{}
+\DeclareFontShape{OML}{VUpi}{m}{it}{<->vupi}{}
+\newcommand{\VUpi}{%
+  {\fontencoding{OML}\fontfamily{VUpi}\fontseries{m}\fontshape{it}%
+   \selectfont\char"19}}
+\DeclareUnicodeCharacter{03C0}{\VUpi}
 
 % -------------------------------------------------------------------
 % 7. APPARATUS LINES (half-title, title, part titles)

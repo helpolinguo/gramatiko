@@ -8146,7 +8146,8 @@ end of this entry]:
 
 And one line noted, not a fault for certain: folio 96's « exemple : / =
 3,14159... » opens on « = » with nothing before it, as printed; what
-equals 3,14159 is left to the reader. Put to the commissioner.
+equals 3,14159 is left to the reader. Put to the commissioner. [Ruled
+the same day: « π » set before it. See the end of this entry.]
 
 **The rest of the book.** A number written both in words and in digits,
 searched through the whole book: the eight pairs it has are all in the
@@ -8213,6 +8214,7 @@ sis », and « **micentope** (kinadekope) ». Set by `\VUcorrige{a}{e}`
 inside the bold run and `\VUcorrige{dek e kinope}{kinadekope}`, the 1925
 readings in the first argument, and recorded in leaf 102's note. Folio
 96's « = 3,14159... » stays as printed, still before the commissioner.
+[Ruled after this paragraph was written: see the next.]
 Two more lines of PDF page 100 against `main`, both re-spaced -- at
 100 dpi the first differs from column 56 to 381 of its 49 to 409, its
 « =83×246. » alone in place; the text layer those two. `gramatiko.md` 495,504 -> 495,502 bytes,
@@ -8227,3 +8229,40 @@ for `machine_readable.py` was left at 495,503 by this entry's first
 commit while the file read 495,504: a number written in a second place,
 and not moved with the first. It reads 495,502 now, and the move is
 the thirty-second time there.
+
+**« π », ruled the same day.** The commissioner: « Put the pi symbol
+before ». Set by `\VUcorrige{}{π} = 3,14159...`, the line opening on
+nothing when the macro gives `#1`, as in 1925; the character is the
+transcription's, and `\VUpi` in the preamble draws it
+(`\DeclareUnicodeCharacter{03C0}`). XCharter has no Greek. Its design
+is Bitstream Charter's, and so is mathdesign's Charter math: its UPRIGHT
+π was set first, as a constant is set. veraPDF failed the volume on ISO
+19005-1, 6.3.6: the font's Widths say 744.8 units for π, the TFM's
+width, and its Type 1 program 742. The italic, which matches the book's
+own algebra (« l'exponento = *n* + *1* », folio 95), failed the same
+way, 709.3 against 707 -- and a first test PDF had said it passed: its
+`grep -A8` read only the first failed check under the rule, and the
+italic's was the second. Read whole, the same test passes Computer
+Modern's π (light beside the text), newtx's (Times), Euler's and Adobe
+Symbol's upright ones (calligraphic, Times), and fails both of
+mathdesign's. Charter's π was kept, and its metric brought to its
+program: `fonts/vupi.pl`, md-chri7m's metric for π alone, its width
+0.707 where the TFM says 0.709292, made `vupi.tfm` by `pltotf` in
+`build.mk` (git ignores the TFM) and mapped by `\pdfmapline` to
+`md-chri7m.pfb`. veraPDF 1a PASS. TeX sets π 0.02 pt narrower than
+mathdesign's TFM would, the advance the glyph's own program gives it.
+The text layer reads « π = 3,14159... » from the glyph's name, with no
+ActualText; `tools/tags.py` matched every line.
+
+What moved: one line of PDF page 98, re-spaced -- at 100 dpi columns 67
+to 405; against `main`, seven lines of four pages (19, 97 twice, 98
+twice, 100 twice). `gramatiko.md` 495,502 -> 495,505 bytes, « π » two
+and its space one -- 495,503 -> 495,505 against `main`;
+`chapitri/nombri.md` and `index.html` the one line; `temi/`,
+`temi/index.md` and `afixi/` unchanged (the passage is in § 113,
+numbered); anchors, paragraphs, notes and blocks unchanged. Witnesses
+263 -> 267: the ruling, `\VUpi`'s Unicode declaration, the metric's width
+and its rule in `build.mk`. README names mathdesign and `pltotf` among
+what the build needs. `tools/hbox.txt`: the same boxes, two of them
+three lines further down for leaf 100's note. The checks: 1 to 7 as on
+`main`; 8 to 12 raise without the scan.
