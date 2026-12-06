@@ -335,7 +335,7 @@ To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la
 
 > (1) *Me ne povos facar to, ne esante sustenata* inspirus la kompreno : *me ne povos... pro ke me ne esas sustenata*.
 
-Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto sufias por sugestar lu.
+Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto suficas por sugestar lu.
 
 105. — Vice l'expresuro « la fakto di » sequata da infinitivo, on darfas uzar nur l'artiklo kun ta infinitivo. Ex. : « *Ne la fakto (di) ebriigar su konstitucas l'alkoholismo, ma* *la fakto (di) drinkar kustume alkoholo* » povas e darfas esar expresata ne min klare e plu kurte per : **Ne la ebriigar su** **konstitucas l'alkoholismo, ma la drinkar kustume alkoholo;** ed altramaniere : **la alkoholismo konsistas ne en la ebriigar** **su, ma en la drinkar kustume alkoholo.** — Altr exemplo : « *Ne la fakto (di) timar nulo konstitucas kurajo, ma la fakto* (*di*) *afrontar danjeri malgre la pavoro, quan on sentas pro* *li* »; plu kurte per : **Ne la timar nulo konstitucas kurajo,** **ma la afrontar danjeri malgre la pavoro quan on sentas** **pro li.**
 

@@ -431,6 +431,18 @@ T = [
  # (docs/journal.md, « The second typo list »).
  ('ruling: folio 27, « Voronej »', 'content/10-part1.tex',
   '\\VUcorrige{Voronef}{Voronej}', 1),
+ ('ruling: folio 31, « La sufixi -er ed -est »', 'content/10-part1.tex',
+  '\\VUcorrige{sufixe}{sufixi}', 1),
+ ('misreading: folio 30, « Ma kompreneble »', 'content/10-part1.tex',
+  'Ma kompreneble, en fami\\cc', 1),
+ ('misreading: folio 32, « suficas komplete »', 'content/10-part1.tex',
+  'suficas komplete.', 1),
+ ('misreading: folio 86, « suficas por sugestar »', 'content/10-part1.tex',
+  'suficas por sugestar lu.', 1),
+ ('misreading: folio 113, « konve- / nanta »', 'content/10-part1.tex',
+  'uzar konve\\cc\nnanta', 1),
+ ('misreading: folio 157, « agez por ke ni enirez »', 'content/20-part2.tex',
+  '\\textit{agez por ke ni enirez.}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and

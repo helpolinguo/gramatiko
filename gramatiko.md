@@ -444,7 +444,7 @@ On apene povas donar la konsili sequanta :
 
 4e Se l'adjektivo esas tam longa kam la substantivo, o preske, konsultez l'eufonio, e nome evitez la hiati, se to esas posibla : **aquo pura, alno alta, alta querko, inteligenta** **pueri, argumenti konvinkiva,** plu plezas al orelo kam **pura** **aquo, alta alno, querko alta, pueri inteligenta, konvinkiva** **argumenti.**
 
-Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma komprenebla, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
+Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma kompreneble, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
 
 ## GRADI KOMPARALA
 
@@ -467,11 +467,11 @@ La Franca vorto *encore*, avan komparativo, tradukesas per *mem*. Ex. : **Petr
 >
 > « 1. La formaco di komparado per partikuli esas plu klara e plu konforma a la tendenco di l'evoluciono di omna lingui. — 2. La lingui D. E. konocas la formaco per partikuli (*more, mehr; most,* *meist*), ma la cetera lingui ne konocas la formaco per sufixi (ecepte *-issim* e kelka arkaika formi). 3. — La sufixo **-er** esas ja okupata kun altra senco tre internaciona e tre utila. — 4. *Maxim* (di nia superlativo relatanta) esas bone konocata e tote internaciona per *maximum* (same : *minim* per *minimum*). — 5. On ne propozas supresar *plu*, *maxim* por la verbi (plu amar, maxim amar), do l'uzo di la partikuli kun l'adjektivi esas plu simpla e plu reguloza ».
 >
-> Anglo igis remarkar, ke « La sufixe -*er* ed -*est* por komparo en l'Angla rare uzesas kun vorti di la Latina, qui komparesas quale en Ido. La plumulto dil vorti en Ido venas de la Latina. Do la uzi di ta sufixi esus tre nefamiliara por Angli ».
+> Anglo igis remarkar, ke « La sufixi -*er* ed -*est* por komparo en l'Angla rare uzesas kun vorti di la Latina, qui komparesas quale en Ido. La plumulto dil vorti en Ido venas de la Latina. Do la uzi di ta sufixi esus tre nefamiliara por Angli ».
 >
 > Se, vice **-er** por la komparativo, on uzus **-ior** (renkontrata en *injenioro, juniora, inferioro* e. c.) e **est** por la superlativo, ni havus hibridajo shokanta e qua produktus : *glorioziora, ciencoziora, ocieriora, laboreriora, mentieriora* kom komparativi di supereso qui, emulesus kun la superlativi di supereso : *grosieresta, prudentesta,* *modestesta, pacientesta* e. c.; ed en adverbo : *grosieriore, glorioziore,* *ciencoziore, ocieriore; prudenteste, modesteste, diligenteste* e. c. Ne pen-valorus havar *du* sistemi di komparado por tala rezulto.
 >
-> Ultre co, *un* plusa sufixo esus necesa anke por la komparativo di *infreso, un* por la komparativo di *egaleso*, omna du tam meritanta e *tam frequa* kam la komparativo di supereso. Fine *un* sufixo por la superlativo di infreso (la nuna *minim*) tam meritanta e *tam* *frequa* kam la superlativo di supereso. Entote *kin* plusa sufixi (komparala) esus necesa en Ido por pagar ta luxo di *duesma* sistemo di komparado, kande ja 17 yari pruvas konvinkive, ke la nuna sufikas komplete.
+> Ultre co, *un* plusa sufixo esus necesa anke por la komparativo di *infreso, un* por la komparativo di *egaleso*, omna du tam meritanta e *tam frequa* kam la komparativo di supereso. Fine *un* sufixo por la superlativo di infreso (la nuna *minim*) tam meritanta e *tam* *frequa* kam la superlativo di supereso. Entote *kin* plusa sufixi (komparala) esus necesa en Ido por pagar ta luxo di *duesma* sistemo di komparado, kande ja 17 yari pruvas konvinkive, ke la nuna suficas komplete.
 
 ## PERSONAL PRONOMI
 
@@ -1655,7 +1655,7 @@ To esas tre importanta por evitar l'obskuraji ed ambiguaji, quin produktas en la
 
 > (1) *Me ne povos facar to, ne esante sustenata* inspirus la kompreno : *me ne povos... pro ke me ne esas sustenata*.
 
-Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto sufias por sugestar lu.
+Ma kande la prepoziciono indikata dal senco esas **di** o **ad**, esas ordinare plu bona ne expresar olu, nam la kuntexto suficas por sugestar lu.
 
 105. — Vice l'expresuro « la fakto di » sequata da infinitivo, on darfas uzar nur l'artiklo kun ta infinitivo. Ex. : « *Ne la fakto (di) ebriigar su konstitucas l'alkoholismo, ma* *la fakto (di) drinkar kustume alkoholo* » povas e darfas esar expresata ne min klare e plu kurte per : **Ne la ebriigar su** **konstitucas l'alkoholismo, ma la drinkar kustume alkoholo;** ed altramaniere : **la alkoholismo konsistas ne en la ebriigar** **su, ma en la drinkar kustume alkoholo.** — Altr exemplo : « *Ne la fakto (di) timar nulo konstitucas kurajo, ma la fakto* (*di*) *afrontar danjeri malgre la pavoro, quan on sentas pro* *li* »; plu kurte per : **Ne la timar nulo konstitucas kurajo,** **ma la afrontar danjeri malgre la pavoro quan on sentas** **pro li.**
 
@@ -2188,7 +2188,7 @@ Ni do uzez la tri tempi (*a*, *i*, *o*) dil modi Idala, kande l'okaziono postula
 
 Ma en : **la viro vidis cigno natanta sur la lago;** nur la formo adjektivala devas uzesar, pro ke la koncernato (cigno) ne esas subjekto. Se, en ica exemplo, ni dicus : **natante** (sur la lago), la senco esus tote altra, nam lore la frazo equivalus : *la viro vidis cigno, dum ke il* (la viro) *natis sur la* *lago*. Por ica lasta senco esus plu bona dicar : **natanta o** **natante sur la lago, la viro vidis cigno.**
 
-Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenananta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
+Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenanta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
 
 On darfas uzar la aranjo nomizata *absoluta participo*, to esas propoziciono incidenta, di qua la verbo esas participo (adverba) e di qua la subjekto ne esas parto di la chefa propoziciono. Ex. : **la enemiki fuginte, ni transiris la ponto.** Ma on devas ne tro uzar ta frazoformo, quankam ol esas utila e mem necesa en ula kazi, nome en la stilo matematikala e judiciala : **donite un rekto ed un punto; audite la** **testi.**
 
@@ -2872,7 +2872,7 @@ Quale on vidis en la supera exempli, la sufixo **ig** uzesas kom radiko dil verb
 
 On anke vidis, ke la verbo **igar** darfas havar propoziciono kom objekto : **me igas mea kavalo manjar aveno.** Quale on vidas, importas (por la justa expreso e kompreno) sequar la « normal ordino » en ta propozicioni infinitivala : **Il igis** **Petrus ocidar Alexander** = *il igis Alexander ocidesar da* *Petrus.*
 
-Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *ayez por ke ni enirez.*
+Ne konfundez **igar** a **koaktar** od a **lasar**. **Il igis sua spozino manjar la kordio di elua amoranto** (el ne savis lo); **il koaktis sua spozino,** e. c. (el ne volis, ma il impozis ad elu koakte sua volo). **Lasez me enirar** = *ne impedez me* *enirar*; **igez ni enirar** = *agez por ke ni enirez.*
 
 La uzo di **lasar** en la senco di **igar** esas Germanajo.
 

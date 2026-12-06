@@ -16,7 +16,7 @@ N. B. — Notez bone, ke la derival regulo, segun qua on obtenas *ento* (praktik
 
 ## § 27 — [ADJEKTIVO QUALIFIKANTA](../chapitri/adjektivo-qualifikanta.md)
 
-Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma komprenebla, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
+Che omna linguo, en la parolado sorgata, on selektas la maxim plezanta ordino dil vorti. Ma kompreneble, en familiara diskurso o konverso, on agos tote senjene pri la plaso dil adjektivo (o participo) qualifikanta.
 
 ## § 55 — [ADVERBI](../chapitri/adverbi.md)
 

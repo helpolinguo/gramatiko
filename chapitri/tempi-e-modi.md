@@ -103,7 +103,7 @@ Ni do uzez la tri tempi (*a*, *i*, *o*) dil modi Idala, kande l'okaziono postula
 
 Ma en : **la viro vidis cigno natanta sur la lago;** nur la formo adjektivala devas uzesar, pro ke la koncernato (cigno) ne esas subjekto. Se, en ica exemplo, ni dicus : **natante** (sur la lago), la senco esus tote altra, nam lore la frazo equivalus : *la viro vidis cigno, dum ke il* (la viro) *natis sur la* *lago*. Por ica lasta senco esus plu bona dicar : **natanta o** **natante sur la lago, la viro vidis cigno.**
 
-Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenananta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
+Se on volas indikar nedubeble la relato dil fakto cirkonstancala kun la fakto precipua, on devas uzar konvenanta prepoziciono; komparez : **il arivis ne avertinte me a :** **il arivis sen avertir me.**
 
 On darfas uzar la aranjo nomizata *absoluta participo*, to esas propoziciono incidenta, di qua la verbo esas participo (adverba) e di qua la subjekto ne esas parto di la chefa propoziciono. Ex. : **la enemiki fuginte, ni transiris la ponto.** Ma on devas ne tro uzar ta frazoformo, quankam ol esas utila e mem necesa en ula kazi, nome en la stilo matematikala e judiciala : **donite un rekto ed un punto; audite la** **testi.**
 

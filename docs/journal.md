@@ -8404,3 +8404,13 @@ the doubtful letters enlarged five times.
   transliteration (« Kharkov », « Dniepr », « Khabarovsk ») writes
   « Voronej »; no spelling « Voronef » is known to me. Ruled corrected:
   `\VUcorrige{Voronef}{Voronej}`.
+* **Folio 31, « La sufixe -er ed -est »** -- in an Englishman's remark the
+  book gives in Ido; « -e » makes an adverb, and the same remark says « ta
+  sufixi » two lines on. Ruled corrected: `\VUcorrige{sufixe}{sufixi}`.
+* **The five certain misreadings, corrected in the transcription**, each
+  leaf with its note: folio 30 « Ma kompreneble » (the adverb, read
+  « komprenebla » as at folios 17 and 95 before it), 32 « suficas
+  komplete » (« sufikas »), 86 « suficas por sugestar lu » (« sufias »),
+  113 « konve- / nanta » (« konvena- / nanta », a syllable doubled
+  across the line), 157 the italic « agez por ke ni enirez » (« ayez »,
+  its g taken for a y; enlarged five times). Folio 163 waits on the book.
