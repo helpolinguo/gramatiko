@@ -8414,3 +8414,6 @@ the doubtful letters enlarged five times.
   113 « konve- / nanta » (« konvena- / nanta », a syllable doubled
   across the line), 157 the italic « agez por ke ni enirez » (« ayez »,
   its g taken for a y; enlarged five times). Folio 163 waits on the book.
+* **Folio 43, note (2), « nederminita »** -- a syllable dropped; the book
+  writes « nedeterminita » 21 times. Ruled corrected:
+  `\VUcorrige{nederminita}{nedeterminita}`.

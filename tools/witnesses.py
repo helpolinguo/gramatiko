@@ -443,6 +443,8 @@ T = [
   'uzar konve\\cc\nnanta', 1),
  ('misreading: folio 157, « agez por ke ni enirez »', 'content/20-part2.tex',
   '\\textit{agez por ke ni enirez.}', 1),
+ ('ruling: folio 43, « nedeterminita »', 'content/10-part1.tex',
+  '\\VUcorrige{nederminita}{nedeterminita}', 1),
  # Folios 53 to 207: THE UNCLOSED BRACKETS, checked against the page
  # (docs/journal.md, « Unclosed brackets checked against the page »):
  # twelve faults of the print closed where the commissioner ruled, and
