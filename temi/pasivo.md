@@ -4,7 +4,7 @@
 
 La bloki dil *Kompleta Gramatiko Detaloza* (L. de Beaufront, 1925) qui traktas ica temo, quale li esas imprimita. La texto esas dil libro; la selekto dil termini serchata esas laboro dil sito.
 
-Termini serchata : `\bpasiv` — 41 bloki.
+Termini serchata : `\bpasiv`, `\bam[ai]ta\b`, `\bfin[ai]ta\b` — 63 bloki.
 
 Transskribita de https://ido.help/gramatiko/
 
@@ -29,6 +29,20 @@ Pluse, quale on devus tradukar D. *Ich habe geschlafen,* *Wir haben uns gefreut,
 ## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 57 (sen numero en la libro)
 
 Fine, kad on inventos plu bona, plu internaciona e min artificala konjugo, kam esas la nuna? Me dubas. La konjugo propozita en no 22 semblas nulkaze esar facila, precipue en la pasivo. Ni videz nur quanta sufixi esas por ol necesa : *-as, -avas, -iras, -it, -avit, -irit, -olas, avolas, -irolas,* do triople multa kam en nuna Ido! Mem se ta sufixi igus omna nuna analizala verbformi superflua, la konjugo esus malgre to min facila kam la nuna. *Amesavolas* o *amesirolas* ne esas plu simpla kam : *esos amita* o *esos amota*. E quala longa rubandatra vorti! *Amesavolas* ed *amesirolas* ankore konvenas, ma ne plus la vorti : *diminutesavolas, kalumniesavolas* o mem *familiarigesirolas*. On sentas justa angoro en pronuncar tala longaji! (1).
+
+## [KONJUGO-SISTEMO DI IDO](../chapitri/konjugo-sistemo-di-ido.md) — bloko 60 (sen numero en la libro)
+
+> (2) Kad, en la Germana, *fiel* e *fiele,* *fällt* e *fielt,* *werde* e *würde,* *waren* e *wären,* *sprecht* e *spricht* e. c., diferas inter su, por la orelo, plu forte kam *amas, amis, amos, amus, amez* o *amar, amir, amor?*
+>
+> Kad, en l'Angla, *drink, drank, drunk* — *ring, rang, rung* — *sing,* *sang, sung* diferas per altro kam per vokalo, o kad la difero audesas plu bone kam en *esanta, esinta, esonta?*
+>
+> Kad, en la Franca, e por l'orelo, *fais* e *fis,* *lus* e *lis,* *marcha,* *marchait, marché, serai* e *serais* e. c. diferas plu dicerneble kam *esus, esez* o *amita, amata?*
+>
+> Kad, en la Latina, olim internaciona ed uzita, parolita dal maxim diversa nacioni, on ne dicernis e nun ankore ne dicernas aude *leges* de *legis, audiunt* de *audiant, audies* de *audias, sunt* de *sint, erant* de *erunt, fueras* de *fueris, ames* de *amas, amabas* de *amabis* e. c.? Kad on plendis o plendas pro ke li diferas inter su nur per un sola vokalo quale *amos, amus* o *aminte, amante* en Ido?
+>
+> Se en linguo patriala, plu o min neglijata dal nacionani, pri la pronuncado, on dicernas e komprenas vorti o verbal formi diferanta nur per un vokalo, pro quo on ne atingus sama rezultajo en Ido, linguo stranjera a l'uzanti e kom tala plu atence pronuncata?
+>
+> Cetere, ka nia renkontri e kongresi ne sat konvinkive respondis?
 
 ## [PREFIXI TEKNIKALA](../chapitri/prefixi-teknikala.md) — bloko 2 (sen numero en la libro)
 
@@ -88,6 +102,10 @@ Konseque ol uzesas por formacar substantivi qui expresas *pasiva stando*, sen ir
 >
 > La Komitato dil Delegitaro quik adoptis la propozita radiko **es** por **esar** e la uzo supere expozita. On lektas lo yena, pag. 24 di *Compte Rendu des Travaux du Comité* : « On varme aprobis la identigo dil sufixo **ec** al radiko dil verbo *esti* (*esar*), e la logikal klareso qua rezultas de olu por la verbi dil tipo **utilesar** e la korespondanta substantivo (**utileso**). »
 
+## [SUFIXI](../chapitri/sufixi.md) — bloko 182 (sen numero en la libro)
+
+**-ind-**. — Ta sufixo esis riestablisata dal Komitato ipsa dil *Delegitaro* (2). Ol juntesas a verbal radiki kun la senco : « *qua meritas esar ...ata* » : **aminda, estiminda, kredinda**, **respektinda** = *qua meritas esar amata, estimata, kredata, respektata.*
+
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 186 (sen numero en la libro)
 
 Remarkez bone, ke **em**, **er**, **iv** (videz ica) havas senco aktiva, ma **ebl**, **end**, **ind** senco pasiva. Do la tri lasta ne darfas aplikesar a verbi netransitiva. Ma, se la verbo esas mixita (trans. e netrans. : *variar*, *chanjar*) ol recevas ebl o iv segun l'ideo expresenda : *variiva* o *variebla*; *chanjiva* o *chanjebla* : ta formo esas variiva o variebla; mea sentimenti esas nun tote nechanjiva o chanjebla.
@@ -110,6 +128,10 @@ La transitivi (qui povas havar « objekto » o komplemento direta) posedas d
 
 > (1) En gramatiko e pri verbi, la *voco* esas l'ensemblo dil formi indikanta, kad la subjekto facas (voco aktiva) o subisas (voco pasiva), la ago expresata dal verbo.
 
+> (4) Pri **s** en *as, is, os, us* videz la 6-ma apendico : « Verbal rolo di **s** en la helpolinguo. »
+>
+> « L'akademio repulsis chanjar la tri tempi di l'indikativo : e ton lu facis bone. En nia konjugo la regulozeso dil tri vokali *amas*, *amis*, *amos* esas preferinda kam ula naturala formi (internaciona ne existas) pro ke per ta unika regulo on lernas anke la tri tempi di la cetera modi : *amar, amir, amor; amanta, aminta, amonta; amata,* *amita, amota*... Ta formi esas komoda e mem necesa. Pri la pasinta infinitivo *amir* cadie on ne plus dubas; pri la futura formi *amor*, *amonta, amota* on semblas ankore havar dubi, ma tote neyuste. Se me dicas : *Me konjektas ke me vidos il* (t. e. en futuro), lore esas postulo di la logiko, ke on povez dicar : *Me konjektas vidor il*, por expresar futuro kontraste kun la prezento : *vidar il.* — Se me dicas: « *En la publikigota artiklo mencionez to* », me indikas, ke on certe publikigos artiklo, ed esas mala helpilo dicar, quale plura vivanta lingui : *la publikigenda artiklo*, nam ne traktesas artiklo qua *devas* esar publikigata, ma ula qua *esos* publikigata. Esus regretinda kulpo imitar, sub pretexto di internacioneso, caregarde la nacionala lingui, qui ne havas tala formo, e koaktar ni dicar ulo altra kam ni pensas, ed expektar ke l'audanto divinos quon ni vizas : vere plu importanta kam l'internacioneso (propre dicite hike nur la nacionaleso) esas furnisar per nia linguo a la homi qui pensas logikale *ula instrumento apta expresar lia idei klare e precize.* E ton nia konjugo kun lua tri tempi facas admirinde. Ni do konservez lua sistemo ». — (P. de Janko, *Progreso*, *IV*, aprilo, 1911.)
+
 ## § 42 — [VERBO](../chapitri/verbo.md)
 
 On darfas formacar altra tempi sekundara, sive en l'aktivo, sive en la pasivo (quan ni vidos sube) per la kombino dil verbo **esar** kun la cetera participi : **il esis lektanta; me** **esis departonta** (2); **il ne esas mortinta** (3).
@@ -118,7 +140,17 @@ On darfas formacar altra tempi sekundara, sive en l'aktivo, sive en la pasivo (q
 
 43. — La *participi pasiva* esas formacata per la sequanta sufixi, a qui on adjuntas la dezinenco (*-a*) dil adjektivi :
 
+**-at** por la participo prezenta : **am-at-a** (qua esas amata).
+
+**-it** por la participo pasinta : **am-it-a** (qua esis amata).
+
+**-ot** por la participo futura : **am-ot-a** (qua esos amata).
+
 La *voco pasiva* formacas lua chefa tempi per la verbo **esar** sequata nemediate dal prezenta participo pasiva. Tale on obtenas la yena tempi e modi :
+
+*Indikativo prezenta* : **me esas amata** (on amas me).
+
+*Indikativo pasinta* : **me esis amata** (1) (on amis me).
 
 > (1) La *perfekto* propre dicata (qua expresas *nuna stando* rezultanta de ago tote pasinta) logike tradukesas per : **me esas amita** (olim).— L'exempli : **Il ne esas mortinta; nun ni esas arivinta** di la noto 3-ma, pag. 48, korespondas, en la voco aktiva, a **me esas amita** di la voco pasiva. En ta omna exempli, l'uzo dil *perfekto* expresas *nuna* *stando* pro ago *facita* dal subjekto o *subisita* da olu.
 >
@@ -126,17 +158,53 @@ La *voco pasiva* formacas lua chefa tempi per la verbo **esar** sequata nemediat
 >
 > « Por savar, kande vu hezitas, *qua tempo devas uzesar en la pasivo,* *tradukez per l'aktivo.* Kad on arestas e kondamnas nun persono? Se yes, lu esas *arestato, kondamnato.* Se ne, se on ja arestis o kondamnis lu, on devas uzar la pasinto : *arestito, kondamnito;* ne importas kad l'efekto di la ago ankore duras o ne. Mem liberigita, l'arestito restos arestito; mem indulgita, la kondamnito restos kondamnito (t. e. ulu, quan on kondamnis ultempe). Per ta facila procedo (qua divenas balde mashinala ed instintala per kustumo) *on ne povas erorar.* « La pordo esas klozata » (on klozas ol nun); « la pordo esas klozita » (ol esas nun en la stando qua rezultas de ke on *klozis* olu). — Du participi preske sempre postulas la sama tempo : *konocata* devas generale esar en la prezento, nam : « Me esas konocata » signifikas : « on konocas me » (same *reputata*, konsiderata, e. c.). — Kontraste, *fatigita, konvinkita* devas generale esar en la pasinto. Nam, kande on dicas : me esas fatigita, konvinkita, la efekto ne esas *nun* produktata, ma *ja* produktita. « Me fatigesis promenante e nun me esas fatigita. » — « Me konvinkesis da omno, quon me audis o vidis, pro to me ne plus dubas; me esas konvinkita » (segun *Progreso*, III, 396.)
 
+*Indikativo futura* : **me esos amata** (on amos me).
+
+*Kondicionalo prezenta* : **me esus amata** (on amus me).
+
+*Volitivo prezenta* : **esez amata** (on amez vu).
+
+*Infinitivo prezenta* : **esar amata.**
+
+*Infinitivo pasinta* : **esir amata.**
+
+*Infinitivo futura* : **esor amata.**
+
 L'*antea tempi* dil voco pasiva esas formacata per la sama helpo-verbo (esar) sequata dal *pasinta* participo pasiva :
+
+*Antea pasinto* : **me esis amita** (on amabis me).
+
+*Antea futuro* : **me esos amita** (on amabos me).
+
+*Antea kondicionalo* : **me esus amita** (on amabus me).
+
+*Antea volitivo* : (to) **esez finita** (on finabez to) (1).
 
 > (1) Ultre lia funciono en la konjugo, la participi (aktiva o pasiva) pleas la rolo di adjektivi, sive kom epiteto : *vazo ruptita,* sive kom atributo : *il esas erudita.* Li anke povas formacar substantivi : *la mortanto, la vivanti.* Fine per **-e** li povas divenar adverbi : *mortante il dicis. Sendez omno afrankite.*
 >
 > Irgu qua examenis sen prejudiko nia sis participi, en lia funcioni diversa, povas nur gratular ni havar per li, e sen kompliko, richeso tante utila por la facila e justa expresado dil pensi.
+
+**me esabis amata** (antea pasinto).  
+**me esabos amata** (antea futuro).  
+**me esabus amata** (antea kondicionalo).  
+(to) **esabez finita** (pos du hori; — antea volitivo).
 
 Tale la tota konjugo pasiva postulas nur un sola participo (*-ata*), quo esas plu simpla e ne min preciza.
 
 ## § 44 — [VERBO](../chapitri/verbo.md)
 
 44. — On povas obtenar por la voco pasiva *sintezal* (exakte : *kunjuntal*) formi plu kurta, kunjuntante, por abreviar, la verbal radiko e la verbo **esar** :
+
+**amesar** = (*am*(*at*)*esar*) esar amata.  
+**amesir** = (*am*(*at*)*esir*) esir amata.  
+**amesor** = (*am*(*at*)*esor*) esor amata.  
+me **amesas** = (*am*(*at*)*esas*) me esas amata.  
+me **amesis** = (*am*(*at*)*esis*) me esis amata.  
+me **amesos** = (*am*(*at*)*esos*) me esos amata.  
+me **amesus** = (*am*(*at*)*esus*) me esus amata.  
+**amesez** = (*am*(*at*)*esez*) esez amata (3).
+
+> (3) La lerno dil regulo : *amesar* = *esar amata* ne esas jenanta; tote kontree, ta formi esas vere tre komoda. (E. Ferrand, *Progreso*, IV, 210.) Til nun (aprilo 1911) nulu plendis pri reala dusenceso di *ameso* e simila vorti. (*Progreso*, IV, 90.)
 
 On darfas unionar al verbal radiko (en pasivo) mem la tempi **esabis, esabos, esabus, esabez.** Ma ta uniono o kun-junto esas deskonsilata por radiki *plursilaba*, pro ke lore la vorto divenas longa ed ofte min klara kam en analizal formo. Exemple : **interpretesabus** o mem **destruktesabus**, kelke longa, ne havas la klareso di : **esabus interpretata, esabus** **destruktata.**
 
@@ -161,6 +229,10 @@ Konseque, esas *netransitiva* en Ido nur la verbi qui logike, nature, quale **na
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 7 (sen numero en la libro)
 
 *La participo,* en la kompozita tempi dil verbo (aktiva o pasiva), sempre devas sequar la helpanto *esar,* e darfas separesar de olu nur da adverbo relanta la verbo : **Ni esas** **arivinta de du hori,** e ne : *ni esas de du hori arivinta.* — **El esas tre amata da omni,** e ne : *el esas da omni tre amata.* — **Ta soldato esis grave vundata.**
+
+## [VORTORDINO](../chapitri/vortordino.md) — bloko 9 (sen numero en la libro)
+
+**Me recevis letro skribita en linguo ne konocata da me,** e ne : *me recevis letro en da me ne konocata linguo,* e mem mine : *me recevis en da me ne konocata skribita letro.* — **El esas laudata ed amata da ti omna qui prizas la beleso** **ed afableso,** e ne : *el esas da ti omna qui prizas la beleso* *ed afableso amata e laudata.* — **Ta urbo esas abunde provizita ye omna kozi utila por la vivo,** e ne : *ta urbo esas ye* *omna por la vivo utila kozi abunde provizita.* — **La mastro,** **ebria de furio, bastonagis l'asno ne volanta avancar,** e ne : *la de furio ebria mastro bastonagis la avancar ne volanta* *asno.* — **Ni refutis omna objecioni prizentita da nekompetenta personi ed ofte genitita da nesuficanta konoco di nia** **linguo,** e ne : *ni refutis omna da nekompetenta personi* *prizentita ed ofte da nesuficanta konoco di nia linguo genitita objecioni.* — **Tablo kovrita per ancien reda tapiso makulizita,** e ne : *tablo per ancien reda makulizita tapiso* *kovrita.* — **Me propagas la linguo helpanta Ido, konstruktita** **sur logikal principi e sencese developata per ciencal diskutado,** e ne : *me propagas la helpanta, sur logikal principi* *konstruktita e per ciencal diskutado sencese developata linguo* *Ido.* — **La linguo helpanta esas l'inventuro maxim utila por** **la developo di l'internaciona relati e maxim fekunda de** **grava konsequi por la profito di la homaro futura,** e ne : *la helpanta linguo esas la por la developo di l'internaciona* *relati maxim utila e por la profito di la futura homaro de* *grava konsequi maxim fekunda inventuro.* — **Vu esas nejusta segun mea opiniono,** e ne : *vu esas segun mea opiniono* *nejusta* (1).
 
 ## [VORTORDINO](../chapitri/vortordino.md) — bloko 10 (sen numero en la libro)
 

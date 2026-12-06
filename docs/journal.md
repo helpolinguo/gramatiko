@@ -4713,7 +4713,9 @@ of folio 50 cannot be in `temi/pasivo.md` either. Not corrected here: how a
 table with braces and groups becomes Markdown is a decision of its own,
 and it wants its own change. [Made: « The Markdown carries what the book
 sets apart ». The passive tables are in `gramatiko.md` now, and still not
-in `temi/pasivo.md`: they do not say « pasiv- », which is its term.]
+in `temi/pasivo.md`: they do not say « pasiv- », which is its term.
+[In it since 6 December 2026, its terms the forms « amata », « amita »,
+« finita » besides: « The passive's own forms ».]]
 
 ---
 
@@ -7685,7 +7687,8 @@ among them); `temi/kondicionalo.md` 21 -> 22 blocks, folio 50's « me
 esabus amata (antea kondicionalo) »; `temi/` 171,970 -> 172,012 bytes;
 its unnumbered blocks 723 -> 736, 249,819 -> 247,486 characters, GRADI
 KOMPARALA's now numbered. `temi/pasivo.md` does not gain the passive
-tables: they do not say « pasiv- », its one term. `afixi/`, `index.html`,
+tables: they do not say « pasiv- », its one term. [It has since: « The
+passive's own forms ».] `afixi/`, `index.html`,
 `gramatiko.pdf` and `tools/hbox.txt` unchanged; the checks as on `main` [1 to 7; 8 to 12 raise without the scan].
 Four witnesses, 244 -> 248.
 
@@ -8266,3 +8269,43 @@ and its rule in `build.mk`. README names mathdesign and `pltotf` among
 what the build needs. `tools/hbox.txt`: the same boxes, two of them
 three lines further down for leaf 100's note. The checks: 1 to 7 as on
 `main`; 8 to 12 raise without the scan.
+
+## The passive's own forms
+
+6 December 2026. **`temi/pasivo.md` LACKED THE PASSIVE ITSELF.** Its one
+term was `\bpasiv`, a word opening on « pasiv- », and it found 41 blocks:
+every place the book NAMES the passive. Folio 50, where the book SETS IT
+OUT -- « *Indikativo prezenta* : **me esas amata** (on amas me). », the
+same down to « *Antea volitivo* : (to) **esez finita** », and the
+« **me esabis amata** » of the antea tempi -- names it once, in the
+sentence that introduces the antea tempi (« …dil voco pasiva… »), and
+that sentence was the only one of them in the file. Recorded twice in
+this journal as a consequence of the term (« Exponents in the Markdown,
+and what the Markdown leaves out », « The Markdown carries what the
+book sets apart »), and put to the
+commissioner, the search terms being the one editorial act of `temi/`.
+
+Two options were put: keep `\bpasiv` alone, or add the forms of the
+book's own model verbs, *amar* and *finar*. Tried first over `chapitri/`
+without writing anything: `\b(am|fin)(ata|ita)\b` added 22 blocks, every
+one quoting a passive form. **Ruled: the forms added.** Written
+`\bpasiv|\bam[ai]ta\b|\bfin[ai]ta\b`: the file prints its terms by
+splitting the pattern on « | », and `(am|fin)(ata|ita)` would have come
+out in four pieces. The same four words are matched.
+
+The 22, each read: 19 in VERBO -- the three participles « **am-at-a**
+(qua esas amata) », « am-it-a », « am-ot-a »; the passive's eight simple
+tenses and moods and its four antea tempi; « **me esabis amata** »;
+« **amesar** = … esar amata » and its note (3); and its note (4), whose
+second paragraph lists « *amar, amir, amor; amanta…; amata, amita,
+amota* », the forms one rule teaches, active and passive. Then
+KONJUGO-SISTEMO DI IDO's note (2), which sets « *amita, amata* » against
+the German forms; SUFIXI's **-ind-**, « *qua meritas esar amata* »; and
+VORTORDINO's block of examples, « **El esas laudata ed amata da ti
+omna…** ». Not one of the 41 went out.
+
+What moved: `temi/pasivo.md` 41 -> 63 blocks, 22,614 -> 29,648 bytes;
+`temi/index.md` its line; `temi/` 172,011 -> 179,045 bytes. The other
+eight topics, the index's unnumbered figure (247,486 characters),
+`gramatiko.md`, `chapitri/`, `afixi/`, `index.html` and the PDF
+unchanged. README's table, 41 -> 63. One witness, the term, 267 -> 268.

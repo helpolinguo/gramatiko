@@ -99,7 +99,7 @@ so a reader can see what was searched for and judge it.
 
 | topic | blocks | | topic | blocks |
 | --- | ---: | --- | --- | ---: |
-| akuzativo (the `-n` ending) | 47 | | pasivo | 41 |
+| akuzativo (the `-n` ending) | 47 | | pasivo | 63 |
 | subjekto | 41 | | kondicionalo | 22 |
 | komplemento | 53 | | imperativo | 10 |
 | participo | 47 | | negado | 10 |
@@ -198,7 +198,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **267** witnesses.
+It exits non-zero if any fix has gone missing. It checks **268** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**

@@ -410,6 +410,10 @@ T = [
   'per duacent \\VUcorrige{a}{e} quaradek e sis}', 1),
  ('typo: folio 98, « micentope (kinadekope) », fifty', 'content/10-part1.tex',
   '(\\VUcorrige{dek e kinope}{kinadekope})', 1),
+ # temi/pasivo.md: the passive's own forms, ruled in as search terms
+ # (docs/journal.md, « The passive's own forms »).
+ ('temi: pasivo searches the forms of amar and finar too', 'tools/temi.py',
+  "r'\\bpasiv|\\bam[ai]ta\\b|\\bfin[ai]ta\\b'", 1),
  # Folio 96: « = 3,14159... » opened its line on nothing; ruled « π ».
  ('ruling: folio 96, « π = 3,14159... »', 'content/10-part1.tex',
   '\\VUcorrige{}{π} = 3,14159...', 1),

@@ -20,7 +20,7 @@ Ca temi ne havas propra chapitro : lia paragrafi dis-esas en la libro. Singla do
 | Komplemento | 53 | [komplemento.md](komplemento.md) |
 | Participo | 47 | [participo.md](participo.md) |
 | Infinitivo | 35 | [infinitivo.md](infinitivo.md) |
-| Pasivo | 41 | [pasivo.md](pasivo.md) |
+| Pasivo | 63 | [pasivo.md](pasivo.md) |
 | Kondicionalo | 22 | [kondicionalo.md](kondicionalo.md) |
 | Imperativo | 10 | [imperativo.md](imperativo.md) |
 | Negado | 10 | [negado.md](negado.md) |
