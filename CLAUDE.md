@@ -98,7 +98,11 @@ the page's image: they accuse folios 29, 79, 161 and 171, and their
 figures are not the ones above -- `verify` says NOT CHECKED. [`scan/cache`
 is in the repository since 6 December 2026, so a container has it: there,
 say « 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
-figures », as `verify` does.] And check 4
+figures », as `verify` does. And check 12 accuses folios 35 and 48
+besides, whose left edges `_core_x0()` measures on the page's image: the
+container that wrote « 29, 79, 161 and 171 » held five leaves of the scan,
+39 and 52 among them; one with none gives check 12 five failures, not three.
+See the journal, « Why the rule is not found ».] And check 4
 speaks once, at folio 174's « sen / fingro », a false alarm: the note
 sets « sen fingro » against « senfingro » (README.md, under the checks).
 
@@ -109,7 +113,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 403 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 404 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

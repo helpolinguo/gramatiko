@@ -188,7 +188,130 @@ def ordinate(leaf, verbose=False):
     return (o, suspect)
 
 
+# --- why a rule is not found, 7 December 2026 ------------------------
+#
+# « RULE NOT FOUND » SAID NOTHING OF WHICH TEST FAILED. On the Mac's whole
+# scan, find_rule returns None on sixteen leaves, 47 and 143 to 199, all
+# rectos (the docstring above records five earlier causes, each found by
+# looking). Leaf 199's rule, 212 px, was found here once: the
+# comment on RULE_LENGTH says so, and folio 195's 107.74 mm came from it.
+# The code has not changed since (the passage into English renamed, the
+# AST proved the same), and the cache shows the text column's left edge
+# right on all sixteen. The photographed spreads show a rule on every one of
+# them. What is left is the scan's pixels, which are not in the container, so
+# the reason has to be printed where the pages are.
+#
+# why() measures every row whose margin window starts a stroke, as
+# find_rule does, and prints the rows that look like a rule: ink near the
+# margin, little ink in the rest of the column. For each run of such rows
+# it gives each of find_rule's tests and the verdict:
+#   n       the continuous run from the margin, after the 7 px closing;
+#   ink     the dark pixels in the rule's 280 px, whether continuous or not;
+#   n@200   the run at a laxer darkness (norm < 200), for a pale stroke;
+#   union   the run over the rows of the cluster OR-ed, for a stroke the
+#           deskew left one row higher at one end than the other;
+#   rest, rest_of  the remainder tests.
+# It repeats find_rule's tests rather than sharing them: the detector does
+# not move until the scan shows what to move. It calls find_rule as well
+# and says if the two disagree. On 189 stand-in leaves made from the
+# photographed spreads (not the scan) they agree on every one.
+#
+#     python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 \
+#                                 177 179 187 189 191 199
+
+def why(leaf):
+    """Print the rule-like rows of a leaf and the test each one fails."""
+    norm, gm, ang = PG.prepared_img(leaf)
+    H, W = norm.shape
+    raw = (norm < 185).astype(np.uint8)
+    dark = cv2.morphologyEx(raw, cv2.MORPH_CLOSE, np.ones((1, 7), np.uint8))
+    lax = cv2.morphologyEx((norm < 200).astype(np.uint8), cv2.MORPH_CLOSE,
+                           np.ones((1, 7), np.uint8))
+    gm2, span = PG.text_region(gm)
+    if span is None:
+        print('  no text column (text_region): find_rule gives up here')
+        return
+    x0 = span[0]
+    print('  skew %.2f deg, column %d-%d px, image %dx%d'
+          % (ang, span[0], span[1], W, H))
+
+    def run(row, s):
+        k = 0
+        while s + k < W and row[s + k]:
+            k += 1
+        return k
+
+    rows = []
+    for y in range(int(0.10 * H), int(0.95 * H)):
+        line = dark[y]
+        nz = np.nonzero(line[max(0, x0 - 15):x0 + 40])[0]
+        if nz.size == 0:
+            continue
+        s = max(0, x0 - 15) + int(nz[0])
+        ink = int(raw[y, s:s + 280].sum())
+        n = run(line, s)
+        tail = line[s + 310:max(s + 310, span[1] - 25)]
+        # find_rule's remainder starts at s + n + 30, before s + 310 for any
+        # n it accepts: a row it could keep never fails this filter
+        if max(ink, n) < 60 or tail.sum() > 60:
+            continue                      # nothing like a rule on this row
+        t = line[s + n + 30:max(s + n + 30, span[1] - 25)]
+        rest_of = int(t.sum())
+        rest = 0
+        if rest_of:
+            d = np.diff(np.concatenate(([0], (t > 0).astype(np.int8), [0])))
+            a, b = np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]
+            rest = int((b - a).max()) if a.size else 0
+        rows.append((y, s, n, ink, run(lax[y], s), rest, rest_of))
+    if not rows:
+        print('  no row with 60 dark px in the rule\'s place and a clean '
+              'column: the stroke is paler than norm < 185 throughout')
+    clusters = []
+    for r in rows:
+        if clusters and r[0] - clusters[-1][-1][0] <= 2:
+            clusters[-1].append(r)
+        else:
+            clusters.append([r])
+    chosen = None
+    for c in clusters:
+        y0, y1 = c[0][0], c[-1][0]
+        best = max(c, key=lambda r: r[2])
+        s = best[1]
+        union = run(dark[max(0, y0 - 1):y1 + 2].max(axis=0), s)
+        verdict = []
+        if not (195 <= best[2] <= 260):
+            verdict.append('length %d not in 195-260' % best[2])
+        if best[5] > 12 or best[6] > 30:
+            verdict.append('remainder %d/%d over 12/30' % (best[5], best[6]))
+        ok = [r for r in c if 195 <= r[2] <= 260 and r[5] <= 12 and r[6] <= 30]
+        if ok:
+            cand = min(ok, key=lambda r: abs(r[2] - 213))
+            if chosen is None or abs(cand[2] - 213) < abs(chosen[1] - 213):
+                chosen = (cand[0], cand[2])
+        # a line of text near the margin is short and has ink further on: shown
+        # only what could be a rule, long by one measure or alone on its row
+        if not ok and max(best[2], best[4], union) < 80 and \
+                not (best[3] >= 80 and best[6] <= 10):
+            continue
+        print('  y %4d-%-4d from x %4d (margin %+d): n %3d, ink %3d, n@200 %3d, '
+              'union %3d, rest %2d/%3d -> %s'
+              % (y0, y1, s, s - x0, best[2], best[3], best[4], union,
+                 best[5], best[6], 'PASSES' if ok else '; '.join(verdict)))
+    f = find_rule(leaf)
+    if (f is None) != (chosen is None) or (f and chosen and f[0] != chosen[0]):
+        print('  *** why() and find_rule disagree: %s against %s ***'
+              % (chosen, f))
+    else:
+        print('  find_rule: %s' % ('rule at y %d, %d px' % f if f else
+                                   'rule not found'))
+
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['--why']:
+        for a in sys.argv[2:]:
+            print('leaf %d (folio %d):' % (int(a), int(a) - 4))
+            why(int(a))
+        sys.exit(0)
     for a in sys.argv[1:]:
         n = int(a)
         print('leaf %d (folio %d):' % (n, n - 4))

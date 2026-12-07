@@ -28,7 +28,9 @@ This runs them all and COMPARES; it exits non-zero on any difference.
      and not the pages, 9 to 12 run and 8 raises: they are NOT held to the
      figures either -- checks 10 and 12 look for a fold or a speck in the
      margin on the page's image, and without it accuse what they would set
-     aside (folios 29, 79, 161 and 171).
+     aside (folios 29, 79, 161 and 171) [and check 12 folios 35 and 48
+     besides, whose left edges _core_x0() measures on the image: the
+     container that counted four held leaves 39 and 52 -- 7 December 2026].
 
 The interpreters: $PYTHON (python3) for the tools, $CHECKS_PYTHON for
 tools/checks.py, which needs OpenCV (cv2) even for checks 1 to 7 -- an
