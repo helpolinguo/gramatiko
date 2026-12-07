@@ -65,7 +65,9 @@ def gaps():
             pairs = C._pair_lines(pg, fl, cl)
             if pairs is None:
                 continue
-            order = C._page_order(pg, lg, cl[c0:])
+            # (y0, y1) bands, as _page_order reads them: the band dicts
+            # raised KeyError on a page with an absolute line.
+            order = C._page_order(pg, lg, [(l['y0'], l['y1']) for l in cl[c0:]])
             note = np.array([bool(order[c - c0].get('note')) for _, c in pairs])
             body = ~note
             d = np.array([cl[c]['y0'] - fl[a]['y0'] for a, c in pairs], float)

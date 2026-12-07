@@ -69,7 +69,14 @@ figure that moves without a reason is a defect, not a detail:
   7.88 pt, eight carded note blocks to their own and folio 119's body to
   10.45 pt: the worst is 13.5 px (1.14 mm), folio 32, and no page's note
   lines stray past 10 px, where 23 did. See the journal, « The notes'
-  leading, on the baselines »];
+  leading, on the baselines ». [Not so: the measure took a single note
+  line's median with its body's last line, and folios 12 and 172 stood
+  20 px off -- folio 12's rule cut « Angla give » -- seen on the Mac's
+  run of the whole scan that night. Check 11 now smooths the body and
+  the notes apart, six pages with one or two note lines are set on the
+  scan and the spread, and the worst is still 13.5 px, folio 32; note
+  lines past 10 px: folios 82 and 162, 12 and 13.5. See the journal,
+  « One or two note lines ».]];
 * **check 10** flags folio **136**, a false alarm: measured on the
   photographed spread on 5 December 2026, its first line is flush, as
   composed, and the detector misses the pale « = » that opens it.
@@ -102,7 +109,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 389 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 401 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

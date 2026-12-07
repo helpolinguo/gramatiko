@@ -1733,11 +1733,36 @@ def _added_line(pg, cl):
     lg = [l for l in pg['lines'] if l['text']]
     if len(cl) - c0 != len(lg):
         return None
-    order = _page_order(pg, lg, cl[c0:])
+    order = _page_order(pg, lg, [(l['y0'], l['y1']) for l in cl[c0:]])
     for k, l in enumerate(order):
         if l['text'].startswith(head):
             return k + c0
     return None
+
+
+def _note_flags(pg, raw, pairs):
+    """For each pair (facsimile line, composed band): whether the band is a
+    line of the notes. None where the composed page's bands do not count the
+    transcription's lines, and nothing tells which band is which."""
+    lg = [l for l in pg['lines'] if l['text']]
+    c0 = _folio_band(pg, raw)
+    if len(raw) - c0 != len(lg):
+        return None
+    order = _page_order(pg, lg, [(l['y0'], l['y1']) for l in raw[c0:]])
+    return [c >= c0 and bool(order[c - c0].get('note')) for _, c in pairs]
+
+
+def _runs(flags, n):
+    """(start, end) of each run of equal flags over n items; the whole of
+    them, one run, where there are no flags."""
+    if flags is None:
+        return [(0, n)]
+    out, a = [], 0
+    for k in range(1, n + 1):
+        if k == n or flags[k] != flags[a]:
+            out.append((a, k))
+            a = k
+    return out
 
 
 def check_10(pages, r, tol_px=12):
@@ -1980,7 +2005,8 @@ def check_11(pages, r, tol_px=14):
     steps between consecutive lines, with lines left alone on either side
     (_pair_lines), and refused rather than accused where too few pair. A
     line added by ruling (_ADDED_LINES) moves every line under it a leading
-    down, which is the decision and not a drift.
+    down, which is the decision and not a drift. The body and the notes are
+    smoothed each on its own (see « THE NOTES APART FROM THE BODY » below).
     """
     import numpy as np
     pdf = os.path.join(P, 'gramatiko.pdf')
@@ -2044,6 +2070,7 @@ def check_11(pages, r, tol_px=14):
         # A LINE ADDED BY RULING stands where 1925 has none, and every line
         # under it a leading lower: that is the decision, not a drift.
         lower = _added_line(pg, comp[i]['lines'])
+        notes = _note_flags(pg, comp[i]['lines'], pairs)
         fl = [fl[a] for a, _ in pairs]
         cl = [cl[c] for _, c in pairs]
         d = np.array([c['y0'] - a['y0'] - (_LEADING_PX if lower is not None
@@ -2064,6 +2091,8 @@ def check_11(pages, r, tol_px=14):
                 fl[0]['x1'] - fl[0]['x0'] < 0.25 * max(l['x1'] - l['x0'] for l in fl):
             res = res[1:]
             at = at[1:]
+            if notes is not None:
+                notes = notes[1:]
         if not len(res):
             continue
         # The top of a line depends on its ascenders: it is noisy to +/- 8 px
@@ -2071,11 +2100,26 @@ def check_11(pages, r, tol_px=14):
         # 40 lines, that noise alone crosses the tolerance. We filter it with a
         # rolling median of three lines: an offset of vertical justification
         # lasts whole lines and survives it, the ascender noise does not.
-        if len(res) >= 3:
-            smoothed = np.array([np.median(res[max(0, k - 1):k + 2])
-                             for k in range(len(res))])
-        else:
-            smoothed = res
+        #
+        # THE NOTES APART FROM THE BODY. Taken over the whole page, the median
+        # read a page's last line as the mean of two: folio 12's one note line
+        # stood 20 px over the median while the body's last line stood 20 px
+        # under it, and the page read 13 px -- its rule cut the descenders of
+        # « Angla give », and the check passed it; folio 172's, 24 px from its
+        # body, read 10.5. The note block is placed by \VUnotes, not by the
+        # body's leading: its offset is its own, and a median of three that
+        # straddles the two blocks averages one block's offset against the
+        # other's. The median is taken within each run of body lines and of
+        # note lines, where the composed page's bands count the
+        # transcription's lines (214 pages of 220 on 7 December 2026); a run
+        # of one or two lines is read as it stands. On the PDF of d1c71e3 this
+        # accuses folios 12 and 172, 20 px each, and no other page.
+        smoothed = np.empty_like(res)
+        for a, b in _runs(notes, len(res)):
+            seg = res[a:b]
+            smoothed[a:b] = ([np.median(seg[max(0, k - 1):k + 2])
+                              for k in range(len(seg))]
+                             if len(seg) >= 3 else seg)
         amp = float(np.abs(smoothed).max())
         res = smoothed
         if amp > worst:

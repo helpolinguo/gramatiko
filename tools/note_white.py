@@ -48,7 +48,12 @@ import checks as C
 
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PX2MM = 25.4 / 300.0
-COMPOSED_WHITE = 52.0      # the journal's figure, checked by this tool
+# The white \VUsautFilet (1.6 mm) lays, rule centre to first note baseline:
+# 52.5 px, measured on the composed page;
+# [since 7 December 2026 122 pages carry their own, \VUsautFiletPage, and
+# the summary said « the journal says 52 on every page » after it stopped
+# being true: the Mac's run of that day printed it under a median of 54.5].
+COMPOSED_WHITE = 52.5
 RULE_LENGTH = (195, 260)   # rule.py's window: the rule is 201 to 246 px
 
 
@@ -184,7 +189,8 @@ def survey(leaves):
                 print('  %5.0f-%-5.0f %3d %s' % (a, a + 2, n, '#' * n))
     if cv.size:
         print('composed: %d pages, median %.1f px, min %.1f, max %.1f '
-              '(the journal says %.0f on every page)'
+              '(\\VUsautFilet lays %.1f; the pages that carry '
+              '\\VUsautFiletPage, their own)'
               % (cv.size, np.median(cv), cv.min(), cv.max(), COMPOSED_WHITE))
 
 
