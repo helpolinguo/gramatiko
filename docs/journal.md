@@ -9910,7 +9910,12 @@ Set page by page:
   eight pitched pages had their white corrected for it; folio 175's rule
   was not measured.
 - **The 16 pages whose rule the Mac's tool did not find** keep 1.6 mm.
-  So do the pages within 4 px.
+  So do the pages within 4 px. [Not « did not find »: `note_white.py`
+  gives those 16 no scan figure, which is either no rule or no baseline
+  under it. Folio 183's rule is not found (`--confirm`); the other 15 are
+  not told apart. Ten of the 16 now carry the photographed spread's
+  white, and folio 175's is among them. See « The rule's white on the
+  spreads », 7 December 2026.]
 - **Folio 114's end-of-part ornament** was « estimated on » its note
   rule, 275 px under it. The rule rose; the ornament did not move, and
   is not measured here.
@@ -10006,6 +10011,8 @@ On d1c71e3:
   CLAUDE.md writes them.
 - **`note_white.py`:** 176 pages measured, composed against scan within
   3.7 px (folio 102). The same 16 pages have no rule found on the scan.
+  [No scan figure, rather: see the bracket under « The notes' leading, on
+  the baselines ».]
 - **One page lost its composed figure: folio 12.**
 
 ### FOLIO 12'S RULE CUT ITS LAST LINE
@@ -10134,4 +10141,182 @@ their own.
   `note_white.py`'s summary.
 
 **To be run on the Mac**, for the six pages:
-`python3 tools/checks.py 11` and `python3 tools/note_white.py`.
+`python3 tools/checks.py 11` and `python3 tools/note_white.py`. [Run on
+`main`, 5188441, the same night: check 11 0 failures, 14 px, folio 32;
+the five pages that have a scan figure within 0.6 px of it, folio 12 at
+63.5 against 63.5. See « The rule's white on the spreads ».]
+
+## The rule's white on the spreads, 7 December 2026
+
+### The Mac's run on `main`
+
+On 5188441, the merge of #95, the run that « One or two note lines »
+asked for:
+- **Check 11:** 0 failures. The worst drift is 14 px (1.14 mm), folio
+  32, over 220 pages, 70 of them paired with lines left alone.
+- **The transcription:** 236 pages, 9103 lines, one fewer than 9104:
+  folio 12's second `\VUblancAlinea`, taken out.
+- **`note_white.py`:** 176 pages with a scan figure. Composed against
+  scan within 3.7 px (folio 102), as before. The six pages:
+
+| folio | scan | composed | composed - scan |
+|-------|------|----------|-----------------|
+| 12    | 63.5 | 63.5     | -0.1            |
+| 121   | 63.2 | 63.5     | +0.4            |
+| 127   | 64.9 | 64.5     | -0.4            |
+| 172   | 62.1 | 61.6     | -0.5            |
+| 218   | 45.0 | 45.6     | +0.6            |
+| 165   | --   | 52.5     | --              |
+
+Folio 12's rule is found on both pages again. Its white is the scan's.
+
+The first try failed on the Mac with « No module named numpy ». The
+commands I gave left out `source ~/.venvs/gramatiko/bin/activate`. My
+fault, not the tools'.
+
+### The 16 pages with no scan figure
+
+`note_white.py` gives no scan figure for folios 43, 139, 145, 159, 161,
+163, 165, 167, 169, 171, 173, 175, 183, 185, 187 and 195. They kept the
+1.6 mm `\VUsautFilet` lays.
+
+« No scan figure » is not « no rule »: it is either no rule from
+`rule.find_rule`, or no baseline under it from the line analysis. Folio
+183's rule is not found (`--confirm`, 6 December). The other 15 are not
+told apart here, the scan's pages not being in the container.
+
+### Measured on the photographed spreads
+
+Each spread half, stretched twice to about 300 dpi:
+- **the rule:** a run of 100 to 320 px starting at the column's left
+  edge, with under 8 % of the column's width inked elsewhere on its row
+  (adaptive threshold). Its centre is the mean of its rows.
+- **the first note baseline:** the first x-height core under the rule.
+  A core is the rows where the ink profile of the left 60 % of the column
+  stands over 30 % of its 95th percentile. The baseline is the core's
+  last row.
+
+**Calibrated first, on the 173 pages that have a scan figure.** 158 give
+one reading between 35 and 95 px. Spread minus scan:
+
+| pages        | n   | median | sd  | worst from the median |
+|--------------|-----|--------|-----|-----------------------|
+| all          | 158 | -1.0   | 2.2 | 9.2 (folio 80)        |
+| left-hand    | 85  | -0.5   | 2.4 | 8.7                   |
+| right-hand   | 73  | -1.4   | 1.6 | 5.7                   |
+
+131 of the 158 are within 3 px of the median, and 149 within 5. All 16
+pages are right-hand pages, so each reading takes the right-hand
+pages' +1.4 px.
+
+**Abandoned on the way:**
+- **The longest run on the whole half** (`rulewhite.py`) took welded
+  bands for the first note. It gave 127 to 408 px on six of the 16.
+- **The bands' baselines** (Otsu over the page) weld two or three note
+  lines into one band on 8 of the 16. Calibrated, 11 of 99 pages read
+  about one note pitch too far, +23 to +35 px.
+- **The first run of more than 3 px of ink under the rule** took the
+  second note line when the first was welded to it: folio 163 at 83 px
+  for 52.
+- The x-height cores read every one of the 16. Each was then looked at,
+  the rule and the baseline marked on an enlarged crop.
+
+### The sixteen
+
+As the other 122 pages were set: where the reading stands 4 px or more
+from this build's composed white, `\VUsautFiletPage` takes it. `\VUnotes`'
+ordinate rises by as much, so the notes stay and only the rule moves.
+
+| folio | spread | +1.4 | composed | delta | set              |
+|-------|--------|------|----------|-------|------------------|
+| 43    | 52.0   | 53.4 | 52.5     | +0.9  | kept             |
+| 139   | 61.0   | 62.4 | 52.5     | +9.9  | 2.44 mm          |
+| 145   | 73.0   | 74.4 | 52.0     | +22.4 | 3.50 mm          |
+| 159   | 57.5   | 58.9 | 52.5     | +6.4  | 2.14 mm          |
+| 161   | 60.5   | 61.9 | 52.5     | +9.4  | 2.40 mm          |
+| 163   | 52.0   | 53.4 | 52.4     | +1.0  | kept             |
+| 165   | 60.0   | 61.4 | 52.5     | +8.9  | 2.35 mm          |
+| 167   | 54.0   | 55.4 | 52.7     | +2.7  | kept             |
+| 169   | 60.5   | 61.9 | 52.0     | +9.9  | 2.44 mm          |
+| 171   | 69.5   | 70.9 | 52.5     | +18.4 | 3.16 mm          |
+| 173   | 53.5   | 54.9 | 52.9     | +2.0  | kept             |
+| 175   | 61.0   | 62.4 | 54.5     | +7.9  | 2.27 mm          |
+| 183   | 49.5   | 50.9 | 52.5     | -1.6  | kept             |
+| 185   | 54.5   | 55.9 | 52.5     | +3.4  | kept             |
+| 187   | 62.0   | 63.4 | 52.0     | +11.4 | 2.56 mm          |
+| 195   | 60.5   | 61.9 | 52.0     | +9.9  | 2.44 mm          |
+
+Folio 175's composed white is 54.5, its notes' own pitch (8.30 pt)
+lowering the first note. The same formula holds there, from the composed
+figure.
+
+**After:**
+- The ten whites are within 0.6 px of their figures: 62.5, 74.5, 59.0,
+  62.5, 61.5, 62.0, 70.5, 62.5, 63.5, 62.0.
+- No first note line moves. Folios 139, 145, 159, 161 and 165 read 968,
+  796, 1003, 973 and 1920 px before and after.
+- `align_notes` reads the eight of them it measures within 0.1 px, as
+  before. It leaves folio 165 alone (one note line) and 195 (below).
+- **Above the rule**, from the body's last baseline to the rule's centre,
+  composed against spread:
+
+| folio | composed | spread |
+|-------|----------|--------|
+| 139   | 47.9     | 52.0   |
+| 145   | 71.3     | 69.0   |
+| 159   | 45.0     | 47.5   |
+| 161   | 53.2     | 53.5   |
+| 169   | 49.9     | 52.5   |
+| 171   | 54.3     | 54.5   |
+| 175   | 53.5     | 57.0   |
+| 187   | 52.5     | 56.0   |
+
+The nearest rule stands 45 px under its body's baseline (folio 159).
+Folio 165's last line, « exemple. », is too short for the spread's
+profile.
+
+### Folio 195: its notes stood 8 px high
+
+Its rule raised, folio 195 read 43.6 px above the rule against the
+spread's 54.5. The rule was right; the notes were not.
+
+Neither tool had measured them. Check 11 and `align_notes` both set the
+page aside for the slip of its title (« Checks 8 to 12 against the
+scan »). On the scan's cache the counts agree, 18 body lines and 19 note
+lines on both sides. Composed top minus scan top:
+- the last eight body lines: +94 to +96;
+- the nineteen note lines: +87/+88, or +80/+81 on the lines whose scan
+  band reaches no ascender;
+- the step from the body's last line to the first note: 112 px, against
+  the scan's 120.
+
+Lowered 8 px, 106.90 -> 107.58 mm, the white kept. Then:
+- the note lines read +95/+96 (+88/+89), like the body's;
+- the step is 120 against 120;
+- above the rule, 51.6 against the spread's 54.5.
+
+### And
+
+- **The PDF** changes on those ten pages and on no other, rendered at
+  50 dpi against `main`'s.
+- **`verify`:**
+  - the produced files are identical;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as expected;
+  - 9 to 12 on the cache: 0, 2, 0 and 3 failures, as before, NOT
+    CHECKED. Check 11's worst is 14 px, folio 32.
+- **Witnesses 401 -> 403:**
+  - the ten spread whites, counted;
+  - folio 195's ordinate.
+  - Folio 165's is repointed: its rule rose, 158.06 -> 157.31 mm.
+  - The count of `\VUsautFiletPage` in part 2 goes 51 -> 61.
+
+**To be run on the Mac**, to tell the 16 apart:
+
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/rule.py 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199
+
+Then `python3 tools/note_white.py` and `python3 tools/checks.py 11`. For
+each leaf, `rule.py` gives the ordinate or « rule not found ». Where it
+finds the rule, the missing baseline is `note_white.py`'s to mend, and
+the scan can check the spread's white.
