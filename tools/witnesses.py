@@ -706,7 +706,7 @@ T = [
  ('the rule\'s white set on part 1\'s pages', 'content/10-part1.tex',
   '\\VUsautFiletPage{', 68),
  ('the rule\'s white set on part 2\'s pages', 'content/20-part2.tex',
-  '\\VUsautFiletPage{', 61),
+  '\\VUsautFiletPage{', 62),
  ('the rule\'s white set on the front matter', 'content/00-front-matter.tex',
   '\\VUsautFiletPage{', 3),
  ('folios 63, 64, 65, 90: their notes\' own pitch', 'content/10-part1.tex',
@@ -769,7 +769,7 @@ T = [
  ('folio 127: its note lowered', 'content/20-part2.tex',
   '\\VUnotes{157.48mm}{%', 1),
  ('folio 165: its note lowered', 'content/20-part2.tex',
-  '\\VUsautFiletPage{2.35mm}% spread 60.0 + 1.4 = 61.4 px, rule centre to first note baseline\n\\VUnotes{157.31mm}{%', 1),
+  '\\VUsautFiletPage{2.43mm}% scan 62.5 px, its pale rule (spread 60.0 + 1.4 = 61.4), rule centre to first note baseline\n\\VUnotes{157.23mm}{%', 1),
  ('folio 172: its note lowered', 'content/20-part2.tex',
   '\\VUnotes{155.95mm}{%', 1),
  ('folio 218: its note raised', 'content/20-part2.tex',
@@ -782,6 +782,22 @@ T = [
   '\\VUnotes{107.58mm}{%', 1),
  ('rule.py --why: which test rejects the rule', 'tools/rule.py',
   "if sys.argv[1:2] == ['--why']:", 1),
+ # Eleven of the 16 rules, paler than norm < 185 (journal, « The pale
+ # rule »): searched at rule.PALE only where the strict search finds none.
+ ('rule.py: the pale rule, where the strict search finds none', 'tools/rule.py',
+  'pale = _pale_rule(norm, dark, x0, span[1])', 1),
+ # The scan's white on the pages whose pale rule it now finds: seven set
+ # from the spread before, and folio 185 (journal, « The pale rule on the
+ # scan »).
+ ('the rule\'s white read on the scan, its pale rule, eight pages',
+  'content/20-part2.tex', 'px, its pale rule', 8),
+ ('folio 185: its own white, the scan 5.2 px over the composed',
+  'content/20-part2.tex',
+  '\\VUsautFiletPage{2.04mm}% scan 57.7 px, its pale rule, rule centre to first note baseline\n\\VUnotes{93.89mm}{%', 1),
+ ('rule.py: the pale stroke that reaches furthest, past a speck', 'tools/rule.py',
+  'i = int(np.argmax(np.where(k, b, -1)))', 1),
+ ('note_white.py: the rule centred at the darkness it was found at',
+  'tools/note_white.py', 'dark = norm < f[2]', 1),
  ('check 11: the notes smoothed apart from the body', 'tools/checks.py',
   'for a, b in _runs(notes, len(res)):', 1),
  ('check 11: which bands are notes', 'tools/checks.py',

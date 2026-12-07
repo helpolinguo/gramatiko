@@ -10252,6 +10252,13 @@ Folio 175's composed white is 54.5, its notes' own pitch (8.30 pt)
 lowering the first note. The same formula holds there, from the composed
 figure.
 
+[The scan has since read 14 of the 16, once `rule.py` found their pale
+rules. The spread plus 1.4 stands within 2.5 px of the scan on all 14,
+median +0.4. Folio 185 reads 57.7 on the scan, 5.2 px from the composed
+white where the spread read 3.4, and has its own white since. Seven of
+the ten set here took the scan's figure. See « The pale rule on the
+scan », 7 December 2026.]
+
 **After:**
 - The ten whites are within 0.6 px of their figures: 62.5, 74.5, 59.0,
   62.5, 61.5, 62.0, 70.5, 62.5, 63.5, 62.0.
@@ -10383,7 +10390,10 @@ per leaf with notes, from the photographed spreads, stretched twice.
 
 That is a hypothesis for the scan, not a finding: the photographs are
 not the scan. The detector does not move until `--why` has run where the
-pages are.
+pages are. [It ran the same evening. On the scan, five of the seven are
+so (folios 145, 161, 163, 165 and 175), and folio 167 besides; folios 187
+and 195 are pale along their whole length. See « The pale rule », 7
+December 2026.]
 
 ### And
 
@@ -10414,3 +10424,247 @@ pages are.
 
     source ~/.venvs/gramatiko/bin/activate
     python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199
+
+## The pale rule, 7 December 2026
+
+### What `--why` said on the scan
+
+The commissioner ran `python3 tools/rule.py --why` on the 16 leaves, on
+`main` (6e5b378). Each row it printed was set against the cache's bands
+and the transcription's count of note lines. **Eleven of the 16 have the
+rule, in the white between two bands:** 38 to 67 px under the band above,
+27 to 50 over the band below, alone on its row. It is missed three ways.
+
+- **A clean stroke that begins in from the margin:** leaves 149, 165, 167,
+  169 and 179 (folios 145, 161, 163, 165, 175).
+  - It begins 18 to 32 px right of the column's edge, and is 153 to 191
+    px long.
+  - Begun at the edge it would reach 204 to 218 px, the rule's 213 (leaf
+    165's at `norm < 200`).
+  - Its gutter end, on a recto, is paler than `norm < 185`. The stand-ins
+    showed this on seven folios: on the scan it holds for five of them,
+    and for folio 167 too.
+- **A stroke broken at 185 and whole at 200:** leaves 187, 189, 191 and
+  199 (folios 183, 185, 187, 195), and leaf 171 (folio 167), which also
+  begins at +28.
+  - At 185, runs of 1 to 7 px from the margin, while 164 to 199 of the
+    280 px in the rule's place are dark.
+  - At 200: 185, 211, 208, 212 and 181 px.
+  - Leaf 199's 212 px is the rule `RULE_LENGTH`'s comment says this
+    detector once found. It stood at the threshold's edge and has fallen
+    under it since. What moved it is not measured here.
+- **Tilted over two rows:** leaf 47 (folio 43), 138 px on either row and
+  211 over the two together.
+
+**Five show no row with 60 dark px in the rule's place:** leaves 143,
+163, 173, 175 and 177 (folios 139, 159, 169, 171, 173). Their rule is
+paler still, or begins further in.
+
+### The pale search
+
+`find_rule` keeps its strict search as it was. **Only where that finds
+nothing**, it now searches again:
+- **Darkness:** `norm < rule.PALE` (200), over three rows together, for
+  the tilt.
+- **Start:** of the strokes that begin near the margin, the one that
+  reaches furthest. At 200, a speck before the rule's pale end is dark
+  too, and on two stand-ins the first stroke was the speck's, 2 px.
+- **Length:** the rule's reach from the column's edge, in the strict
+  window, 195 to 260. The rule is printed from the margin; its pale end
+  is the scan's, not the book's.
+- **Remainder:** judged at 185 over the three rows, with the strict
+  thresholds, which were set there.
+- **Isolation:** the rows 5 to 14 px above and below may hold at most 30
+  dark px over the rule's reach. A laxer darkness over three rows could
+  weld a line of text into a stroke, as leaf 231's serifs did once at
+  185.
+
+No leaf whose rule the strict search finds can move.
+
+`find_rule(leaf, how=True)` also returns the darkness the rule was found
+at. `note_white.py` centres the rule at that darkness. `missing_lines.py`
+takes the ordinate as before.
+
+`--why` now reports, for each leaf:
+- the strict search;
+- then each run of rows the pale search keeps;
+- then its verdict;
+- where neither finds a rule, for each white of 40 px or more between two
+  bands, the row with the most ink at `norm < 215`, and where its ink
+  begins and how far it runs at 185, 200 and 215.
+
+### Tried on stand-ins, not the scan
+
+The stand-ins are the 189 from « Why the rule is not found », and the 32
+leaves without notes made the same way.
+- **The 32 without notes,** leaf 231 among them: nothing found, either
+  way.
+- **The 172 the strict search finds:** run alone, the pale search finds
+  the same rule on 171, within 2 px, and nothing on leaf 106. It never
+  finds anything else.
+- **The 17 it misses:** 15 of the Mac's 16, and folios 133 and 197.
+  - It finds a rule on 15, each in the white between two of the cache's
+    bands, reaching 206 to 217 px. On the ten where `--why` found a row on
+    the scan, it is within 3 px of that row.
+  - Nothing on leaves 173 and 177. Their rule is whole only at `norm <
+    215`, and at 215 the paper itself is dark on other leaves: on folio
+    165's stand-in the white runs 707 px there.
+
+### Abandoned
+
+- **Lowering the 195 px floor.** Leaf 187's stroke is 185 px at 200
+  from -1. But leaf 231's serifs made 185 px at the margin, which is why
+  the floor stands at 195. Leaf 187 is left to its reach instead: on its
+  stand-in, 210 px. The scan's figure is the Mac's to give. [It gave
+  it: the pale search finds leaf 187's rule over three rows at y 1439,
+  211 px from -1, reaching 210.]
+- **Darkness 215.** At 215, the rows of leaves 173 and 177 run 210 and
+  208 px from the margin on their stand-ins. But on folio 165's stand-in
+  the white itself runs 707 px at 215. Not tried as a search.
+
+### What comes next
+
+The ten pages set from the spreads (« The rule's white on the spreads »)
+keep their white until the scan gives its figure. Where the two differ,
+the scan's takes over: it is the book, and the spread is a photograph of
+it. [Done the same evening: see « The pale rule on the scan ».]
+
+### And
+
+- **`verify`:** nothing moves.
+  - The produced files are identical.
+  - veraPDF 1a PASS.
+  - Checks 1 to 7 as expected.
+  - 8 raises without the scan's pages.
+  - 9 to 12 on the cache: 0, 2, 0 and 5 failures, NOT CHECKED.
+- **The volume:** untouched. `rule.py` and `note_white.py` are not in the
+  build.
+- **Witnesses 404 -> 407:**
+  - the pale search, where the strict one finds none;
+  - the stroke that reaches furthest;
+  - `note_white.py`'s darkness.
+
+**To be run on the Mac:**
+
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199 > rule-why-2.txt
+    python3 tools/note_white.py > note-white-5.txt
+
+## The pale rule on the scan, 7 December 2026
+
+### What the Mac's run found
+
+The commissioner ran `rule.py --why` and `note_white.py` on
+`claude/pale-rules` (08d7173).
+
+**The pale search finds 14 of the 16 rules.** They reach 204 to 220 px
+from the column's edge:
+
+| leaf | folio | y    | from margin | length | reach |
+|------|-------|------|-------------|--------|-------|
+| 47   | 43    | 1055 | +1          | 211    | 212   |
+| 143  | 139   | 837  | +21         | 188    | 209   |
+| 149  | 145   | 649  | +11         | 209    | 220   |
+| 163  | 159   | 840  | +30         | 180    | 210   |
+| 165  | 161   | 826  | +2          | 210    | 212   |
+| 167  | 163   | 1235 | +15         | 194    | 209   |
+| 169  | 165   | 1792 | +16         | 188    | 204   |
+| 171  | 167   | 1366 | +25         | 184    | 209   |
+| 175  | 171   | 795  | +13         | 194    | 207   |
+| 179  | 175   | 1296 | +11         | 198    | 209   |
+| 187  | 183   | 1439 | -1          | 211    | 210   |
+| 189  | 185   | 1038 | +2          | 213    | 215   |
+| 191  | 187   | 1184 | +0          | 209    | 209   |
+| 199  | 195   | 1175 | +0          | 212    | 212   |
+
+- **Where the first `--why` showed a row,** each is on it: eleven rows.
+- **Leaves 143, 163 and 175** showed none, at 185. Their rules lie in the
+  white between the cache's bands, within 3 px of the row the pale search
+  found on their stand-ins.
+- **Nothing on leaves 173 and 177** (folios 169, 173), as on their
+  stand-ins. The darkest row of the white above their notes:
+  - at 185 it begins 59 and 62 px in;
+  - at 200 it is broken: 160 and 158 of its 300 px dark, but the stroke
+    at its first dark pixel only 1 and 3 px long;
+  - at 215 it runs whole from the margin, 210 and 207 px.
+  - The darkest row of each other white on the same leaves holds 88 to
+    175 dark px at 215.
+
+**`note_white.py`:**
+- 190 pages with a scan figure, 176 before. The median is 58.2 px, as
+  before.
+- The composed median is 58.5.
+- Composed minus scan is within 3.7 px everywhere (folio 102), but on
+  folio 185: -5.2.
+
+### The spread against the scan
+
+The 14 pages have both a spread reading and a scan figure. The spread
+plus 1.4 stands within 2.5 px of the scan on all 14 (folio 159), median
++0.4: -1.8 (folio 185) to +2.5. The calibration on 158 pages gave a
+right-hand sd of 1.6.
+
+### Set from the scan
+
+**Seven of the ten set from the spreads** take the scan's figure where
+it stands 0.5 px or more from the composed white. `\VUsautFiletPage`
+moves by the difference, and `\VUnotes`' ordinate by as much the other
+way: the rule moves, and the notes stay, as before.
+
+| folio | scan | composed before | saut, mm     | after |
+|-------|------|-----------------|--------------|-------|
+| 139   | 61.7 | 62.5            | 2.44 -> 2.38 | 62.0  |
+| 159   | 56.4 | 59.0            | 2.14 -> 1.92 | 56.5  |
+| 161   | 61.2 | 62.5            | 2.40 -> 2.29 | 61.0  |
+| 165   | 62.5 | 61.5            | 2.35 -> 2.43 | 62.5  |
+| 171   | 69.3 | 70.5            | 3.16 -> 3.06 | 69.5  |
+| 175   | 63.3 | 62.5            | 2.27 -> 2.34 | 63.0  |
+| 187   | 62.8 | 63.5            | 2.56 -> 2.50 | 62.5  |
+| 185   | 57.7 | 52.5            | 1.60 -> 2.04 | 57.5  |
+
+- **Folio 185** had no white of its own: the spread read 3.4 px over the
+  composed, under the 4 px the volume sets a page's own white at. The
+  scan reads 5.2.
+- **Folio 159** reads 56.4 on the scan, 3.9 px over the default's 52.5.
+  Never set, it would have stayed at the default. Set from the spread, it
+  takes the scan's figure rather than going back to a white the scan
+  puts 3.9 px off.
+- **Folios 145 and 195 keep their white,** the scan within 0.5 px of it
+  (74.5 against 74.5, 62.2 against 62.0). Their comments say so.
+- **Folio 169 keeps the spread's,** having no scan figure.
+- **Folios 43, 163, 167 and 183,** within 4 px of the composed white,
+  keep the default, as before.
+
+**After**, measured here on the composed page at 300 dpi, as
+`note_white.py` measures it:
+- The eight whites are within 0.3 px of the scan's figure.
+- No first note line moves. Its baseline and band are the same to the
+  pixel on all 16 pages.
+- Rendered at 300 dpi against the build before, the PDF changes on those
+  eight pages and on no other, and on each only in the rule's rows: one
+  to four.
+
+### Not done
+
+- **A search at 215 for leaves 173 and 177.** At 215 their rule runs
+  whole, 207 and 210 px. But the paper itself is dark there: 88 to 175 px
+  of the darkest row of each other white on the same leaves, and on folio
+  165's stand-in a run of 707 px. Folio 169 keeps the spread's white, which stands within 2.5 px
+  of the scan on the 14 that have both. Folio 173 is within 2 px of the
+  composed white on the spread. A third darkness would buy two figures
+  that would move nothing, and could find the paper elsewhere.
+
+### And
+
+- **`verify`:**
+  - the produced files are identical;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as expected;
+  - 8 raises without the scan's pages;
+  - 9 to 12 on the cache: 0, 2, 0 and 5 failures, NOT CHECKED.
+- **Witnesses 407 -> 409:**
+  - the eight scan whites, counted;
+  - folio 185's white and ordinate.
+  - Folio 165's is repointed: 157.31 -> 157.23 mm.
+  - The count of `\VUsautFiletPage` in part 2 goes 61 -> 62.
+- **133 pages** now carry their own white: 68, 62 and 3.

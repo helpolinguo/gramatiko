@@ -52,7 +52,10 @@ PX2MM = 25.4 / 300.0
 # 52.5 px, measured on the composed page;
 # [since 7 December 2026 122 pages carry their own, \VUsautFiletPage, and
 # the summary said « the journal says 52 on every page » after it stopped
-# being true: the Mac's run of that day printed it under a median of 54.5].
+# being true: the Mac's run of that day printed it under a median of 54.5;
+# 133 by the end of that day -- ten more set from the photographed spreads,
+# where this tool had no scan figure, then seven of those ten and folio 185
+# set from the scan once rule.py found their pale rules].
 COMPOSED_WHITE = 52.5
 RULE_LENGTH = (195, 260)   # rule.py's window: the rule is 201 to 246 px
 
@@ -81,11 +84,13 @@ def _rule_centre(dark, y, x_from, x_to):
 
 def scan_rule(leaf):
     """(centre of the rule, its first column, its length) on the scan."""
-    f = rule.find_rule(leaf)
+    # at the darkness the rule was found at: 185, or rule.PALE for the
+    # eleven rules paler than that (rule.py, « the pale rule »)
+    f = rule.find_rule(leaf, how=True)
     if f is None:
         return None
     norm, gm, ang = PG.prepared_img(leaf)
-    dark = norm < 185
+    dark = norm < f[2]
     gm2, span = PG.text_region(gm)
     row = dark[f[0]]
     lo = max(0, span[0] - 15)
