@@ -1469,6 +1469,61 @@ def _core_x0(leaf, line):
     return line['x0'] + int(cols[0]) if cols.size else line['x0']
 
 
+# A LINE CAN OPEN ON INK THE MASK DOES NOT KEEP. Folio 136's first line,
+# « = stofo ek silko; kotonajo = … », is flush on the photographed spread
+# (journal, « The first line of folio 136 is flush »), and the cache puts
+# it 60 px in, the width of an indent: check 10 accused it of a missing
+# \VUcontinue from the first run on the scan. The line detector reads the
+# scan through page.glyph_mask, which keeps a component only if it is 3 to
+# 70 px high and less than twelve times as wide as it is high: the thin
+# bars of a lightly printed « = » are neither. [On the photographed spread
+# the « = » is thicker and the mask keeps it: the line detector puts the
+# line at the margin there, 272 against 274, and the failure could not be
+# reproduced without the scan.]
+# Where the facsimile's first line stands further in than the composed
+# page's, the gap between the margin and the line is therefore read again
+# on the scan's image, at norm < 185 as _fold and _core_x0 read it, with no
+# test of shape. A component counts if it is at least _OPENING_MIN_WIDTH
+# wide -- folio 29's specks are 2 and 6 px -- and lies in the rows of the
+# line's own letters, which a descender from the line above does not
+# reach. The leftmost one is where the line begins. Without the image,
+# nothing is read, and the cache's edge stands.
+_OPENING_MIN_WIDTH = 8
+
+
+def _opening_ink(leaf, line, cx, tol):
+    """Ink between the margin and this line's detected left edge, on the
+    rows of the line's letters: (left edge or None, [(x, w, h, darkest)],
+    darkest pixel of those rows in the gap); None without the image."""
+    try:
+        import numpy as np, cv2
+        norm, gm, _ = _prepared(leaf)
+    except Exception:
+        return None
+    y0, y1 = line['y0'], line['y1'] + 1
+    seg = norm[y0:y1, line['x0']:line['x1'] + 1] < 185
+    if not seg.size:
+        return None
+    rows = seg.sum(axis=1)
+    core = np.nonzero(rows >= 0.4 * rows.max())[0]
+    c0, c1 = int(core[0]), int(core[-1])
+    a = max(0, cx - tol)
+    gap = norm[y0:y1, a:line['x0']]
+    if not gap.size:
+        return (None, [], 255)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(
+        (gap < 185).astype(np.uint8), connectivity=8)
+    marks = []
+    for i in range(1, n):
+        x, y, w, h, _ = st[i]
+        if w < _OPENING_MIN_WIDTH or y < c0 - 1 or y + h - 1 > c1 + 1:
+            continue
+        marks.append((a + int(x), int(w), int(h), int(gap[lab == i].min())))
+    marks.sort()
+    return (marks[0][0] if marks else None, marks,
+            int(gap[c0:c1 + 1].min()))
+
+
 # A LINE LAID AT AN ABSOLUTE ORDINATE IS NOT AT ITS RANK. The KONSTATO (leaf
 # 8) writes its four signatures and its date BEFORE the text, and sets them
 # below it; check 10 paired the page's lines with the transcription's by
@@ -1846,12 +1901,35 @@ def check_10(pages, r, tol_px=12):
                          'measured on this leaf, the line is not '
                          'verifiee' % (pg['folio'] or ('f%s' % pg.get('leaf'))))
                 elif abs(_fac - _comp) > 2 * tol_px:
-                    reported += 1
-                    r.ko('folio %s: the first line of the body is %+d px '
-                         'from the margin in the facsimile, and %+d px in the composed page '
-                         '— a \\VUcontinue too many or missing?\n        %s'
-                         % (pg['folio'] or ('f%s' % pg.get('leaf')),
-                            _fac, _comp, lg[0]['text'][:44] if lg else ''))
+                    # Further in on the scan than composed: read the gap
+                    # again, on the ink the mask leaves out (_opening_ink).
+                    _seen = (_opening_ink(_f, _fl[_dec], _cx, tol_px)
+                             if _fac > _comp else None)
+                    _marks = ('; '.join('%+d px, %dx%d px, darkest %d'
+                                        % (x - _cx, w, h, d)
+                                        for x, w, h, d in _seen[1])
+                              if _seen else '')
+                    if _seen and _seen[0] is not None and \
+                            abs((_seen[0] - _cx) - _comp) <= 2 * tol_px:
+                        r.warn('folio %s: the first line of the body is %+d px '
+                               'from the margin on the line detector, %+d px on '
+                               'the scan\'s ink, as composed (%+d): it opens on '
+                               'ink the glyph mask does not keep (%s)\n        %s'
+                               % (pg['folio'] or ('f%s' % pg.get('leaf')),
+                                  _fac, _seen[0] - _cx, _comp, _marks,
+                                  lg[0]['text'][:44] if lg else ''))
+                    else:
+                        reported += 1
+                        r.ko('folio %s: the first line of the body is %+d px '
+                             'from the margin in the facsimile, and %+d px in the composed page '
+                             '— a \\VUcontinue too many or missing?\n        %s%s'
+                             % (pg['folio'] or ('f%s' % pg.get('leaf')),
+                                _fac, _comp, lg[0]['text'][:44] if lg else '',
+                                '' if _fac <= _comp else
+                                '\n        the gap not read again: no image of the scan'
+                                if _seen is None else
+                                '\n        the gap on the scan, at norm < 185: %s; '
+                                'darkest %d' % (_marks or 'no mark', _seen[2])))
         rows = 0
         if welded:
             r.warn('folio %s: %d lines welded into %d bands of the composed page, '

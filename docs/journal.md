@@ -10771,3 +10771,98 @@ pages, those whose composed bands count the transcription's lines:
   Each is corrected in brackets where it is written, with `komp.mk` and
   the old names of two tools.
 - Nothing produced moves, and no witness: this is the journal alone.
+
+## Check 10 reads the ink the mask leaves out, 7 December 2026
+
+### The « = » that `glyph_mask` does not keep
+
+**Check 10 has failed at folio 136 on every run on the scan.** It reads
+the first line of the body, « = *stofo ek silko*; … », +60 px from the
+margin on the facsimile and +10 in the composed page. That is the width
+of an indent, and a missing `\VUcontinue`. Measured on the photographed
+spread on 5 December, the line is flush (« The first line of folio 136
+is flush »). The flag stayed until the check could be changed and tested.
+
+**Why the cache puts the line 60 px in.**
+- The line detector, `page.lines_of`, reads the scan through
+  `page.glyph_mask`.
+- The mask keeps a component only if it is:
+  - 3 to 70 px high;
+  - 2 to 90 px wide;
+  - 8 to 3000 px in area;
+  - less than twelve times as wide as it is high.
+- The thin bars of a lightly printed « = » can fail the first test or the
+  last. The line then begins at « stofo ».
+- The mask is not changed. It reads every leaf, and `scan/cache/`
+  records what it read: a change there is a new cache and a new run of
+  every check on the scan.
+
+**The photograph cannot show the failure.**
+- Its « = » is thicker, two bars 39 x 5 px, and the mask keeps them.
+- On the stand-in for leaf 140 the line detector puts the line at
+  x 272, the margin being 274.
+- Only the scan has the bars the mask drops.
+
+### The gap read again
+
+Where check 10 finds the facsimile's first line further in than the
+composed page's, `_opening_ink` reads the gap again on the scan's
+image, from 12 px left of the margin to the line's detected edge.
+- **Darkness:** norm < 185, as `_fold` and `_core_x0` read the image. No
+  test of shape.
+- **A mark counts if:**
+  - it is at least 8 px wide (folio 29's specks are 2 and 6 px);
+  - it lies within the rows of the line's own letters, which a
+    descender from the line above does not reach.
+- **The leftmost mark is where the line begins.**
+- **If that edge is within the check's 24 px of the composed page's,**
+  the page gets a NOTE that gives each mark. Otherwise it fails as
+  before, and says what the gap holds.
+- **Without the image,** nothing is read, and the failure says so: « the
+  gap not read again: no image of the scan ». In this container check
+  10 still fails at folios 79 and 136 on the cache, as before.
+- The function is only called on a first line that would otherwise
+  fail. On the scan that is folio 136, and no other page.
+
+### Tried on the stand-ins
+
+**Check 10, with the stand-ins in place of the scan's pages.**
+- Folio 136 is a NOTE: « -2 px on the scan's ink, as composed (+10) ».
+  Its two marks are 39 x 5 px, darkest 57 and 58.
+- Folio 79 still fails. Its fold is the scan's, and on the scan check 10
+  notes it.
+
+**`_opening_ink` on every line the cache reads as indented,** 36 to
+84 px in. That is 1909 lines on 221 stand-ins.
+- 124 lines hold a mark in the gap. That says little about the scan:
+  - The photograph is not registered on the scan to the pixel. On folio
+    47 the stand-in puts the « - » of « -ez » at +27. The cache and the
+    composed page put the line at +61 and +59.
+  - On the scan itself, a letter the mask keeps sets the line's edge, so
+    it cannot lie in the gap.
+- **Twelve of the 124 open on a « = »:** folios 13, 28, 119, 128, 136
+  (twice), 143 (twice), 146, 150, 155 and 186. The cache reads all
+  twelve 54 to 72 px in.
+
+**Which first lines open on such a mark,** counted from the
+transcription: eight pages.
+- Folio 136, on a « = ».
+- Seven on a hyphen or a dash: folios 47, 149, 154, 161, 162, 194 and
+  231.
+  - Each stands in from the margin. The cache and the composed page agree within
+    22 px (folio 231: +56 and +34).
+  - Check 10 does not read their gap again.
+
+### To be run on the Mac
+
+    cd ~/gramatiko
+    git fetch origin claude/check-10-folio-136
+    git checkout claude/check-10-folio-136
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/checks.py 10 > ~/Desktop/check-10.txt 2>&1
+
+**What decides it is the scan.**
+- If its « = » is darker than 185 and 8 px wide, check 10 notes folio
+  136 and passes. Then CLAUDE.md and `verify` read « check 10 passes ».
+- If not, the failure says what the gap holds, and the threshold is
+  measured from that.
