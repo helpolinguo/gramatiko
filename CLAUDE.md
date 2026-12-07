@@ -55,8 +55,11 @@ One of them is expected to speak [two until 6 December 2026: check 11
 failed on 5 pages, all under 3.8 mm -- folios 22, 131, 147, 176 and
 183, the worst 3.77 mm -- until four were set on their measured whites
 and leading and the fifth found a weld of the detection: see the
-journal, « Check 11's five pages, 6 December 2026 »], and a second
-figure that moves without a reason is a defect, not a detail:
+journal, « Check 11's five pages, 6 December 2026 »] [none, check 4's
+false alarm below aside, since 7 December 2026: check 10 at folio 136
+was the one, until it read the « = » the line detector leaves out --
+see the journal, « Check 10 reads the ink the mask leaves out »], and a
+second figure that moves without a reason is a defect, not a detail:
 
 * **check 11 (carding)** passes -- on 6 December 2026 its worst drift
   was 14 px (1.19 mm), folio 63, within its tolerance [over the 151
@@ -77,9 +80,16 @@ figure that moves without a reason is a defect, not a detail:
   scan and the spread, and the worst is still 13.5 px, folio 32; note
   lines past 10 px: folios 82 and 162, 12 and 13.5. See the journal,
   « One or two note lines ».]];
-* **check 10** flags folio **136**, a false alarm: measured on the
-  photographed spread on 5 December 2026, its first line is flush, as
-  composed, and the detector misses the pale « = » that opens it.
+* **check 10** passes -- with one NOTE more than it had, folio 136:
+  « -3 px on the scan's ink, as composed (+10) » [it flagged folio 136
+  until 7 December 2026, a false alarm: measured on the photographed
+  spread on 5 December, the first line is flush, as composed, and the
+  detector misses the « = » that opens it. Not pale: on the scan its two
+  bars are 39 x 4 and 38 x 4 px, darkest 0. Where the facsimile's first
+  line stands further in than composed, check 10 now reads the gap again
+  on the scan's image; on the Mac's run of that day nothing else in it
+  moved, 0 failures and 254 notes. See the journal, « Check 10 reads the
+  ink the mask leaves out »].
 
 **Checks 8 to 12 compare the PDF with the scan, and without it they raise
 at once.** The two figures above were first written when the checks still
@@ -102,7 +112,9 @@ figures », as `verify` does. And check 12 accuses folios 35 and 48
 besides, whose left edges `_core_x0()` measures on the page's image: the
 container that wrote « 29, 79, 161 and 171 » held five leaves of the scan,
 39 and 52 among them; one with none gives check 12 five failures, not three.
-See the journal, « Why the rule is not found ».] And check 4
+See the journal, « Why the rule is not found ».] [And check 10 folio 136
+besides, since 7 December 2026: it reads that page's « = » on the image
+too.] And check 4
 speaks once, at folio 174's « sen / fingro », a false alarm: the note
 sets « sen fingro » against « senfingro » (README.md, under the checks).
 
@@ -113,7 +125,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 411 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 412 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

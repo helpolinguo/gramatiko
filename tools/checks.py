@@ -1479,7 +1479,13 @@ def _core_x0(leaf, line):
 # bars of a lightly printed « = » are neither. [On the photographed spread
 # the « = » is thicker and the mask keeps it: the line detector puts the
 # line at the margin there, 272 against 274, and the failure could not be
-# reproduced without the scan.]
+# reproduced without the scan.] [Not lightly printed: on the scan, on the
+# commissioner's Mac on 7 December 2026, this function read the two bars
+# 39 x 4 and 38 x 4 px, darkest 0, as dark as any letter -- and at that
+# size they pass every test of the mask. The mask thresholds at Otsu's
+# level, not at 185, and before deskewing, and the lines are read on what
+# page.text_region keeps of it: which of the two drops the bars is not
+# measured yet, and tools/opening_ink.py prints it.]
 # Where the facsimile's first line stands further in than the composed
 # page's, the gap between the margin and the line is therefore read again
 # on the scan's image, at norm < 185 as _fold and _core_x0 read it, with no
@@ -1902,7 +1908,8 @@ def check_10(pages, r, tol_px=12):
                          'verifiee' % (pg['folio'] or ('f%s' % pg.get('leaf'))))
                 elif abs(_fac - _comp) > 2 * tol_px:
                     # Further in on the scan than composed: read the gap
-                    # again, on the ink the mask leaves out (_opening_ink).
+                    # again, on the ink the line detector leaves out
+                    # (_opening_ink).
                     _seen = (_opening_ink(_f, _fl[_dec], _cx, tol_px)
                              if _fac > _comp else None)
                     _marks = ('; '.join('%+d px, %dx%d px, darkest %d'
@@ -1914,7 +1921,7 @@ def check_10(pages, r, tol_px=12):
                         r.warn('folio %s: the first line of the body is %+d px '
                                'from the margin on the line detector, %+d px on '
                                'the scan\'s ink, as composed (%+d): it opens on '
-                               'ink the glyph mask does not keep (%s)\n        %s'
+                               'ink the line detector leaves out (%s)\n        %s'
                                % (pg['folio'] or ('f%s' % pg.get('leaf')),
                                   _fac, _seen[0] - _cx, _comp, _marks,
                                   lg[0]['text'][:44] if lg else ''))

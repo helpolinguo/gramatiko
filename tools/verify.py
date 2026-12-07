@@ -21,7 +21,9 @@ This runs them all and COMPARES; it exits non-zero on any difference.
   5. the twelve checks, each held to what CLAUDE.md expects of it -- check
      4 speaks once, at folio 174's « sen / fingro »; with the scan, check
      10 at the one folio and check 11 on the number of pages and under the
-     bound that CLAUDE.md's two lines give, read from there. Without the
+     bound that CLAUDE.md's two lines give, read from there [or each
+     passes, where CLAUDE.md says so: check 11 since 6 December 2026,
+     check 10 since 7 December]. Without the
      scan checks 8 to 12 raise, as in every container since the journal's
      « Folios 82 and 98 »: that is said, « 1 to 7; 8 to 12 raise without
      the scan », and is NOT counted a failure, nor a pass. With scan/cache
@@ -30,7 +32,9 @@ This runs them all and COMPARES; it exits non-zero on any difference.
      margin on the page's image, and without it accuse what they would set
      aside (folios 29, 79, 161 and 171) [and check 12 folios 35 and 48
      besides, whose left edges _core_x0() measures on the image: the
-     container that counted four held leaves 39 and 52 -- 7 December 2026].
+     container that counted four held leaves 39 and 52 -- 7 December 2026]
+     [and check 10 folio 136, whose « = » it reads on the image since the
+     same day].
 
 The interpreters: $PYTHON (python3) for the tools, $CHECKS_PYTHON for
 tools/checks.py, which needs OpenCV (cv2) even for checks 1 to 7 -- an
@@ -241,7 +245,11 @@ else:
         # The two expectations are read from CLAUDE.md, where they are
         # written for the reader: a figure kept here as well would be a
         # second place, and wrong there the day the first one moves.
-        m10 = re.search(r'\*\*check 10\*\* flags folio \*\*(\d+)\*\*', claude)
+        # « passes » since 7 December 2026, when it read folio 136's « = »
+        # on the scan's image: the line read « flags folio **136** » before,
+        # and either form is read.
+        m10 = re.search(r'\*\*check 10\*\* (?:passes|flags folio \*\*(\d+)\*\*)',
+                        claude)
         # « passes » since 6 December 2026, when its five pages were set:
         # the line read « fails on **5** pages, all under 3.8 mm » before,
         # and either form is read.
@@ -255,7 +263,12 @@ else:
                 ko('check %d: %s' % (n, ' | '.join(sections[n])))
             else:
                 ok('check %d passes' % n)
-        if m10:
+        if m10 and m10.group(1) is None:
+            if sections[10]:
+                ko('check 10: expected to pass, has: %s' % ' | '.join(sections[10]))
+            else:
+                ok('check 10 passes')
+        elif m10:
             f10 = m10.group(1)
             if sections[10] and all(f.startswith('folio %s:' % f10) or
                                     f.startswith('folio %s ' % f10) for f in sections[10]):

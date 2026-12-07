@@ -799,13 +799,19 @@ T = [
  ('note_white.py: the rule centred at the darkness it was found at',
   'tools/note_white.py', 'dark = norm < f[2]', 1),
  # Folio 136's first line opens on a « = » whose thin bars page.glyph_mask
- # does not keep (journal, « Check 10 reads the ink the mask leaves out »):
+ # does not keep [or page.text_region after it: which, not measured yet --
+ # tools/opening_ink.py] (journal, « Check 10 reads the ink the mask leaves out »):
  # where the facsimile's first line stands further in than composed, check
  # 10 reads the gap again on the scan's image.
  ('check 10: the gap before a first line read again on the scan', 'tools/checks.py',
   '_seen = (_opening_ink(_f, _fl[_dec], _cx, tol_px)', 1),
  ('check 10: a mark in that gap is 8 px wide at least', 'tools/checks.py',
   '_OPENING_MIN_WIDTH = 8', 1),
+ # Check 10 passes on the scan since the same evening, and verify holds it
+ # there: CLAUDE.md's « **check 10** passes » is read as well as « flags
+ # folio ** N ** » (journal, « Check 10 reads the ink the mask leaves out »).
+ ('verify: check 10 may pass', 'tools/verify.py',
+  "r'\\*\\*check 10\\*\\* (?:passes|flags folio", 1),
  ('check 11: the notes smoothed apart from the body', 'tools/checks.py',
   'for a, b in _runs(notes, len(res)):', 1),
  ('check 11: which bands are notes', 'tools/checks.py',

@@ -18,7 +18,7 @@ même folios, mêmes coupures, mêmes changements de corps.
 | Relevé de structure | fait (§ 3) |
 | Calibration | fait (§ 4), vérifiée sur le folio 11 |
 | Syllabateur ido (`outils/silabifo.py`) [`tools/syllabify.py` now] | fait (§ 6) |
-| Contrôles automatiques (`outils/controles.py`) [`tools/checks.py`] | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] [6 December 2026, on the whole scan: 7 pages, two of them over 3.8 mm -- folio 130's notes, corrected, and folio 195, a slip of the detector; now **5** pages, all under 3.8 mm. See « Checks 8 to 12 against the scan, 6 December 2026 ».] [None since the same day: check 11 passes -- four of the five set on their measured whites and leading, the fifth a weld of the detection, « Check 11's five pages, 6 December 2026 ». On the scan, on `main` after #98: worst drift 14 px (1.14 mm), folio 32; check 10's folio 136 the one failure of checks 8 to 12. See « The scan's run on main, after #98, 7 December 2026 ».] |
+| Contrôles automatiques (`outils/controles.py`) [`tools/checks.py`] | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] [6 December 2026, on the whole scan: 7 pages, two of them over 3.8 mm -- folio 130's notes, corrected, and folio 195, a slip of the detector; now **5** pages, all under 3.8 mm. See « Checks 8 to 12 against the scan, 6 December 2026 ».] [None since the same day: check 11 passes -- four of the five set on their measured whites and leading, the fifth a weld of the detection, « Check 11's five pages, 6 December 2026 ». On the scan, on `main` after #98: worst drift 14 px (1.14 mm), folio 32; check 10's folio 136 the one failure of checks 8 to 12. See « The scan's run on main, after #98, 7 December 2026 ».] [None the same evening: check 10 reads folio 136's « = » on the scan's image and notes it, as composed. See « Check 10 reads the ink the mask leaves out ».] |
 | Transcription | feuillets 5–7 et 9 (relevés), 15 à **238** (227 pages sur 240) ; le corps du volume, les dix appendices, le TABELO et les annonces sont clos [The whole volume since: leaves 3 to 238, **236 pages**, the front matter in `content/00-front-matter.tex`.] |
 | Reste | le liminaire (feuillets 1–4, 8, 9–14) et les gardes (239–240) [Nothing: leaves 3, 4, 8 and 9 to 14 are composed; leaves 1, 2, 239 and 240, the boards and the endpapers, left the volume by decision -- « Les clichés sont détourés, et la reliure sort du volume ».] |
 
@@ -1838,6 +1838,10 @@ une mesure que je sais contaminée.** [Measured on the photographed spread on
 « = » is the palest glyph that opens a line on the page. The +60 is the
 detector's, and the transcription stands; the flag stays until the check
 is changed. See « The first line of folio 136 is flush », at the end.]
+[Changed on 7 December 2026: check 10 reads the « = » on the scan's
+image and notes the page. On the scan the « = » is not pale -- darkest
+pixel 0 -- but thin, and the line detector leaves it out. See « Check 10
+reads the ink the mask leaves out ».]
 
 ---
 
@@ -7728,7 +7732,13 @@ to 10, and the paper is 213. A detector that counts ink below a fixed
 threshold loses the thin bars of a lightly printed « = » before
 anything else on the line. That is what the surveyor said, and what the
 photograph shows. The detector's own +60 cannot be reproduced here: it
-runs on the scan, which is not in the repository.
+runs on the scan, which is not in the repository. [The scan says
+otherwise. Its « = » is as dark as any letter, two bars 39 x 4 and 38 x
+4 px at norm < 185, darkest 0, measured on the commissioner's Mac on 7
+December 2026. The detector does not count ink below a fixed threshold:
+`page.glyph_mask` thresholds at Otsu's level and keeps a component by
+its shape, and on the photograph it keeps these bars. See « Check 10
+reads the ink the mask leaves out ».]
 
 **The composed page agrees with 1925.** PDF page 138 at 300 dpi puts the
 « = » at x 148 and the lines below at 144-145: +3 to +4 px, inside the
@@ -7739,7 +7749,10 @@ changes.
 **What is left belongs to the check.** Check 10 will go on flagging
 folio 136 until its detector sees a pale glyph at the head of a line,
 or is told about this one. Neither change can be tested without the
-scan, and neither has been made: put to the commissioner. Corrected
+scan, and neither has been made: put to the commissioner. [The
+commissioner asked for the first on 7 December 2026, and it passed on
+their Mac's run of the scan the same day: « Check 10 reads the ink the
+mask leaves out ».] Corrected
 where written: CLAUDE.md, the status table at the head of this journal,
 the « 8 quatervicies » entry, and leaf 140's note.
 
@@ -10792,7 +10805,10 @@ is flush »). The flag stayed until the check could be changed and tested.
   - 8 to 3000 px in area;
   - less than twelve times as wide as it is high.
 - The thin bars of a lightly printed « = » can fail the first test or the
-  last. The line then begins at « stofo ».
+  last. The line then begins at « stofo ». [Not lightly printed: see
+  « Not lightly printed » below. At norm < 185 they pass both tests;
+  whether they fail one at the mask's own threshold, or `text_region`
+  drops them after it, is not measured yet.]
 - The mask is not changed. It reads every leaf, and `scan/cache/`
   records what it read: a change there is a new cache and a new run of
   every check on the scan.
@@ -10866,3 +10882,99 @@ transcription: eight pages.
   136 and passes. Then CLAUDE.md and `verify` read « check 10 passes ».
 - If not, the failure says what the gap holds, and the threshold is
   measured from that.
+
+[Run the same evening: the first. See « The Mac's run ».]
+
+### The Mac's run
+
+The commissioner ran check 10 on the scan, on the branch at a43a3ea, the
+same evening.
+- **Folio 136 is a NOTE:** « +60 px from the margin on the line detector,
+  -3 px on the scan's ink, as composed (+10) ». The gap holds two marks:
+  - -3 px, 39 x 4 px, darkest 0;
+  - -2 px, 38 x 4 px, darkest 0.
+- **Nothing else moved.** Against the run on `main` after #98 (« The
+  scan's run on main, after #98 »):
+  - folio 136's FAILED is now that NOTE;
+  - the OK line « the 8368 line openings are at the margin, indented or
+    centred, and the endings agree with the facsimile » appears, now that
+    nothing fails;
+  - 0 failures, 254 notes, where there were 253.
+- **CLAUDE.md reads « check 10 passes »**, and `verify` holds it there.
+  Its pattern takes either form, as it does for check 11: on the Mac's
+  output it says « check 10 passes », and on the run on `main` it fails.
+
+### Not lightly printed
+
+**The « = » is as dark as any letter on the scan.** Its darkest pixel is
+0. This entry called it lightly printed, and « The first line of folio
+136 is flush » called it the palest glyph on the line: that was the
+photograph (darkest 40, and 57-58 on the stand-in), not the scan.
+Corrected where written:
+- this entry and « The first line of folio 136 is flush »;
+- the « 8 quatervicies » entry and the status table at the head;
+- the comment on `_opening_ink` in `tools/checks.py`;
+- leaf 140's note in `content/20-part2.tex`;
+- CLAUDE.md.
+
+**And at norm < 185 the bars pass every test of the mask.** 39 x 4 px is
+4 px high and 9.75 times as wide as high, under 12. The mask does not
+read the leaf at 185:
+- `page.glyph_mask` thresholds at Otsu's level, one per leaf;
+- it reads the leaf before deskewing, and check 10 measured after.
+
+And the mask is not the last step. The lines are read on what
+`page.text_region` keeps of it, which cuts at the text column's edge and
+drops what it cannot weld to a line. So the bars are dropped in one of
+two places:
+- by the mask, failing a test of shape at Otsu's level before the deskew
+  (a bar 3 px high there is 13 times as wide as high, or the bars break
+  up);
+- or by `text_region`.
+
+Which, is not measured: only the scan can say. Until it is, check 10's
+NOTE says « ink the line detector leaves out », which is certain, and
+not « the glyph mask », which a43a3ea wrote. This entry's title keeps
+« the mask »: seven places cite it.
+
+**`tools/opening_ink.py` measures it.** For a leaf (140 by default), it
+prints:
+- Otsu's threshold and the deskew angle;
+- in check 10's gap, the glyph mask's pixels, and how many of them
+  `text_region` keeps: the mask has dropped the bars if the first is
+  near 0, `text_region` if only the second is;
+- each component 8 px wide or more in that gap, at Otsu's level and at
+  norm < 185, as the mask sees it, before deskewing;
+- the test of the mask each component fails.
+
+On the stand-in for leaf 140:
+- Otsu's threshold is 148;
+- the bars are 38 x 4 px at that level, darkest 61 and 53;
+- the mask keeps them, 185 px of mask in the gap, and `text_region`
+  all 185;
+- the line detector puts the line at the margin.
+
+To be run on the Mac, if the commissioner wants the cause measured:
+
+    cd ~/gramatiko
+    git fetch origin claude/check-10-folio-136
+    git checkout claude/check-10-folio-136
+    git pull
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/opening_ink.py > ~/Desktop/opening-ink.txt 2>&1
+
+Check 10 does not depend on the answer: it reads the gap at 185.
+
+### And
+
+- **The message of a43a3ea is wrong on one point.** It says « Tried and
+  not kept: changing glyph_mask itself ». That change was weighed, not
+  tried. It was set aside because the mask reads every leaf, and
+  `scan/cache/` records what it read.
+- **In this container check 10 still fails at folio 136,** on the cache
+  without the scan's image: « the gap not read again: no image of the
+  scan ». Folio 136 joins folios 29, 79, 161 and 171 in CLAUDE.md and in
+  `verify`'s docstring, as a page the checks accuse without the image.
+- One witness, 411 -> 412: `verify` reads « check 10 passes ».
+- The checks here: 1 to 7; 8 raises without the scan's pages, 9 to 12
+  not held to the figures.
