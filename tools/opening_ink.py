@@ -8,9 +8,14 @@ check 10 read its two bars again at norm < 185, 39 x 4 and 38 x 4 px,
 darkest 0, on the commissioner's Mac on 7 December 2026 (journal,
 « Check 10 reads the ink the mask leaves out »). At that darkness they
 pass every test of the mask, 3 to 70 px high, 2 to 90 wide, 8 to 3000 in
-area, less than twelve times as wide as high (39 / 4 = 9.75). The mask thresholds at Otsu's level instead, one
-per leaf, and before the leaf is deskewed; and the lines are read on what
-page.text_region keeps of the mask, which cuts at the column's edge. This
+area, less than twelve times as wide as high (39 / 4 = 9.75). [After the
+deskew only: before it, at 185, one is 39 x 3 px, 13 times as wide as
+high. And at Otsu's level the mask drops both, 38 x 3 and 37 x 3 px --
+this script's first run on the scan, the same night: see the journal,
+« The mask drops the « = » for its length ».] The mask thresholds at
+Otsu's level instead, one per leaf, and before the leaf is deskewed; and
+the lines are read on what page.text_region keeps of the mask, which cuts
+at the column's edge. This
 prints the mask's pixels in the gap and what text_region keeps of them --
 which of the two drops the ink -- then Otsu's level and each component in
 the gap at it, as the mask sees it, with the test it fails.

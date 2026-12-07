@@ -10808,7 +10808,8 @@ is flush »). The flag stayed until the check could be changed and tested.
   last. The line then begins at « stofo ». [Not lightly printed: see
   « Not lightly printed » below. At norm < 185 they pass both tests;
   whether they fail one at the mask's own threshold, or `text_region`
-  drops them after it, is not measured yet.]
+  drops them after it, is not measured yet.] [Measured: the mask, by the
+  last test. See « The mask drops the « = » for its length ».]
 - The mask is not changed. It reads every leaf, and `scan/cache/`
   records what it read: a change there is a new cache and a new run of
   every check on the scan.
@@ -10918,7 +10919,10 @@ Corrected where written:
 - CLAUDE.md.
 
 **And at norm < 185 the bars pass every test of the mask.** 39 x 4 px is
-4 px high and 9.75 times as wide as high, under 12. The mask does not
+4 px high and 9.75 times as wide as high, under 12. [After the deskew,
+where check 10 read them. Before it, where the mask reads, one of the two
+is 39 x 3 px at 185, 13 times as wide as high: see « The mask drops the
+« = » for its length ».] The mask does not
 read the leaf at 185:
 - `page.glyph_mask` thresholds at Otsu's level, one per leaf;
 - it reads the leaf before deskewing, and check 10 measured after.
@@ -10932,7 +10936,9 @@ two places:
   up);
 - or by `text_region`.
 
-Which, is not measured: only the scan can say. Until it is, check 10's
+Which, is not measured: only the scan can say. [Measured the same night:
+the mask, and not `text_region`. See « The mask drops the « = » for its
+length ».] Until it is, check 10's
 NOTE says « ink the line detector leaves out », which is certain, and
 not « the glyph mask », which a43a3ea wrote. This entry's title keeps
 « the mask »: seven places cite it.
@@ -10978,3 +10984,60 @@ Check 10 does not depend on the answer: it reads the gap at 185.
 - One witness, 411 -> 412: `verify` reads « check 10 passes ».
 - The checks here: 1 to 7; 8 raises without the scan's pages, 9 to 12
   not held to the figures.
+
+## The mask drops the « = » for its length, 7 December 2026
+
+**`page.glyph_mask` drops folio 136's « = », by its last test.** The
+commissioner ran `python3 tools/opening_ink.py` on the scan, on `main`
+after #100. Leaf 140, folio 136:
+
+    leaf 140: Otsu threshold 132, deskew -0.45 deg; first line y 204-235, detected edge +60 px; in the gap, glyph mask 0 px, kept by text_region 0 px (its column's left edge +0 px)
+      at Otsu   -2 px: 38 x 3 px, area   68, darkest   0: the mask drops it, 12.67 times as wide as high
+      at Otsu   -2 px: 37 x 3 px, area   77, darkest   0: the mask drops it, 12.33 times as wide as high
+      at 185    -2 px: 38 x 4 px, area   83, darkest   0: the mask keeps it
+      at 185    -3 px: 39 x 3 px, area   99, darkest   0: the mask drops it, 13.00 times as wide as high
+
+- **The mask, not `text_region`.** The glyph mask holds 0 px in check
+  10's gap, so `text_region` had nothing to cut.
+- **The last test, not the height.**
+  - Otsu's level on this leaf is 132; on the stand-in it is 148.
+  - At that level, before the deskew, the bars are 38 x 3 and 37 x 3 px.
+  - 3 px passes the height test (3 to 70). 38 / 3 = 12.67 and 37 / 3 =
+    12.33 fail « less than twelve times as wide as high ».
+- **The same test dropped folio 42's em dashes** (« 8 nonies »): flat and
+  wide, rejected as more than twelve times as wide as high. A « = » of
+  this book, 3 px thick at Otsu's level and 37-38 px long, stands just past
+  that limit on the scan. On the photograph its bars are 4 px thick at
+  148, 9.5 times as wide as high, and the mask keeps them.
+- **Before and after the deskew.** Check 10 read 39 x 4 and 38 x 4 px at
+  185, after the deskew. Before it, at 185, one bar is 38 x 4 and the
+  other 39 x 3. The rotation is -0.45 degrees, and its cubic resampling
+  spreads a 3 px bar over four rows.
+
+**Corrected where written:**
+- **cf22a0b's message and « Not lightly printed » above** say that at
+  norm < 185 the bars pass every test of the mask. That holds after the
+  deskew only. The message cannot be amended; the entry has its bracket.
+- **a43a3ea's comment in `tools/checks.py`** says the bars are « neither »
+  3 to 70 px high nor under the ratio. They fail the ratio alone. The
+  comment now has its bracket, as do:
+  - `tools/opening_ink.py`'s docstring;
+  - the witness comment;
+  - the « not measured yet » brackets of the entry above.
+
+**Nothing else changes.**
+- The mask stays as it is, weighed and not tried. A ratio of 13 would keep
+  this « = » and change what every leaf's mask keeps: a new `scan/cache/`,
+  and a new run of every check on the scan, for one page that check 10
+  already reads right.
+- Check 10's NOTE keeps « ink the line detector leaves out ». It is true
+  here, and on another page `text_region` could be the one that drops the
+  ink.
+- The cache reads the twelve other lines that open on « = » 54 to 72 px in
+  (« Tried on the stand-ins »). Very likely the same test, but it is
+  measured on leaf 140 alone. Check 10 compares the facsimile's opening
+  with the composed page's on a page's first line only, so these raise
+  nothing.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
+figures. No witness: nothing is fixed.
