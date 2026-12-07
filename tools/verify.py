@@ -240,8 +240,12 @@ else:
         # written for the reader: a figure kept here as well would be a
         # second place, and wrong there the day the first one moves.
         m10 = re.search(r'\*\*check 10\*\* flags folio \*\*(\d+)\*\*', claude)
-        m11 = re.search(r'\*\*check 11 \(carding\)\*\* fails on \*\*(\d+)\*\* pages,'
-                        r'\s+all\s+under\s+([\d.]+)\s+mm', claude)
+        # « passes » since 6 December 2026, when its five pages were set:
+        # the line read « fails on **5** pages, all under 3.8 mm » before,
+        # and either form is read.
+        m11 = re.search(r'\*\*check 11 \(carding\)\*\* (?:passes|fails on '
+                        r'\*\*(\d+)\*\* pages,\s+all\s+under\s+([\d.]+)\s+mm)',
+                        claude)
         if not (m10 and m11):
             ko('the expectations of checks 10 and 11 not found in CLAUDE.md')
         for n in (8, 9, 12):
@@ -257,7 +261,12 @@ else:
             else:
                 ko('check 10: expected folio %s alone, has: %s'
                    % (f10, ' | '.join(sections[10]) or 'nothing'))
-        if m11:
+        if m11 and m11.group(1) is None:
+            if sections[11]:
+                ko('check 11: expected to pass, has: %s' % ' | '.join(sections[11]))
+            else:
+                ok('check 11 passes')
+        elif m11:
             n11, mm11 = int(m11.group(1)), float(m11.group(2))
             drift = [float(x) for f in sections[11]
                      for x in re.findall(r'vertical drift of \d+ px \(([\d.]+) mm\)', f)]

@@ -9407,3 +9407,731 @@ the scan is described, each earlier assertion bracketed where written.
 `.gitignore` now reads `scan/*` and `!scan/cache/`, so the pages and
 anything else under `scan/` stay out. Two witnesses guard it, 343 -> 345:
 the unignoring line, and folio 130's leaf as measured on the scan.
+
+---
+
+## Check 11's five pages, 6 December 2026
+
+On the Mac's run, check 11 failed on five pages, all under 3.8 mm: folios
+22, 131, 147, 176 and 183, the worst 3.77 mm. Four of them were the
+volume's, and one was the detector's. Now it fails on none. Its worst
+drift is 14 px (1.19 mm), at folio 63, over 150 pages.
+
+Everything was measured from `scan/cache`, the composed page at 300 dpi
+and the photographed spreads. This container has the scan's pages for
+leaves 8, 39, 52, 134 and 199 only, and none of the five. So
+`tools/baselines.py` and `tools/carding.py` could not run on them;
+`tools/note_white.py`, below, makes the Mac's run the confirmation.
+
+### Folio 176: « FINO. » 83 px low
+
+The page holds the end of the second part's last paragraph, three
+lines, then its note, then « FINO. » alone at mid-page. Paired by rank,
+the note was at -12 px and « FINO. » at +83 px (7.03 mm).
+
+`\VUcentreA` places its line at `#1 - \VUmargeSup` below WHERE IT
+STANDS. Every other use of it stands at the head of its page, where
+that is the top of the text block; so do `\VUnotes`, `\VUsignature` and
+`\VUplancheA`, whose comments say so. This one stands under the text,
+in the reading order. It therefore counted from one leading under the
+baseline of « homi » (1)… ». The vbox began at 442 px, and 89.24 mm,
+which is « FINO. »'s top in the scan's frame (1054 px), set the
+capitals at 1209.
+
+The scan sets them 837 px under the top of « dicar ». The composed
+page's « dicar » is at 287, so the target is 1126 px; the body's offset
+gives the same, 72 px + 1054. Set: **82.21 mm**, the value that gives
+1126 from where the macro stands. Measured after: +0 px.
+
+Tried in thought and abandoned:
+- **moving the line to the head of the page.** « FINO. » would then come
+  before « dicar » in the reading page, the Markdown and the tags.
+- **`\vskip-\pagetotal` inside `\VUcentreA`.** It would change the
+  meaning of every apparatus page's ordinate, since there `\pagetotal`
+  already holds `\topskip`. The value is set on this page alone, and
+  its leaf comment says it is not an ordinate from the edge of the
+  paper.
+
+The note, 12 px high under its rule, is within the tolerance and left
+as it is.
+
+### Folio 183: the rule under its paragraph
+
+The lines above the title were right. The title was at +36 px, the
+subtitle at +19 and the text under them at +12.
+
+Measured on the baselines:
+- **on the photographed spread** (spread 94, at a scale of 2.0 to the
+  scan's: 283 px of the scan from « 16 reguli » to « Ta punto », top to
+  top), from the baseline of « 16 reguli »: the centred rule at
+  22.7 px, the title's baseline at 70.0, the subtitle's at 94.0 and the
+  body's at 141.5;
+- **on the composed page:** 96.0, 177.0, 211.0 and 295.0 px.
+
+1925 draws the rule a line and a tenth under the paragraph and then
+leaves a wide white before the title. We drew it two lines and a third
+under it. The rule therefore stood 50 px (4.22 mm) too far down, and
+the three whites under it were 15, 13 and 10 px short.
+
+Set:
+
+| white | before | after |
+|---|---|---|
+| paragraph to rule | 4.61 mm | 0.39 mm |
+| rule to title | 3.20 mm | 4.50 mm |
+| title to subtitle | 0.87 mm | 2.00 mm |
+| subtitle to text | 3.60 mm | 4.41 mm |
+
+After: title +1 px, subtitle -3, text 0.
+
+The subtitle's size, 5.67 pt, looked too small on the enlarged
+photograph. Measured, it is not: its x-height is 0.58 of the body's.
+
+### Folio 131: a page of its own leading
+
+The lines climbed from +20 px at the head of the page to -30 at its
+foot. That is not the whites but the pitch.
+
+Measured over the 26 body lines whose top is an ascender's, by least
+squares (one offset above the title, one below), the pitch is
+**43.20 px**, residual 1.7 px. On the spread (spread 68), baseline to
+baseline, it is 21.56 and 21.60 px at a scale of 2.00, that is 43.16 and
+43.24. Against 41.47 everywhere else, that gives
+`\VUinterlignePage{10.41pt}`, 43.20 x 72.27/300. Leaf 34 has 10.38.
+
+The body then fell within 2 px, but the notes, which `\VUnotes` places
+at an ordinate, stood 22 px high against it. `align_notes --write` took
+them from 143.55 to 145.42 mm (-22.1 px to -0.1). After: every line
+within ±2 px, except those whose top is an x-height (-6 to -10, as on
+every page).
+
+### Folio 22: no white between two notes
+
+The block of notes opens on the end of folio 21's note, then this
+page's note (1). The transcription set a `\VUblancAlinea` between them
+(since 11 August), and the composed page put 41 px between those two
+note lines where its notes are 33 apart. The scan's notes are 33 px
+apart there, as everywhere in the block: 1567 to 1861, 32.7 px a line.
+That is what the journal found at leaf 34: « le fac-similé ne laisse
+aucun blanc entre deux notes ». Taken out. After: note (1)'s three
+lines at +1, +9 (a top that is an ascender's) and +4.
+
+**The same white stands in three other blocks of notes, not changed:**
+- **folio 13**, before « Yen la motivi », inside note (1). The scan's
+  tops leave no white there, but the composed page's band tops do not
+  bear the same reading.
+- **folio 21**, before « Se o sola suficas », inside note (1). The scan
+  lost a line there, but its two lines across the gap are 74 px apart,
+  2 x 32.7 + 8.6: 1925 has the white. Kept.
+- **folio 23**, before note (2). The scan's two lines across it are
+  67 px apart, against 74 on the composed page. 1925 has no white
+  there. The page is not measured by check 11, since its scan lost a
+  line, and its notes as a whole stand some 14 px low.
+
+These are left for the baselines on the scan's pages, by
+`tools/note_white.py`. [Measured so on the Mac the same day: folio 13
+has no white there, 33.7 px where the pitch is 31.0 to 34.1 around it,
+and folio 23 none, 32.7 px; both taken out. Folio 21 has its white, and
+a second one, before « Fine, ka li povus », 40.2 px; set. See « The
+notes' leading, on the baselines ».]
+
+### Folio 147: a weld, and the page right
+
+Paired by rank, lines 21 to 30 were 44 px low: one pitch, 41, plus 3.
+
+The composed page is right. The descenders of « *bar* : *papero,
+plumo,* e. c. » touch the ascenders of « Ta sufixo darfas » under them,
+and the detection makes one band of the two (1075-1148 px, 73 px
+high). `_split_bands` finds the split but refuses it, the short line's
+ink being under 40 % of the median. The scan's detection loses a line
+near the foot of the page. That makes 40 for 40.
+
+`_slipped`, written for folio 195, did not see it: it asks two
+consecutive pairs to disagree in width, and « Ta sufixo » against
+« plikendo » are both full lines.
+
+Check 11 now counts the composed page's bands, the folio aside, against
+the transcription's lines, as check 9 does. Over the 151 pages it
+measured, folio 147 alone disagrees, 39 for 40. It is now said not
+measurable rather than accused.
+
+Tried in thought and abandoned: pairing check 11's lines with
+`pair_up`, as check 9 now does. `pair_up` fits a scale, which absorbs a
+uniform drift like folio 131's. Its 16 px gap leaves unpaired the lines
+that stand far from their place, like « FINO. ». Both are what check
+11 exists to see.
+
+### align_notes' four pages
+
+From the cache, before anything else on this branch, `align_notes
+--write` set four blocks of notes. A second pass gives every one within
+0.2 px.
+
+| folio | gap | before | after |
+|---|---|---|---|
+| 199 | -10.0 px | 140.72 mm | 141.57 mm |
+| 203 | -11.7 px | 123.02 mm | 124.01 mm |
+| 214 | +6.7 px | 100.67 mm | 100.11 mm |
+| 217 | +4.8 px | 108.12 mm | 107.71 mm |
+
+### After
+
+- **Check 11:** 0 failures, worst drift 14 px (1.19 mm, folio 63) over
+  150 pages; folio 147 is said not measurable.
+- **Check 9:** five pages that left lines unmatched now pair whole:
+  folios 131 (3 lines), 176, 183, 214 and 217 (1 each). Its weight notes
+  do not change.
+- **Checks 10 and 12:** unchanged.
+- **The produced files:** identical; only the PDF moves. The
+  overfull-box inventory, `tools/hbox.txt`, moves only in its line
+  numbers.
+- **`verify`:** veraPDF 1a PASS; checks 1 to 7 as on `main`; 8 raises;
+  9 to 12 on the cache alone, NOT CHECKED, with 0, 2, 0 and 3 failures.
+  Run on a canned with-scan output, it says check 11 passes, and fails
+  when one FAILED line is put back.
+
+`CLAUDE.md`'s line for check 11 now reads « passes », and `verify`
+reads either form.
+
+Witnesses 343 -> 349: six added, for the guard, the four pages and
+`verify`'s « passes ». The witness of `verify`'s check 11 regex is
+repointed, the regex being split over two lines.
+
+### `tools/note_white.py`: the white under the rule, for the Mac
+
+At folio 130, the journal found 1925's note rule 66 px above the first
+note's baseline, 70 at folio 35 and 63 at folio 48, where `\VUnotes` sets
+52 on every page. Three pages are not enough to set a constant of the
+volume.
+
+`tools/note_white.py` measures that white on every leaf the scan has,
+on the scan and on the composed page, both on the baselines. It takes
+the rule at the centre of its dark rows, not its first row, which moves
+with the threshold on a pale stroke.
+
+Tried here on the four leaves with notes whose pages this container has:
+
+| leaf | folio | scan | composed |
+|---|---|---|---|
+| 39 | 35 | 71.1 px | 53.0 px |
+| 52 | 48 | 63.0 px | 53.0 px |
+| 134 | 130 | 66.9 px | 53.0 px |
+| 199 | 195 | rule not found | 53.0 px |
+
+`tools/rule.py` does not find leaf 199's rule.
+
+With `--confirm`, it measures on the scan's pages what this branch set
+from the cache and the photographs: folio 131's pitch, folio 183's four
+whites, folio 176's « FINO. », and the note blocks of folios 13, 21, 22
+and 23. The composed side of folio 183 already reads, from the baseline
+of « 16 reguli »:
+- the rule at 45.4 px;
+- the title's baseline at 142.2;
+- the subtitle's at 188.9;
+- the text's at 282.9.
+
+The spread gave 45.4, 140.0, 188.0 and 283.0.
+
+## Check 11 on the pages whose counts differ, 7 December 2026
+
+**CHECK 11 HAD NEVER LOOKED AT 71 PAGES OF THE 220 IT CAN MEASURE.** It
+paired the composed lines with the scan's by rank, and gave up wherever
+the two pages count different lines: a short line the scan's detector
+loses, two lines it welds, a title, an ornament. Those pages were
+reported as notes, « N composed lines for M surveyed », and never
+counted. `tools/align_notes.py` gave up on the same pages, 79 of 230, so
+their notes stood where the survey of the rule had put them.
+
+### The pairing
+
+`_pair_lines()` in `tools/checks.py` pairs on the STEPS between
+consecutive lines, not on their positions:
+- a dynamic programme matches each step of the scan with a step of the
+  composed page, at a cost of `|Δscan − Δcomposed|`;
+- a line left alone on either side costs 20 px;
+- the lines' left and right edges, against the page's full lines, add a
+  cost where they disagree;
+- holes of equal length on both sides are then filled by rank, if their
+  edges agree.
+
+It refuses (« too few lines pair ») rather than accuses when fewer than
+six lines pair, or fewer than 85 % of the longer page. `align_notes.py`
+uses the same pairing, and knows which composed band is a note from the
+transcription when the composed page has as many bands as it has lines.
+
+**Tried and abandoned:**
+- a programme on absolute offsets: it left unpaired exactly the lines
+  that had drifted, which are the ones check 11 is for;
+- the step programme alone: on 38 of the pages already paired by rank it
+  left the last lines alone. The fill by rank put them back.
+
+`_ADDED_LINES` names the one line the volume adds by ruling, folio 16's
+« dio (3). » (« Satûr- / dio »): every line under it stands a leading
+lower than 1925's, which is the decision and not a drift.
+
+### What the 71 pages showed
+
+**24 failures.** Each was looked at on the photographed spread's
+baselines, or the scan's tops where the spread could not be read. None
+was let through by widening the tolerance.
+
+- **Whites the transcription said were not there,** now set by
+  `\VUblanc`, each comment bracketed where it said « no white in the
+  facsimile »:
+  - folio 18: 6.17 pt before § 6, a step of 67 px against 41.4;
+  - folio 20: 5.51 pt before § 8, 64 px against 41.3;
+  - folio 23: 5.59 and 5.35 pt before §§ 15 and 16, 65 and 64 px;
+  - folio 143: `\VUblancAlinea` before five paragraphs, 0.89 pt before
+    « Ne konfundez »;
+  - folio 181: 2.55 and 3.76 pt;
+  - folio 194: 2.41 pt twice.
+- **Whites that are not there,** removed:
+  - folio 33: the « +24,2 px » before note (1) was a weld of the detection
+    read as a white;
+  - leaf 15: two `\VUblancAlinea` inside its note, where the scan's tops
+    give 327 px for 10 pitches, 32.7.
+- **Three leadings of their own:**
+  - **Folio 122** is carded. Its 16 body lines fit one pitch of 43.07 px
+    (10.37 pt), every line within 2.6 px, by `\VUinterlignePage`. The
+    whites around PREFIXI., set in August, were re-measured on the
+    baselines: 6.93 and 4.49 mm become 6.46 and 4.80. Its witness is
+    repointed.
+  - **Folio 65's notes** run at 34.70 px (Theil-Sen on the scan's tops,
+    32 pitches), not 33.25. A new macro, `\VUinterligneNotePage{8.35pt}`,
+    sets the note leading for one page. The first build read « 8.35pt »
+    as a line of text, and folio 65 dropped out of `align_notes.py` (44
+    lines transcribed for 43 composed). The macro is now registered as
+    layout in `checks.py` and `html.py`.
+  - **The exponents:** folio 95's three lines with a raised digit stood
+    48, 49 and 49 px under the line above, against 41-42. Their box is
+    taller than the leading allows, and TeX falls back on `\lineskip`.
+    `\VUinterligneFixe` on folios 94, 95 and 100 keeps the leading.
+    Tried first and abandoned: a global `\smash` on `\textsuperscript`,
+    which took the page numbers off the Tabelo's lines that carry
+    « 1\textsuperscript{e} ».
+- **34 note blocks moved,** by `align_notes.py --write`, 0.1 to 4.9 mm:
+
+  | folios | |
+  |---|---|
+  | part 1 | 18, 20, 23, 33, 42, 44, 49, 57, 65, 76, 81, 86, 87, 89, 93, 95, 100, 102 |
+  | part 2 | 122, 128, 135, 141, 143, 152, 160, 169, 173, 175, 184, 186, 190, 194, 196, 204 |
+
+  Folio 86's rule now stands 2.7 mm low: 1925 leaves 81 px from rule to
+  note where `\VUsautFilet` gives 50. That waits for the volume-wide
+  white under the rule, from `tools/note_white.py` on the Mac.
+- **Folio 16** is left as it is: its ordinate is a `\VUcorrige`, by
+  ruling, and `align_notes.py` lists it without writing it.
+
+**Two faults of the detection, which the exponents brought out.** At
+1925's leading, the raised digits of folios 94 and 95 rise into the white
+under the line above. No row of pixels stays empty between the two
+lines, and the composed page's detection makes one band of several lines:
+- folio 94: two lines in 85 px, and the four rows of millions in 160 px;
+- folio 95: two lines, and three lines.
+
+The print is no different: 1925 sets them as close.
+
+- **`cache.compose` filtered too much.** It dropped bands under 3 % of
+  the richest band's ink BEFORE `_split_bands` cut the welds. On folio
+  95 the richest was three welded lines (24,462 px of ink against about
+  8,000 for one line). The folio (516) and « 710.) » (682) went with the
+  specks: 38 lines for 39, and the page left checks 9 and 10. The
+  reference is now the richest band of one line's height.
+  - Checks 9 to 12 run before and after: folio 95 is read again line for
+    line, and folio 51 loses an unmatched line.
+  - Otherwise only notes move, on pages refused either way: leaves 3, 4
+    and 7, where the portrait now breaks into 55 bands, and 237.
+  - Check 8 reads the rendered page, not the bands.
+- **Check 10 read folio 94 one line out.** `_split_bands` cuts a band into
+  as many pieces as it holds MEDIAN heights, and the median is the notes'
+  31 px: five pieces where there are four, one too poor in ink, and the
+  band is kept whole. Check 10 then accused « plu internaciona. » of
+  standing 544 px in, where the line was the table's heading.
+  - `_unweld()` counts a band taller than 1.55 median heights for one
+    line more per leading beyond the first. Where that gives the
+    transcription's count, the welded lines are set aside and said, and
+    the lines after them are read at their rank.
+  - Folios 31, 147 and 195, which check 10 did not read for their
+    endings, are read now: notes, no failure.
+  - Check 10 on the cache is back to folios 79 and 136.
+
+**A bug found on the diff.** `align_notes.py`'s search for a page's
+`\VUnotes` ran on, by « .*? », to the next page whose ordinate is a bare
+figure. It rewrote folio 17's notes with folio 16's gap. It was undone,
+and the search now stops at `\end{VUpage}`.
+
+### After
+
+- **Check 11:** 0 failures over 220 pages, 70 of them paired with lines
+  left alone (folio 95, whole again, by rank). The worst drift is still folio 63's, 14 px (1.19 mm).
+  Sixteen pages are refused rather than measured: leaves 3 to 7, 13,
+  14, 119, 120, 181, 182, 229, 237 and 238, and folios 230 and 232.
+- **`verify`:**
+  - the produced files are identical but for `index.html`, where five
+    paragraphs of folio 143 open on `\VUblancAlinea` and take its space,
+    as everywhere else;
+  - `gramatiko.md`, `temi/` and `afixi/` do not move;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as on `main`; 8 raises without the scan's pages;
+  - 9 to 12 on the cache alone, NOT CHECKED, with 0, 2, 0 and 3 failures.
+- **`tools/hbox.txt`** moves only in its line numbers.
+
+Witnesses 349 -> 372:
+- 23 added: the pairing, the added line, `align_notes.py`'s two changes,
+  the two macros and their registration, the pages set, `_unweld()` and
+  the filter's reference;
+- three repointed:
+  - folio 122's white;
+  - the weld of check 11, which now gives its reason to the pairing
+    instead of a warning;
+  - check 10's call to `_page_order`, now on `lg_text`.
+
+## The notes' leading, on the baselines, 7 December 2026
+
+The commissioner ran on the Mac, on commit 9ef9530, checks 8 to 12 over
+the whole scan, `tools/note_white.py`, and `tools/note_white.py
+--confirm`. `make` stopped at `pltotf`, which the Mac lacks; the checks
+ran on the committed PDF, which is that commit's.
+
+### Checks 8 to 12 on the scan
+
+Exactly what CLAUDE.md writes down:
+- check 8 OK;
+- check 9: no failure;
+- check 10: folio 136 alone;
+- check 11 OK: 14 px (1.19 mm), folio 63, over 220 pages, 70 of them
+  paired with lines left alone;
+- check 12 OK, 123 pages.
+
+« 1 failure(s), 858 note(s) ». The widening of check 11 and the 24 pages
+set on its findings hold on the scan's own pages.
+
+### THE NOTES' LEADING WAS 8.01 PT, AND 1925'S IS 7.88
+
+`\VUinterligneNote` came from the calibration of August, « 33,25 px =
+2,82 mm », on the band detection that gave the body its 41 px. The
+body's was measured again on the baselines (41.45 px, 9.99 pt); the
+notes' never was. Yet this journal had it, in the carding of part 1:
+« le pas des notes de la même page vaut 32,83 px, exactement comme aux
+feuillets 30, 32, 35, 36, 37 ». Three measurements now agree:
+
+- **On 49 photographed spreads**, by regression over every run of
+  regular steps, the ratio of the notes' pitch to the body's on the same
+  page, which no scale of the photograph touches: median 0.789, 41 pages
+  between 0.776 and 0.796. Then 0.789 x 9.99 = 7.88 pt.
+- **On the scan's cache**, over the 150 pages whose counts agree, the
+  composed note lines ran down from 1925's by +0.55 px a line (median),
+  the body by +0.04. Then 33.25 - 0.55 = 32.70 px = 7.88 pt.
+- **The Mac's baselines** on folios 13, 21, 22 and 23: 32.67 to 32.8 px.
+
+A note block of twenty lines ended 11 px low; `align_notes` centred each
+block on its mean, so its first lines stood high and its last low. Set
+`\VUinterligneNote{7.88pt}`. Afterwards the note lines drift +0.015 px a
+line (median), and the scan's note pitch, taken page by page by
+Theil-Sen, is 32.70 px (median of 150 pages).
+
+### Eight blocks of notes carded to their own pitch
+
+With the leading right, check 11 failed on seven pages: 63, 64, 119,
+135, 138, 175 and 187. At 8.01 pt the widest blocks had been the nearest
+right. Theil-Sen on the scan's tops, page by page, finds:
+- the volume's 32.70 px on most pages;
+- 33.75 to 35.00 px on eight, a straight drift through the block:
+
+| folio | lines | px    | pt   |
+|-------|-------|-------|------|
+| 63    | 16    | 34.77 | 8.38 |
+| 64    | 20    | 34.00 | 8.19 |
+| 90    | 24    | 33.77 | 8.14 |
+| 135   | 14    | 34.78 | 8.38 |
+| 138   | 29    | 33.75 | 8.13 |
+| 158   | 11    | 35.00 | 8.43 |
+| 170   | 14    | 34.45 | 8.30 |
+| 175   | 13    | 34.45 | 8.30 |
+
+- Where the photographs can be read, they agree: folio 64, 34.04 px;
+  folio 170, 34.37.
+- Folio 65, between 63 and 64, already had its own: 8.35 pt.
+- Each is set by `\VUinterligneNotePage`.
+- Folio 90 did not fail; its notes drifted -0.75 px a line, 23 px end
+  to end.
+
+The other two were not a pitch:
+- **Folio 187.** The notes step 32.6 to 33.0 px on the spread, then
+  56.7 before the sub-note « (*) En Espo »: 23.9 px of white, a step of
+  -21 px in the scan's tops. `\VUblanc{5.76pt}` there.
+- **Folio 119.** Its body steps 43.39 px on the scan's tops by Theil-Sen
+  (43.37 on their bottoms), 43.55 on the spread's baselines: a page of
+  its own leading, like 131. `\VUinterlignePage{10.45pt}`. Its notes
+  alternate +40 and +47 px line by line, one +41 in the middle of the
+  +47s: the tops' noise, not a white. Left.
+
+### THE WHITE UNDER THE RULE IS THE PAGE'S OWN
+
+`note_white.py` measured 176 pages, from the rule's centre to the first
+note's baseline:
+- median 58.2 px;
+- 44.8 to 81.5;
+- in clusters at 46-48 px (18 pages), 50-52 (21) and 62-64 (28).
+
+`\VUsautFilet` lays 52.5 on every page. No single value fits:
+- 52.5 comes within 4 px of 54 pages;
+- the best single value, 49.7 px, of 63;
+- the median, of 38.
+
+The compositor justified the page there, as the pages' own leadings and
+whites show elsewhere. The photographed spreads give the same whites
+within 2 to 4 px:
+
+| folio | spread (px) | scan (px) |
+|-------|-------------|-----------|
+| 13    | 49.6        | 51.1      |
+| 17    | 50.6        | 48.4      |
+| 24    | 48.2        | 46.7      |
+| 26    | 50.0        | 46.1      |
+| 35    | 69.8        | 69.2      |
+| 196   | 74.6        | 75.2      |
+| 197   | 72.8        | 76.3      |
+
+My quick detector on the spreads missed the rule on folios 21, 28 and
+209, and took welded bands for the first note on 30 and 48: not used.
+
+Set page by page:
+- **`\VUsautFiletPage{…}`** (preamble), on the 122 pages more than 4 px
+  from the composed white, which is `align_notes`' threshold. Each
+  carries its scan figure in a comment.
+- **On the same page**, `\VUnotes`' ordinate goes up by as much. The
+  notes stay where `align_notes` put them, and only the rule moves; no
+  first note line moved more than 1.5 px.
+- **Composed against scan, before:** median 6.4 px, worst 28.9, 122
+  pages at 4 px or more.
+- **After:** median 0.2 px, worst 3.7, none.
+- **Folio 158's pitch** lowered its first note 2.7 px. Seven of the
+  eight pitched pages had their white corrected for it; folio 175's rule
+  was not measured.
+- **The 16 pages whose rule the Mac's tool did not find** keep 1.6 mm.
+  So do the pages within 4 px.
+- **Folio 114's end-of-part ornament** was « estimated on » its note
+  rule, 275 px under it. The rule rose; the ornament did not move, and
+  is not measured here.
+
+### What `--confirm` said, page by page
+
+- **Folio 13:** no white before « Yen la motivi », 33.7 px where the
+  pitch runs 31.0 to 34.1. Taken out.
+- **Folio 23:** none before note (2), 32.7 px. Taken out.
+- **Folio 21:**
+  - the white before « Se o sola suficas » is there: the scan's 73.3 px
+    is two pitches and 7.9;
+  - a second one stands before « Fine, ka li povus »: 40.2 px against
+    32.7. `\VUblancAlinea` there.
+- **Folio 22:** right.
+- **Folio 183:** from « 16 reguli », the scan's baselines stand within
+  3 px of ours (+143.3/+191.9/+283.5/+324.9 against
+  +142.2/+188.9/+282.9/+324.9). The rule was not found on the scan.
+  Left.
+- **Folio 176:**
+  - from « dicar »'s baseline, the scan puts the note at +195.3 px and
+    « FINO. » at +834.6;
+  - the spread, at the scan's scale, +195.8 and +835;
+  - ours, +182.1 and +838.2.
+  The note went down 13.2 px, and « FINO. » up 3.6 (82.21 -> 81.91 mm).
+  Now +195.0 and +835.2.
+- **Folio 131 KEPT at 10.41 pt.** The scan's carding reads a pitch of
+  42.61 px (10.27 pt) and four whites of 3.0 to 3.8 px, before lines 5,
+  8, 14 and 23, three of them after a full line. The spread's baselines
+  step 43.7, 43.7, 42.9 and 43.2 at those four places, against 42.4 to
+  44.5 everywhere else: no white. Both readings fill the same height,
+  and they put no line more than 3 px apart, under the 4 px threshold.
+  The uniform pitch, which the photograph shows, stays.
+
+### Folio 16
+
+Its rule and notes stand one leading lower than 1925's, by ruling, and
+`align_notes` does not touch a `\VUcorrige`. The new leading had raised
+the notes' mean by 5.2 px. Its white is set (58.9 px), and both
+ordinates moved: 107.97 and 111.48 mm.
+
+### After
+
+- **Check 11:** 0 failures over 220 pages, 70 of them paired with lines
+  left alone. The worst drift is 13.5 px (1.14 mm), folio 32.
+- **The note lines, page by page** (the worst smoothed residual on each
+  page's notes, 168 pages):
+
+| pages              | before | after |
+|--------------------|--------|-------|
+| over 8 px          | 47     | 6     |
+| over 10 px         | 23     | 0     |
+| worst residual     | 14 px  | 10 px |
+
+[The table is wrong for two pages. The measure took a page's single note
+line in a median of three with the body's last line, and it hid folios 12
+and 172, whose note lines stood 20 px off their bodies. Folio 12's rule cut
+the descenders of « Angla give ». The Mac's run of the whole scan showed it
+that night. With the notes smoothed apart from the body, over the 188
+pages whose bands name their lines, after « One or two note lines » below:
+the worst is 13.5 px, folio 162; past 10 px are folios 82 (12) and 162.]
+
+- The body lines do not move, but for folio 119's. Their worst is
+  folio 16's added line, by ruling.
+- **Checks 9, 10 and 12 on the cache:** as before, 0, 2 and 3 failures
+  on the same pages.
+- **`verify`:**
+  - the produced files are identical;
+  - `gramatiko.md`, `temi/`, `afixi/` and the page do not move;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as expected; 8 raises without the scan's pages;
+  - 9 to 12, on the cache alone, NOT CHECKED.
+- **Witnesses 372 -> 387.**
+  - 15 added: the leading, the macro and its registration in checks.py
+    and html.py, the 122 whites by file, the nine pitched pages by file,
+    folios 13, 21, 23, 119, 176 and 187.
+  - Four repointed, whose ordinates the rule's white moved: folios 16,
+    65, 130, and folio 176's « FINO. ».
+
+**To be run on the Mac**, the leading having moved every block of notes:
+`python3 tools/checks.py 8 9 10 11 12` and `python3 tools/note_white.py`.
+
+**`main` merged in** once #94 was: the scan's cache is now committed, and
+its two witnesses make 389.
+
+## One or two note lines, 7 December 2026
+
+### The Mac's run of the whole scan, on #95
+
+On d1c71e3:
+- **Checks 8 to 12:** one failure, folio 136's expected. Check 11 passes,
+  14 px (1.14 mm), folio 32. Check 12 passes over 123 pages. All as
+  CLAUDE.md writes them.
+- **`note_white.py`:** 176 pages measured, composed against scan within
+  3.7 px (folio 102). The same 16 pages have no rule found on the scan.
+- **One page lost its composed figure: folio 12.**
+
+### FOLIO 12'S RULE CUT ITS LAST LINE
+
+Its white went to the scan's 63.5 px, 11 px over the composed 52.5. The
+rule rose with it into the descenders of « Angla give, od en la Franca
+gant ». `note_white.py` wants the rule alone on its row, and no longer
+found it.
+
+The white was right; the note was not. Two tools let it through:
+- **`align_notes`** aligns a note block only from three lines on. Folio
+  12 has one. It stood where the rule's first survey put it.
+- **Check 11's rolling median of three** takes a page's last line as the
+  mean of two. The note line stood 20 px over the page's median and the
+  body's last line 20 px under it, so the pair read 0. The page's worst
+  read 13 px, and it passed.
+
+On the photographed spread, raw, its body leading 21 px for 41.47:
+- **The body matches ours** from the folio to « esar tre klare
+  dicernebla de v. », within 7 px:
+  - folio to title: 1129 against 1125.5;
+  - title to « esar »: 368.3 against 367.5.
+- **From « esar » to the note's baseline:**
+
+| source                        | px    |
+|-------------------------------|-------|
+| spread                        | 195.5 |
+| scan, from the line's bottom  | 196   |
+| ours                          | 167   |
+
+And a second fault, the white before « g = g sempre guturala » doubled:
+- the transcription had `\VUblancAlinea`, a blank line, `\VUblancAlinea`,
+  since the first upload;
+- 15.5 px, against 7.5 before « f = f »;
+- the spread's baselines step 21, 24, 21, 24, 21 raw px from « d = d » to
+  « Angla »: the two whites are equal.
+
+One white taken out. The note lowered 29 px, 155.44 -> 157.90 mm.
+
+### The pages with one or two note lines
+
+There are 15. Each is measured two ways:
+- **scan:** on the cache, the note's top against the last five body
+  lines' tops;
+- **spread:** on its raw baselines, scaled by the page's own leading,
+  from the last body baseline to the first note baseline.
+
+| folio | lines | scan  | spread        | set           |
+|-------|-------|-------|---------------|---------------|
+| 12    | 1     | -30.2 | -28.5 / -31.6 | lowered 29.0  |
+| 121   | 2     | -7.7  | -8.5          | lowered 8.1   |
+| 127   | 1     | -11.0 | -11.5         | lowered 11.3  |
+| 165   | 1     | -6.6  | -8.9          | lowered 7.8   |
+| 172   | 1     | -24.0 | -27.0         | lowered 25.5  |
+| 218   | 1     | +10.2 | +10.3         | raised 10.3   |
+| 20    | 1     | +11.2 | +2.1          | left          |
+| 129   | 2     | +5.4  | +0.6          | left          |
+| 189   | 2     | +7.5  | +2.2          | left          |
+
+The other six (folios 56, 86, 114, 176, 201, 202) are within 4 px on the
+scan. Left.
+
+Where scan and spread agree within 4 px, the block moved by their mean.
+Where they disagree by more, nothing moved.
+
+**Folio 20 is the scan's top, biased.** The cache's band for the short
+bold « ni ne salvos l'infanto. » begins 20 px above its baseline, against
+29 on ours. Its few ascenders fall under the cache's threshold, and the
+top reads 9 px low. On baselines (the scan's bottoms, the spread) the
+page is within 3 px.
+
+**After**, last body baseline to note baseline on our page:
+
+| folio | ours | spread |
+|-------|------|--------|
+| 12    | 106  | 108.6  |
+| 121   | 109  | 109.5  |
+| 127   | 113  | 113.5  |
+| 165   | 109  | 109.9  |
+| 172   | 109  | 111.5  |
+| 218   | 70   | 69.7   |
+
+Folio 12's rule is found again, at 1865.5 px, 42.5 px under « Angla »'s
+baseline. Every page's rule has 13 px of white or more above it (median
+38). Folio 204 has no rule, by design.
+
+Abandoned: extending `align_notes` to these pages on its own measure,
+the note against the mean of the body. On folio 12 it gives -21.8, where
+the spread gives -28.5 to -31.6. The page's body drifts 29 px from top to
+bottom against the scan's tops, and the mean of the body places the note
+against the middle of the page. They are set by hand instead, each from
+two measurements, with both written in its comment.
+
+### Check 11: the notes apart from the body
+
+The rolling median is now taken within each run of body lines and of
+note lines (`_note_flags`, `_runs`), where the composed page's bands
+count the transcription's lines (214 pages of 220). A run of one or two
+lines is read as it stands.
+- On d1c71e3's PDF it accuses folios 12 and 172, 20 px each (1.69 mm),
+  and nothing else.
+- On this one: 0 failures, the worst 14 px (13.5), folio 32, as before.
+
+On the way: `_page_order` reads its bands as (y0, y1), and `_added_line`
+and `align_notes` passed it the band dicts. Those raise KeyError on a
+page with an absolute line whose counts agree. There is none yet. They
+pass tuples now.
+
+### `note_white.py`
+
+It printed « the journal says 52 on every page » under its composed
+median. That has been false since the per-page whites. It now says what
+`\VUsautFilet` lays, and that the pages with `\VUsautFiletPage` carry
+their own.
+
+### And
+
+- **`verify`:**
+  - the produced files are identical; the reading page and the Markdown
+    do not move, even with folio 12's white out;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as expected;
+  - 9 to 12 on the cache, 0, 2, 0 and 3 failures as before, NOT CHECKED.
+- **Witnesses 389 -> 401:** the six ordinates, folio 12's white, check
+  11's runs and `_note_flags`, the two `_page_order` calls, and
+  `note_white.py`'s summary.
+
+**To be run on the Mac**, for the six pages:
+`python3 tools/checks.py 11` and `python3 tools/note_white.py`.

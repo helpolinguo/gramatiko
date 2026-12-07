@@ -57,9 +57,20 @@
 \newcommand{\VUcorps}{10.2pt}
 
 % Notes: x-height 1.329 mm, that is 0.766 times the body's, which gives
-% 7.81 pt; line pitch 33.25 px = 8.01 pt.
+% 7.81 pt; line pitch 33.25 px = 8.01 pt [32.70 px = 7.88 pt, measured
+% on the BASELINES on 7 December 2026. The journal had it since the
+% carding of part 1 -- « le pas des notes de la même page vaut 32,83 px,
+% exactement comme aux feuillets 30, 32, 35, 36, 37 », leaf 34 -- and the
+% leading stayed 8.01. On 49 photographed
+% pages, the ratio of the notes' pitch to the body's on the same page,
+% which no scale of the photograph touches, is 0.789 (median; 41 pages
+% between 0.776 and 0.796), and 0.789 x 9.99 pt = 7.88 pt. On the
+% scan's 150 pages whose counts agree, the composed notes ran down from
+% 1925's by +0.55 px a line (median), the body by +0.04: 33.25 - 0.55 =
+% 32.70 px. A note of twenty lines ended 11 px low. See the journal,
+% « The notes' leading, on the baselines ».]
 \newcommand{\VUcorpsNote}{7.85pt}
-\newcommand{\VUinterligneNote}{8.01pt}
+\newcommand{\VUinterligneNote}{7.88pt}
 
 % THE NOTES ARE LETTER-SPACED.
 % Two measurements contradicted each other: the x-height gave 7.8 pt for
@@ -318,6 +329,30 @@
 % BEFORE any matter. Without a call, the page keeps \VUinterligne.
 \newcommand{\VUinterlignePage}[1]{%
   \fontsize{\VUcorps}{#1}\selectfont}
+% THE LEADING DOES NOT OPEN FOR AN EXPONENT. Where a line carries a raised
+% digit -- « 1,000\textsuperscript{3} », « 1,000\textsuperscript{20} »,
+% the « ∛ » of folio 100 -- its box is taller than the leading allows, and
+% TeX sets \lineskip under the line above instead of \baselineskip: folio
+% 95's three exponent lines stood 48, 49 and 49 px under their
+% predecessors, where the photographed spread steps 41-42 px through them,
+% and the page's top stood 23 px high against its foot. 1925 keeps its
+% pitch and lets the exponent rise into the white. To be called at the
+% head of the page, like \VUinterlignePage; the page's minipage keeps it
+% local. Not set in the whole volume: a \smash on \textsuperscript,
+% tried first, took the page numbers off the Tabelo's lines that carry a
+% « 1\textsuperscript{e} ». See the journal, « Check 11 on the pages
+% whose counts differ ».
+\newcommand{\VUinterligneFixe}{\lineskiplimit=-\maxdimen\relax}
+% A NOTE LEADING PROPER TO ONE PAGE. The notes' pitch, 33.25 px = 8.01 pt,
+% was measured on the pages of part 1 that fixed it, and most keep it [it
+% was not measured on baselines, and none keeps it: 7.88 pt, see
+% \VUinterligneNote]; not
+% folio 65, whose 32 pitches of note under the rule, on the scan's tops by
+% Theil-Sen, are 34.70 px (end to end over the full lines, 34.63): its block
+% fell 46 px short of 1925's, foot against foot, once its head was aligned.
+% To be called inside VUpage, before \VUnotes; the page is a group, and the
+% next page has \VUinterligneNote again.
+\newcommand{\VUinterligneNotePage}[1]{\renewcommand{\VUinterligneNote}{#1}}
 % ORDINARY white space between two paragraphs. The facsimile puts one
 % everywhere: surveyed on leaves 15 to 44, 27 of the 32 excesses measured
 % cluster between 7 and 9 px, median 7.71 px = 1.86 pt. The other values
@@ -629,6 +664,20 @@
 \newcommand{\VUfiletNoteLargeur}{18.0mm}
 \newcommand{\VUalineaNote}{3.6mm}
 \newcommand{\VUsautFilet}{1.6mm}         % filet -> 1re ligne de note
+% THE WHITE UNDER THE RULE IS THE PAGE'S OWN. Measured on the scan's
+% BASELINES on 176 pages (tools/note_white.py, on the Mac, 7 December
+% 2026), rule centre to first note baseline: median 58.2 px, from 44.8
+% to 81.5, in clusters at 46-48, 50-52 and 62-64 px -- the compositor
+% justified the page there, as the pages' own leadings and whites show
+% elsewhere. \VUsautFilet lays 52.5 px, within 4 px of 54 pages; the
+% best single value, 49.7 px, of 63; the median, 38. The photographed spreads give the same
+% whites within 2 to 4 px (folios 13, 17, 24, 26, 35, 196, 197). Set on
+% each page more than 4 px from 52.5, which is the noise of the division
+% into lines (tools/align_notes.py's threshold). To be called inside
+% VUpage, before \VUnotes, whose ordinate goes up by as much, so the
+% notes stay where align_notes put them and the rule takes its place.
+% Make it ignore #1 and every rule is \VUsautFilet under its notes again.
+\newcommand{\VUsautFiletPage}[1]{\renewcommand{\VUsautFilet}{#1}}
 % A BLOCK OF NOTES WITH NO RULE. Leaf 208 is the only page of the volume
 % whose note is separated from what precedes it by white space ALONE:
 % searched pixel by pixel, there is no ink between y=1688 and y=1735,
@@ -649,7 +698,9 @@
         \VUtexteNote\setlength{\parindent}{\VUalineaNote}%
         % The facsimile leaves no white space between two notes: the pitches of
 % the note block of leaf 34 are 32.8 px from end to end, including at the
-% resumption of note (2).
+% resumption of note (2). [Two blocks do have one, measured: folio 21,
+% between the two paragraphs of a note; folio 187, before the sub-note
+% « (*) », 23.9 px. Each is set where it stands.]
         \setlength{\parskip}{0pt}#3\par}\hss}%
     \vss}%
   \nointerlineskip}
