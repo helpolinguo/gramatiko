@@ -9381,6 +9381,33 @@ widths given, the naming by band and the length on both pages. Check 10's
 « no folio removed from a leaf without one » is repointed into
 `_folio_band()`.
 
+## The scan's cache in the repository, 6 December 2026
+
+`scan/` was ignored whole, the page images (167 MB) and « the caches drawn
+from them », both said to be rebuilt from the two source PDFs. The pages
+stay out. Their analysis is committed: `scan/cache/`, 236 files, one per
+leaf from 3 to 238, 956 KB in all. Each holds the leaf's skew, its text
+column and its lines (y0, y1, x0, x1, ink), 8920 lines in all, and nothing
+else: no image, no path.
+
+**Why.** Check 9 was corrected and verified entirely in a container, on
+the Mac's cache, which the commissioner had sent as a zip
+(« Check 9 pairs its lines as they stand »). Checks 9 to 12 run on it
+where the pages are not. Check 8 still raises, and checks 10 and 12 cannot
+look for a fold or a speck on the page's image, so they accuse folios 29,
+79, 161 and 171. So `verify` says NOT CHECKED of 9 to 12, as before.
+
+**What it costs.** `tools/cache.py` reads a leaf's file if it is there and
+never measures that leaf again. That was already true on the Mac, but a
+committed cache travels: when the detection in `tools/page.py` changes,
+the cache must be deleted, the checks run where the pages are, and what
+they write committed. `.gitignore`, README.md and CLAUDE.md say so where
+the scan is described, each earlier assertion bracketed where written.
+
+`.gitignore` now reads `scan/*` and `!scan/cache/`, so the pages and
+anything else under `scan/` stay out. Two witnesses guard it, 343 -> 345:
+the unignoring line, and folio 130's leaf as measured on the scan.
+
 ---
 
 ## Check 11's five pages, 6 December 2026
@@ -9957,3 +9984,6 @@ ordinates moved: 107.97 and 111.48 mm.
 
 **To be run on the Mac**, the leading having moved every block of notes:
 `python3 tools/checks.py 8 9 10 11 12` and `python3 tools/note_white.py`.
+
+**`main` merged in** once #94 was: the scan's cache is now committed, and
+its two witnesses make 389.

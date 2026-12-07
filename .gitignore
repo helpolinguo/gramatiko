@@ -15,7 +15,15 @@ vupi.tfm
 
 # The scan: 167 MB of page images, and the caches drawn from them. Both are
 # rebuilt from the two source PDFs; neither belongs in the repository.
-scan/
+# [The pages do not. Their analysis does, since 6 December 2026: scan/cache/,
+# 236 files of 2 to 7 KB, 956 KB in all -- each leaf's skew, text column and
+# lines (y0, y1, x0, x1, ink), measured once, with which checks 9 to 12 run
+# where the pages are not, and check 9 was corrected and verified in a
+# container. tools/cache.py reads a leaf's file and never measures it again:
+# when the detection in tools/page.py changes, delete scan/cache/, run the
+# checks where the pages are, and commit what they write.]
+scan/*
+!scan/cache/
 
 # What the checks write out for the eye: juxtapositions at 300 dpi, ink
 # renderings. Rebuilt by `make -f build.mk checks` (this said « controles »,
