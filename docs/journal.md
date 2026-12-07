@@ -9913,9 +9913,11 @@ Set page by page:
   So do the pages within 4 px. [Not « did not find »: `note_white.py`
   gives those 16 no scan figure, which is either no rule or no baseline
   under it. Folio 183's rule is not found (`--confirm`); the other 15 are
-  not told apart. Ten of the 16 now carry the photographed spread's
-  white, and folio 175's is among them. See « The rule's white on the
-  spreads », 7 December 2026.]
+  not told apart. [Told apart since, on the Mac: `rule.py` finds no rule
+  on any of the 16. See « Why the rule is not found », 7 December 2026.]
+  Ten of the 16 now carry the photographed spread's white, and folio
+  175's is among them. See « The rule's white on the spreads », 7
+  December 2026.]
 - **Folio 114's end-of-part ornament** was « estimated on » its note
   rule, 275 px under it. The rule rose; the ornament did not move, and
   is not measured here.
@@ -10320,3 +10322,95 @@ Then `python3 tools/note_white.py` and `python3 tools/checks.py 11`. For
 each leaf, `rule.py` gives the ordinate or « rule not found ». Where it
 finds the rule, the missing baseline is `note_white.py`'s to mend, and
 the scan can check the spread's white.
+
+## Why the rule is not found, 7 December 2026
+
+### The Mac's run on `main`, after #96
+
+On 0a8c4e7:
+- **`rule.py` on the 16 leaves:** « rule not found » on every one. The
+  missing scan figure is the rule, not the baseline under it.
+- **`note_white.py`:** the scan's figures do not move (176 pages, median
+  58.2). The ten pages set from the spreads read as set: 62.5, 74.5,
+  59.0, 62.5, 61.5, 62.0, 70.5, 62.5, 63.5 and 62.0. The composed median
+  goes 55.3 -> 58.5, against the scan's 58.2.
+- **Check 11:** 0 failures, the worst « 14 px (1.14 mm, folio 32) », the
+  13.5 px of CLAUDE.md rounded. That includes folio 195's notes, lowered.
+
+### What « rule not found » did not say
+
+`find_rule` gives no reason. Three things are already ruled out:
+- **The code:** it has not changed since it found leaf 199's rule, 212
+  px. The comment on `RULE_LENGTH` says so, and folio 195's old 107.74 mm
+  came from it. The passage into English renamed and left the AST the
+  same.
+- **The text column's left edge**, `span[0]` in the cache: it stands
+  within 0 to 2 px of the flush-left lines on all 16, as on the 176
+  others.
+- **The skew:** median 0.43 deg on the 16, 0.32 on the others, ranges
+  overlapping.
+
+All 16 are rectos, but so are 81 of the 176 others.
+
+**`python3 tools/rule.py --why`** now prints, for each leaf:
+- the rows that could be a rule: a stroke from the margin, and a column
+  clean beyond it;
+- each of `find_rule`'s tests on them:
+  - the continuous run;
+  - the ink in the rule's place;
+  - the run at a laxer darkness (`norm < 200`);
+  - the run over the cluster's rows together, for a rule left tilted;
+  - the two remainder tests;
+- the verdict.
+
+It repeats the tests and leaves `find_rule` alone. It calls `find_rule`
+and says if they disagree.
+
+**Tested on stand-ins, not the scan.** I built 189 stand-in leaves, one
+per leaf with notes, from the photographed spreads, stretched twice.
+- **Agreement:** `why()` and `find_rule` agree on all 189.
+- **The rule is not found** on 17 of them:
+  - 15 of the Mac's 16, every one but folio 43;
+  - and folios 133 and 197, which the scan does find.
+- **On seven of the 15** (folios 145, 161, 163, 165, 175, 187 and 195),
+  `why()` shows the rule's row: alone, clean, but starting 17 to 28 px
+  right of the column's edge and measuring 183 to 192 px, under the 195
+  floor. Enlarged on three of them, the rule is there from the margin,
+  but its first 20 to 28 px, at the gutter on a recto, are paler than
+  `norm < 185`. At `norm < 200` the run is no longer.
+- **On folios 151 and 157**, rectos whose rule is found, it is dark to
+  the margin: 212 and 210 px.
+
+That is a hypothesis for the scan, not a finding: the photographs are
+not the scan. The detector does not move until `--why` has run where the
+pages are.
+
+### And
+
+- **`verify`:** nothing moves.
+  - The produced files are identical.
+  - veraPDF 1a PASS.
+  - Checks 1 to 7 as expected.
+  - 9 to 12 on the cache: 0, 2, 0 and **5** failures, NOT CHECKED.
+- **Check 12 on the cache gives five pages here, not three:** folios 29,
+  161 and 171 as before, and 35 and 48. It is the same on `main`, and at
+  d1c71e3, the commit that brought the cache. Nothing in the volume moved.
+  - The container is new, and has no leaf of the scan at all.
+  - The run that first counted three, « Run here on the cache, with five
+    pages » (« Checks 8 to 12 against the scan »), held the five leaves
+    the commissioner sent: 8, 39, 52, 134 and 199. The entries after it
+    write « 0, 2, 0 and 3 », most of them « as before ».
+  - `_core_x0()` measures a note line's left edge on its x-height, on the
+    page's image (« Folios 35 and 48: a descender in the band »). Leaves 39
+    and 52 are folios 35 and 48. Without them it keeps the cache's x0, the
+    descender's: +1 and +2 px, and five indents for six paragraphs.
+  - CLAUDE.md and `tools/verify.py`, which name the four folios the
+    missing images accuse, are corrected in brackets where they say so.
+    The « 3 » of the entries since is left as written: it was true where
+    it was counted.
+- **Witnesses 403 -> 404:** `rule.py --why`.
+
+**To be run on the Mac:**
+
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199

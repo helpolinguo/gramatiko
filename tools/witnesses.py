@@ -780,6 +780,8 @@ T = [
   ' + 1.4 = ', 10),
  ('folio 195: its notes lowered 8 px, against the body on the scan', 'content/20-part2.tex',
   '\\VUnotes{107.58mm}{%', 1),
+ ('rule.py --why: which test rejects the rule', 'tools/rule.py',
+  "if sys.argv[1:2] == ['--why']:", 1),
  ('check 11: the notes smoothed apart from the body', 'tools/checks.py',
   'for a, b in _runs(notes, len(res)):', 1),
  ('check 11: which bands are notes', 'tools/checks.py',
