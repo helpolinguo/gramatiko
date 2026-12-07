@@ -1485,7 +1485,13 @@ def _core_x0(leaf, line):
 # size they pass every test of the mask. The mask thresholds at Otsu's
 # level, not at 185, and before deskewing, and the lines are read on what
 # page.text_region keeps of it: which of the two drops the bars is not
-# measured yet, and tools/opening_ink.py prints it.]
+# measured yet, and tools/opening_ink.py prints it.] [Measured the same
+# night, on the Mac: the mask. Otsu's level on leaf 140 is 132, and there,
+# before the deskew, the bars are 38 x 3 and 37 x 3 px, 12.67 and 12.33
+# times as wide as high: they pass the height test and fail the last one,
+# as folio 42's em dashes did (journal, « 8 nonies »). The 39 x 4 and
+# 38 x 4 above were read after the deskew, which spreads a 3 px bar over
+# four rows. See the journal, « The mask drops the « = » for its length ».]
 # Where the facsimile's first line stands further in than the composed
 # page's, the gap between the margin and the line is therefore read again
 # on the scan's image, at norm < 185 as _fold and _core_x0 read it, with no

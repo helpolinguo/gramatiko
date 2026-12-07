@@ -800,7 +800,9 @@ T = [
   'tools/note_white.py', 'dark = norm < f[2]', 1),
  # Folio 136's first line opens on a « = » whose thin bars page.glyph_mask
  # does not keep [or page.text_region after it: which, not measured yet --
- # tools/opening_ink.py] (journal, « Check 10 reads the ink the mask leaves out »):
+ # tools/opening_ink.py] [the mask: 38 x 3 and 37 x 3 px at its threshold,
+ # more than twelve times as wide as high -- journal, « The mask drops the
+ # « = » for its length »] (journal, « Check 10 reads the ink the mask leaves out »):
  # where the facsimile's first line stands further in than composed, check
  # 10 reads the gap again on the scan's image.
  ('check 10: the gap before a first line read again on the scan', 'tools/checks.py',
