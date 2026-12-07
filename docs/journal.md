@@ -11041,3 +11041,45 @@ after #100. Leaf 140, folio 136:
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
 figures. No witness: nothing is fixed.
+
+## The scan's run on main, after #101, 7 December 2026
+
+**Checks 8 to 12 on the whole scan: 0 failures, 841 notes.** The
+commissioner ran `python3 tools/checks.py 8 9 10 11 12` on `main` at
+9e41d16, on their Mac, after #100 and #101. It is the first run of the
+five on the scan without a failure.
+
+**Against the run after #98** (« The scan's run on main, after #98 »),
+three lines of the output differ, and all three are folio 136:
+- its FAILED is the NOTE « +60 px from the margin on the line detector,
+  -3 px on the scan's ink, as composed (+10): it opens on ink the line
+  detector leaves out (-3 px, 39x4 px, darkest 0; -2 px, 38x4 px, darkest
+  0) »;
+- check 10's OK line, « the 8368 line openings are at the margin, indented
+  or centred, and the endings agree with the facsimile », appears, now
+  that nothing fails;
+- 1 failure and 840 notes become 0 and 841.
+
+**Each check, as it stands:**
+- **8:** 236 juxtapositions at 300 dpi.
+- **9:** no failure. Its 566 notes are as before:
+  - 305 « emphasis probably forgotten »;
+  - 144 « emphasis probably in excess »;
+  - 103 pages with lines of the facsimile or the composed page unmatched;
+  - 13 pages whose bands cannot be told apart;
+  - 1 blank page.
+- **10:** no failure, 254 notes.
+- **11:** worst drift 14 px (1.14 mm), folio 32, over 220 pages, 70 of
+  them paired with lines left alone. 16 pages not measured.
+- **12:** 123 pages of notes, each with as many paragraphs as indented
+  lines. 5 not judged, folios 29, 139, 159, 161 and 171, for a speck in
+  the margin of the notes.
+
+**`verify`'s expectations, read from CLAUDE.md and fed this output by
+hand,** all hold:
+- checks 8, 9 and 12 pass;
+- check 10 passes;
+- check 11 passes.
+
+Nothing else changes. Here: 1 to 7; 8 raises without the scan's pages,
+9 to 12 not held to the figures.
