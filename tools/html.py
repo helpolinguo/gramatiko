@@ -864,7 +864,7 @@ def headword_case(t, bold):
 # rule or an ornament -- that is, page layout.
 SILENT = {
     'VUsaut': 1, 'VUblanc': 1, 'VUblancAlinea': 0, 'VUinterlignePage': 1,
-    'VUinterligneNotePage': 1, 'VUinterligneFixe': 0,
+    'VUinterligneNotePage': 1, 'VUinterligneFixe': 0, 'VUsautFiletPage': 1,
     'VUpageSerre': 2, 'VUfilet': 1, 'VUfiletnote': 0, 'VUfleuron': 0,
     'VUpageIndex': 0, 'vspace': 1, 'vspace*': 1, 'setlength': 2,
     'renewcommand': 2, 'newcommand': 2, 'VUmarqueCachee': 0,

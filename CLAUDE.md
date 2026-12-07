@@ -65,7 +65,11 @@ figure that moves without a reason is a defect, not a detail:
   24 failed, and were set on their measures -- whites, three leadings,
   note ordinates -- or found the detection's; the worst is folio 63's
   14 px still. See the journal, « Check 11 on the pages whose counts
-  differ »];
+  differ »; and later that day the notes' leading went to its measured
+  7.88 pt, eight carded note blocks to their own and folio 119's body to
+  10.45 pt: the worst is 13.5 px (1.14 mm), folio 32, and no page's note
+  lines stray past 10 px, where 23 did. See the journal, « The notes'
+  leading, on the baselines »];
 * **check 10** flags folio **136**, a false alarm: measured on the
   photographed spread on 5 December 2026, its first line is flush, as
   composed, and the detector misses the pale « = » that opens it.
@@ -95,7 +99,7 @@ transcription and from nothing else:
     python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 372 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 387 witnesses, exits non-zero if one is lost
 
 **THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one

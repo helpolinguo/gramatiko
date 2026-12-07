@@ -78,6 +78,9 @@ SILENT = {
     # The note leading of one page (folio 65): « 8.35pt » read as a line,
     # and folio 65 left align_notes, 44 lines transcribed for 43 composed.
     'VUinterligneNotePage': 1,
+    # The white under the note rule of one page (121 pages): its length,
+    # silent.
+    'VUsautFiletPage': 1,
     # And the leading that does not open for an exponent (folios 94, 95, 100).
     'VUinterligneFixe': 0,
     # A table's brace carries no text: only its height and its vertical

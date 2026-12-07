@@ -2,7 +2,10 @@
 """THE WHITE UNDER THE NOTE RULE, measured on every page that has one.
 
 \\VUnotes sets its rule \\VUsautFilet (1.6 mm) above the first note's top,
-which puts that note's baseline 52 px under the rule on every page. 1925
+which puts that note's baseline 52 px under the rule on every page [no
+longer: since 7 December 2026 each page more than 4 px from 1925's has its
+own white, \\VUsautFiletPage, set from this tool's run on the Mac -- 122
+pages; see the preamble]. 1925
 leaves 66 px at folio 130, 70 at folio 35 and 63 at folio 48 (journal,
 « Checks 8 to 12 against the scan, 6 December 2026 »). align_notes places
 the notes, so our rule comes 2 to 19 px from where 1925 draws it. Three
