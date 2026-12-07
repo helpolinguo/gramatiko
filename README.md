@@ -79,7 +79,11 @@ went from PDF/A-2a to PDF/A-1a: PDF/A-1 is PDF 1.4, which has none.
 checks that with veraPDF, which needs Java and Maven to fetch it. The tools need
 Python 3 with `numpy`, `Pillow` and `opencv-python`; the scan-facing ones also
 want `pdftotext`, `pdfinfo` and `pdftoppm` (poppler). The 167 MB scan is not in the
-repository — the transcription and the composed volume are. The cover's
+repository — the transcription and the composed volume are, and so is what the
+checks measure on the scan: `scan/cache/`, one small file per leaf (956 KB in
+all), its skew, text column and lines. With it and without the pages, checks 9
+to 12 run, but 10 and 12 cannot look for a fold or a speck on the page's image
+(CLAUDE.md, under the checks). The cover's
 emblem is a redrawing, `ornaments/vignette-3-roboto.pdf`, its lettering set
 in Roboto (`vignette-3-trace.pdf` keeps 1925's letters, traced);
 `tools/emblem.py` makes both again from the cut-out
@@ -207,7 +211,7 @@ that each note is a paragraph.
 
 `tools/witnesses.py` is the other half: one characteristic string per fix, so
 that a lost container or a bad merge is detected rather than discovered later.
-It exits non-zero if any fix has gone missing. It checks **343** witnesses.
+It exits non-zero if any fix has gone missing. It checks **345** witnesses.
 
 **CHECK 4 REPORTS ONE FAILURE, AND IT IS CORRECT AS TRANSCRIBED. DO NOT
 "FIX" IT.**
