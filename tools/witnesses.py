@@ -648,12 +648,24 @@ T = [
   'START_SHIFTS = (0, -1, 1, -2, 2, -3, 3, -4, 4)', 1),
  ('check 9: a pair costs its difference of width', 'tools/pair_up.py',
   'e += WIDTH_COST * abs(wf[i] - wc[j])', 1),
+ # Repointed on 7 December 2026: the composed widths are wc, the TABELO's
+ # rows measured left of their page numbers, and the bands kept, a line
+ # added by ruling left out (journal, « Check 9 past a ruled line, and the
+ # TABELO's dots »).
  ('check 9: the widths given to the matcher', 'tools/checks.py',
-  "[l['x1'] - l['x0'] for l in fl], [l['x1'] - l['x0'] for l in raw])", 1),
+  "[l['x1'] - l['x0'] for l in fl], [wc[j] for j in kept])", 1),
  ('check 9: each pair named after its composed band', 'tools/checks.py',
   'line_of = {j: (k, lg_band[k]) for k, j in enumerate(text_bands)}', 1),
  ('check 9: a line long enough on both pages', 'tools/checks.py',
-  "(larg_c > 0.45 * max(l['x1'] - l['x0'] for l in raw))", 1),
+  '(larg_c > 0.45 * max(wc))', 1),
+ # Check 9 pairs folio 16 past its added line, « dio (3). », and judges
+ # the TABELO's rows left of their numbers, its dot rows set apart.
+ ('check 9: the lines a ruling adds', 'tools/checks.py',
+  "'added': '\\x08' in current,", 2),
+ ('check 9: the bands under an added line raised', 'tools/checks.py',
+  "[(raw[j]['y0'] - shift[j], raw[j]['y1'] - shift[j]) for j in kept]", 1),
+ ('check 9: the TABELO left of its numbers', 'tools/checks.py',
+  'cut = int(max(l[\'x1\'] for l in raw) - _index_column_px())', 1),
  # Check 11's five pages (journal, « Check 11's five pages, 6 December
  # 2026 »): four set on their measured leading, whites and ordinates, the
  # fifth a weld of the composed page's detection.
