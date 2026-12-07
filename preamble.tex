@@ -318,6 +318,28 @@
 % BEFORE any matter. Without a call, the page keeps \VUinterligne.
 \newcommand{\VUinterlignePage}[1]{%
   \fontsize{\VUcorps}{#1}\selectfont}
+% THE LEADING DOES NOT OPEN FOR AN EXPONENT. Where a line carries a raised
+% digit -- « 1,000\textsuperscript{3} », « 1,000\textsuperscript{20} »,
+% the « ∛ » of folio 100 -- its box is taller than the leading allows, and
+% TeX sets \lineskip under the line above instead of \baselineskip: folio
+% 95's three exponent lines stood 48, 49 and 49 px under their
+% predecessors, where the photographed spread steps 41-42 px through them,
+% and the page's top stood 23 px high against its foot. 1925 keeps its
+% pitch and lets the exponent rise into the white. To be called at the
+% head of the page, like \VUinterlignePage; the page's minipage keeps it
+% local. Not set in the whole volume: a \smash on \textsuperscript,
+% tried first, took the page numbers off the Tabelo's lines that carry a
+% « 1\textsuperscript{e} ». See the journal, « Check 11 on the pages
+% whose counts differ ».
+\newcommand{\VUinterligneFixe}{\lineskiplimit=-\maxdimen\relax}
+% A NOTE LEADING PROPER TO ONE PAGE. The notes' pitch, 33.25 px = 8.01 pt,
+% was measured on the pages of part 1 that fixed it, and most keep it; not
+% folio 65, whose 32 pitches of note under the rule, on the scan's tops by
+% Theil-Sen, are 34.70 px (end to end over the full lines, 34.63): its block
+% fell 46 px short of 1925's, foot against foot, once its head was aligned.
+% To be called inside VUpage, before \VUnotes; the page is a group, and the
+% next page has \VUinterligneNote again.
+\newcommand{\VUinterligneNotePage}[1]{\renewcommand{\VUinterligneNote}{#1}}
 % ORDINARY white space between two paragraphs. The facsimile puts one
 % everywhere: surveyed on leaves 15 to 44, 27 of the 32 excesses measured
 % cluster between 7 and 9 px, median 7.71 px = 1.86 pt. The other values

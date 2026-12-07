@@ -172,8 +172,18 @@ def compose(pdf, npages):
                 continue
             raw.append({'y0': int(a), 'y1': int(b), 'x0': int(xs[0]),
                          'x1': int(xs[-1]), 'encre': int(bw[a:b].sum())})
+        # THE INK OF A FULL LINE, NOT OF A WELDED BAND. The bands too faint
+        # to be text go at 3 % of the richest -- and on folio 95, its exponent
+        # lines set at the page's leading since 7 December 2026, the richest
+        # was three lines welded by their raised digits (24,462 px of ink
+        # against 8,000 for a line): the folio (516) and « 710.) » (682) went
+        # with the specks, before _split_bands could cut the weld. The
+        # reference is the richest band of one line's height.
         if raw:
-            full = max(l['encre'] for l in raw)
+            med_h = float(np.median([l['y1'] - l['y0'] for l in raw]))
+            single = [l['encre'] for l in raw
+                      if l['y1'] - l['y0'] < SPLIT_RATIO * med_h]
+            full = max(single or [l['encre'] for l in raw])
             raw = [l for l in raw if l['encre'] >= 0.03 * full]
         raw = _split_bands(raw, bw)
         out[i] = {'fichier': fp, 'lines': raw}

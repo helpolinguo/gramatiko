@@ -9600,3 +9600,157 @@ of « 16 reguli »:
 - the text's at 282.9.
 
 The spread gave 45.4, 140.0, 188.0 and 283.0.
+
+## Check 11 on the pages whose counts differ, 7 December 2026
+
+**CHECK 11 HAD NEVER LOOKED AT 71 PAGES OF THE 220 IT CAN MEASURE.** It
+paired the composed lines with the scan's by rank, and gave up wherever
+the two pages count different lines: a short line the scan's detector
+loses, two lines it welds, a title, an ornament. Those pages were
+reported as notes, « N composed lines for M surveyed », and never
+counted. `tools/align_notes.py` gave up on the same pages, 79 of 230, so
+their notes stood where the survey of the rule had put them.
+
+### The pairing
+
+`_pair_lines()` in `tools/checks.py` pairs on the STEPS between
+consecutive lines, not on their positions:
+- a dynamic programme matches each step of the scan with a step of the
+  composed page, at a cost of `|Δscan − Δcomposed|`;
+- a line left alone on either side costs 20 px;
+- the lines' left and right edges, against the page's full lines, add a
+  cost where they disagree;
+- holes of equal length on both sides are then filled by rank, if their
+  edges agree.
+
+It refuses (« too few lines pair ») rather than accuses when fewer than
+six lines pair, or fewer than 85 % of the longer page. `align_notes.py`
+uses the same pairing, and knows which composed band is a note from the
+transcription when the composed page has as many bands as it has lines.
+
+**Tried and abandoned:**
+- a programme on absolute offsets: it left unpaired exactly the lines
+  that had drifted, which are the ones check 11 is for;
+- the step programme alone: on 38 of the pages already paired by rank it
+  left the last lines alone. The fill by rank put them back.
+
+`_ADDED_LINES` names the one line the volume adds by ruling, folio 16's
+« dio (3). » (« Satûr- / dio »): every line under it stands a leading
+lower than 1925's, which is the decision and not a drift.
+
+### What the 71 pages showed
+
+**24 failures.** Each was looked at on the photographed spread's
+baselines, or the scan's tops where the spread could not be read. None
+was let through by widening the tolerance.
+
+- **Whites the transcription said were not there,** now set by
+  `\VUblanc`, each comment bracketed where it said « no white in the
+  facsimile »:
+  - folio 18: 6.17 pt before § 6, a step of 67 px against 41.4;
+  - folio 20: 5.51 pt before § 8, 64 px against 41.3;
+  - folio 23: 5.59 and 5.35 pt before §§ 15 and 16, 65 and 64 px;
+  - folio 143: `\VUblancAlinea` before five paragraphs, 0.89 pt before
+    « Ne konfundez »;
+  - folio 181: 2.55 and 3.76 pt;
+  - folio 194: 2.41 pt twice.
+- **Whites that are not there,** removed:
+  - folio 33: the « +24,2 px » before note (1) was a weld of the detection
+    read as a white;
+  - leaf 15: two `\VUblancAlinea` inside its note, where the scan's tops
+    give 327 px for 10 pitches, 32.7.
+- **Three leadings of their own:**
+  - **Folio 122** is carded. Its 16 body lines fit one pitch of 43.07 px
+    (10.37 pt), every line within 2.6 px, by `\VUinterlignePage`. The
+    whites around PREFIXI., set in August, were re-measured on the
+    baselines: 6.93 and 4.49 mm become 6.46 and 4.80. Its witness is
+    repointed.
+  - **Folio 65's notes** run at 34.70 px (Theil-Sen on the scan's tops,
+    32 pitches), not 33.25. A new macro, `\VUinterligneNotePage{8.35pt}`,
+    sets the note leading for one page. The first build read « 8.35pt »
+    as a line of text, and folio 65 dropped out of `align_notes.py` (44
+    lines transcribed for 43 composed). The macro is now registered as
+    layout in `checks.py` and `html.py`.
+  - **The exponents:** folio 95's three lines with a raised digit stood
+    48, 49 and 49 px under the line above, against 41-42. Their box is
+    taller than the leading allows, and TeX falls back on `\lineskip`.
+    `\VUinterligneFixe` on folios 94, 95 and 100 keeps the leading.
+    Tried first and abandoned: a global `\smash` on `\textsuperscript`,
+    which took the page numbers off the Tabelo's lines that carry
+    « 1\textsuperscript{e} ».
+- **34 note blocks moved,** by `align_notes.py --write`, 0.1 to 4.9 mm:
+
+  | folios | |
+  |---|---|
+  | part 1 | 18, 20, 23, 33, 42, 44, 49, 57, 65, 76, 81, 86, 87, 89, 93, 95, 100, 102 |
+  | part 2 | 122, 128, 135, 141, 143, 152, 160, 169, 173, 175, 184, 186, 190, 194, 196, 204 |
+
+  Folio 86's rule now stands 2.7 mm low: 1925 leaves 81 px from rule to
+  note where `\VUsautFilet` gives 50. That waits for the volume-wide
+  white under the rule, from `tools/note_white.py` on the Mac.
+- **Folio 16** is left as it is: its ordinate is a `\VUcorrige`, by
+  ruling, and `align_notes.py` lists it without writing it.
+
+**Two faults of the detection, which the exponents brought out.** At
+1925's leading, the raised digits of folios 94 and 95 rise into the white
+under the line above. No row of pixels stays empty between the two
+lines, and the composed page's detection makes one band of several lines:
+- folio 94: two lines in 85 px, and the four rows of millions in 160 px;
+- folio 95: two lines, and three lines.
+
+The print is no different: 1925 sets them as close.
+
+- **`cache.compose` filtered too much.** It dropped bands under 3 % of
+  the richest band's ink BEFORE `_split_bands` cut the welds. On folio
+  95 the richest was three welded lines (24,462 px of ink against about
+  8,000 for one line). The folio (516) and « 710.) » (682) went with the
+  specks: 38 lines for 39, and the page left checks 9 and 10. The
+  reference is now the richest band of one line's height.
+  - Checks 9 to 12 run before and after: folio 95 is read again line for
+    line, and folio 51 loses an unmatched line.
+  - Otherwise only notes move, on pages refused either way: leaves 3, 4
+    and 7, where the portrait now breaks into 55 bands, and 237.
+  - Check 8 reads the rendered page, not the bands.
+- **Check 10 read folio 94 one line out.** `_split_bands` cuts a band into
+  as many pieces as it holds MEDIAN heights, and the median is the notes'
+  31 px: five pieces where there are four, one too poor in ink, and the
+  band is kept whole. Check 10 then accused « plu internaciona. » of
+  standing 544 px in, where the line was the table's heading.
+  - `_unweld()` counts a band taller than 1.55 median heights for one
+    line more per leading beyond the first. Where that gives the
+    transcription's count, the welded lines are set aside and said, and
+    the lines after them are read at their rank.
+  - Folios 31, 147 and 195, which check 10 did not read for their
+    endings, are read now: notes, no failure.
+  - Check 10 on the cache is back to folios 79 and 136.
+
+**A bug found on the diff.** `align_notes.py`'s search for a page's
+`\VUnotes` ran on, by « .*? », to the next page whose ordinate is a bare
+figure. It rewrote folio 17's notes with folio 16's gap. It was undone,
+and the search now stops at `\end{VUpage}`.
+
+### After
+
+- **Check 11:** 0 failures over 220 pages, 70 of them paired with lines
+  left alone (folio 95, whole again, by rank). The worst drift is still folio 63's, 14 px (1.19 mm).
+  Sixteen pages are refused rather than measured: leaves 3 to 7, 13,
+  14, 119, 120, 181, 182, 229, 237 and 238, and folios 230 and 232.
+- **`verify`:**
+  - the produced files are identical but for `index.html`, where five
+    paragraphs of folio 143 open on `\VUblancAlinea` and take its space,
+    as everywhere else;
+  - `gramatiko.md`, `temi/` and `afixi/` do not move;
+  - veraPDF 1a PASS;
+  - checks 1 to 7 as on `main`; 8 raises without the scan's pages;
+  - 9 to 12 on the cache alone, NOT CHECKED, with 0, 2, 0 and 3 failures.
+- **`tools/hbox.txt`** moves only in its line numbers.
+
+Witnesses 349 -> 372:
+- 23 added: the pairing, the added line, `align_notes.py`'s two changes,
+  the two macros and their registration, the pages set, `_unweld()` and
+  the filter's reference;
+- three repointed:
+  - folio 122's white;
+  - the weld of check 11, which now gives its reason to the pairing
+    instead of a warning;
+  - check 10's call to `_page_order`, now on `lg_text`.

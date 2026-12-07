@@ -75,6 +75,11 @@ SILENT = {
     # dimension, which the transcription took for text (folio 30 opened on a
     # line "10.38pt").
     'VUinterlignePage': 1, 'VUblanc': 1, 'VUblancAlinea': 0,
+    # The note leading of one page (folio 65): « 8.35pt » read as a line,
+    # and folio 65 left align_notes, 44 lines transcribed for 43 composed.
+    'VUinterligneNotePage': 1,
+    # And the leading that does not open for an exponent (folios 94, 95, 100).
+    'VUinterligneFixe': 0,
     # A table's brace carries no text: only its height and its vertical
     # displacement, two arguments both silent.
     'VUaccolade': 2, 'VUaccoladeD': 2,
@@ -1504,6 +1509,42 @@ def _absolute_ordinates(pg):
     return []
 
 
+# LINES WELDED BY THEIR EXPONENTS. Folio 94 sets « bilion (1,000²) » over
+# « trilion (1,000,000³) », and four rows of millions each with its raised
+# digit, at the page's leading since 7 December 2026 (\VUinterligneFixe), as
+# 1925 does: the digits rise into the white under the line above, no row
+# of pixels stays empty between them, and the composed page's detection
+# makes one band of two lines (85 px) and one of four (160 px).
+# _split_bands cuts a band into as many pieces as it holds MEDIAN heights,
+# and the median is the notes' 31 px: five pieces where there are four, one
+# too poor in ink, and the band is kept whole. Check 10 then compared
+# the page's lines one rank out from line 10, and accused « plu
+# internaciona. » of standing 544 px in: it was the table's heading. A band
+# taller than 1.55 median heights (cache.SPLIT_RATIO) is counted for one line
+# more per leading beyond the first; where the count then gives the
+# transcription's, each line of a welded band is set aside, said, and the
+# lines after it are read at their rank. Where it does not, nothing changes.
+def _unweld(bands, start_pos, n_lines):
+    """(bands, start_pos, welded indices), one entry per line, or None."""
+    import numpy as np
+    med = float(np.median([b - a for a, b in bands]))
+    count = []
+    for a, b in bands:
+        h = b - a
+        count.append(1 if h < cache.SPLIT_RATIO * med
+                     else 1 + int(round((h - med) / _LEADING_PX)))
+    if sum(count) != n_lines:
+        return None
+    nb, ns, welded = [], [], set()
+    for (band, pos), n in zip(zip(bands, start_pos), count):
+        for _ in range(n):
+            if n > 1:
+                welded.add(len(nb))
+            nb.append(band)
+            ns.append(pos)
+    return nb, ns, welded
+
+
 def _folio_band(pg, raw):
     """1 if the composed page's first band is its folio, else 0: narrow
     and centred, on a page that has a folio. Check 10's test, shared with
@@ -1573,6 +1614,129 @@ def _slipped(fl, cl):
     return None
 
 
+# PAIRING ON THE STEPS, WITH LINES LEFT ALONE. Check 11 and
+# tools/align_notes.py paired the two pages line for line, by rank, and
+# measured only where the counts agree: 151 pages of 230. On the other 79
+# the scan's detection has lost a line (a short one, a pale one: folio
+# 194's « --- E -u? », the first of its body), welded two, or found a
+# stain at the edge -- and the composed page measured nothing, its notes
+# never aligned. Two pairings were tried and abandoned:
+#   -- on the ABSOLUTE ordinate less the page's median offset, gaps
+#      allowed: a drift of more than half a leading costs more than two
+#      lines left alone, so the pairing leaves alone the very lines that
+#      have drifted -- folio 194's note (1), 54 px high, went unpaired and
+#      its neighbour paired one line off;
+#   -- on the STEPS alone, leaving a line alone wherever the steps disagree
+#      by more than two gaps: it found the lines lost, and also left alone
+#      on 38 pages that pair by rank the last line whose step disagreed --
+#      the one a misplaced note block displaces.
+# Kept: the cost of a pair is the difference between the two pages' steps
+# since the previous pair -- so a drift that accumulates costs nothing and
+# a lost line costs a whole leading -- plus the disagreement of its left
+# and right edges, each page's against its own margins, which tells an
+# indented line, a short one and a full one apart where the steps are all
+# 41 px; and a hole left with as many lines on each side is then paired by
+# rank, since a line lost on one side is the only reason for a hole.
+_PAIR_GAP = 20.0        # px, per line left alone, either side
+_PAIR_EDGE = 0.4        # per px of disagreement of an edge
+_PAIR_EDGE_CAP = 60.0
+_PAIR_SKIP = 4          # at most three lines alone between two pairs, a side
+
+
+def _edges(ls):
+    import numpy as np
+    x0 = np.array([l['x0'] for l in ls], float)
+    x1 = np.array([l['x1'] for l in ls], float)
+    w = x1 - x0
+    full = w > 0.9 * w.max()
+    return x0 - np.median(x0[full]), x1 - np.median(x1[full])
+
+
+def _pair_steps(fy, fe, cy, ce):
+    n, m = len(fy), len(cy)
+    inf = float('inf')
+    edge = [[min(_PAIR_EDGE_CAP,
+                 _PAIR_EDGE * (abs(fe[0][i] - ce[0][j]) + abs(fe[1][i] - ce[1][j])))
+             for j in range(m)] for i in range(n)]
+    D = [[inf] * m for _ in range(n)]
+    back = [[None] * m for _ in range(n)]
+    for i in range(n):
+        for j in range(m):
+            best, arg = _PAIR_GAP * (i + j), None
+            for pi in range(max(0, i - _PAIR_SKIP), i):
+                for pj in range(max(0, j - _PAIR_SKIP), j):
+                    v = D[pi][pj]
+                    if v == inf:
+                        continue
+                    v += (abs((fy[i] - fy[pi]) - (cy[j] - cy[pj]))
+                          + _PAIR_GAP * ((i - pi - 1) + (j - pj - 1)))
+                    if v < best:
+                        best, arg = v, (pi, pj)
+            D[i][j] = best + edge[i][j]
+            back[i][j] = arg
+    end = min(((D[i][j] + _PAIR_GAP * ((n - 1 - i) + (m - 1 - j)), i, j)
+               for i in range(n) for j in range(m)))
+    pairs, at = [], (end[1], end[2])
+    while at is not None:
+        pairs.append(at)
+        at = back[at[0]][at[1]]
+    pairs.reverse()
+    agree = lambda i, j: _PAIR_EDGE * (abs(fe[0][i] - ce[0][j])
+                                       + abs(fe[1][i] - ce[1][j])) < _PAIR_EDGE_CAP
+    out = []
+    for (a0, c0), (a1, c1) in zip([(-1, -1)] + pairs, pairs + [(n, m)]):
+        if a0 >= 0:
+            out.append((a0, c0))
+        k = a1 - a0 - 1
+        if k > 0 and k == c1 - c0 - 1 and \
+                all(agree(a0 + t, c0 + t) for t in range(1, k + 1)):
+            out.extend((a0 + t, c0 + t) for t in range(1, k + 1))
+    return out
+
+
+def _pair_lines(pg, fl, cl, least=0.85):
+    """[(facsimile line, composed line)] for the body of the page, the folio
+    left out of both; None when fewer than six pairs, or fewer than `least`
+    of the longer side's lines, would be paired."""
+    f0 = int(bool(fl) and fl[0]['x1'] - fl[0]['x0']
+             < 0.25 * max(l['x1'] - l['x0'] for l in fl))
+    c0 = _folio_band(pg, cl)
+    fb, cb = fl[f0:], cl[c0:]
+    if len(fb) < 6 or len(cb) < 6:
+        return None
+    pairs = _pair_steps([l['y0'] for l in fb], _edges(fb),
+                        [l['y0'] for l in cb], _edges(cb))
+    if len(pairs) < 6 or len(pairs) < least * max(len(fb), len(cb)):
+        return None
+    return [(a + f0, c + c0) for a, c in pairs]
+
+
+# LINES OF 1925 SET AS TWO, BY RULING. Folio 16's list of the days breaks
+# in « satûr- / dio (3). » (journal, « Satûr- / dio »): the volume has one
+# body line more than 1925 there, and the rule and the notes move down one
+# leading with it. Check 11 pairs the page with that line left alone, and
+# the lines under it stand 41 px lower than 1925's -- by decision. {folio:
+# the opening of the line added}; the leading is \VUinterligne, 9.99 pt.
+_ADDED_LINES = {'16': 'dio (3).'}
+_LEADING_PX = 9.99 / 72.27 * 300
+
+
+def _added_line(pg, cl):
+    """Index of the composed band added by ruling on this page, or None."""
+    head = _ADDED_LINES.get(pg['folio'])
+    if head is None:
+        return None
+    c0 = _folio_band(pg, cl)
+    lg = [l for l in pg['lines'] if l['text']]
+    if len(cl) - c0 != len(lg):
+        return None
+    order = _page_order(pg, lg, cl[c0:])
+    for k, l in enumerate(order):
+        if l['text'].startswith(head):
+            return k + c0
+    return None
+
+
 def check_10(pages, r, tol_px=12):
     """In a composed page, the beginning of a line can occupy only three
     positions: the block's margin, the margin plus the paragraph indent, or
@@ -1617,9 +1781,15 @@ def check_10(pages, r, tol_px=12):
             bands = bands[1:]
         if not start_pos:
             continue
+        lg_text = [l for l in pg['lines'] if l['text']]
+        welded = set()
+        if len(bands) < len(lg_text):
+            spread = _unweld(bands, start_pos, len(lg_text))
+            if spread is not None:
+                bands, start_pos, welded = spread
         margin = min(x for x, _ in start_pos)
         right = max(y for _, y in start_pos)
-        lg = _page_order(pg, [l for l in pg['lines'] if l['text']], bands)
+        lg = _page_order(pg, lg_text, bands)
         # FIRST LINE OF THE BODY: flush left or indented?
         # The check on openings accepts both, since both are legitimate elsewhere
         # in the page. But for the first line the facsimile decides, and twice I
@@ -1655,7 +1825,15 @@ def check_10(pages, r, tol_px=12):
                          % (pg['folio'] or ('f%s' % pg.get('leaf')),
                             _fac, _comp, lg[0]['text'][:44] if lg else ''))
         rows = 0
+        if welded:
+            r.warn('folio %s: %d lines welded into %d bands of the composed page, '
+                   'each band counted for its lines, their openings and endings '
+                   'not verified' % (pg['folio'] or ('f%s' % pg.get('leaf')),
+                                     len(welded),
+                                     len({bands[k] for k in welded})))
         for k, (x0, x1) in enumerate(start_pos):
+            if k in welded:
+                continue
             # A TABLE ROW begins neither at the margin nor as an indent: each of
             # its elements is laid at an abscissa surveyed from the facsimile
             # (\VUcase). The check on line openings therefore has no meaning here,
@@ -1741,6 +1919,8 @@ def check_10(pages, r, tol_px=12):
         # What defines a full line is that it reaches the right margin.
         right_c = max(x1 for _, x1 in start_pos)
         for k, ((x0, x1), l) in enumerate(zip(start_pos, lgv)):
+            if k in welded:
+                continue                     # a band of several lines
             if l.get('apparat'):
                 continue                     # centred line: not applicable
             # A table row is not justified: \VUrang ends it with a line ending,
@@ -1791,6 +1971,13 @@ def check_11(pages, r, tol_px=14):
     therefore 14 px; what we are looking for is the cumulative DRIFT, which
     reaches 100 px and more when the vertical justification is not
     reproduced.
+
+    Line for line where the two pages count the same lines; elsewhere -- 70
+    pages of 220 on 7 December 2026, never measured before -- paired on the
+    steps between consecutive lines, with lines left alone on either side
+    (_pair_lines), and refused rather than accused where too few pair. A
+    line added by ruling (_ADDED_LINES) moves every line under it a leading
+    down, which is the decision and not a drift.
     """
     import numpy as np
     pdf = os.path.join(P, 'gramatiko.pdf')
@@ -1798,7 +1985,7 @@ def check_11(pages, r, tol_px=14):
         r.ko('gramatiko.pdf missing')
         return
     comp = cache.compose(pdf, len(pages))
-    worst = 0.0; worst_page = None; examined = 0
+    worst = 0.0; worst_page = None; examined = 0; alone = 0
     for i, pg in enumerate(pages, 1):
         try:
             leaf = int(pg['leaf']) if pg.get('leaf') else int(pg['folio']) + 4
@@ -1808,46 +1995,72 @@ def check_11(pages, r, tol_px=14):
             continue
         cl = comp[i]['lines']
         fl = cache.leaf(leaf)['lines']
+        name = pg['folio'] or ('f%s' % leaf)
+        # Line for line where the counts agree, as on the 151 pages measured
+        # since the first cut; elsewhere on the steps, with lines left alone
+        # (_pair_lines). Each refusal of the first says why, and the second
+        # is tried after it.
+        why = None
         if len(cl) != len(fl) or len(cl) < 6:
-            r.warn('folio %s: %d composed lines for %d surveyed in the '
-                 'facsimile — vertical drift not measured'
-                 % (pg['folio'] or ('f%s' % leaf), len(cl), len(fl)))
-            continue
-        k = _slipped(fl, cl)
-        if k is not None:
-            r.warn('folio %s: lines %d and %d pair with the next line once '
-                 'shifted by one — a line lost on one side and two welded on '
-                 'the other, the counts agree by accident — vertical drift '
-                 'not measured' % (pg['folio'] or ('f%s' % leaf), k, k + 1))
-            continue
-        # A WELD THE WIDTHS DO NOT SEE. Folio 147 was accused of 44 px
-        # (3.77 mm), the worst drift of the book, and it is right: the
-        # descenders of « bar : papero, plumo » touch the ascenders of
-        # « Ta sufixo darfas » under them, and the composed page's detection
-        # makes one band of the two (1075-1148 px); the scan's loses a line
-        # near the foot of the page. 40 for 40, and lines 21 to 30 paired
-        # one apart -- by a whole pitch, 41 px, plus 3. _slipped asks two
-        # consecutive pairs to disagree in width, and « Ta sufixo » against
-        # « plikendo » are both full lines. The composed page's bands are
-        # counted against the transcription's lines, as check 9 does: over
-        # the 151 pages measured, folio 147 alone disagrees, 39 for 40.
-        text_bands = len(cl) - _folio_band(pg, cl)
-        lg_all = [l for l in pg['lines'] if l['text']]
-        if text_bands != len(lg_all):
-            r.warn('folio %s: %d composed lines for %d transcribed — two '
-                 'lines welded on the composed page, the counts agree by '
-                 'accident — vertical drift not measured'
-                 % (pg['folio'] or ('f%s' % leaf), text_bands, len(lg_all)))
-            continue
+            why = ('%d composed lines for %d surveyed in the facsimile'
+                   % (len(cl), len(fl)))
+        elif _slipped(fl, cl) is not None:
+            k = _slipped(fl, cl)
+            why = ('lines %d and %d pair with the next line once shifted by '
+                   'one — a line lost on one side and two welded on the other, '
+                   'the counts agree by accident' % (k, k + 1))
+        if why is None:
+            # A WELD THE WIDTHS DO NOT SEE. Folio 147 was accused of 44 px
+            # (3.77 mm), the worst drift of the book, and it is right: the
+            # descenders of « bar : papero, plumo » touch the ascenders of
+            # « Ta sufixo darfas » under them, and the composed page's
+            # detection makes one band of the two (1075-1148 px); the scan's
+            # loses a line near the foot of the page. 40 for 40, and lines 21
+            # to 30 paired one apart -- by a whole pitch, 41 px, plus 3.
+            # _slipped asks two consecutive pairs to disagree in width, and
+            # « Ta sufixo » against « plikendo » are both full lines. The
+            # composed page's bands are counted against the transcription's
+            # lines, as check 9 does: over the 151 pages measured, folio 147
+            # alone disagrees, 39 for 40.
+            text_bands = len(cl) - _folio_band(pg, cl)
+            lg_all = [l for l in pg['lines'] if l['text']]
+            if text_bands != len(lg_all):
+                why = ('%d composed lines for %d transcribed — two lines '
+                       'welded on the composed page, the counts agree by '
+                       'accident' % (text_bands, len(lg_all)))
+        if why is None:
+            pairs = list(zip(range(len(fl)), range(len(cl))))
+        else:
+            pairs = _pair_lines(pg, fl, cl)
+            if pairs is None:
+                r.warn('folio %s: %s; paired on the steps, too few lines '
+                       'pair — vertical drift not measured' % (name, why))
+                continue
+            alone += 1
         examined += 1
-        d = np.array([c['y0'] - a['y0'] for a, c in zip(fl, cl)], float)
+        # A LINE ADDED BY RULING stands where 1925 has none, and every line
+        # under it a leading lower: that is the decision, not a drift.
+        lower = _added_line(pg, comp[i]['lines'])
+        fl = [fl[a] for a, _ in pairs]
+        cl = [cl[c] for _, c in pairs]
+        d = np.array([c['y0'] - a['y0'] - (_LEADING_PX if lower is not None
+                                           and k > lower else 0.0)
+                      for (a, c), k in zip(zip(fl, cl), (c for _, c in pairs))],
+                     float)
         res = d - np.median(d)
+        # The line named in a failure: the composed page's, counted from the
+        # first under the folio.
+        at = [c - _folio_band(pg, comp[i]['lines']) for _, c in pairs]
         # The folio carries only two rules and two digits: its detected top
         # depends on the rule, not on an ascender, and falls outside the ordinary
         # noise. It is placed by \VUfolioY, measured separately; we do not let it
-        # weigh on the drift of the text block.
-        if fl and fl[0]['x1'] - fl[0]['x0'] < 0.25 * max(l['x1'] - l['x0'] for l in fl):
+        # weigh on the drift of the text block. (_pair_lines has left it out
+        # already, and the first line of its body may be as narrow: folio
+        # 194's « --- E -u? ».)
+        if why is None and fl and \
+                fl[0]['x1'] - fl[0]['x0'] < 0.25 * max(l['x1'] - l['x0'] for l in fl):
             res = res[1:]
+            at = at[1:]
         if not len(res):
             continue
         # The top of a line depends on its ascenders: it is noisy to +/- 8 px
@@ -1867,11 +2080,14 @@ def check_11(pages, r, tol_px=14):
         if amp > tol_px:
             k = int(np.abs(res).argmax())
             r.ko('folio %s: vertical drift of %.0f px (%.2f mm) at '
-                 'line %d — the page\u2019s vertical justification not reproduced'
-                 % (pg['folio'] or ('f%s' % leaf), amp, amp * 25.4 / 300, k))
+                 'line %d%s — the page\u2019s vertical justification not '
+                 'reproduced' % (name, amp, amp * 25.4 / 300, at[k],
+                                 '' if why is None else
+                                 ', paired with lines left alone'))
     if examined:
         r.ok('maximum vertical drift %.0f px (%.2f mm, folio %s) over '
-             '%d pages' % (worst, worst * 25.4 / 300, worst_page, examined))
+             '%d pages, %d of them paired with lines left alone'
+             % (worst, worst * 25.4 / 300, worst_page, examined, alone))
 
 
 CHECKS = {1: check_1, 2: check_2, 3: check_3, 4: check_4,
