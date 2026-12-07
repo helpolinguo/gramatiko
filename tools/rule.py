@@ -209,6 +209,10 @@ def find_rule(leaf, verbose=False, how=False):
 #      177, whose rule is whole only at norm < 215, where the paper itself
 #      is dark on other leaves.
 # What it finds on the scan is the Mac's to say: `--why` prints it.
+# [It said it the same evening: a rule on 14 of the 16, reaching 204 to
+# 220 px, each on the row the first `--why` showed or, for leaves 143, 163
+# and 175, in the white between the cache's bands; nothing on leaves 173
+# and 177, as on their stand-ins.]
 PALE = 200
 ISOLATION = 30
 
