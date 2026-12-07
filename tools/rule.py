@@ -27,8 +27,9 @@ import page as PG
 VU_TOP_MARGIN_MM = 24.30      # must follow \VUmargeSup from the preamble
 
 
-def find_rule(leaf, verbose=False):
-    """Returns (y_rule, width_px) or None."""
+def find_rule(leaf, verbose=False, how=False):
+    """Returns (y_rule, width_px) or None; with how, (y_rule, width_px,
+    darkness), the darkness the rule was found at: 185, or PALE."""
     norm, gm, ang = PG.prepared_img(leaf)
     H, W = norm.shape
     dark = (norm < 185).astype(np.uint8)
@@ -153,7 +154,124 @@ def find_rule(leaf, verbose=False):
     if verbose and best:
         print('  rule found at y=%d, %d px long (%.1f mm)'
               % (best[0], best[1], best[1] * PG.PX2MM))
-    return best
+    if best is not None:
+        return (best[0], best[1], 185) if how else best
+    pale = _pale_rule(norm, dark, x0, span[1])
+    if pale is None:
+        return None
+    if verbose:
+        print('  pale rule found at y=%d, %d px long, reaching %d px from '
+              'the column (norm < %d)' % (pale[0], pale[1], pale[2], PALE))
+    return (pale[0], pale[1], PALE) if how else pale[:2]
+
+
+# --- the pale rule, 7 December 2026 ----------------------------------
+#
+# ELEVEN OF THE SIXTEEN « RULE NOT FOUND » ARE A RULE PALER THAN NORM < 185.
+# `--why`, run on the Mac's whole scan, found each of them in the white
+# between two of the cache's bands, 38 to 67 px under the one above and
+# 27 to 50 over the one below, and alone on its row:
+#   -- five clean strokes that begin 18 to 32 px right of the column's
+#      edge: leaves 149, 165, 167, 169, 179, 153 to 191 px long. Begun at
+#      the edge they would reach 204 to 218 px (leaf 165's at norm < 200),
+#      the rule's 213: their gutter end, on a recto, is paler than 185;
+#   -- five broken at norm < 185 into runs of 1 to 7 px from the margin
+#      while 164 to 199 of their 280 px are dark, and whole at norm < 200,
+#      185 to 212 px: leaves 171 (begun at +28 besides), 187, 189, 191 and
+#      199 -- whose 212 px this detector once found;
+#   -- one left tilted by the deskew over two rows, leaf 47: 138 px on
+#      either row, 211 over the two together.
+# The other five, leaves 143, 163, 173, 175 and 177, show no row with 60
+# dark px in the rule's place: paler still, or begun further in.
+#
+# The strict search above is left as it is, and THIS RUNS ONLY WHERE IT
+# FOUND NOTHING: no leaf whose rule it finds can move. It reads darkness at
+# norm < PALE, over three rows together (the tilt), and measures the rule's
+# REACH from the column's edge -- the rule is printed from the margin; its
+# pale end is the scan's, not the book's -- in the strict window, 195 to
+# 260. The remainder is judged as above, at 185, the thresholds having
+# been set there. And because a laxer darkness and three rows together
+# could weld a line of text into a stroke -- leaf 231's serifs, 185 px from
+# the margin, did once at 185 -- the rule must stand in the white: the
+# rows 5 to 14 px above and below it carry at most ISOLATION dark px over
+# its reach -- 38 px at the least between the band above and the rule, on
+# the eleven, and 27 between the rule and the band below.
+#
+# Tried on stand-ins, 221 leaves made from the photographed spreads, not
+# the scan:
+#   -- the 32 without notes, leaf 231 among them: nothing, either way;
+#   -- the 172 whose rule the strict search finds: run alone, this finds
+#      the same rule on 171, within 2 px, nothing on leaf 106, and never
+#      anything else;
+#   -- the 17 it misses (15 of the Mac's 16, and folios 133 and 197): a
+#      rule on 15, each in the white between two of the cache's bands,
+#      27 to 69 px from either, reaching 206 to 217 px; nothing on 173 and
+#      177, whose rule is whole only at norm < 215, where the paper itself
+#      is dark on other leaves.
+# What it finds on the scan is the Mac's to say: `--why` prints it.
+PALE = 200
+ISOLATION = 30
+
+
+def _pale_candidates(norm, dark, x0, x1):
+    """Every row the pale search keeps: (y, start, length, reach, own ink)."""
+    H, W = norm.shape
+    lax = cv2.morphologyEx((norm < PALE).astype(np.uint8), cv2.MORPH_CLOSE,
+                           np.ones((1, 7), np.uint8))
+    out = []
+    lo = max(0, x0 - 15)
+    for y in range(max(15, int(0.10 * H)), min(H - 15, int(0.95 * H))):
+        u = lax[y - 1] | lax[y] | lax[y + 1]
+        # Of the strokes that begin near the margin, the one that reaches
+        # furthest: at 200 a speck before the rule's pale end is dark too,
+        # and the first stroke was the speck's, 2 px, on the stand-ins of
+        # folios 165 and 175.
+        d = np.diff(np.concatenate(([0], u[lo:].astype(np.int8), [0])))
+        a, b = np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]
+        k = a < x0 + 40 - lo
+        if not k.any():
+            continue
+        i = int(np.argmax(np.where(k, b, -1)))
+        s, n = lo + int(a[i]), int(b[i] - a[i])
+        reach = s + n - x0
+        if not (195 <= reach <= 260):
+            continue
+        d3 = dark[y - 1] | dark[y] | dark[y + 1]
+        tail = d3[s + n + 30:max(s + n + 30, x1 - 25)]
+        rest_of = int(tail.sum())
+        rest = 0
+        if rest_of:
+            d = np.diff(np.concatenate(([0], (tail > 0).astype(np.int8), [0])))
+            a, b = np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]
+            rest = int((b - a).max()) if a.size else 0
+        if rest > 12 or rest_of > 30:
+            continue
+        above = int(dark[y - 14:y - 4, x0:x0 + reach].sum())
+        below = int(dark[y + 5:y + 15, x0:x0 + reach].sum())
+        if above > ISOLATION or below > ISOLATION:
+            continue
+        out.append((y, s, n, reach, int(lax[y, x0:x0 + reach].sum())))
+    return out
+
+
+def _pale_rule(norm, dark, x0, x1):
+    """(y, length, reach) of a rule the strict search misses, or None.
+
+    The rows that see one rule, three together, come in a run: of each run
+    the row with the most ink of its own; of the runs, the reach nearest the
+    rule's 213 px, as above."""
+    runs = []
+    for c in _pale_candidates(norm, dark, x0, x1):
+        if runs and c[0] - runs[-1][-1][0] <= 3:
+            runs[-1].append(c)
+        else:
+            runs.append([c])
+    best = None
+    for r in runs:
+        c = max(r, key=lambda c: c[4])
+        if best is None or abs(c[3] - 213) < abs(best[3] - 213):
+            best = c
+    return (best[0], best[2], best[3]) if best else None
 
 
 def ordinate(leaf, verbose=False):
@@ -212,7 +330,9 @@ def ordinate(leaf, verbose=False):
 #           deskew left one row higher at one end than the other;
 #   rest, rest_of  the remainder tests.
 # It repeats find_rule's tests rather than sharing them: the detector does
-# not move until the scan shows what to move. It calls find_rule as well
+# not move until the scan shows what to move [it showed it the same day:
+# see « the pale rule » above, which runs where these tests find nothing,
+# and which why() reports after them]. It calls find_rule as well
 # and says if the two disagree. On 189 stand-in leaves made from the
 # photographed spreads (not the scan) they agree on every one.
 #
@@ -297,13 +417,59 @@ def why(leaf):
               'union %3d, rest %2d/%3d -> %s'
               % (y0, y1, s, s - x0, best[2], best[3], best[4], union,
                  best[5], best[6], 'PASSES' if ok else '; '.join(verdict)))
-    f = find_rule(leaf)
-    if (f is None) != (chosen is None) or (f and chosen and f[0] != chosen[0]):
+    f = find_rule(leaf, how=True)
+    strict = f[:2] if f and f[2] == 185 else None
+    if (strict is None) != (chosen is None) or \
+            (strict and chosen and strict[0] != chosen[0]):
         print('  *** why() and find_rule disagree: %s against %s ***'
-              % (chosen, f))
+              % (chosen, strict))
+    elif strict:
+        print('  find_rule: rule at y %d, %d px' % strict)
+        return
     else:
-        print('  find_rule: %s' % ('rule at y %d, %d px' % f if f else
-                                   'rule not found'))
+        print('  find_rule, at norm < 185: rule not found')
+    # the pale search, which runs only where the strict one found nothing
+    runs = []
+    for c in _pale_candidates(norm, dark, x0, span[1]):
+        if runs and c[0] - runs[-1][-1][0] <= 3:
+            runs[-1].append(c)
+        else:
+            runs.append([c])
+    for r in runs:
+        c = max(r, key=lambda c: c[4])
+        print('  pale: y %4d-%-4d from x %4d (margin %+d): length %3d, reach '
+              '%3d, own row %3d px dark' % (r[0][0], r[-1][0], c[1], c[1] - x0,
+                                            c[2], c[3], c[4]))
+    if f:
+        print('  find_rule, at norm < %d: rule at y %d, %d px' % (PALE, f[0], f[1]))
+        return
+    print('  find_rule, at norm < %d: rule not found' % PALE)
+    # Nothing either way: what the white between the bands holds. For each
+    # gap of 40 px or more, the row with the most ink at norm < 215 in the
+    # rule's place, and at 185, 200 and 215 where its ink begins (from the
+    # column's edge), how far it runs from there, and how much there is.
+    bands = PG.lines_of(gm2)
+    for a, b in zip(bands, bands[1:]):
+        if b['y0'] - a['y1'] < 40 or a['y1'] < 0.10 * H:
+            continue
+        zone = norm[a['y1'] + 3:b['y0'] - 2, max(0, x0 - 15):x0 + 300]
+        if not zone.size:
+            continue
+        y = a['y1'] + 3 + int((zone < 215).sum(axis=1).argmax())
+        out = []
+        for t in (185, 200, 215):
+            row = cv2.morphologyEx((norm[y:y + 1] < t).astype(np.uint8),
+                                   cv2.MORPH_CLOSE, np.ones((1, 7), np.uint8))[0]
+            nz = np.nonzero(row[max(0, x0 - 15):x0 + 300])[0]
+            if nz.size == 0:
+                out.append('%d: none' % t)
+                continue
+            st = max(0, x0 - 15) + int(nz[0])
+            out.append('%d: from %+d, run %d, %d px' % (
+                t, st - x0, run(row, st), int(row[x0:x0 + 300].sum())))
+        print('  white %d-%d, row %d (min norm %d): %s'
+              % (a['y1'], b['y0'], y, int(norm[y, x0:x0 + 300].min()),
+                 '; '.join(out)))
 
 
 if __name__ == '__main__':

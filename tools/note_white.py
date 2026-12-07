@@ -81,11 +81,13 @@ def _rule_centre(dark, y, x_from, x_to):
 
 def scan_rule(leaf):
     """(centre of the rule, its first column, its length) on the scan."""
-    f = rule.find_rule(leaf)
+    # at the darkness the rule was found at: 185, or rule.PALE for the
+    # eleven rules paler than that (rule.py, « the pale rule »)
+    f = rule.find_rule(leaf, how=True)
     if f is None:
         return None
     norm, gm, ang = PG.prepared_img(leaf)
-    dark = norm < 185
+    dark = norm < f[2]
     gm2, span = PG.text_region(gm)
     row = dark[f[0]]
     lo = max(0, span[0] - 15)

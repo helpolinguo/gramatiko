@@ -10383,7 +10383,10 @@ per leaf with notes, from the photographed spreads, stretched twice.
 
 That is a hypothesis for the scan, not a finding: the photographs are
 not the scan. The detector does not move until `--why` has run where the
-pages are.
+pages are. [It ran the same evening. On the scan, five of the seven are
+so (folios 145, 161, 163, 165 and 175), and folio 167 besides; folios 187
+and 195 are pale along their whole length. See « The pale rule », 7
+December 2026.]
 
 ### And
 
@@ -10414,3 +10417,125 @@ pages are.
 
     source ~/.venvs/gramatiko/bin/activate
     python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199
+
+## The pale rule, 7 December 2026
+
+### What `--why` said on the scan
+
+The commissioner ran `python3 tools/rule.py --why` on the 16 leaves, on
+`main` (6e5b378). Each row it printed was set against the cache's bands
+and the transcription's count of note lines. **Eleven of the 16 have the
+rule, in the white between two bands:** 38 to 67 px under the band above,
+27 to 50 over the band below, alone on its row. It is missed three ways.
+
+- **A clean stroke that begins in from the margin:** leaves 149, 165, 167,
+  169 and 179 (folios 145, 161, 163, 165, 175).
+  - It begins 18 to 32 px right of the column's edge, and is 153 to 191
+    px long.
+  - Begun at the edge it would reach 204 to 218 px, the rule's 213 (leaf
+    165's at `norm < 200`).
+  - Its gutter end, on a recto, is paler than `norm < 185`. The stand-ins
+    showed this on seven folios: on the scan it holds for five of them,
+    and for folio 167 too.
+- **A stroke broken at 185 and whole at 200:** leaves 187, 189, 191 and
+  199 (folios 183, 185, 187, 195), and leaf 171 (folio 167), which also
+  begins at +28.
+  - At 185, runs of 1 to 7 px from the margin, while 164 to 199 of the
+    280 px in the rule's place are dark.
+  - At 200: 185, 211, 208, 212 and 181 px.
+  - Leaf 199's 212 px is the rule `RULE_LENGTH`'s comment says this
+    detector once found. It stood at the threshold's edge and has fallen
+    under it since. What moved it is not measured here.
+- **Tilted over two rows:** leaf 47 (folio 43), 138 px on either row and
+  211 over the two together.
+
+**Five show no row with 60 dark px in the rule's place:** leaves 143,
+163, 173, 175 and 177 (folios 139, 159, 169, 171, 173). Their rule is
+paler still, or begins further in.
+
+### The pale search
+
+`find_rule` keeps its strict search as it was. **Only where that finds
+nothing**, it now searches again:
+- **Darkness:** `norm < rule.PALE` (200), over three rows together, for
+  the tilt.
+- **Start:** of the strokes that begin near the margin, the one that
+  reaches furthest. At 200, a speck before the rule's pale end is dark
+  too, and on two stand-ins the first stroke was the speck's, 2 px.
+- **Length:** the rule's reach from the column's edge, in the strict
+  window, 195 to 260. The rule is printed from the margin; its pale end
+  is the scan's, not the book's.
+- **Remainder:** judged at 185 over the three rows, with the strict
+  thresholds, which were set there.
+- **Isolation:** the rows 5 to 14 px above and below may hold at most 30
+  dark px over the rule's reach. A laxer darkness over three rows could
+  weld a line of text into a stroke, as leaf 231's serifs did once at
+  185.
+
+No leaf whose rule the strict search finds can move.
+
+`find_rule(leaf, how=True)` also returns the darkness the rule was found
+at. `note_white.py` centres the rule at that darkness. `missing_lines.py`
+takes the ordinate as before.
+
+`--why` now reports, for each leaf:
+- the strict search;
+- then each run of rows the pale search keeps;
+- then its verdict;
+- where neither finds a rule, for each white of 40 px or more between two
+  bands, the row with the most ink at `norm < 215`, and where its ink
+  begins and how far it runs at 185, 200 and 215.
+
+### Tried on stand-ins, not the scan
+
+The stand-ins are the 189 from « Why the rule is not found », and the 32
+leaves without notes made the same way.
+- **The 32 without notes,** leaf 231 among them: nothing found, either
+  way.
+- **The 172 the strict search finds:** run alone, the pale search finds
+  the same rule on 171, within 2 px, and nothing on leaf 106. It never
+  finds anything else.
+- **The 17 it misses:** 15 of the Mac's 16, and folios 133 and 197.
+  - It finds a rule on 15, each in the white between two of the cache's
+    bands, reaching 206 to 217 px. On the ten where `--why` found a row on
+    the scan, it is within 3 px of that row.
+  - Nothing on leaves 173 and 177. Their rule is whole only at `norm <
+    215`, and at 215 the paper itself is dark on other leaves: on folio
+    165's stand-in the white runs 707 px there.
+
+### Abandoned
+
+- **Lowering the 195 px floor.** Leaf 187's stroke is 185 px at 200
+  from -1. But leaf 231's serifs made 185 px at the margin, which is why
+  the floor stands at 195. Leaf 187 is left to its reach instead: on its
+  stand-in, 210 px. The scan's figure is the Mac's to give.
+- **Darkness 215.** It finds leaves 173 and 177 on the stand-ins, and
+  the paper with them.
+
+### What comes next
+
+The ten pages set from the spreads (« The rule's white on the spreads »)
+keep their white until the scan gives its figure. Where the two differ,
+the scan's takes over: it is the book, and the spread is a photograph of
+it.
+
+### And
+
+- **`verify`:** nothing moves.
+  - The produced files are identical.
+  - veraPDF 1a PASS.
+  - Checks 1 to 7 as expected.
+  - 8 raises without the scan's pages.
+  - 9 to 12 on the cache: 0, 2, 0 and 5 failures, NOT CHECKED.
+- **The volume:** untouched. `rule.py` and `note_white.py` are not in the
+  build.
+- **Witnesses 404 -> 407:**
+  - the pale search, where the strict one finds none;
+  - the stroke that reaches furthest;
+  - `note_white.py`'s darkness.
+
+**To be run on the Mac:**
+
+    source ~/.venvs/gramatiko/bin/activate
+    python3 tools/rule.py --why 47 143 149 163 165 167 169 171 173 175 177 179 187 189 191 199 > rule-why-2.txt
+    python3 tools/note_white.py > note-white-5.txt

@@ -782,6 +782,14 @@ T = [
   '\\VUnotes{107.58mm}{%', 1),
  ('rule.py --why: which test rejects the rule', 'tools/rule.py',
   "if sys.argv[1:2] == ['--why']:", 1),
+ # Eleven of the 16 rules, paler than norm < 185 (journal, « The pale
+ # rule »): searched at rule.PALE only where the strict search finds none.
+ ('rule.py: the pale rule, where the strict search finds none', 'tools/rule.py',
+  'pale = _pale_rule(norm, dark, x0, span[1])', 1),
+ ('rule.py: the pale stroke that reaches furthest, past a speck', 'tools/rule.py',
+  'i = int(np.argmax(np.where(k, b, -1)))', 1),
+ ('note_white.py: the rule centred at the darkness it was found at',
+  'tools/note_white.py', 'dark = norm < f[2]', 1),
  ('check 11: the notes smoothed apart from the body', 'tools/checks.py',
   'for a, b in _runs(notes, len(res)):', 1),
  ('check 11: which bands are notes', 'tools/checks.py',
