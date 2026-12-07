@@ -17,14 +17,16 @@ même folios, mêmes coupures, mêmes changements de corps.
 | Découpage du scan en feuillets | fait (240 feuillets) |
 | Relevé de structure | fait (§ 3) |
 | Calibration | fait (§ 4), vérifiée sur le folio 11 |
-| Syllabateur ido (`outils/silabifo.py`) | fait (§ 6) |
-| Contrôles automatiques (`outils/controles.py`) | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] [6 December 2026, on the whole scan: 7 pages, two of them over 3.8 mm -- folio 130's notes, corrected, and folio 195, a slip of the detector; now **5** pages, all under 3.8 mm. See « Checks 8 to 12 against the scan, 6 December 2026 ».] |
-| Transcription | feuillets 5–7 et 9 (relevés), 15 à **238** (227 pages sur 240) ; le corps du volume, les dix appendices, le TABELO et les annonces sont clos |
-| Reste | le liminaire (feuillets 1–4, 8, 9–14) et les gardes (239–240) |
+| Syllabateur ido (`outils/silabifo.py`) [`tools/syllabify.py` now] | fait (§ 6) |
+| Contrôles automatiques (`outils/controles.py`) [`tools/checks.py`] | fait ; le 11 (cardage) reste en échec sur **7** pages, à moins de 3,8 mm ; le 10 signale le folio 136, une fausse alerte [measured 5 December 2026: the line is flush, the detector misses its pale « = »] [6 December 2026, on the whole scan: 7 pages, two of them over 3.8 mm -- folio 130's notes, corrected, and folio 195, a slip of the detector; now **5** pages, all under 3.8 mm. See « Checks 8 to 12 against the scan, 6 December 2026 ».] [None since the same day: check 11 passes -- four of the five set on their measured whites and leading, the fifth a weld of the detection, « Check 11's five pages, 6 December 2026 ». On the scan, on `main` after #98: worst drift 14 px (1.14 mm), folio 32; check 10's folio 136 the one failure of checks 8 to 12. See « The scan's run on main, after #98, 7 December 2026 ».] |
+| Transcription | feuillets 5–7 et 9 (relevés), 15 à **238** (227 pages sur 240) ; le corps du volume, les dix appendices, le TABELO et les annonces sont clos [The whole volume since: leaves 3 to 238, **236 pages**, the front matter in `content/00-front-matter.tex`.] |
+| Reste | le liminaire (feuillets 1–4, 8, 9–14) et les gardes (239–240) [Nothing: leaves 3, 4, 8 and 9 to 14 are composed; leaves 1, 2, 239 and 240, the boards and the endpapers, left the volume by decision -- « Les clichés sont détourés, et la reliure sort du volume ».] |
 
 Le projet compile en permanence (`make -f komp.mk` ou `pdflatex main.tex`).
 Le fichier de compilation s'appelle `komp.mk` et non `Makefile` : le pont
 vers le disque refuse d'ecrire un fichier portant ce dernier nom.
+[`build.mk` since 25 August 2026 (23a3d74): `make -f build.mk all`, then
+`make -f build.mk verify` -- see CLAUDE.md.]
 
 ---
 
@@ -10668,3 +10670,104 @@ way: the rule moves, and the notes stay, as before.
   - Folio 165's is repointed: 157.31 -> 157.23 mm.
   - The count of `\VUsautFiletPage` in part 2 goes 61 -> 62.
 - **133 pages** now carry their own white: 68, 62 and 3.
+
+## The scan's run on main, after #98, 7 December 2026
+
+### What the Mac's run found
+
+The commissioner ran `python3 tools/checks.py 8 9 10 11 12` and
+`python3 tools/note_white.py` on `main`, 25c8b0e, the merge of #98, with
+the scan's pages. It was the first run of checks 8 to 12 on the scan's
+pages since #95's, on d1c71e3. Since then:
+- `ed5383b` had set the six pages with one or two note lines;
+- #96 and #98 had moved the rule on eleven pages: folios 139, 145, 159,
+  161, 165, 169, 171, 175, 185, 187 and 195.
+
+- **The first try ran nothing.** The commands I gave left out
+  `cd ~/gramatiko`, and ran in the home folder. The checks then ran
+  alone rather than through `make -f build.mk verify`. `verify` rebuilds
+  the volume and wants veraPDF, and the PDF on `main` is the build.
+- **Checks 8 to 12: one failure,** check 10's at folio 136, the false
+  alarm CLAUDE.md expects.
+  - Check 8: 236 juxtapositions.
+  - Check 11: 0 failures. The worst drift is 14 px (1.14 mm), folio 32,
+    over 220 pages, 70 of them paired with lines left alone.
+  - Check 12: 123 pages pass. The five pages it does not judge for a
+    trace in the margin are #95's: folios 29, 139, 159, 161 and 171.
+- **Against #95's run,** five lines of that output and six of this one
+  differ, and all of them come from `ed5383b`:
+  - 9104 lines become 9103: folio 12's second `\VUblancAlinea`, taken
+    out.
+  - Check 9, folio 12: 2 and 2 lines unmatched become 1 and 1. Its line
+    11 reads -13 % where it read -12.
+  - Check 9, folio 172: 3 and 4 become 2 and 3.
+  - Check 9, folio 127: a new note, 1 line of each page unmatched. The
+    run's notes go 839 -> 840.
+  - Checks 8, 10, 11 and 12 print the same lines, word for word.
+- **`note_white.py`:**
+  - 190 pages have a scan figure, median 58.2 px (4.93 mm). The composed
+    median is 58.5 over 192.
+  - Composed minus scan is within 3.7 px everywhere (folio 102), as
+    before.
+  - The eight whites #98 set from the scan read within 0.3 px of it, as
+    measured here before the merge: folio 139 +0.3, 159 +0.1, 161 -0.2,
+    165 +0.0, 171 +0.2, 175 -0.3, 185 -0.2, 187 -0.3.
+  - Folios 145 and 195, kept, read -0.0 and -0.2.
+  - Folios 169 and 173 have no scan figure, as expected.
+
+### Folio 127's new note is the folio
+
+Check 9 runs here on `scan/cache` and gives the Mac's output line for
+line: 103 « unmatched » notes, folio 127's among them. Run again in
+worktrees, the note is absent on d1c71e3 and present on `ed5383b`. That
+commit set folio 127's note line on the scan (« One or two note
+lines »). #96, #97 and #98 did not bring it.
+
+**The two lines left alone are the folio.**
+- The bands are the scan's 119-147, 105 px wide, and the composed page's
+  221-249, 124 px wide.
+- The 38 lines of text pair as on d1c71e3, each with its own.
+- The note line went down 11 px, its top from 1890 to 1901. The fit was
+  made again, and it put the folio's band more than `MAX_GAP`, 16 px,
+  from the composed one.
+- Check 9 drops the folio's pair before it compares weights. What it
+  compares on the page did not change: line 6 at -15 %, as before.
+
+**The folio's band is not a line to compare.**
+- The composed band takes in the folio's two rules. Check 11 leaves the
+  folio out for that reason, its comment says: « its detected top
+  depends on the rule, not on an ascender ».
+- Measured centre to centre over 214 pages, the composed folio stands
+  16 px nearer the first line than the scan's (median, 10 % to 90 %:
+  -22.4 to -14.0 px). That is the two detections, not the folio's place.
+  The place is set by `\VUfolioY`, from the calibration's 221 px, and
+  the composed band's top stands at 221 on folios 12, 127 and 172.
+- Of check 9's 103 « unmatched » notes, the folio is among the lines
+  left alone on 53 pages and the only one on 40. Folio 127 is one of
+  the 40.
+
+**Tried and not kept: leaving the folio out of check 9's matching,** as
+`_pair_lines` leaves it out of check 11's. Measured here over 216
+pages, those whose composed bands count the transcription's lines:
+- The « unmatched » notes would go 103 -> 66.
+- But the text lines would pair differently on 7 pages.
+  - Six lose one pair. The test on the scan's side -- a first band under
+    a quarter of the widest -- takes a short first line for the folio.
+    - Leaves 8, 9 and 15 have no folio.
+    - On folios 18, 122 and 168 the cache has no folio band. Their first
+      bands are 185, 122 and 252 px wide. The composed page's second
+      bands, under its folio, are 185, 122 and 250.
+  - On folio 230 all 25 pairs move.
+- It is `_pair_lines`' own test, which check 11 uses. Telling the folio
+  apart on both sides would be work of its own, and not this entry's.
+
+### And
+
+- **The status table at the head of this journal** said three things no
+  longer true:
+  - that check 11 fails, on 7 pages and then 5;
+  - that the transcription runs to 227 pages;
+  - that the front matter and the endpapers are left to do.
+  Each is corrected in brackets where it is written, with `komp.mk` and
+  the old names of two tools.
+- Nothing produced moves, and no witness: this is the journal alone.
