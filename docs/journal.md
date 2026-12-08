@@ -11346,8 +11346,8 @@ note is corrected where it is written, in brackets.
 
 | count | what |
 |---|---|
-| 16 | the last note line of a page |
-| 6 | the first body line of a page |
+| 16 | the last note line of a page [passed on the place alone, not enlarged; looked at on the spreads the same day, the weights agree -- see « The 22 notes passed on their place »] |
+| 6 | the first body line of a page [the same: looked at since, the weights agree] |
 | 10 | speckled page feet (folios 99, 102, 123, 125, 126) and two stains (49, 190) |
 | 8 | negative, on a line with nothing set bold: a missing bold reads positive; 7 of them first note lines with short bands |
 | 8 | set bold and bold in 1925: 6 positive, four of them set bold throughout, which a missing bold cannot explain, and folio 78's lines 31-32, whose roman words are roman on the spread; 2 negative, folios 169 and 100, short bands (0.7 of the median), bold on the spread |
@@ -11622,3 +11622,69 @@ the blots included; « esus » 3.03 and « ne » 2.71, the page's roman.
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
 the figures.
+
+## The 22 notes passed on their place, 8 December 2026
+
+**NONE OF THE 22 HIDES A MISREAD WEIGHT.** In the 71 (« Check 9's
+notes at 20 % or more »), 16 lines that end a note group and 6 that open
+a page were passed on their place alone, without being enlarged. Both
+places read high in the median over the 7388 lines judged: a note
+group's last line +9.9 %, a page's first body line +5.6 %. The same
+triage passed folio 160 wrongly (« Check 9's single-line notes, 12 to
+20 % »), so all 22 were looked at again. Each was looked at on the
+photographed spread, enlarged 1.8 times, against the two lines above
+it (a group's last) or below it (a page's first). Every word has the
+weight the transcription gives it. Nothing is put to the commissioner,
+and nothing changes.
+
+### The 22
+
+| place | folio (line) | check 9 |
+|---|---|---|
+| a page's first line | 56, 104, 109, 113, 121, 213 (line 1 each) | +19.7 to +23.0 % |
+| a note group's last line | 27 (37), 35 (41), 59 (42), 69 (44), 89 (45), 109 (38), 119 (43), 153 (39), 154 (43), 156 (39), 162 (44), 167 (41), 168 (40), 185 (43), 188 (39), 191 (43) | +20.0 to +32.6 % |
+
+The other six last lines of the 71 were triaged otherwise and were seen
+then:
+- folio 163's « *Progr.* », ruled;
+- folios 99 and 125, speckled page feet;
+- folios 49 and 190, stains;
+- folio 42, set bold and bold in 1925.
+
+Four of the 22 are tall bands as well: folios 89, 121, 154 and 156,
+1.32 to 1.42 of the median height.
+
+On the spread:
+- The bold that is set is bold: folio 59's « **en la dio kande il
+  mortis.** », folio 109's « **se me esus.** », folio 119's
+  « **automobilo** », folio 153's « **ier** ».
+- The italics are italic, the same face as in the lines beside them.
+  This holds for the French of folios 104 and 188, for folio 69's
+  « *Kelka tempo ante nun* » under the German « *vor einiger Zeit* »,
+  and for folio 185's Ido, italic like the Esperanto above it.
+- The roman is roman.
+
+### Folio 27, line 37
+
+One line looked heavier than its neighbours: « Radiko esas *nomala*,
+se, pro sua signifiko e natural valoro, ol », at +29.2 %. Two lines
+above, the note opens « (3) Plu exakte : a radiko *nomala* on
+adjuntas **-a** por igar lu », at -2.6 %. The two share their words, so
+each can be compared with itself. Stroke, ink area over skeleton length
+at 4x, in px on the spread:
+
+| word | line 37 | line 35 |
+|---|---|---|
+| « Radiko » / « radiko » | 2.84 | 2.89 |
+| « *nomala*, » / « *nomala* » | 2.73 | 2.64 |
+| « pro » / « por » | 2.76 | 2.57 |
+
+The heavy part is the right half of the line: « signifiko » 3.09,
+« natural » 3.50, « valoro, » 3.17. Enlarged three times, the counters
+of its a and o are filled with ink there, and the letters keep the
+roman's hairlines. A line printed bold would be heavier from its first
+word on. It is roman, as set.
+
+Nothing moves: no file of the volume, no figure, no witness. Here: 1
+to 7; 8 raises without the scan's pages, 9 to 12 not held to the
+figures.
