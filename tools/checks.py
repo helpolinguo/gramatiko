@@ -423,6 +423,66 @@ def _unfold_index(body):
     return ''.join(out)
 
 
+_BREAK = re.compile(r'\\(?:nl|cc)\b')
+
+
+def _ruled_lines(body):
+    """Marks the lines a ruling re-set, and those it ADDED.
+
+    FOLIO 16 HAS ONE LINE MORE THAN 1925, by ruling: « merkûrdio » added to
+    the days of the week, the line breaks in « satûr- / dio (3). » (journal,
+    « Satûr- / dio »). A \\VUcorrige whose second argument holds more line
+    breaks than its first adds that many lines: each line its second
+    argument touches is marked re-set (\\x0e) -- its words are not 1925's,
+    and its ink cannot be set against 1925's line -- and each line after
+    one of the extra breaks is marked ADDED (\\x08): it has no line of 1925
+    at all. The extra breaks are taken to be the last ones. The only such
+    correction so far is folio 16's.
+    """
+    out, i = [], 0
+    while True:
+        j = body.find('\\VUcorrige', i)
+        if j < 0:
+            out.append(body[i:])
+            break
+        k = j + len('\\VUcorrige')
+        if body[k:k + 1].isalpha():
+            out.append(body[i:k])
+            i = k
+            continue
+        m = k
+        while m < len(body) and body[m] in ' \n\t':
+            m += 1
+        if body[m:m + 1] != '{':
+            out.append(body[i:k])
+            i = k
+            continue
+        first, m = _skip_group(body, m)
+        while m < len(body) and body[m] in ' \n\t':
+            m += 1
+        if body[m:m + 1] != '{':
+            out.append(body[i:k])
+            i = k
+            continue
+        start = m
+        second, m = _skip_group(body, m)
+        extra = len(_BREAK.findall(second)) - len(_BREAK.findall(first))
+        if extra <= 0:
+            out.append(body[i:m])
+            i = m
+            continue
+        cuts = [b.end() for b in _BREAK.finditer(second)]
+        marked, p = [], 0
+        for n, c in enumerate(cuts):
+            marked.append(second[p:c] + '\x0e'
+                          + ('\x08' if n >= len(cuts) - extra else ''))
+            p = c
+        marked.append(second[p:])
+        out.append(body[i:start] + '{\x0e' + ''.join(marked) + '}')
+        i = m
+    return ''.join(out)
+
+
 def read_transcription():
     """Returns [{'file','folio','lines':[{'text','break'}...]}, ...]
 
@@ -436,7 +496,7 @@ def read_transcription():
                 r'\\begin\{VUpage\}(?:\[([^\]]*)\])?\{([^}]*)\}(.*?)\\end\{VUpage\}',
                 src, re.S):
             leaf, folio, body = (m.group(1) or '').strip(), m.group(2).strip(), m.group(3)
-            body = move_notes(body)
+            body = _ruled_lines(move_notes(body))
             # A PAGE SET TIGHT IS LETTER-SPACED FROM \VUpageSerre ON (leaves 4,
             # 237, 238; the preamble's \VUtrackingSerre): its lines are compared
             # without their spaces, like the notes'. pdftotext reads the
@@ -463,14 +523,16 @@ def read_transcription():
             for k in range(0, len(pieces)):
                 p = pieces[k]
                 if p in (r'\nl', r'\cc', r'\pf'):
-                    lines.append({'brut': current.replace('\x05', '').replace('\x06', '').replace('\x07', ''),
+                    lines.append({'brut': current.replace('\x08', '').replace('\x0e', '').replace('\x05', '').replace('\x06', '').replace('\x07', ''),
                                    'absolute': '\x05' in current,
                                    'index': '\x06' in current,
-                                   'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
+                                   'text': plain_text(current.replace('\x08', '').replace('\x0e', '').replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
                                    'apparat': '\x02' in current,
                                    'rang': '\x04' in current,
                                    'note': in_note[0] or '\x03' in current,
                                    'serre': in_serre[0] or '\x07' in current,
+                                   'reset': '\x0e' in current,
+                                   'added': '\x08' in current,
                                    'break': p[1:]})   # 'nl', 'cc' or 'pf'
                     if '\x03' in current:
                         in_note[0] = True
@@ -480,14 +542,16 @@ def read_transcription():
                 else:
                     current += p
             if plain_text(current).strip():
-                lines.append({'brut': current.replace('\x05', '').replace('\x06', '').replace('\x07', ''),
+                lines.append({'brut': current.replace('\x08', '').replace('\x0e', '').replace('\x05', '').replace('\x06', '').replace('\x07', ''),
                                'absolute': '\x05' in current,
                                'index': '\x06' in current,
-                               'text': plain_text(current.replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
+                               'text': plain_text(current.replace('\x08', '').replace('\x0e', '').replace('\x02', '').replace('\x03', '').replace('\x04', '').replace('\x05', '').replace('\x06', '').replace('\x07', '')).strip(),
                                'apparat': '\x02' in current,
                                'rang': '\x04' in current,
                                'note': in_note[0] or '\x03' in current,
                                'serre': in_serre[0] or '\x07' in current,
+                               'reset': '\x0e' in current,
+                               'added': '\x08' in current,
                                'break': None})
             pages.append({'fichier': os.path.basename(fp), 'folio': folio,
                           'leaf': leaf, 'lines': lines})
@@ -1231,6 +1295,94 @@ def _composed_ink(pdf, i, dst):
     return [t for t in raw if t[2] >= 0.03 * full]
 
 
+# CHECK 9 JUDGED THE TABELO'S TEXT AGAINST ITS LEADER DOTS. Its rows were
+# grouped with the body, and a page's median taken over all of them; on
+# folio 231 that median, 0.458, is the affix rows', « -end- …… 147 », more
+# than half of whose composed ink is dots -- and the composed dots weigh
+# more against 1925's than the letters do: split by the dots' boxes in the
+# PDF's text layer, left of the page numbers (below), the page's rows fit
+# ink = 0.77 x text + 0.58 x dots. Its rows of text, « 1e Substantivo kun
+# substantivo …… 168 », came out +39 % to +62 %, nine flagged; judged
+# among themselves, -3 % to +7 %. Over folios 226 to 231 check 9 flagged
+# 47 rows of the TABELO; it now flags five.
+#
+# Two changes. The rows are measured LEFT OF THEIR PAGE NUMBERS: the scan's
+# line band never holds the number, which stands in its own column
+# (\VUindexColonne, 8.99 mm, 106 px) past the column the line detector
+# cuts at -- on the six TABELO pages paired, the composed band is 100 to
+# 111 px wider than the scan's at the median, the same column. And a row
+# whose composed ink, so measured, is more than leader_share dots -- half,
+# at a threshold of 12 % -- is not judged, and said: a forgotten weight on
+# its text, +24 % at most (BOLD_EXCESS), would move the row by less than
+# the threshold, and the dots scatter such rows, against their own median,
+# from -22 % (folio 227's « tra …… 224 ») to +19 % (folio 228's « certe
+# …… 94 »), 22 past the threshold, two of them lines the detection half
+# lost. The rows left are judged among themselves, a size of their own
+# (\VUindexCorps, 8.26 pt). Over folios 226 to 231 none is flagged but
+# five bold heads with dots: folio 229's « Elementi di vorto », « Procedi
+# di vortifado », « Nemediata derivado », « Mediata derivado », +21 % to
+# +28 %, and folio 230's « Prefixi teknikala (equi-, ko-, mono-) », +16
+# % -- bold in both editions, their dots the size of the roman rows' on
+# the photograph (20 to 22 px of ink each); why 1925's are heavier is not
+# settled.
+#
+# FOLIO 230 PAIRED ONE LINE OFF, the whole page. The scan's detection kept
+# 26 of its 40 lines (the leaf's survey, content/20-part2.tex), and its two
+# heads, « Prefixi » and « Sufixi : », have no dots and no number on the
+# scan's band: 126 and 113 px, where the composed bands, number included,
+# run the measure. Their widths cost the right pairing 70 and the pairing
+# one line off 68, and the matching kept one line off: « Prefixi
+# teknikala » against « Prepozicioni prefixa », +161 %, « Prepozicioni
+# prefixa » against « Sufixi : », +209 %, and eight affix rows flagged
+# besides. Measured left of the number, a head's composed band is its
+# words', 114 and 100 px, and the page pairs as 1925 sets it.
+#
+# Tried and not kept: setting each row's ratio against a line in its
+# leader share, fitted to its page by Theil and Sen's median of slopes,
+# every row judged. Folio 231 came within 15 %, but folio 227's affix
+# rows still ran from -22 % to +15 %, eight flagged: the dots' scatter
+# stays, whatever line is drawn through it. Least squares on ink = a x
+# text + b x dots did no better (folio 227, -21 % to +17 %).
+BOLD_EXCESS = 0.24     # folio 11: a line mostly in bold, its bold missing
+
+
+@functools.lru_cache(maxsize=1)
+def _index_column_px():
+    """\\VUindexColonne, read from the preamble, at 300 dpi."""
+    t = open(os.path.join(P, 'preamble.tex'), encoding='utf-8').read()
+    m = re.search(r'\\newcommand\{\\VUindexColonne\}\{([\d.]+)mm\}', t)
+    return float(m.group(1)) / 25.4 * 300
+
+
+def _tabelo_rows(pdf, i, fichier, raw, rows):
+    """For the composed bands `rows` of page i, the TABELO's rows: their
+    width, their ink and their leader dots' ink, left of the column of the
+    page numbers -- {band: (width, ink, dots)}. The dots are the « . » the
+    PDF's text layer gives as words of their own, as \\VUindex's leaders
+    set them; the ink is read on the page's 300 dpi rendering, at the
+    threshold cache.compose reads it at."""
+    import numpy as np
+    import cv2
+    bw = (cv2.imread(fichier, cv2.IMREAD_GRAYSCALE) < 160).astype(np.uint8)
+    dots = np.zeros_like(bw)
+    xml = subprocess.run(['pdftotext', '-f', str(i), '-l', str(i), '-bbox',
+                          pdf, '-'], capture_output=True, text=True).stdout
+    k = 300 / 72.0
+    for m in re.finditer(r'xMin="([\d.]+)" yMin="([\d.]+)" '
+                         r'xMax="([\d.]+)" yMax="([\d.]+)">\.</word>', xml):
+        x0, y0, x1, y1 = (float(v) * k for v in m.groups())
+        dots[int(y0):int(y1) + 2, max(0, int(x0) - 1):int(x1) + 2] = 1
+    cut = int(max(l['x1'] for l in raw) - _index_column_px())
+    out = {}
+    for j in rows:
+        b = bw[raw[j]['y0']:raw[j]['y1'], :cut]
+        xs = np.where(b.sum(axis=0) > 0)[0]
+        if len(xs):
+            out[j] = (int(xs[-1]) - raw[j]['x0'], int(b.sum()),
+                      int((b * dots[raw[j]['y0']:raw[j]['y1'], :cut]).sum()))
+    return out
+
+
 def check_9(pages, r, threshold=0.12):
     """Check 2 compares the TEXT; it does not see the markup. A forgotten
     passage in bold therefore escapes it -- which happened at folio 11,
@@ -1262,6 +1414,8 @@ def check_9(pages, r, threshold=0.12):
     dst = os.path.join(P, 'checks', 'encre')
     os.makedirs(dst, exist_ok=True)
     reported = compared = 0
+    apart = {}
+    leader_share = 1.0 - threshold / BOLD_EXCESS
     for i, pg in enumerate(pages, 1):
         try:
             leaf = int(pg['leaf']) if pg.get('leaf') else int(pg['folio']) + 4
@@ -1299,11 +1453,48 @@ def check_9(pages, r, threshold=0.12):
         lg_band = _page_order(pg, lg_all, [(raw[j]['y0'], raw[j]['y1'])
                                            for j in text_bands])
         line_of = {j: (k, lg_band[k]) for k, j in enumerate(text_bands)}
+        # THE TABELO'S ROWS ARE MEASURED LEFT OF THEIR PAGE NUMBERS, and
+        # their leader dots apart: see _tabelo_rows.
+        wc = [l['x1'] - l['x0'] for l in raw]
+        leader = {}
+        rows = [j for j in text_bands if line_of[j][1].get('index')]
+        for j, (w, ink, lead) in (_tabelo_rows(pdf, i, comp[i]['fichier'],
+                                               raw, rows) if rows else {}).items():
+            wc[j], cl[j], leader[j] = w, (cl[j][0], cl[j][1], ink), lead
+        # A LINE ADDED BY RULING HAS NO LINE OF 1925 TO PAIR WITH, and it
+        # moves every line under it down one leading. Folio 16 has one, «
+        # dio (3). » (_ruled_lines): its 1925 page has 42 lines, the
+        # composed one 43, and the scan's lines stand 49-50 px above the
+        # composed ones down to « satûr- », 90-93 px under it -- the
+        # note rule and the four notes moved down with the text. No one
+        # scale and offset fits both, and the pairing took the page one
+        # line off from « Kande au, eu » down, all 21 lines, the notes
+        # included: four of them over the threshold, -61 % to +64 %. The
+        # added band is now left out of the pairing, and the bands under it
+        # are raised by its pitch, centre to centre from the band above:
+        # the composed page as 1925 sets it. The line it was cut from is
+        # re-set by the same ruling, its words not 1925's -- folio 16's
+        # « satûr- » holds « merkûrdio » and not « dio (3). », -14 % -- and
+        # is left out of the judgment with it, below.
+        added = {j for j in text_bands if line_of[j][1].get('added')}
+        shift, up = {}, 0.0
+        for j in range(len(raw)):
+            if j in added:
+                if j:
+                    up += (raw[j]['y0'] + raw[j]['y1']
+                           - raw[j - 1]['y0'] - raw[j - 1]['y1']) / 2.0
+                continue
+            shift[j] = up
+        kept = [j for j in range(len(raw)) if j not in added]
+        for j in added:
+            apart.setdefault('re-set by a ruling', []).append(name)
         # Matching by POSITION, not by rank: see tools/pair_up.py -- and by
         # width besides, since 6 December 2026.
         pairs_of, sf, sc = pair_up.matched(
-            [(l['y0'], l['y1']) for l in fl], [(a, b) for a, b, _ in cl],
-            [l['x1'] - l['x0'] for l in fl], [l['x1'] - l['x0'] for l in raw])
+            [(l['y0'], l['y1']) for l in fl],
+            [(raw[j]['y0'] - shift[j], raw[j]['y1'] - shift[j]) for j in kept],
+            [l['x1'] - l['x0'] for l in fl], [wc[j] for j in kept])
+        pairs_of = [(a, kept[k]) for a, k in pairs_of]
         if len(pairs_of) < 0.6 * min(len(fl), len(cl)):
             r.warn('folio %s: line matching too uncertain '
                  '(%d pairs for %d/%d lines) — weight not compared'
@@ -1313,8 +1504,22 @@ def check_9(pages, r, threshold=0.12):
             r.warn('folio %s: %d line(s) of the facsimile and %d of the composed page '
                  'unmatched — the rest of the page is compared all the same'
                  % (name, len(sf), len(sc)))
-        # The folio's pair, which is no line of the text, is left out.
-        pairs_of = [(a, j) for a, j in pairs_of if j in line_of]
+        # The folio's pair, which is no line of the text, is left out; and
+        # so are a line a ruling re-set and a TABELO row whose composed ink
+        # is more than leader_share leader dots: neither is judged, nor
+        # counted in its group's median.
+        judged = []
+        for a, j in pairs_of:
+            if j not in line_of:
+                continue
+            if line_of[j][1].get('reset'):
+                apart.setdefault('re-set by a ruling', []).append(name)
+            elif leader.get(j, 0) > leader_share * cl[j][2]:
+                apart.setdefault('TABELO rows more than %.0f %% leader dots'
+                                 % (leader_share * 100), []).append(name)
+            else:
+                judged.append((a, j))
+        pairs_of = judged
         rank = [line_of[j][0] for _, j in pairs_of]
         lines = [line_of[j][1] for _, j in pairs_of]
         fl = [fl[a] for a, _ in pairs_of]
@@ -1324,9 +1529,16 @@ def check_9(pages, r, threshold=0.12):
         # knows them exactly (running text, note, apparatus line). Deducing
         # them from the measured line height went wrong on the last lines of
         # notes, whose tops and bottoms overhang.
+        # [And the TABELO's rows, set at \VUindexCorps, 8.26 pt, are a size
+        # of their own since 7 December 2026: on folio 229 they were the
+        # body's group, with « DUESMA PARTO » and « VORTIFADO », two titles
+        # at 8.5 and 10.27 pt, which no longer make a group of four.]
         cat = np.array(['apparat' if l.get('apparat') else
-                        ('note' if l.get('note') else 'courant') for l in lines])
-        groupes = {c: (cat == c) for c in ('courant', 'note', 'apparat')}
+                        'note' if l.get('note') else
+                        'tabelo' if l.get('index') else 'courant'
+                        for l in lines])
+        groupes = {c: (cat == c)
+                   for c in ('courant', 'note', 'apparat', 'tabelo')}
         # Short lines give a noisy ratio (little ink, and the division into
         # lines is less sure there): we exclude them from the test.
         larg = np.array([l['x1'] - l['x0'] for l in fl], float)
@@ -1350,9 +1562,8 @@ def check_9(pages, r, threshold=0.12):
         # five letters. The composed
         # page is clean, and its width says what the line is: a line is
         # long enough when it is so on BOTH pages.]
-        larg_c = np.array([raw[j]['x1'] - raw[j]['x0'] for _, j in pairs_of], float)
-        enough = (larg > 0.45 * larg.max()) & \
-                 (larg_c > 0.45 * max(l['x1'] - l['x0'] for l in raw))
+        larg_c = np.array([wc[j] for _, j in pairs_of], float)
+        enough = (larg > 0.45 * larg.max()) & (larg_c > 0.45 * max(wc))
         for group, sel in groupes.items():
             if sel.sum() < 4:
                 continue          # group too small to have a median
@@ -1372,6 +1583,12 @@ def check_9(pages, r, threshold=0.12):
                          '        %s'
                          % (pg['folio'] or ('f%s' % leaf), rank[k] + 1, e * 100,
                             group, what, lines[k]['text'][:64]))
+    # What was set apart is said, not left out in silence.
+    for why, folios in sorted(apart.items()):
+        r.warn('%d line(s) %s, weight not judged: folio %s'
+               % (len(folios), why, ', '.join(
+                   '%s (%d)' % (f, folios.count(f))
+                   for f in sorted(set(folios), key=folios.index))))
     if not reported:
         r.ok('weight conforms on the %d lines compared' % compared)
 

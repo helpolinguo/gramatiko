@@ -11083,3 +11083,157 @@ hand,** all hold:
 
 Nothing else changes. Here: 1 to 7; 8 raises without the scan's pages,
 9 to 12 not held to the figures.
+
+## Check 9 past a ruled line, and the TABELO's dots, 7 December 2026
+
+**The 20 strongest notes of check 9 on the scan hide no misread weight.**
+The commissioner asked for them to be looked at. They are from the run on
+`main` after #101 (566 notes, 449 of them on a line's weight). Each pair
+was replayed. Its scan band was cut from the photographed spread and laid
+above its composed band, and measured. They are of four kinds.
+
+- **Six lines paired with the wrong line.**
+  - Folio 16's lines 32, 33, 38 and 41 (-42 %, +64 %, +52 %, -61 %).
+    The ruled line « satûr- / dio (3). » adds a line to the composed
+    page. Under it, the pairing slipped one line, the notes included.
+    Lines 33 and 41 were seen on the crops; 32 and 38 were matched by
+    their widths.
+  - Folio 230's lines 23 and 24 (+161 %, +209 %). The whole page was one
+    line off: the scan's bold « Prefixi teknikala » against the composed
+    « Prepozicioni prefixa », and « Prepozicioni prefixa » against
+    « Sufixi : ».
+- **Nine rows of the TABELO judged against its dots: folio 231's lines 30
+  to 38** (+39 % to +62 %), « 1e Substantivo kun substantivo …… 168 ».
+  They are paired right. The page's median, 0.458, is set by its affix
+  rows, which are mostly leader dots. Measured in the middle of the line,
+  photograph against composition, the dots give 1.16 and the letters
+  3.70.
+- **Two bands of the scan that hold two lines.** Leaf 15's line 30
+  (+116 %) is a band 65 px high, and folio 93's line 43 (+77 %) one of
+  57 px. The weights of both printed lines agree with the transcription.
+- **Three real differences of ink, the weights agreeing.**
+  - Folio 96's line 42 (+40 %), « (Progreso, II, 353). », with « 353 »
+    bold as ruled on 28 November. Mean stroke, ink over skeleton:
+    « 353 » 5.82 px, the line's roman words 5.41, « (Progreso, » 5.14,
+    the italic 5.13, « II » 4.86.
+  - Folio 126's line 41 (+45 %) and folio 123's line 43 (+40 %). Both
+    are page feet, heavily inked and speckled on the photograph.
+
+**Two marks for the book.** Both were found on those page feet. Like the
+comma after « puêri », the photograph cannot settle them. Both are
+recorded in their leaves' notes and put to the commissioner; nothing is
+changed.
+
+- **Folio 123, the end of note (2), « (ex. : propr-amo). ».** It is read
+  with a full stop. Enlarged eight times, the mark has a head at the
+  baseline and a thin tail.
+
+  | | size | ink | under the baseline | darkest |
+  |---|---|---|---|---|
+  | the mark | 7 x 10 px | 47 px | 4 px | 22 |
+  | the page's commas | 7-9 x 11-13 px | 47-59 px | 5-7 px | — |
+  | the page's full stops | 6-7 x 7 px | 29-37 px | 0-2 px | — |
+
+  If the book prints a comma, the note ends on one, like folio 74's
+  note (1), ruled corrected.
+- **Folio 126, the last line, « … dicar gepatri. E same pri frato, kuzo,
+  onklo e. c. ».** The mark after « gepatri » has a comma's shape, 7 x
+  11 px, 49 px of ink, reaching 6 px under the baseline. It is pale,
+  darkest 42, where the commas after « frato » and « kuzo » are darkest
+  0. But the full stops of « e. c. » are as pale (45). The capital « E »
+  after it reads as a full stop's. Those two commas look like semicolons
+  at four times; it is specks above them, darkest 70 to 113.
+
+**Check 9, corrected, in three places.** All are in `tools/checks.py`.
+
+- **A line added by ruling.**
+  - `read_transcription()` now marks the lines of a `\VUcorrige` whose
+    second argument holds more line breaks than its first.
+    - Each line it touches is `reset`: its words are not 1925's.
+    - Each line after an extra break is `added`: it has no line of 1925.
+    - Folio 16's is the only such correction: « satûr- » is re-set and
+      « dio (3). » is added. Every other line of the 236 pages reads as
+      before.
+  - On the scan, folio 16's lines stand 49-50 px above the composed ones
+    down to « satûr- », and 90-93 px under it. No one scale and offset
+    fits both.
+  - Check 9 now leaves the added band out of the pairing. It raises the
+    bands under it by its pitch, 40.5 px centre to centre: the composed
+    page as 1925 sets it. Folio 16 then pairs line for line, its 42
+    lines of text with 1925's.
+  - The re-set line is not judged. « satûr- » holds « merkûrdio » and not
+    « dio (3). », and came out at -14 %.
+- **The TABELO's rows, measured left of their page numbers.**
+  - The scan's line band never holds the number. It stands in its own
+    column, `\VUindexColonne`, 8.99 mm (106 px), past the column the
+    line detector cuts at. On the six TABELO pages paired, the composed
+    band is 100 to 111 px wider than the scan's at the median.
+  - The leader dots are measured apart, from the « . » words of the
+    PDF's text layer. Left of the numbers, folio 231's rows fit
+    ink = 0.77 x text + 0.58 x dots.
+  - A row whose composed ink is more than half dots is not judged, and
+    check 9 says so.
+    - Half follows from the threshold: a forgotten weight is +24 % on
+      the line it covers (folio 11), and 12 % is half of that.
+    - Against their own median, the dot rows run from -22 % (folio 227's
+      « tra …… 224 ») to +19 % (folio 228's « certe …… 94 »). 22 of them
+      fall past the threshold, two being lines the detection half lost.
+  - The rows left are judged among themselves, a size of their own
+    (`\VUindexCorps`, 8.26 pt). Folio 231's rows of text then run from
+    -3 % to +7 %.
+- **Folio 230 paired one line off.**
+  - The detection kept 26 of the page's 40 lines.
+  - Its two heads, « Prefixi » and « Sufixi : », are 126 and 113 px wide
+    on the scan's band. The composed bands, the number included, ran the
+    whole measure.
+  - Their widths cost the right pairing 70 and the pairing one line off
+    68, and the matching kept the second.
+  - Measured left of the number, the heads are 114 and 100 px. The page
+    pairs as 1925 sets it, « ri- » and the 13 lines the scan lost left
+    alone.
+
+**What moves, run here on the repository's `scan/cache/`.** Check 9
+reads nothing else of the scan, and here it gave the Mac's 566 notes
+before the change.
+- Its weight notes go from 449 to 401.
+- Its notes go from 566 to 520. Two of the 520 are new: they say what is
+  set apart. One counts 131 TABELO rows (folios 226 to 231); the other,
+  folio 16's two re-set lines.
+- No page changes but folios 16 and 226 to 231. Folio 16 loses its six
+  notes; « 2 of the facsimile and 3 of the composed page unmatched »
+  becomes 1 and 1, the folios.
+- TABELO rows flagged over folios 226 to 231: 47 before, 5 now.
+- Checks 1 to 7 unchanged: 1 failure, check 4's false alarm at folio
+  174, and 15 notes.
+
+**Still flagged in the TABELO: five bold heads with dots.**
+- Folio 229's « Elementi di vorto », « Procedi di vortifado »,
+  « Nemediata derivado » and « Mediata derivado », +21 % to +28 %.
+- Folio 230's « Prefixi teknikala (equi-, ko-, mono-) », +16 %.
+
+They are bold in both editions, as the photograph shows. Their dots are
+the roman rows' size: 20 to 22 px of ink each on the photograph, after
+bold and roman heads alike. Their x-height on the photograph is 19 px
+against 17 for the composed bold. Folio 229's « Tempi e modi : », a bold
+head without dots, shows much the same, 18.5 px against 16, and its ink
+agrees within 1 % (too short a line for check 9 to judge it). Why 1925's
+heads with dots are heavier is not settled.
+
+**Tried and not kept.**
+- Setting each row's ratio against a line in its leader share, fitted to
+  its page by Theil and Sen's median of slopes, every row judged. Folio
+  231 came within 15 %, but folio 227's affix rows still ran from -22 %
+  to +15 %, eight flagged. The dots' scatter stays, whatever line is
+  drawn through it.
+- Least squares on ink = a x text + b x dots did no better: folio 227,
+  -21 % to +17 %.
+- Judging the dot rows among themselves: 22 past the threshold. A
+  forgotten weight could not show on them.
+
+**Witnesses: 412 -> 415.** Three are new: the `added` mark, the bands
+raised under it, and the TABELO's cut at its numbers. Two are repointed,
+check 9's widths given to the matcher and its « long enough on both
+pages ».
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
+figures. Check 9 run whole on the cache, as above.
