@@ -122,12 +122,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,517 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,541 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,596 bytes
-    python3 tools/witnesses.py        # 415 witnesses, exits non-zero if one is lost
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,620 bytes
+    python3 tools/witnesses.py        # 419 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-SIX TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -622,6 +622,31 @@ unchanged; anchors, paragraphs, notes and blocks unchanged; witnesses 315
 the journal, « The contents without the note call; the folios of the
 right-aligned lines ».
 
+**THE THIRTY-SEVENTH TIME, three examples bold and a citation italic.**
+Check 9's 71 notes at 20 % or more, looked at on the photographed
+spreads, enlarged: five lines on four pages were the transcription's;
+the rest were the scan's (page feet, stains), the lines' place on the
+page (a page's first line reads +5.6 % in the median over the 7388 lines
+judged, a note group's last +9.9 %), the TABELO's bold heads, known and
+not settled, or weights that agree. Folio 143's « **cindrea, orea …
+zebrea felo;** » (+35.6 %, the lines around it +2 to +6 %), folio 165's
+list in -uro, « **konstrukturo** » to « **skriburo,** » (+25.6, +19.5,
++25.7 %), and folio 166's example, « Ex. : **Multa insuli … madrepori.** »
+(+21.8 %), are bold in 1925 and were read roman -- the second against the
+survey's own note, « settled this time », as leaf 166's -izar examples
+were on 27 November: misreadings, corrected in the transcription, by the
+commissioner's ruling. And folio 163's « *Progr.* » is printed bold
+italic, the only bold italic of the text but the title page's; ruled a
+wrong fount and set italic,
+`\VUcorrige{\VUgras{\textit{Progr.}}}{\textit{Progr.}}`. 495,517 →
+495,541 bytes in `gramatiko.md` (six bold runs, four asterisks each),
+133,596 → 133,620 in `afixi/` (under « -e- » and « -ur- »),
+`temi/index.md`'s unnumbered blocks 247,493 → 247,517 characters;
+`temi/`'s topics unchanged; anchors, paragraphs, notes and blocks
+unchanged; witnesses 415 → 419; one line of PDF page 145, three of 167,
+three of 168, page 165 pixel-identical. See the journal, « Check 9's
+notes at 20 % or more ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -682,7 +707,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 140 paragraphs carry a
-number; 736 blocks and 247,493 characters carry none (the figure moves with
+number; 736 blocks and 247,517 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 26 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone
