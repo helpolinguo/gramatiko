@@ -11688,3 +11688,125 @@ word on. It is roman, as set.
 Nothing moves: no file of the volume, no figure, no witness. Here: 1
 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
 figures.
+
+## Check 9's negative notes, 12 to 20 %, 8 December 2026
+
+**ONE OF THE 115 IS THE TRANSCRIPTION'S: FOLIO 144'S « E. C. », READ
+INSIDE THE BOLD.** Folio 144 ends its two lists of -ed- examples on
+« e. c. »: « **…manuedo de sablo, tero,** e. c. » and « **…brakiedo,
+kruchedo, potedo,** e. c., e. c. ». Both are roman, as the book prints
+« e. c. » after a bold list everywhere else. Both had been transcribed
+inside the bold. The second line is one of the 115, at -13.2 %. The
+first, line 8, reads -4.7 %, under the band, and was found beside it.
+The commissioner ruled both roman, 8 December 2026: misreadings,
+corrected in the transcription. The other 114 agree with the
+transcription.
+
+### What was looked at
+
+The band from 12 to 20 % holds 329 weight notes (« Check 9's notes in
+runs, 12 to 20 % »). 214 are positive. These are the other 115, with
+less ink on the spread than composed: the direction of an emphasis
+transcribed where the print has none. Each was looked at on the
+photographed spread, the line with two above and two below, enlarged
+1.8 times. Folio 7 has no stand-in among the pages here; its spread,
+006, was fetched for this. Lines in doubt were enlarged 3.5 to 6 times
+and measured.
+
+| count | what | on the spread |
+|---|---|---|
+| 41 | lines with 5 % or more of their letters set bold | All but folio 144 agree: the bold is bold and the roman around it roman. 31 of the 41 have bands under 0.9 of the median height. |
+| 53 | lines with almost nothing set bold, the band under 0.9 of its group's median height | All agree. A short band reads low: of the 7388 lines judged, the 349 roman upright lines whose band is 0.7 of the median read -5.8 % in the median. |
+| 5 | first note lines | All agree, roman and italic as set. |
+| 16 | the rest: little or nothing set bold, bands 0.9 to 1.33, nine of them note lines | All agree, roman and italic as set. Their neighbours read -12.1 to +5.3 %. |
+
+### Folio 144
+
+Stem (twice the median of the distance transform on the skeleton, 4x,
+px on the spread), word by word:
+
+| | stem, px |
+|---|---|
+| line 8, « e. », « c. » | 2.32, 2.39 |
+| line 11, « e. », « c., », « e. », « c. » | 2.53, 2.39, 2.05, 2.53 |
+| the bold words of lines 8 and 11 | 2.87-3.34 |
+| the page's roman words of four letters or more, lines 3, 4, 7, 9 and 14 | 2.39-2.87, but « altri, » 3.28 |
+
+Enlarged 3.5 times, the e's have the open counter and thin bar of the
+roman « exempli » on line 9. The comma after « tero » and « potedo »
+stays inside the bold, as the transcription sets it after the last
+bold word of a list (folios 153, 160).
+
+The transcription sets « e. c. » inside a bold run in only three places:
+these two, and folio 67's note (2), « *kredebla, videbla* **e. c.** ».
+That one is bold in 1925. Its « e. » has a stem of 3.69 px and a
+counter 0.05 of its box, against 0.12-0.39 for the letters with one
+counter measured on lines 37 to 39. Its « c. » is 13 px wide with a
+stem of 3.01, against 2.1-2.7 for the words of lines 36 to 38. Its line reads +16.7 %, as the last line of a
+note group does.
+
+### Measured, and agreeing
+
+- **Folio 56, line 28, « dezinenco -e, ».** Its hyphen is long and
+  thin, 10.8 x 3.2 px, like a roman hyphen. Its e is bold. Over folios
+  55 to 58, the e's of bold words fill 0.484 of their box in the median
+  (0.456 at the tenth percentile), with a counter of 0.090 (0.104 at
+  the ninetieth). The e's of roman words fill 0.406, with a counter of
+  0.142 (0.117 at the tenth). Folio 56's « -e » fills 0.45, with a
+  counter of 0.10: bold by its counter, between the two by its ink.
+  Enlarged six times beside folios 57's and 58's bold « -e », whose
+  hyphens are short, it first looked roman by its long hyphen; the
+  counter decides.
+- **Folio 56, line 31, « super- ».** Seen at six times, it looked thin.
+  At 3.5 times beside « nokte », set bold on its own line, and « vere »
+  on the line above, it is bold.
+- **Folio 108, line 11, « skribez. Memorez bone ».** Seen above folio
+  108's line 12, « Memorez bone » looked bold. Enlarged 3.5 times,
+  « Memorez » has the roman's hairline M and open e's. Its stems are
+  2.87 and 2.39 px, against 3.22 for « skribez. ». Roman, as set.
+- **Folio 156, line 6, « mo da Ioannes ».** Its stems, 2.80, 2.53
+  and 2.53 px, fall where the bold (2.74-3.22) and the roman
+  (2.32-2.87) of lines 4 to 8 overlap: the stem does not decide.
+  Enlarged 3.5 times, it has the shapes of the
+  bold « me vidigis » above it and « instruktigas mea filii » below it.
+  The line is pale: it is the line whose o lost its left hairline on
+  the photograph and read « Icannes » (« The second typo list »).
+- **Folio 185, line 9.** Its -16.6 % is the ruling of 27 November:
+  « décès, procès », printed italic, are set bold like the rest of the
+  list. The cited « x » after « 2e », set bold, has the thick diagonal
+  of the bold x of « émaux » on the next line.
+
+### Tried, and abandoned
+
+- **The hyphen's length as the weight of a cited ending.** 85 lines
+  hold a single hyphen that could be measured.
+  - The body's roman and italic hyphens: 10.5-12.3 px long and
+    2.2-3.8 thick, on 33 lines.
+  - The body's bold hyphens: 8.5-10.0 px long and 3.7-4.6 thick, on
+    19 lines; but 10.5-12.2 px long and 2.9-3.6 thick, the roman's,
+    on 12 others. One more, folio 131's at a line's end, 6.2 x 1.3 px,
+    is not a hyphen's shape. The 20 in notes are smaller type.
+  - On those 12, folio 56's among them, enlarged three times, the
+    letters of the ending are bold.
+  The hyphen of a bold ending is sometimes the roman's: it says
+  nothing of the letters.
+- **The stem alone, on single letters and short words.** Folio 56's
+  « -e » reads 2.80 px; the roman words of its own line read 2.39 to
+  3.34. The counter of the e, and the letters' shapes enlarged,
+  decide.
+
+### What moves
+
+- `gramatiko.md`, `chapitri/sufixi.md`, `afixi/-ed-.md`: the
+  asterisks move before « e. c. ». The size does not move: 495,557
+  bytes, and 133,636 in `afixi/`.
+- `temi/`, `temi/index.md`, the anchors, paragraphs, notes and blocks:
+  unchanged.
+- The PDF: the two lines of page 146, both the last line of their
+  paragraph. Every other page renders identical, at 100 dpi.
+- Check 9, on `scan/cache`: 513 → 512 notes. Folio 144's line 11 is
+  gone, and no other note moves.
+- Witnesses: 421 → 423.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
+the figures.

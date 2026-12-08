@@ -194,6 +194,14 @@ T = [
  ('weights: folio 160, the example bold', 'content/20-part2.tex',
   '\\VUgras{ta formo esas variiva o variebla; mea sentimenti}\\nl\n'
   '\\VUgras{esas nun tote nechanjiva o chanjebla.}', 1),
+ # 8 December 2026: CHECK 9'S NEGATIVE NOTES, 12 TO 20 % (docs/journal.md,
+ # « Check 9's negative notes, 12 to 20 % »). Folio 144's two lists of
+ # -ed- examples end on a roman « e. c. », which had been read inside the
+ # bold.
+ ('weights: folio 144, « tero, » e. c. roman', 'content/20-part2.tex',
+  '\\VUgras{pano, glasedo de vino, manuedo de sablo, tero,} e. c.\n', 1),
+ ('weights: folio 144, « potedo, » e. c., e. c. roman', 'content/20-part2.tex',
+  '\\VUgras{brakiedo, kruchedo, potedo,} e. c., e. c.\n', 1),
  # RULINGS LOOKED AT AGAIN, ON THE BOOK (28 November 2026): two kept
  # anomalies corrected like their kind, and four weights the book settles
  # against the survey or the photographs.
