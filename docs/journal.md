@@ -11810,3 +11810,75 @@ note group does.
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
 the figures.
+
+## Til p. 82, 8 December 2026
+
+**FOLIO 224'S « TIL » IS BOLD, AND HAD BEEN READ ROMAN.** The commissioner
+saw it. The page opens on Beaufront's notice that he gives two
+prepositions here:
+
+> *Hike ni pozas la du prepozicioni* **tra** e **trans** *omisita* pos
+> **til** p. 82.
+
+« til » is the preposition after which the two were left out, cited like
+them. Folio 82's note (2), which points the other way, sets the same
+word bold: « Videz, p. 224, **tra** e **trans**, omisita pos **til.** ».
+A misreading of weight, corrected in the transcription,
+`\VUgras{til} p. 82.`, by the commissioner's ruling.
+
+### Measured
+
+On the photographed spread, enlarged 4 times, px on the stand-in. The
+line, three words, is not among those check 9 judges.
+
+| | stem (twice the median distance transform on the skeleton) |
+|---|---|
+| « til » | 3.34 |
+| « p. » | 3.01 |
+| the page's 12 roman words, lines 3 and 5 | 2.80-3.01 |
+| its 31 bold words, lines 3 to 6 | 2.87-3.76, median 3.07 |
+
+The stem alone overlaps, the page's ink being heavy. The t decides
+better: the ink over the letter's height, each letter cut at 0.25 of
+the line's darkest ink -- at 0.5 where 0.25 merges two letters, as in
+« til » -- and its pixels counted over 0.5.
+
+| ink over height, px | t | i | l |
+|---|---|---|---|
+| « til » | 4.80 | 4.50 | 4.65 |
+| roman: « latero », « extremajo » (line 3) | 2.98, 3.16 | none cut | 3.68 |
+| bold: « tra », « trans », « Li », « sinkis », « ilua », « irez », « la », « olu », « lago, » (lines 4 to 6) | 4.30-4.95 (4) | 4.23-4.98 (5) | 3.29-4.72 (6) |
+
+The t is the one that decides: it stands with the bold four and well
+clear of the two roman. The i and the l, inside the bold range, would
+not decide alone; only one roman l could be cut, and no roman i.
+
+Enlarged beside « latero », « l'altra, », « interne. » and the bold
+« Li », « tra », « ilua », it has the bold's heavy stems. « p. 82. »
+is roman.
+
+### Tried, and abandoned
+
+- **Letters cut at the stem threshold.** At 0.5 of the line's darkest
+  ink, the roman words of lines 3 and 5 fall apart into more pieces
+  than they have letters, « latero » into 11, their hairlines broken;
+  « til » holds together, in three. Cut at 0.25 instead, and measured
+  at 0.5 within each letter; there « til »'s t and i touch, so its
+  figures are from the cut at 0.5. Thirteen words of the page, « l'altra »
+  and « interne. » among them, give neither cut one piece per letter, and
+  are left out.
+
+### What moves
+
+- `gramatiko.md` and `chapitri/prepozicioni.md`: « pos **til** p. 82. ».
+  495,557 → 495,561 bytes, the four asterisks.
+- `temi/`, `afixi/`, `temi/index.md`: unchanged. In `chapitri/` the
+  notice stands inside § 95, after « Til », so it is not in the
+  unnumbered count.
+- The anchors, paragraphs, notes and blocks: unchanged.
+- The PDF: the one line of page 226, « **til** p. 82. ». Every other
+  page renders identical, at 100 dpi.
+- Witnesses: 423 → 424.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
+the figures.

@@ -122,12 +122,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,557 bytes
+    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,561 bytes
     python3 tools/temi.py             # 9 topics over 1668 blocks, 179,053 bytes
     python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,636 bytes
-    python3 tools/witnesses.py        # 423 witnesses, exits non-zero if one is lost
+    python3 tools/witnesses.py        # 424 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-EIGHT TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-NINE TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -666,6 +666,22 @@ in `gramatiko.md` (four bold runs), 179,037 → 179,053 in `temi/`
 anchors, paragraphs, notes and blocks unchanged; witnesses 419 → 421;
 four lines of PDF page 162. See the journal, « Check 9's single-line
 notes, 12 to 20 % ».
+
+**THE THIRTY-NINTH TIME, one word bold.** Folio 224 opens on
+Beaufront's notice, « *Hike ni pozas la du prepozicioni* **tra** e
+**trans** *omisita* pos / til p. 82. », « til » read roman; the
+commissioner saw it bold. It is the preposition cited, like the two
+before it, and folio 82's note (2), which points back here, sets it so:
+« omisita pos **til.** ». Measured on the photographed spread, enlarged
+four times, its t carries 4.80 px of ink per px of height, against
+2.98-3.16 for the two roman t's that could be cut and 4.30-4.95 for
+four bold ones; its stem, 3.34 px, stands above all twelve roman words
+of the page (2.80-3.01). A misreading of weight, corrected in the transcription,
+`\VUgras{til}`. 495,557 → 495,561 bytes in `gramatiko.md`, the four
+asterisks; `temi/`, `afixi/` and `temi/index.md`'s unnumbered count
+unchanged, the notice standing inside § 95 in `chapitri/`; anchors,
+paragraphs, notes and blocks unchanged; witnesses 423 → 424; one line
+of PDF page 226. See the journal, « Til p. 82 ».
 
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
