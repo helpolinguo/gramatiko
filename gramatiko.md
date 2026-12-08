@@ -2916,7 +2916,7 @@ Evidente ta sufixo povas ofte esar remplasigata per **end**, nam « on devas�
 
 Kom vorto izolita ne uzez *inda*, *indeso*, ma **digna**, **digneso**.
 
-Remarkez bone, ke **em**, **er**, **iv** (videz ica) havas senco aktiva, ma **ebl**, **end**, **ind** senco pasiva. Do la tri lasta ne darfas aplikesar a verbi netransitiva. Ma, se la verbo esas mixita (trans. e netrans. : *variar*, *chanjar*) ol recevas ebl o iv segun l'ideo expresenda : *variiva* o *variebla*; *chanjiva* o *chanjebla* : ta formo esas variiva o variebla; mea sentimenti esas nun tote nechanjiva o chanjebla.
+Remarkez bone, ke **em**, **er**, **iv** (videz ica) havas senco aktiva, ma **ebl**, **end**, **ind** senco pasiva. Do la tri lasta ne darfas aplikesar a verbi netransitiva. Ma, se la verbo esas mixita (trans. e netrans. : *variar*, *chanjar*) ol recevas **ebl** o **iv** segun l'ideo expresenda : *variiva* o *variebla*; *chanjiva* o *chanjebla* : **ta formo esas variiva o variebla; mea sentimenti** **esas nun tote nechanjiva o chanjebla.**
 
 **-ism-.** — Ta sufixo internaciona quik adoptesis *por indikar doktrino, partiso, sistemo* : **Kristanismo** (1), **katolikismo, Luterismo, Kalvinismo, Protestantismo, Mahomedismo, pozitivismo, imperialismo, kapitalismo, empirikismo,** **Epikurismo, stoikismo, socialismo** (2), **turismo** (3), **skeptikismo, asketismo,** e. c.
 

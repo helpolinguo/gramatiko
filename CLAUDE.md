@@ -122,12 +122,12 @@ Then the page and its machine-readable forms, which come from the
 transcription and from nothing else:
 
     python3 tools/html.py             # 868 anchors, 1230 paragraphs, 412 notes
-    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,541 bytes
-    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,037 bytes
-    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,620 bytes
-    python3 tools/witnesses.py        # 419 witnesses, exits non-zero if one is lost
+    python3 tools/machine_readable.py # 49 chapters, 1730 blocks, 495,557 bytes
+    python3 tools/temi.py             # 9 topics over 1668 blocks, 179,053 bytes
+    python3 tools/afixi.py            # 65 affixes (43 + 19 + 3), 133,636 bytes
+    python3 tools/witnesses.py        # 421 witnesses, exits non-zero if one is lost
 
-**THE FIGURES ABOVE HAVE MOVED THIRTY-SEVEN TIMES. THE FIRST TIME:** `gramatiko.md` gave
+**THE FIGURES ABOVE HAVE MOVED THIRTY-EIGHT TIMES. THE FIRST TIME:** `gramatiko.md` gave
 492,417 bytes and `temi/` 171,327 — the line here said 171,328, off by one
 since it was written. A word broken across a line of the facsimile comes
 back as two runs, the transcription reopening the emphasis on the second
@@ -647,6 +647,26 @@ unchanged; witnesses 415 → 419; one line of PDF page 145, three of 167,
 three of 168, page 165 pixel-identical. See the journal, « Check 9's
 notes at 20 % or more ».
 
+**THE THIRTY-EIGHTH TIME, an example bold, and two suffixes.** Check
+9's 87 notes from 12 to 20 % on mostly roman lines standing alone,
+looked at on the photographed spreads, enlarged: 86 agree with the
+transcription -- tall bands, the last three lines of a page (+3.8 % in
+the median over the 7388 lines judged, a place not measured before),
+uneven ink -- and one is the transcription's. Folio 160's « **esas nun
+tote nechanjiva o chanjebla.** » (+17.6 %) ends an example whose first
+line, « **ta formo esas variiva o variebla; mea sentimenti** »
+(+24.4 %), the thirty-seventh time had passed among weights agreeing:
+bold in 1925, with « **ebl** » and « **iv** », cited at the ends of
+the lines above it as folio 159 sets them. Misreadings, corrected in
+the transcription, by the commissioner's ruling; the other eight
+lines passed with it, enlarged again, agree. 495,541 → 495,557 bytes
+in `gramatiko.md` (four bold runs), 179,037 → 179,053 in `temi/`
+(under « pasivo »), 133,620 → 133,636 in `afixi/` (under « -ind- »),
+`temi/index.md`'s unnumbered blocks 247,517 → 247,533 characters;
+anchors, paragraphs, notes and blocks unchanged; witnesses 419 → 421;
+four lines of PDF page 162. See the journal, « Check 9's single-line
+notes, 12 to 20 % ».
+
 `tools/witnesses.py` is the guard against a lost container and a bad
 merge: one characteristic string per fix already made. When a rename
 moves an identifier a witness names, the witness is repointed — it is
@@ -707,7 +727,7 @@ a reader, from Beaufront's own — which is the failure the whole of
 `temi/` exists to prevent.
 
 **THE BOOK NUMBERS LESS THAN HALF OF ITSELF.** 140 paragraphs carry a
-number; 736 blocks and 247,517 characters carry none (the figure moves with
+number; 736 blocks and 247,533 characters carry none (the figure moves with
 every correction of the text: `temi/index.md` gives them as last counted —
 this line said 249,254 long after it stopped being true), and 26 of the 49
 chapters have no number anywhere. Anything keyed to the numbers alone

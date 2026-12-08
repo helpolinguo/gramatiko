@@ -185,6 +185,15 @@ T = [
   'Ex. : \\VUgras{Multa}\\nl\n\\VUgras{insuli esas emersuri', 1),
  ('weights: folio 163, « Progr. » bold italic, set italic', 'content/20-part2.tex',
   '\\VUcorrige{\\VUgras{\\textit{Progr.}}}{\\textit{Progr.}}, VI, 595.', 1),
+ # 8 December 2026: CHECK 9'S SINGLE-LINE NOTES, 12 TO 20 % (docs/journal.md,
+ # « Check 9's single-line notes, 12 to 20 % »). Folio 160's example, and
+ # the two suffixes cited before it, are bold in 1925; the line of 24.4 %
+ # had been passed among « weights agreeing ».
+ ('weights: folio 160, « ebl » and « iv » bold', 'content/20-part2.tex',
+  'ol recevas \\VUgras{ebl}\\nl\no \\VUgras{iv} segun', 1),
+ ('weights: folio 160, the example bold', 'content/20-part2.tex',
+  '\\VUgras{ta formo esas variiva o variebla; mea sentimenti}\\nl\n'
+  '\\VUgras{esas nun tote nechanjiva o chanjebla.}', 1),
  # RULINGS LOOKED AT AGAIN, ON THE BOOK (28 November 2026): two kept
  # anomalies corrected like their kind, and four weights the book settles
  # against the survey or the photographs.

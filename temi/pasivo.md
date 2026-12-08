@@ -108,7 +108,7 @@ Konseque ol uzesas por formacar substantivi qui expresas *pasiva stando*, sen ir
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 186 (sen numero en la libro)
 
-Remarkez bone, ke **em**, **er**, **iv** (videz ica) havas senco aktiva, ma **ebl**, **end**, **ind** senco pasiva. Do la tri lasta ne darfas aplikesar a verbi netransitiva. Ma, se la verbo esas mixita (trans. e netrans. : *variar*, *chanjar*) ol recevas ebl o iv segun l'ideo expresenda : *variiva* o *variebla*; *chanjiva* o *chanjebla* : ta formo esas variiva o variebla; mea sentimenti esas nun tote nechanjiva o chanjebla.
+Remarkez bone, ke **em**, **er**, **iv** (videz ica) havas senco aktiva, ma **ebl**, **end**, **ind** senco pasiva. Do la tri lasta ne darfas aplikesar a verbi netransitiva. Ma, se la verbo esas mixita (trans. e netrans. : *variar*, *chanjar*) ol recevas **ebl** o **iv** segun l'ideo expresenda : *variiva* o *variebla*; *chanjiva* o *chanjebla* : **ta formo esas variiva o variebla; mea sentimenti** **esas nun tote nechanjiva o chanjebla.**
 
 ## [SUFIXI](../chapitri/sufixi.md) — bloko 206 (sen numero en la libro)
 
