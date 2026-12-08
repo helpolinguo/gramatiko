@@ -11281,3 +11281,139 @@ note by note, they match the container's run: the 401 weight notes with
 the same folio, line and figure, the unmatched lines, the composed line
 counts, and the two notes on what is set apart. Recorded in that entry's
 « What moves ».
+
+## Check 9's notes at 20 % or more, 8 December 2026
+
+**FOUR OF THE 71 WERE THE TRANSCRIPTION'S. Three examples read roman
+are bold in 1925, and a citation read italic is printed bold italic.**
+The commissioner ruled all four: the three examples bold, corrected in
+the transcription; the citation a wrong fount, set italic by
+`\VUcorrige`. The other notes hide no misread weight.
+
+### What was looked at
+
+The run of #103 gave 520 notes, 401 of them on weight. Of those, 71
+read 20 % or more from their page's median. Five were among the 20
+strongest, triaged on 7 December (« Check 9 past a ruled line, and the
+TABELO's dots »). Each of the other 66 was looked at on the
+photographed spread, enlarged 1.8 to 4 times, against the lines around
+it.
+
+### The four
+
+A whole line whose bold was read roman reads about +24 % (folio 11's
+calibration).
+
+| folio | line(s) | check 9 | lines around | ruled |
+|---|---|---|---|---|
+| 143 | l8, « cindrea, orea, arjentea, kuprea, plombea; tigrea, zebrea felo; » | +35.6 % | +2.0 to +5.9 % | the whole line bold |
+| 165 | l26-28, « konstrukturo » … « skriburo, e. c., la kozo » | +25.6, +19.5, +25.7 % | +3.2 to +9.7 % | bold to « skriburo, »; « e. c., la kozo » roman |
+| 166 | l10-12, « Ex. : Multa / insuli esas emersuri … / … madrepori. » | +3.5, +21.8, +10.5 % (a short line) | -5.7 % | bold from « Multa » |
+| 163 | note l42, « *Progr.*, VI, 595. » | +35.2 % | +13.5 % | bold italic in the print; set italic |
+
+Enlarged, each reads against its own neighbours:
+- **Folio 143:** line 8 is as heavy as « kastanea », « oranjea » on
+  line 7.
+- **Folio 165:** the list is heavier than the same stems set roman on
+  line 29, « konstruktir, piktir, skultir ».
+- **Folio 166:** « emersuri » is heavier than the roman « emersar »,
+  printed three times on the two lines above.
+- **Folio 163:** « Progr. » is heavier than the italic « gibo-hava! »
+  before it. It is the only bold italic of the text, but for the title
+  page's « (Luxemburgia) ».
+
+The stroke points the same way, measured as ink area over skeleton
+length at 4x, in px on the spread:
+
+| folio | the words in question | bold on the page | roman on the page |
+|---|---|---|---|
+| 143 | line 8: 3.11-3.48 | heads of lines 6-7: 3.12-3.53 | long words of lines 5 and 9: 2.76-3.06 |
+| 165 | the list: 3.12-3.52 | — | the same stems on line 29: 3.04-3.32 |
+| 166 | « emersuri » 3.09, « produktesis » 3.60 | — | « emersar » x 3: 2.65-2.86 |
+
+On these photographs it separates bold from roman by only 10 to 15 %,
+so it supports the readings without making them.
+
+**Folio 165 contradicts the survey.** Its leaf's note recorded the list
+in -uro as « ROMAN and not bold … settled this time ». Leaf 166's -izar
+examples, the same kind of doubt, were ruled bold on 27 November. The
+note is corrected where it is written, in brackets.
+
+### The 61 others
+
+| count | what |
+|---|---|
+| 16 | the last note line of a page |
+| 6 | the first body line of a page |
+| 10 | speckled page feet (folios 99, 102, 123, 125, 126) and two stains (49, 190) |
+| 8 | negative, on a line with nothing set bold: a missing bold reads positive; 7 of them first note lines with short bands |
+| 8 | set bold and bold in 1925: 6 positive, four of them set bold throughout, which a missing bold cannot explain, and folio 78's lines 31-32, whose roman words are roman on the spread; 2 negative, folios 169 and 100, short bands (0.7 of the median), bold on the spread |
+| 4 | the TABELO's bold heads on folio 229, known and not settled |
+| 9 | other lines, enlarged, the weights agreeing: folios 30, 66, 89, 96, 154, 155, 160, 168, 217 |
+
+The position on the page is check 9's own systematic. Over the 7388
+lines it judges:
+
+| lines | median | flagged |
+|---|---|---|
+| a note group's last line | +9.9 % | 48 of 116, all but one positive |
+| a page's first body line | +5.6 % | 34 of 206, all positive |
+| a first note line, band under 0.95 of the median height | -8.2 % | 13 of 43, all negative |
+| bands under 0.8 of the median height | -4.7 % | 79 of 1312 negative, 7 positive |
+| bands over 1.3 | +4.7 % | 57 of 398 positive, 2 negative |
+| lines mostly bold | -0.4 % | — |
+| lines mostly italic | +1.7 % | — |
+
+### Not ruled, to be seen on the book
+
+- **Folio 143, « cindreo, sangeo. », which opens line 9.** It looks
+  roman on the photograph, and its line reads +5.9 %. But the stroke
+  does not separate the weights on this page: « cindreo » measures 3.23,
+  « sangeo » 2.83. Left roman, as transcribed.
+- **Folio 113, « Ma en : » before a bold example.** Seen in passing; it
+  is not among the 71, its line reads +6.9 %. Its stem measures 3.90 and
+  3.74 px, against 3.2-3.8 roman and 3.7-4.2 bold on the next lines. But
+  the leaf's fold darkens that side of the page, the fold that its note
+  says makes `tools/weight.py` unusable there. Left roman.
+- **Folio 166, « Multa ».** Alone at the end of its line, it is the
+  least certain of the four on the photograph. It is bold by the
+  ruling, with the sentence it opens.
+
+### Tried, and abandoned
+
+- **The median horizontal run as the stem.** At 3x it moves in steps of
+  a third of a pixel, too coarse. It was replaced by the interquartile
+  mean of the runs in the middle third of the x-height. That reads short
+  words and punctuation high (« e. c., la kozo » on folio 165): it was
+  used on long words only, with the same letters compared by eye.
+- **The idea that bold lines read high on the scan.** Measured, lines
+  mostly bold read -0.4 % in the median. A positive note on a line set
+  bold throughout is not a weight.
+- **Folio 166's line 11 at actual size.** It was first passed as
+  « uniform »; enlarged, it is bold. Every line with roman words in it
+  was then enlarged: the lesson of the nine first readings, once more.
+
+### What moves
+
+**The volume:**
+- `gramatiko.md`: 495,517 → 495,541 bytes, six bold runs of four
+  asterisks each.
+- `afixi/`: 133,596 → 133,620 bytes, under « -e- » and « -ur- ».
+- `temi/index.md`'s unnumbered blocks: 247,493 → 247,517 characters.
+- `temi/`'s topics, the anchors, paragraphs, notes and blocks:
+  unchanged.
+- The PDF: one line of page 145 and three each of pages 167 and 168,
+  justified, no new overfull box. Page 165 is pixel-identical: the
+  ruling sets what was there.
+
+**Check 9**, run here on `scan/cache`:
+- notes: 520 → 515; weight notes: 401 → 396;
+- the five gone are folio 143 l8, folio 165 l26-28 and folio 166 l11;
+- no other note moved by more than a point;
+- folio 163's line stays at +35 %, as folio 96's « 353 » does: a ruling
+  sets what 1925 does not print.
+
+**Witnesses:** 415 → 419.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
+the figures.

@@ -172,6 +172,19 @@ T = [
  ('weights: folio 230, the technical prefixes upright in the contents',
   'content/20-part2.tex',
   '\\VUindex{\\VUgras{Prefixi teknikala (equi-, ko-, mono-)}}{130}', 1),
+ # 8 December 2026: CHECK 9'S NOTES AT 20 % OR MORE, looked at on the
+ # spreads (docs/journal.md, « Check 9's notes at 20 % or more »). Three
+ # examples transcribed roman are bold in 1925 -- one of them called roman
+ # by the survey, « settled » -- and a citation transcribed italic is bold
+ # italic, a wrong fount ruled set italic.
+ ('weights: folio 143, the -ea examples bold', 'content/20-part2.tex',
+  '\\VUgras{cindrea, orea, arjentea, kuprea, plombea; tigrea, zebrea felo;}\\nl', 1),
+ ('weights: folio 165, the -uro list bold, « e. c. » roman', 'content/20-part2.tex',
+  '\\VUgras{aperturo, fenduro, bavuro, inventuro, skriburo,} e. c., la kozo', 1),
+ ('weights: folio 166, the -uro example bold', 'content/20-part2.tex',
+  'Ex. : \\VUgras{Multa}\\nl\n\\VUgras{insuli esas emersuri', 1),
+ ('weights: folio 163, « Progr. » bold italic, set italic', 'content/20-part2.tex',
+  '\\VUcorrige{\\VUgras{\\textit{Progr.}}}{\\textit{Progr.}}, VI, 595.', 1),
  # RULINGS LOOKED AT AGAIN, ON THE BOOK (28 November 2026): two kept
  # anomalies corrected like their kind, and four weights the book settles
  # against the survey or the photographs.
