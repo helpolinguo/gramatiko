@@ -175,9 +175,9 @@ La sufixo **-ebl-** ne darfas uzesar kom radiko o plu juste vorto izolita. Uzez 
 
 > (1) A la komuna raciono esas ne plu multe posibla konfundar a homo « *posiblo* » kam dezerto. (Videz en l'apendico 4a, la pagino 196.) Okazione di ta pagino ni memorigas, ke Sro L. Couturat esis tre remarkinda specalisto pri filozofio, ke il iris aden Germania por facar longa e minucioza serchi en la manuskripti da Leibniz, ke il publikigis « L'Algèbre de la Logique » e « La Logique de Leibniz d'après des documents inédits » kun « Opuscules et fragments inédits de Leibniz », ke dum un yaro il supleis en *Collège de France* la eminenta filozofiisto H. Bergson. Lua idei e judiki pri la kozi filozofiala konseque havas valoro tote specala e certe plu granda kam olti di altra personi plu o min profana pri filozofio.
 
-**-ed-.** — Ta sufixo havas korespondanti en *ée* F., *at* I., *ad* S. Ol adoptesis per la decido 54 « *por indikar la quanto* *qua plenigas X* (la radiko) *o korespondas ad X* » : **bokedo,** **glasedo, manuedo** = *quanto de manjajo, de liquido, de materio qua plenigas la boko, un glaso, un manuo* : **bokedo de** **pano, glasedo de vino, manuedo de sablo, tero, e. c.**
+**-ed-.** — Ta sufixo havas korespondanti en *ée* F., *at* I., *ad* S. Ol adoptesis per la decido 54 « *por indikar la quanto* *qua plenigas X* (la radiko) *o korespondas ad X* » : **bokedo,** **glasedo, manuedo** = *quanto de manjajo, de liquido, de materio qua plenigas la boko, un glaso, un manuo* : **bokedo de** **pano, glasedo de vino, manuedo de sablo, tero,** e. c.
 
-Altra exempli : **kulieredo, pladedo, bruetedo, charetedo,** **chariotedo, kamionedo, nestedo, aguledo, pinchedo, glutedo,** **brakiedo, kruchedo, potedo, e. c., e. c.**
+Altra exempli : **kulieredo, pladedo, bruetedo, charetedo,** **chariotedo, kamionedo, nestedo, aguledo, pinchedo, glutedo,** **brakiedo, kruchedo, potedo,** e. c., e. c.
 
 **Me drinkis nur un glutedo de vino.** — **Il prenis ofte pinchedo di sniflotabako ek mea tabakuyo.**
 
