@@ -11417,3 +11417,86 @@ lines it judges:
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
 the figures.
+
+## Check 9's notes in runs, 12 to 20 %, 8 December 2026
+
+**NONE OF THE 14 HIDES A MISREAD WEIGHT.** Enlarged on the photographed
+spreads, every word in these lines has the weight the transcription
+gives it. Nothing is put to the commissioner, and nothing changes.
+
+### Why these 14
+
+The three passages ruled bold that morning (« Check 9's notes at 20 %
+or more ») were each a run of consecutive lines, one of them at
++19.5 %. The next place to look was therefore the band under 20 %.
+After #105, check 9 gives:
+
+- 396 weight notes;
+- 329 of them between 12 and 20 %;
+- 214 of those positive, the direction a misread bold gives;
+- 101 of those on lines mostly roman, and not a page's first line or a
+  note group's last, which read high for their place alone;
+- **14 of those in runs of two or more consecutive lines.**
+
+### The 14
+
+| folio | lines | check 9 | what it is |
+|---|---|---|---|
+| 38 | 31, 32, 34, 35 | +14, +16, +14, +19 % | **Tall bands**, 25 px against 17-19 for lines 29, 30, 36 and 37 (1.33-1.39 of the median): these lines read high whatever their weights. On the spread, the weights of lines 34 and 35 agree word for word, « **qua vu vidas**, on dubus, kad **qua** vidas **vu** ». |
+| 43 | 40, 41 | +16, +18 % | The weights agree. Stems: roman 2.6-3.0 px, the bold run « ne esas propre neutra, ma exter » 3.2-3.7. These lines sit at the foot of the page, and its last note line reads +18 % too. |
+| 108 | 40, 41 | +16, +17 % | Roman throughout, tall bands (1.32, 1.37). Stems 2.3-3.2 px, like the roman lines above (2.5-3.1). The photograph is slightly doubled across this page, each stroke with a ghost. |
+| 126 | 37, 38 | +15, +17 % | The speckled page foot, whose lines 39 and 40 were among the 71. |
+| 152 | 4, 5 | +16, +12 % | The roman definition after the bold head « -et- », as under every head of the chapter. At 2.6x, « Ta sufixo » has the weight of the roman « segun » above it, not of the bold « chefo, ». |
+| 162 | 24, 25 | +17, +13 % | Roman. Stems 2.5-3.2 px, like the roman lines around them (2.5-3.0). The whole note group reads +10 to +17 %. |
+
+### Folio 38, line 32: the transcription stands
+
+The line reads « **yuna, afabla od acerba?** Me vidis lu apene, do me
+ne povas dicar », and the next « **quala il esas.** ». Is the roman
+middle really roman? At 2.6x the photograph does not settle it, and the
+stem does not either:
+
+| words | stem, px |
+|---|---|
+| long roman words on the page | 2.4-2.9 |
+| long bold words on the page | 3.0-3.6 |
+| « afabla », « acerba? », set bold | 2.69, 2.90 |
+| « vidis », « apene, », « povas », « dicar », set roman | 2.89, 2.99, 3.03, 3.11 |
+
+Line 31's first word, the roman « esas », measures 3.47, in the bold
+range. The line's ratio does settle it:
+- a whole line whose bold was read roman reads about +24 % (folio 11);
+- line 32 has nine roman words of thirteen, so set roman and printed
+  bold throughout, it would read about +17 % above its neighbours,
+  near +30 %;
+- it reads +15.9 %, among neighbours at +13.6 to +18.6 % whose weights
+  agree.
+
+The ratio of a whole line is the measure calibrated on this volume, and
+it agrees with the transcription.
+
+### Tried, and abandoned
+
+- **Check 9 word by word.** Each word's ink on the spread was paired in
+  order with its ink on the composed page, and normalised by the
+  median of the lines measured. On lines whose weights are known it ran
+  from 0.7 to 1.4 for words of one weight, rising or falling steadily
+  across the line: the photograph is lit unevenly from one margin to
+  the other. Taking the paper's light around each word, rather than
+  across the line, left the slope where it was. Not usable.
+- **The stem, with the paper's light taken around each word.** It
+  barely moved the figures on folio 38 (0.0 to 0.14 px). It separates
+  roman from bold cleanly on folio 89 (2.6-3.0 px against 3.1-4.2).
+  On folio 38 it separates the long words of known weight, but leaves
+  line 32's in between. On folio 152 it does not separate them: the
+  roman measures 3.2-3.4, the bold 3.3-3.8.
+
+### What is left in the band
+
+The other 87 of the 101 notes stand alone, one line each. These 14
+were the ones most like the passages found that morning, and they hold
+nothing. The 87 have not been looked at.
+
+Nothing moves: no file of the volume, no figure, no witness. Here: 1
+to 7; 8 raises without the scan's pages, 9 to 12 not held to the
+figures.
