@@ -37,7 +37,7 @@ Ido havas *koordinal* konjuncioni, *subordinal* konjuncioni ed un *questional* k
 
 **O(d)... o(d)** = D. *entweder... oder*; E. *either... or;* F. *ou... ou.*
 
-**Sive... sive** = D. *ob... ob..., sei es* (dass)... *sei es* (dass)...; E. *either... or, whether... or whether, be it that... be it that;* I. *sia... sia...*; F. *soit... soit, soit... que... soit que*; S. *bien...* *bien, sea que... sea que* (4).
+**Sive... sive** = D. *ob... ob..., sei es* (dass)... *sei es* (dass)...; E. *either... or, whether... or whether, be it that... be it that;* I. *sia... sia...*; F. *soit... soit, soit que... soit que...*; S. *bien...* *bien, sea que... sea que* (4).
 
 > (4) « Segun mea (personal) opiniono, skribis So Couturat, *sive* havas esence la senco etimologiala, di *od se*; e se on uzas (e darfas uzar) ol kelkafoye vice simpla *od*, ico venas de elipso (di la verbo) ». — *Progreso*, VII, 411.
 >
