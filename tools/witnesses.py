@@ -202,6 +202,11 @@ T = [
   '\\VUgras{pano, glasedo de vino, manuedo de sablo, tero,} e. c.\n', 1),
  ('weights: folio 144, « potedo, » e. c., e. c. roman', 'content/20-part2.tex',
   '\\VUgras{brakiedo, kruchedo, potedo,} e. c., e. c.\n', 1),
+ # 8 December 2026: TIL P. 82 (docs/journal.md, « Til p. 82 »). Folio
+ # 224's « til », the preposition after which « tra » and « trans » were
+ # omitted, is bold in 1925, as folio 82's note (2) sets it; read roman.
+ ('weights: folio 224, « til » bold', 'content/20-part2.tex',
+  'omisita} pos\\nl\n\\VUgras{til} p. 82.\n', 1),
  # RULINGS LOOKED AT AGAIN, ON THE BOOK (28 November 2026): two kept
  # anomalies corrected like their kind, and four weights the book settles
  # against the survey or the photographs.
