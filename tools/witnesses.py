@@ -207,6 +207,11 @@ T = [
  # omitted, is bold in 1925, as folio 82's note (2) sets it; read roman.
  ('weights: folio 224, « til » bold', 'content/20-part2.tex',
   'omisita} pos\\nl\n\\VUgras{til} p. 82.\n', 1),
+ # 8 December 2026: SOIT QUE... SOIT QUE... (docs/journal.md, « Soit
+ # que... soit que... »). Folio 89's French pair with the conjunction,
+ # printed « soit... que... soit que », ruled a typo.
+ ('typo: folio 89, « soit que... soit que... »', 'content/10-part1.tex',
+  '\\VUcorrige{soit... que... soit que}{soit que... soit que...}', 1),
  # RULINGS LOOKED AT AGAIN, ON THE BOOK (28 November 2026): two kept
  # anomalies corrected like their kind, and four weights the book settles
  # against the survey or the photographs.

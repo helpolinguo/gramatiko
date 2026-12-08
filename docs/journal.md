@@ -11882,3 +11882,43 @@ is roman.
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
 the figures.
+
+## Soit que... soit que..., 8 December 2026
+
+**FOLIO 89 PRINTS THE FRENCH « SOIT... QUE... SOIT QUE », THE FIRST
+« QUE » AFTER ITS ELLIPSIS.** The commissioner asked whether it should be
+« soit que... soit que... ». The entry for « Sive... sive » gives, in
+each language, a bare pair and then the pair with the conjunction:
+
+> **Sive... sive** = D. *ob... ob..., sei es* (dass)... *sei es*
+> (dass)...; E. *either... or, whether... or whether, be it that... be it
+> that;* I. *sia... sia...*; F. *soit... soit, soit... que... soit que*;
+> S. *bien... bien, sea que... sea que* (4).
+
+French has « soit que... soit que », as Spanish has « sea que... sea
+que » on the next line; it has no « soit... que... ». The photographed
+spread, enlarged 2.5 times, reads « soit... que... soit que » as
+transcribed: a typo of the print, not a misreading.
+
+Ruled by the commissioner, between « soit que... soit que », the
+ellipsis moved and 1925's end kept, and « soit que... soit que... »:
+the second, the closing ellipsis as the Italian « sia... sia... » and
+the German « sei es (dass)... » end. Set by
+`\VUcorrige{soit... que... soit que}{soit que... soit que...}`, inside
+the italic, and recorded in leaf 93's note.
+
+### What moves
+
+- `gramatiko.md` and `chapitri/konjuncioni.md`: « *soit... soit, soit
+  que... soit que...* ». The size does not move, 495,561 bytes: the same
+  characters, an ellipsis moved.
+- `temi/`, `afixi/`, `temi/index.md`: unchanged. No topic quotes the
+  entry, and the unnumbered count, in characters, keeps its length.
+- The anchors, paragraphs, notes and blocks: unchanged.
+- The PDF: the one line of page 91. Every other page renders identical,
+  at 100 dpi.
+- Witnesses: 424 → 425. No figure of `CLAUDE.md` moves but that one,
+  so no new « time » is written there.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
+the figures.
