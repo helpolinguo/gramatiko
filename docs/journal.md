@@ -11135,14 +11135,18 @@ changed.
   | the page's full stops | 6-7 x 7 px | 29-37 px | 0-2 px | — |
 
   If the book prints a comma, the note ends on one, like folio 74's
-  note (1), ruled corrected.
+  note (1), ruled corrected. [It prints a full stop, as transcribed:
+  seen on the book by the commissioner, 8 December 2026. See « Two full
+  stops, seen on the book ».]
 - **Folio 126, the last line, « … dicar gepatri. E same pri frato, kuzo,
   onklo e. c. ».** The mark after « gepatri » has a comma's shape, 7 x
   11 px, 49 px of ink, reaching 6 px under the baseline. It is pale,
   darkest 42, where the commas after « frato » and « kuzo » are darkest
   0. But the full stops of « e. c. » are as pale (45). The capital « E »
   after it reads as a full stop's. Those two commas look like semicolons
-  at four times; it is specks above them, darkest 70 to 113.
+  at four times; it is specks above them, darkest 70 to 113. [A full
+  stop, as transcribed: seen on the book by the commissioner, 8 December
+  2026.]
 
 **Check 9, corrected, in three places.** All are in `tools/checks.py`.
 
@@ -11194,7 +11198,9 @@ changed.
 
 **What moves, run here on the repository's `scan/cache/`.** Check 9
 reads nothing else of the scan, and here it gave the Mac's 566 notes
-before the change.
+before the change. [And the Mac's run of the branch, before it merged,
+gives the figures below note for note: the same 520 notes, the same 401
+weight notes, each with the same folio, line and figure.]
 - Its weight notes go from 449 to 401.
 - Its notes go from 566 to 520. Two of the 520 are new: they say what is
   set apart. One counts 131 TABELO rows (folios 226 to 231); the other,
@@ -11237,3 +11243,41 @@ pages ».
 
 Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
 figures. Check 9 run whole on the cache, as above.
+
+## Two full stops, seen on the book, 8 December 2026
+
+**BOTH MARKS PUT TO THE BOOK ON 7 DECEMBER ARE FULL STOPS, AS
+TRANSCRIBED.** The commissioner saw them on the book. Folio 123's note
+(2) ends « (ex. : propr-amo). », and folio 126's last line reads
+« … dicar gepatri. E same pri frato, kuzo, onklo e. c. ». The
+transcription read them right. Nothing is corrected, and no figure
+moves.
+
+What the photograph had shown, measured enlarged eight times (« Check 9
+past a ruled line, and the TABELO's dots »):
+
+| | size | ink | under the baseline | darkest |
+|---|---|---|---|---|
+| folio 123's mark | 7 x 10 px | 47 px | 4 px | 22 |
+| folio 126's mark | 7 x 11 px | 49 px | 6 px | 42 |
+| folio 123's commas | 7-9 x 11-13 px | 47-59 px | 5-7 px | — |
+| folio 123's full stops | 6-7 x 7 px | 29-37 px | 0-2 px | — |
+
+On these two page feet, heavily inked and speckled, the photograph gave
+two full stops a tail 4 and 6 px deep. Folio 126's has a comma's size
+and depth. What pointed the right way was the capital after each mark
+and, on folio 126, the mark's paleness, like the full stops of « e. c. »
+on the same line. The comma after « puêri » went the other way: hidden
+by a crease on the photograph, printed in the book. Either way, the
+shape of a mark on the photograph does not decide a comma against a
+full stop. The book does.
+
+The two leaves' notes say so, in brackets after the doubt
+(`content/20-part2.tex`, leaves 127 and 130).
+
+**And check 9 on the Mac.** The commissioner ran it on the branch of
+#103, before it merged. It gives 0 failures and 520 notes. Compared here
+note by note, they match the container's run: the 401 weight notes with
+the same folio, line and figure, the unmatched lines, the composed line
+counts, and the two notes on what is set apart. Recorded in that entry's
+« What moves ».
