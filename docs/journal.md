@@ -11288,7 +11288,10 @@ counts, and the two notes on what is set apart. Recorded in that entry's
 are bold in 1925, and a citation read italic is printed bold italic.**
 The commissioner ruled all four: the three examples bold, corrected in
 the transcription; the citation a wrong fount, set italic by
-`\VUcorrige`. The other notes hide no misread weight.
+`\VUcorrige`. The other notes hide no misread weight. [One does:
+folio 160's line 3, passed below among « weights agreeing », is bold
+in 1925 with the line after it, ruled the same day -- see « Check 9's
+single-line notes, 12 to 20 % ».]
 
 ### What was looked at
 
@@ -11349,7 +11352,7 @@ note is corrected where it is written, in brackets.
 | 8 | negative, on a line with nothing set bold: a missing bold reads positive; 7 of them first note lines with short bands |
 | 8 | set bold and bold in 1925: 6 positive, four of them set bold throughout, which a missing bold cannot explain, and folio 78's lines 31-32, whose roman words are roman on the spread; 2 negative, folios 169 and 100, short bands (0.7 of the median), bold on the spread |
 | 4 | the TABELO's bold heads on folio 229, known and not settled |
-| 9 | other lines, enlarged, the weights agreeing: folios 30, 66, 89, 96, 154, 155, 160, 168, 217 |
+| 9 | other lines, enlarged, the weights agreeing: folios 30, 66, 89, 96, 154, 155, 160, 168, 217 [not folio 160: its line 3, « ta formo esas variiva o variebla; mea sentimenti », +24.4 %, is bold in 1925 with the line after it, ruled the same day; the other eight, enlarged again, agree -- see « Check 9's single-line notes, 12 to 20 % »] |
 
 The position on the page is check 9's own systematic. Over the 7388
 lines it judges:
@@ -11495,8 +11498,127 @@ it agrees with the transcription.
 
 The other 87 of the 101 notes stand alone, one line each. These 14
 were the ones most like the passages found that morning, and they hold
-nothing. The 87 have not been looked at.
+nothing. The 87 have not been looked at. [Looked at the same day: one
+is the transcription's, folio 160's example, ruled bold -- see « Check
+9's single-line notes, 12 to 20 % ».]
 
 Nothing moves: no file of the volume, no figure, no witness. Here: 1
 to 7; 8 raises without the scan's pages, 9 to 12 not held to the
 figures.
+
+## Check 9's single-line notes, 12 to 20 %, 8 December 2026
+
+**ONE OF THE 87 IS THE TRANSCRIPTION'S, AND THE 71 HAD PASSED ITS
+FIRST LINE.** Folio 160 prints the example « **ta formo esas variiva o
+variebla; mea sentimenti / esas nun tote nechanjiva o chanjebla.** »
+bold. It also prints bold the suffixes « **ebl** » and « **iv** », cited
+at the ends of the two lines above it, as folio 159 sets them
+(« \VUgras{iv} », « \VUgras{ebl} »). All of it was transcribed roman.
+The example's second line is one of the 87, at +17.6 %. Its first, at
++24.4 %, was among the 71 that morning and was passed among « weights
+agreeing » (« Check 9's notes at 20 % or more »). The commissioner
+ruled all three bold, 8 December 2026: misreadings, corrected in the
+transcription. The other 86 agree with the transcription.
+
+### What was looked at
+
+These are the 87 of the 101 positive notes from 12 to 20 % on mostly
+roman lines that stand alone. The other 14 stand in runs and were looked
+at first (« Check 9's notes in runs, 12 to 20 % »). Each of the 87 was
+looked at on the photographed spread, the line with two above and two
+below, enlarged 1.8 times. Folio 8 has no stand-in among the pages
+here; its spread, 007, was fetched for this. Lines that looked heavy,
+or whose stem read high, were enlarged 2.6 to 5 times and measured.
+
+### By place
+
+| count | where | what the place gives, over the 7388 lines judged |
+|---|---|---|
+| 20 | bands over 1.3 of the median height | +4.7 % in the median; 57 of 398 over +12 % |
+| 21 | the last three lines of a page, all note lines, none a group's last | +3.8 % in the median; 47 of 324 over +12 % |
+| 46 | elsewhere | mostly roman lines away from these places: -0.3 %, 44 of 4395 over +12 % |
+
+The page foot is a systematic not measured before. A note group's last
+line reads +9.9 % in the median, and the one or two lines above it
+read high too, less. None of the 41 notes whose place explains them
+hides a weight on the spread.
+
+### Folio 160
+
+Stroke, ink area over skeleton length at 4x, in px on the spread:
+
+| words | stroke |
+|---|---|
+| the roman of lines 1, 2 and 5 | 2.65-2.84 |
+| the example, lines 3-4 | 2.70-3.38, mostly 2.9-3.2 |
+| the bold lists lower on the page | 2.93-3.34 |
+| « ebl », « iv » | 2.95, 3.07 |
+
+Enlarged, the example is heavier than « segun l'ideo expresenda »
+above it, and its letters have the bold's shapes, as in the -ism- list
+under it. « ebl » and « iv » are less certain on the photograph than the
+sentence: they are heavier than « recevas » and « segun » beside them,
+and they are the same suffixes folio 159 sets bold at its foot, in the
+sentence this one continues.
+
+Folio 160 was passed among « weights agreeing » in the 71. The other
+eight lines of that row were therefore looked at again, enlarged 2.6
+to 4 times: folios 30, 66, 89, 96, 154, 155, 168 and 217. All eight
+agree. Folio 154's « ier » is bold, as set (3.25 px, its line's roman
+2.6-2.9). Folio 217's example « L'infanto aquiras la savo » is roman,
+as set (2.3-2.8 px, the page's roman). The 71's row is corrected in
+brackets where it is written.
+
+### Measured, and agreeing
+
+Stroke in px, the median of the line's upright roman words of three
+letters or more:
+
+| folio | line | check 9 | the line | the lines around it | on the spread |
+|---|---|---|---|---|---|
+| 57 | 19 | +18.3 % | 3.06 | 3.00-3.04; bold 3.38 | « 52. --- *Adverbi di quanteso.* On ja konocas ti, qui uzesas »: the italic is line 18's italic and the roman line 17's roman, a little heavier (« quanteso » 2.93 against 2.79 on line 17). The 137 lines that open on a paragraph number read +0.5 % in the median: the number does not make a line read high |
+| 64 | 18 | +17.7 % | 3.20 | 2.93; bold 3.33-3.37 | « Ultre ta primitiv adverbi di maniero », roman between the bold lines 15-16 and 20, the shapes not the bold's |
+| 68 | 37 | +18.6 % | 2.84 | 2.57-2.69 | near the page's foot, roman |
+| 70 | 39 | +19.2 % | 2.73 | 2.59-2.66 | a tall band (1.33), roman |
+| 126 | 26 | +12.0 % | 2.90 | 2.74-3.08; bold 3.33-3.50 | roman, a tall band (1.41) |
+| 199 | 38 | +17.5 % | 2.51-3.29 by word, the middle highest | 2.69 | roman: « senco dil radiko indikas, ka » the same widths as on line 37, to the pixel (79, 38, 98, 118 against 79, 38, 98, 119), and the same shapes |
+| 200 | 25 | +12.9 % | 2.99 | 2.98-3.00 | roman |
+| 203 | 26 | +17.8 % | 3.00 | 2.66-2.93 | roman |
+| 216 | 2 | +12.7 % | 2.87 | 2.77-2.80 | roman |
+
+Folio 30's last note line, « la rezultajo esus *Lio*, ne *Ilo*. », is
+too short for check 9 to judge, but it looked heavy on the montage. It
+is roman, with its counters filled with ink. « la » is 29 px wide,
+against 26-30 for the roman « la » of the page. « esus » is 64 px,
+against 62 on line 28. « la » and « rezultajo » read 3.69 and 3.50,
+the blots included; « esus » 3.03 and « ne » 2.71, the page's roman.
+
+### Tried, and abandoned
+
+- **Width as the measure of weight.** On folio 199 the same words have
+  the same widths on lines 37 and 38, which says roman only if the bold
+  is wider. Calibrated on the same word set in both weights on the same
+  page, over folios 159, 160, 173, 186, 198 and 199, it found one pair:
+  « beleso », 90 px bold against 88 roman, 1.023. One word does not
+  calibrate a measure, and a run over the whole book was stopped
+  unfinished. The shapes decided folio 199.
+- **The stem, z between the page's roman and bold.** Folio 64's line 18
+  reads z 0.4 to 1.1, folio 203's 0.2 to 1.1: it leaves roman lines
+  between the weights. The stem and the stroke both count the
+  photograph's ink, and the ink is uneven down a page. The letters'
+  shapes, enlarged, decide.
+
+### What moves
+
+- `gramatiko.md`: 495,541 -> 495,557 bytes.
+- `temi/`: 179,037 -> 179,053 (under « pasivo »).
+- `afixi/`: 133,620 -> 133,636 (under « -ind- »).
+- `temi/index.md`'s unnumbered blocks: 247,517 -> 247,533 characters.
+- Anchors, paragraphs, notes and blocks: unchanged.
+- Witnesses: 419 -> 421.
+- The PDF: four lines of page 162; every other page renders identical.
+- Check 9: 515 -> 513 notes, folio 160's lines 3 and 4 gone; its other
+  two, lines 14 and 33, read -15 and -13 % as before.
+
+Here: 1 to 7; 8 raises without the scan's pages, 9 to 12 not held to
+the figures.
